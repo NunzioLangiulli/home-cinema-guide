@@ -23,7 +23,7 @@ When you correct a claim made in a video, **don't delete it**: keep it with ❌ 
 1. **Menu names by brand/model/year** ([names-by-brand.md](settings/names-by-brand.md)): with exact model, year, firmware and, if possible, a photo of the menu.
 2. **Before/after results** with a phone calibration app, ideally cross-checked with a colorimeter if you have access to one.
 3. **Corrections** to anything marked ❓.
-4. **Updates** when new videos in the series or new documents appear (e.g. the Filmmaker Mode specification, or a review of the [TV Calibrator source code](https://github.com/slidebean/tv-calibrator), public as of 2026-12-07).
+4. **Updates** when new videos, measurements or documents appear (e.g. the Filmmaker Mode specification, or a review of the [TV Calibrator source code](https://github.com/slidebean/tv-calibrator), public as of 2026-12-07).
 
 ## Structure
 

@@ -61,6 +61,7 @@ validation:
 nav:
   - Home: README.md
   - Quick start: QUICK-START.md
+  - Find your settings: settings/decision-tree.md
   - Settings:
       - Settings explained: settings/settings-explained.md
       - Names by brand: settings/names-by-brand.md

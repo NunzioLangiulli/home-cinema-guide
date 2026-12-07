@@ -4,13 +4,14 @@
 
 > Understand **what** to set on your TV, **why**, and **where** certain conventions come from (24 fps, D65, gamma 2.4, black bars, Atmos…), with every claim linked to its source.
 
-The starting point is a 2026 video series by the YouTube channel **Slidebean** on picture and sound quality at home, plus their free *TV Calibrator* app. The videos explain complex topics clearly and give practical fixes. This guide builds on them and **checks, corrects or extends** each claim with primary sources: ITU/SMPTE standards, UHD Alliance documents, RTINGS measurements and manufacturer documentation.
+The guide draws on international standards (ITU, SMPTE), official documents (UHD Alliance, Dolby, manufacturers), independent measurements (RTINGS, HDTVTest) and explainer videos from several YouTube channels. Popular explanations are useful but often simplified, so every claim taken from them is **checked, corrected or extended** against primary sources.
 
 ## Where to start
 
 | If you want to… | Go to |
 |---|---|
 | Fix your TV **tonight**, without the theory | [Quick start](QUICK-START.md) |
+| Find **which steps apply to you** (your room, content, TV, sound) | [Find your settings: a decision tree](settings/decision-tree.md) |
 | Understand one setting (what it does, why, when to make an exception) | [Settings explained](settings/settings-explained.md) |
 | Find a setting's name on **your brand** | [Names by brand](settings/names-by-brand.md) |
 | Understand the concepts (wiki) | [Glossary](wiki/00-glossary.md) and the index below |
@@ -48,7 +49,7 @@ There is no single "right setting". There is a **reference** (how the film was a
 
 ## Project status
 
-First draft: November 2026. It started from the 7 Slidebean videos (V1–V7, [bibliography section 4](sources/bibliography.md#4-video-explainers)) and has since been extended with 10 more videos from other channels (HDTVTest, RTINGS, Digital Trends, Audioholics, Captain Disillusion, Technology Connections; [section 6](sources/bibliography.md#6-other-video-explainers-assessed)), for 17 assessed videos in total, checked against standards, official documents and independent measurements.
+First draft: November 2026. It cites 17 explainer videos from seven channels (Slidebean, HDTVTest, RTINGS, Digital Trends, Audioholics, Captain Disillusion, Technology Connections), all assessed in the [bibliography](sources/bibliography.md#4-video-explainers) and checked against standards, official documents and independent measurements.
 
 ## License
 

@@ -1,6 +1,8 @@
 # Quick start: setting up your TV for films, step by step
 
 > This page tells you **what to do and in what order**. The **why** behind each step is in [Settings explained](settings/settings-explained.md) (linked next to each item). Exact menu names per brand are in [Names by brand](settings/names-by-brand.md).
+>
+> Not sure which steps apply to you? Answer a few questions in the [decision tree](settings/decision-tree.md).
 
 **Time:** level 1 ≈ 15 minutes · level 2 ≈ 45 minutes · level 3 ≈ one evening.
 **You need:** the remote, a film you know well, and test patterns (free, see [Level 2](#level-2--adjustments-with-test-patterns-45-min)).
@@ -43,7 +45,7 @@ If you stop here you have already fixed most problems. If the picture still look
 
 ## Level 2 — Adjustments with test patterns (45 min)
 
-**Recommended patterns** (free): for black level and sharpness, the two "Untangled" check patterns shown in Slidebean's video *This TV setting is ruining your movies* (on the TV's YouTube app search **`Slidebean This TV setting is ruining your movies`**, or cast it from your phone), set to 4K and paused at the right minute ([black level at 23:17](https://youtu.be/Ki1QMLMkt0A?t=1397), [sharpness at 20:02](https://youtu.be/Ki1QMLMkt0A?t=1202); how to read them in [Calibration](wiki/08-calibration.md#the-untangled-by-eye-patterns-shown-in-v7)). For white clipping and a fuller set, AVS HD 709 (HD) or the Spears & Munsil UHD HDR Benchmark disc (paid). For white balance and colors with the phone app, Slidebean's SDR and HDR10 YouTube playlists plus HDR10+ and Dolby Vision files (all links in [Calibration](wiki/08-calibration.md#slidebean-test-patterns-free)). Alternatively, pattern files played from a USB stick (for example the AVS HD 709 set or similar), which avoid YouTube's re-compression. ⚠️ Patterns on YouTube go through YouTube's compression: fine for black, white and sharpness, less so for fine measurements.
+**Recommended patterns** (free): for black level and sharpness, the two check patterns (black level, sharpness) shown in the explainer video *This TV setting is ruining your movies* (on the TV's YouTube app search **`Slidebean This TV setting is ruining your movies`**, or cast it from your phone), set to 4K and paused at the right minute ([black level at 23:17](https://youtu.be/Ki1QMLMkt0A?t=1397), [sharpness at 20:02](https://youtu.be/Ki1QMLMkt0A?t=1202); how to read them in [Calibration](wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness)). For white clipping and a fuller set, AVS HD 709 (HD) or the Spears & Munsil UHD HDR Benchmark disc (paid). For white balance and colors with the phone app, the app's SDR and HDR10 YouTube playlists plus HDR10+ and Dolby Vision files (all links in [Calibration](wiki/08-calibration.md#tv-calibrator-test-patterns-free)). Alternatively, pattern files played from a USB stick (for example the AVS HD 709 set or similar), which avoid YouTube's re-compression. ⚠️ Patterns on YouTube go through YouTube's compression: fine for black, white and sharpness, less so for fine measurements.
 
 Do the steps **in this order** (each one affects the next):
 
@@ -57,7 +59,7 @@ Pattern: near-white bars. Raise until the brightest bars are still distinguishab
 [Why →](settings/settings-explained.md#contrast)
 
 ### 3. Sharpness
-Set your **brand's neutral value** (often 0; 50 on some Sony models — check the RTINGS "settings" page for your model), or find it with the Untangled sharpness pattern: with a 4K source, lower until the 1-px bars go mushy, then raise just until they are crisp. Only then, if you wish, try raising it slightly **from your viewing distance**: stop as soon as halos appear around edges.
+Set your **brand's neutral value** (often 0; 50 on some Sony models — check the RTINGS "settings" page for your model), or find it with the sharpness pattern: with a 4K source, lower until the 1-px bars go mushy, then raise just until they are crisp. Only then, if you wish, try raising it slightly **from your viewing distance**: stop as soon as halos appear around edges.
 [Why, and why it is debated →](settings/settings-explained.md#sharpness)
 
 ### 4. Color temperature
@@ -76,7 +78,7 @@ Start high (RTINGS's approach) or at Medium: it gives much deeper blacks. If you
 
 ### 7. Picture "enhancements": all OFF, then turn back on only what you need
 Noise reduction, MPEG/digital noise reduction, super resolution, dynamic contrast, dynamic color, "AI picture", skin tone, color optimizers.
-To see what each one does, use the shadow ramp of the Untangled black-level pattern: if the first visible step moves right, the setting is crushing shadows; if the background turns grey, it is lifting them.
+To see what each one does, use the shadow ramp of the black-level pattern: if the first visible step moves right, the setting is crushing shadows; if the background turns grey, it is lifting them.
 Reasonable exceptions: **banding reduction / smooth gradation at minimum** on heavily compressed sources; **low dynamic contrast** only if you watch in daylight and accept moving away from the reference.
 [Why →](settings/settings-explained.md#picture-enhancements)
 
@@ -131,7 +133,7 @@ The most up-to-date guide is the community project [CleanYourTV](https://cleanyo
 
 Only after everything else. For most people the right tool is the **smartphone** ([full comparison](wiki/08-calibration.md)):
 
-1. **Phone-camera apps** (Slidebean *TV Calibrator* on iPhone, Samsung *Smart Calibration*). The app reads the screen with the camera, using correction profiles matched to a professional colorimeter, and tells you which control to move. It gives a good approximation for free, which is a big step up from the factory picture. Note your original values, and compare before/after on a film you know.
+1. **Phone-camera apps** (*TV Calibrator* on iPhone, Samsung *Smart Calibration*). The app reads the screen with the camera, using correction profiles matched to a professional colorimeter, and tells you which control to move. It gives a good approximation for free, which is a big step up from the factory picture. Note your original values, and compare before/after on a film you know.
 2. **Colorimeter + free software** (e.g. HCFR or DisplayCAL with an i1Display Pro-class meter): only for enthusiasts who want measured precision.
 3. **Professional calibrator** (ISF/THX): the best result, at a cost.
 

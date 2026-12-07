@@ -31,8 +31,8 @@ Reliability label for the whole table: ❓ to be verified row by row.
 | Brand | Where to look | Source |
 |---|---|---|
 | Samsung | Settings → Support/General → Terms & Privacy → **Viewing Information Services** and interest-based advertising | [Malwarebytes, March 2026](https://www.malwarebytes.com/blog/news/2026/03/samsung-tvs-stop-spying-on-viewers-in-texas-heres-how-to-disable-acr-anywhere) |
-| LG | Settings → General → System → Additional settings/User agreements → **Live Plus** and "viewing information" | V5; [Fox 7, Texas–LG settlement](https://www.fox7austin.com/news/lg-smart-tv-acr-data-collection-texas-settlement) |
-| Sony | Settings → Privacy / **Samba Interactive TV** (Samba TV's ACR); Google ad settings | V5 |
+| LG | Settings → General → System → Additional settings/User agreements → **Live Plus** and "viewing information" | [Explainer video](https://youtu.be/t_GK06_3UY8); [Fox 7, Texas–LG settlement](https://www.fox7austin.com/news/lg-smart-tv-acr-data-collection-texas-settlement) |
+| Sony | Settings → Privacy / **Samba Interactive TV** (Samba TV's ACR); Google ad settings | [Explainer video](https://youtu.be/t_GK06_3UY8) |
 | Google TV (Sony, TCL, Hisense, Philips…) | Settings → Privacy → Usage & diagnostics; Ads → turn off personalization | — |
 | Roku TV | Settings → Privacy → Smart TV Experience → **Use info from TV inputs** | — |
 | Vizio | Settings → System → Reset & Admin → **Viewing Data** | [ProPublica 2015](https://www.propublica.org/article/own-a-vizio-smart-tv-its-watching-you) |

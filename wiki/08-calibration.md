@@ -1,6 +1,6 @@
 # Calibration
 
-> Main sources: V7 *This TV setting is ruining your movies* ([video](https://youtu.be/Ki1QMLMkt0A)) and the [Slidebean TV Calibrator](https://slidebean.com/tv-calibrator) app page / [FAQ](https://slidebean.com/tv-calibrator-support).
+> Sources: the TV Calibrator app page and FAQ, standards, measurements and explainer videos, each listed with an assessment in the [bibliography](../sources/bibliography.md).
 
 ## In short
 
@@ -21,26 +21,26 @@ Measuring what the screen produces (luminance and color) for a series of known s
 - **gamma/EOTF** follows the target (BT.1886 or 2.2 for SDR; PQ for HDR, up to the panel's limit);
 - **primary and secondary colors** (R, G, B, C, M, Y) sit where the gamut says: the **CMS** (color management system: hue, saturation, luminance).
 
-✅ V7 explains 2-point white balance ([V7 24:57](https://youtu.be/Ki1QMLMkt0A?t=1497)) and the logic of calibration ([V7 27:36](https://youtu.be/Ki1QMLMkt0A?t=1656)) clearly.
+✅ The app developers' explainer video covers 2-point white balance ([video 24:57](https://youtu.be/Ki1QMLMkt0A?t=1497)) and the logic of calibration ([video 27:36](https://youtu.be/Ki1QMLMkt0A?t=1656)) clearly.
 
 ## Why a phone camera is the right idea
 
 Our eyes adapt to whatever white they see ([why](03-color.md#why-the-eye-cant-judge-white)), so they cannot tell whether a TV is at D65. Some measurement is needed, and the phone is the measuring device everyone already owns.
 
-The key step, as V7 explains ([V7 28:39](https://youtu.be/Ki1QMLMkt0A?t=1719)): Slidebean **measured several iPhone models against a calibrated colorimeter** and built a correction profile for each camera. The phone does not become a lab instrument, but its readings become a **fair approximation**, which is far better than the eye and than the out-of-the-box picture. That is exactly the goal: getting most viewers most of the way there, at no cost.
+The key step, as the app's developers explain ([video 28:39](https://youtu.be/Ki1QMLMkt0A?t=1719)): the developers **measured several iPhone models against a calibrated colorimeter** and built a correction profile for each camera. The phone does not become a lab instrument, but its readings become a **fair approximation**, which is far better than the eye and than the out-of-the-box picture. That is exactly the goal: getting most viewers most of the way there, at no cost.
 
-## The Slidebean "TV Calibrator" app
+## The TV Calibrator app (iPhone)
 
 What the developer states ✅ ([FAQ](https://slidebean.com/tv-calibrator-support)):
 - **iPhone with iOS 18+**; the camera is the sensor. The app never connects to the TV: it tells you which setting to change, which way, and when you're on target; you change it with the remote.
 - Supported iPhone models have a **camera profile matched in advance to a professional colorimeter**; other models use a standard profile, and the app marks their readings as approximate. New profiles are added without an app update.
 - Stated clearly: iPhone readings "get you close, not lab-exact".
-- Workflow: greys and white first (target D65), then optionally 10/20-point greyscale, then colors (R, G, B, C, M, Y: saturation, brightness, hue) ([V7 28:08](https://youtu.be/Ki1QMLMkt0A?t=1688)).
+- Workflow: greys and white first (target D65), then optionally 10/20-point greyscale, then colors (R, G, B, C, M, Y: saturation, brightness, hue) ([video 28:08](https://youtu.be/Ki1QMLMkt0A?t=1688)).
 - Patterns: YouTube playlists for SDR and HDR10; downloadable files for HDR10+ and Dolby Vision (YouTube doesn't support them).
 - Privacy: no account, no ads, no tracking; data stays on the phone.
 - Brands listed: LG, Samsung, Sony, TCL, Hisense, Panasonic, Philips, Vizio, Toshiba, Sharp, Roku.
 
-### Slidebean test patterns (free)
+### TV Calibrator test patterns (free)
 
 From the "Get the test patterns" section of the [app page](https://slidebean.com/tv-calibrator#tvc-patterns). Recommended order: SDR first, then HDR10, then HDR10+ or Dolby Vision.
 
@@ -51,11 +51,11 @@ From the "Get the test patterns" section of the [app page](https://slidebean.com
 | HDR10+ | [ZIP download, ~62 MB](https://pub-ab81a5ce91624340aceebc8f8f644e48.r2.dev/TV-Calibrator-HDR10plus-Patterns.zip) | For Samsung and other HDR10+ TVs; play from USB or a media player (YouTube doesn't support HDR10+) |
 | Dolby Vision | [ZIP download, ~68 MB](https://pub-ab81a5ce91624340aceebc8f8f644e48.r2.dev/TV-Calibrator-Dolby-Vision-Patterns.zip) | For LG, Sony and other Dolby Vision TVs; play from USB or a media player |
 
-⚠️ These are measurement patterns for the app (greys and colors). For black level and sharpness, V7 itself shows two by-eye patterns (next section); for white clipping and a fuller set, use AVS HD 709 (free, HD only) or the Spears & Munsil UHD HDR Benchmark disc (paid).
+⚠️ These are measurement patterns for the app (greys and colors). For black level and sharpness, there are two by-eye patterns (next section); for white clipping and a fuller set, use AVS HD 709 (free, HD only) or the Spears & Munsil UHD HDR Benchmark disc (paid).
 
-### The "Untangled" by-eye patterns shown in V7
+### By-eye patterns for black level and sharpness
 
-V7 shows two still patterns, branded *Untangled* (Slidebean's newsletter), meant to be played **from the video itself on the TV's YouTube app**, so you adjust against the same compression your streams have. They are not in the playlists above; play V7 at the timestamps below and pause.
+An explainer video (*This TV setting is ruining your movies*, 2026) shows two still patterns, meant to be played **from the video itself on the TV's YouTube app**, so you adjust against the same compression your streams have. They are not in the playlists above; play that video at the timestamps below and pause.
 
 **How to get the video on the TV**
 
@@ -67,7 +67,7 @@ V7 shows two still patterns, branded *Untangled* (Slidebean's newsletter), meant
 
 Before you start, set the YouTube quality to **2160p (4K)** in the player settings, or the 1-pixel bars cannot resolve. Times below are where the patterns appear in the narration; the pattern stays on screen for a few seconds, so pause as soon as it shows.
 
-**1. TV Sharpness Check** ([V7 20:02](https://youtu.be/Ki1QMLMkt0A?t=1202))
+**1. TV Sharpness Check** ([video 20:02](https://youtu.be/Ki1QMLMkt0A?t=1202))
 
 | Part | What it shows | How to use it |
 |---|---|---|
@@ -76,7 +76,7 @@ Before you start, set the YouTube quality to **2160p (4K)** in the player settin
 
 Assessment: ✅ a sound, brand-independent way to find the neutral point (the same principle as the sharpness patterns on calibration discs). ⚠️ Through YouTube the finest bars are already softened by compression and chroma subsampling, so the "neutral" found this way can come out slightly above the true neutral; if your brand's documented neutral (see [settings](../settings/settings-explained.md#sharpness)) differs, trust the halo test. Set Picture size to Just Scan/Fit first, or scaling will blur the 1-px bars.
 
-**2. TV Black Level Check** ([V7 23:17](https://youtu.be/Ki1QMLMkt0A?t=1397))
+**2. TV Black Level Check** ([video 23:17](https://youtu.be/Ki1QMLMkt0A?t=1397))
 
 | Part | What it shows | How to use it |
 |---|---|---|
@@ -86,7 +86,7 @@ Assessment: ✅ a sound, brand-independent way to find the neutral point (the sa
 
 Assessment: ✅ the shadow-ramp test is a useful, simple way to see what "enhancement" settings do, which calibration discs rarely explain to non-experts. ⚠️ The classic PLUGE (ITU-R BT.814) also includes bars *below* black, so you set black so that below-black is invisible and just-above-black is visible. This pattern has no below-black bars, so "1 % must vanish" sacrifices the first ~1 % above black; that is a small, conservative compromise, fine for most viewers, slightly darker shadows than the reference. ⚠️ Background "true black" relies on YouTube passing level 0 correctly (limited-range video); if 0 % and 1 % never separate at any setting, check the [HDMI black level](../settings/settings-explained.md#hdmi-black-level-range).
 
-**Status of the source code.** V7 says the code will be published on GitHub ([V7 26:00](https://youtu.be/Ki1QMLMkt0A?t=1560)). ✅ It is now public: [github.com/slidebean/tv-calibrator](https://github.com/slidebean/tv-calibrator) (checked 2026-12-07; GitHub dates the repository and its last push to 24 November 2026; we did not find it on 25 November 2026, and the app page still does not link it). It contains the iPhone app, the calibration engine (`CalibrationKit`), the camera profiles and the Mac tool used to build them, with a short description of the method: each iPhone model's profile is fitted against a Calibrite Display Plus HL colorimeter on "several TVs" ([HOW-IT-WORKS](https://github.com/slidebean/tv-calibrator/blob/main/docs/HOW-IT-WORKS.md)). ⚠️ The license is **CC BY-NC 4.0** (attribution, non-commercial). The README calls it open source, but a non-commercial clause does not meet the usual [Open Source Definition](https://opensource.org/osd) (no restriction on fields of use): the code is public and reusable for non-commercial work. ❓ We have not reviewed the code itself, and the repository publishes no accuracy figures or list of the TVs used for the profiles.
+**Status of the source code.** The developers said the code would be published on GitHub ([video 26:00](https://youtu.be/Ki1QMLMkt0A?t=1560)). ✅ It is now public: [github.com/slidebean/tv-calibrator](https://github.com/slidebean/tv-calibrator) (checked 2026-12-07; GitHub dates the repository and its last push to 24 November 2026; we did not find it on 25 November 2026, and the app page still does not link it). It contains the iPhone app, the calibration engine (`CalibrationKit`), the camera profiles and the Mac tool used to build them, with a short description of the method: each iPhone model's profile is fitted against a Calibrite Display Plus HL colorimeter on "several TVs" ([HOW-IT-WORKS](https://github.com/slidebean/tv-calibrator/blob/main/docs/HOW-IT-WORKS.md)). ⚠️ The license is **CC BY-NC 4.0** (attribution, non-commercial). The README calls it open source, but a non-commercial clause does not meet the usual [Open Source Definition](https://opensource.org/osd) (no restriction on fields of use): the code is public and reusable for non-commercial work. ❓ We have not reviewed the code itself, and the repository publishes no accuracy figures or list of the TVs used for the profiles.
 
 ### Getting the most out of it
 
@@ -112,7 +112,7 @@ Assessment: ✅ the shadow-ramp test is a useful, simple way to see what "enhanc
 | Component | Options | Notes |
 |---|---|---|
 | Colorimeter | i1Display Pro / Calibrite Display Pro (HL) class | Needs corrections per panel type (EDR/CCSS files or matrices) |
-| Software | **HCFR** (free, open source, designed for TVs), DisplayCAL (free), Calman (paid, consumer licenses for some brands), ColourSpace (paid) | ⚠️ V7 says the cheapest software costs about $1000 ([V7 26:00](https://youtu.be/Ki1QMLMkt0A?t=1560)); free options exist, though they take time to learn |
+| Software | **HCFR** (free, open source, designed for TVs), DisplayCAL (free), Calman (paid, consumer licenses for some brands), ColourSpace (paid) | ⚠️ An explainer video says the cheapest software costs about $1000 ([video 26:00](https://youtu.be/Ki1QMLMkt0A?t=1560)); free options exist, though they take time to learn |
 | Patterns | Files on USB or a software/hardware pattern generator | Avoid YouTube compression for measurements |
 | Guides | [RTINGS: how to calibrate](https://www.rtings.com/tv/learn/how-to-calibrate-your-tv) and per-model "settings" pages | A practical starting point |
 
