@@ -48,7 +48,7 @@ There is no single "right setting". There is a **reference** (how the film was a
 
 ## Project status
 
-First draft: November 2026, based on the 7 Slidebean videos (V1–V7) listed in the [bibliography](sources/bibliography.md#4-video-explainers).
+First draft: November 2026. It started from the 7 Slidebean videos (V1–V7, [bibliography section 4](sources/bibliography.md#4-video-explainers)) and has since been extended with 10 more videos from other channels (HDTVTest, RTINGS, Digital Trends, Audioholics, Captain Disillusion, Technology Connections; [section 6](sources/bibliography.md#6-other-video-explainers-assessed)), for 17 assessed videos in total, checked against standards, official documents and independent measurements.
 
 ## License
 

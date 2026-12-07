@@ -38,7 +38,7 @@ What to do, in order:
 2. A **120 Hz** TV or one with an even-24p mode (e.g. LG *Real Cinema*).
 3. If stutter bothers you: **de-judder at minimum**, knowing it is interpolation.
 
-⚠️ V2 points to **VRR** with a dedicated HDMI cable as the fix ([V2 34:33](https://youtu.be/CFol4HFxVec?t=2073)). VRR is a gaming technology; for films the right feature is frame-rate matching at the source.
+⚠️ V2 points to **VRR** with a dedicated HDMI cable as the fix ([V2 34:33](https://youtu.be/CFol4HFxVec?t=2073)). VRR was designed for games, whose frame rate changes continuously; for films the right feature is frame-rate matching at the source. One nuance: HDMI 2.1a *Quick Media Switching* (QMS-VRR) reuses the VRR mechanism so the source can switch to 24p **without the black screen**, if both source and TV support it. It makes the switch seamless; it does not replace frame-rate matching ([settings](../settings/settings-explained.md#match-frame-rate-and-dynamic-range)).
 ⚠️ V7 recommends de-judder ([V7 11:54](https://youtu.be/Ki1QMLMkt0A?t=714)) and later says to stay away from motion smoothing ([V7 33:32](https://youtu.be/Ki1QMLMkt0A?t=2012)). Both are the same technology at different strengths; a low de-judder level is a reasonable compromise on OLEDs if you treat it as a conscious deviation.
 
 ## Interpolation and the soap opera effect

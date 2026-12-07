@@ -3,3 +3,6 @@ _internal/
 site_src/
 _site/
 site/
+
+# Local notes for the assistant (never published)
+CLAUDE.md

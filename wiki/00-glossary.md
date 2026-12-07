@@ -43,4 +43,4 @@ One line per term; the link leads to the page that explains it properly.
 | **Stutter** | Jerky motion typical of 24p on very fast panels (OLED) | [02](02-frame-rate-and-motion.md) |
 | **Telecine** | Transfer of film to a video signal | [02](02-frame-rate-and-motion.md) |
 | **Tone mapping** | Compressing HDR into what the display can actually show | [04](04-hdr.md) |
-| **VRR** | Variable Refresh Rate: for video games; **not** the fix for 24p films | [settings](../settings/settings-explained.md#match-frame-rate-and-dynamic-range) |
+| **VRR** | Variable Refresh Rate: designed for video games; **not** the fix for 24p films (that is frame-rate matching). Its HDMI 2.1a variant QMS-VRR only removes the black screen when the source switches to 24p | [settings](../settings/settings-explained.md#match-frame-rate-and-dynamic-range) |
