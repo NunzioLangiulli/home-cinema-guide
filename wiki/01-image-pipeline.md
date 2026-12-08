@@ -11,7 +11,7 @@
 
 ## The Digital Intermediate and "fake 4K"
 
-✅ *O Brother, Where Art Thou?* (2000, shot by Roger Deakins) is the classic case of the first feature fully color-graded digitally: the negative was scanned at 2K, graded on a computer and recorded back to film ([American Cinematographer](https://theasc.com/articles/o-brother-cinematography-deakins)). ✅ 2K DIs then became the norm for years. For a widescreen film the usable resolution is around 2048×858.
+✅ *O Brother, Where Art Thou?* (2000, shot by Roger Deakins) is the classic case of the first feature fully color-graded digitally: the negative was scanned at 2K, graded on a computer and recorded back to film ([American Cinematographer](https://theasc.com/article/o-brother-cinematography-deakins/)). ✅ 2K DIs then became the norm for years. For a widescreen film the usable resolution is around 2048×858.
 
 **Practical consequence.** Many "4K" releases of 2000s–2010s films are upscaled 2K masters. ✅ The video cites *The Lord of the Rings*, *Mad Max: Fury Road* (shot digitally, 2K DI), *Prometheus* and *The Social Network*. To check a specific title, databases such as [4KFilmDB](https://www.4kfilmdb.com) or the *Real or Fake 4K* site exist.
 

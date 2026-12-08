@@ -17,13 +17,13 @@ jobs:
       - name: Check links in Markdown files
         uses: lycheeverse/lychee-action@v2
         with:
-          # Some sites block bots: those codes don't fail the check but still show in the report.
+          # Some sites block bots (202, 403, 429): those codes don't fail the check but still show in the report.
           # phfx.com is a known-dead link kept on purpose (cited by a video, marked as 404 in the text).
           # in70mm.com times out from GitHub runners but works from a normal connection (checked 2026-12-08);
           # it is still checked locally by _internal/extlinks.py.
           args: >-
             --no-progress
-            --accept 200,206,403,429
+            --accept 200,202,206,403,429
             --max-retries 2
             --exclude-path .github
             --exclude "nunziolangiulli.github.io"
