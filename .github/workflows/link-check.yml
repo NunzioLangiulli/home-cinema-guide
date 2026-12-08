@@ -19,6 +19,8 @@ jobs:
         with:
           # Some sites block bots: those codes don't fail the check but still show in the report.
           # phfx.com is a known-dead link kept on purpose (cited by a video, marked as 404 in the text).
+          # in70mm.com times out from GitHub runners but works from a normal connection (checked 2026-12-08);
+          # it is still checked locally by _internal/extlinks.py.
           args: >-
             --no-progress
             --accept 200,206,403,429
@@ -26,5 +28,6 @@ jobs:
             --exclude-path .github
             --exclude "nunziolangiulli.github.io"
             --exclude "phfx\.com"
+            --exclude "in70mm\.com"
             "./**/*.md"
           fail: true
