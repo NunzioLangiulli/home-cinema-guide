@@ -4,15 +4,15 @@
 >
 > **The most useful contribution to this project:** correcting or completing this table with brand, **model and year**, firmware and a photo of the menu. See [CONTRIBUTING.md](../CONTRIBUTING.md).
 
-Reliability label for the whole table: ❓ to be verified row by row.
+Reliability label for the whole table: ❓ to be verified row by row. Exceptions: the Sony motion names come from the [2026 help guide](https://helpguide.sony.net/tv/naep2/v1/en/contents/TP1002101663.html), and TVs with [their own page](../tvs/README.md) have checked names.
 
 ## Picture
 
 | Function | LG (webOS) | Samsung (Tizen) | Sony (Google TV) | Panasonic | Philips | TCL / Hisense |
 |---|---|---|---|---|---|---|
 | Reference mode | Filmmaker Mode / Cinema / Expert | Filmmaker Mode / Movie | Professional / Cinema / Custom | Filmmaker / True Cinema / Professional | Filmmaker / Movie | Filmmaker / Movie / Cinema |
-| Motion interpolation | TruMotion (Off / Cinematic Movement / User: De-Judder, De-Blur) | Picture Clarity: Blur Reduction, **Judder Reduction** | Motionflow / CineMotion (True Cinema) | Intelligent Frame Creation | Perfect Natural Motion | MEMC / Motion Enhancement / Ultra Smooth Motion |
-| Even 24p cadence | Real Cinema | (automatic) | CineMotion | 24p Smooth Film (various models) | — | — |
+| Motion interpolation | TruMotion (Off / Cinematic Movement / User: De-Judder, De-Blur) | Picture Clarity: Blur Reduction, **Judder Reduction** | Motionflow (Custom: Smoothness (Film), Smoothness (Camera)) | Intelligent Frame Creation | Perfect Natural Motion | MEMC / Motion Enhancement / Ultra Smooth Motion |
+| Even 24p cadence | Real Cinema | (automatic) | CineMotion; Film mode (2026) | 24p Smooth Film (various models) | — | — |
 | Panel light | OLED Pixel Brightness (formerly OLED Light) / Backlight | Brightness (recent models) / Backlight | Brightness | OLED Luminance / Backlight | OLED Contrast / Backlight | Backlight |
 | Black point | Black Level 0–100 (from ~2023; formerly "Brightness") | Brightness (older models) / Shadow Detail | Black level | Brightness | Brightness | Brightness |
 | HDMI range | HDMI Black Level (Auto/Low/High) | HDMI Black Level (Auto/Normal/Low) | Video range / RGB range | HDMI black level / RGB range | HDMI video level | HDMI range / RGB range |

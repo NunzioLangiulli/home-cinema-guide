@@ -1,22 +1,22 @@
-# Home Cinema — A wiki and settings guide for watching films at home
+# Home Cinema Guide
 
-**Read it as a website:** [nunziolangiulli.github.io/home-cinema-guide](https://nunziolangiulli.github.io/home-cinema-guide/) (search and side menu).
+> Make films look and sound right on the TV you already own. Find your TV, follow a short checklist, and read the reasons only if you want to.
 
-> Understand **what** to set on your TV, **why**, and **where** certain conventions come from (24 fps, D65, gamma 2.4, black bars, Atmos…), with every claim linked to its source.
+<div data-tv-picker></div>
 
-The guide draws on international standards (ITU, SMPTE), official documents (UHD Alliance, Dolby, manufacturers), independent measurements (RTINGS, HDTVTest) and explainer videos from several YouTube channels. Popular explanations are useful but often simplified, so every claim taken from them is **checked, corrected or extended** against primary sources.
+**[Find your TV →](tvs/README.md)** · Not in the list? **[Quick start for any TV →](QUICK-START.md)**
 
-## Where to start
+## Three ways to use this guide
 
-| If you want to… | Go to |
+| You want to… | Go to |
 |---|---|
-| Fix your TV **tonight**, without the theory | [Quick start](QUICK-START.md) |
-| Find **which steps apply to you** (your room, content, TV, sound) | [Find your settings: a decision tree](settings/decision-tree.md) |
-| Understand one setting (what it does, why, when to make an exception) | [Settings explained](settings/settings-explained.md) |
-| Find a setting's name on **your brand** | [Names by brand](settings/names-by-brand.md) |
-| Understand the concepts (wiki) | [Glossary](wiki/00-glossary.md) and the index below |
-| See every source, with an assessment of each | [Bibliography](sources/bibliography.md) |
-| Propose a correction | [Contributing](CONTRIBUTING.md) |
+| **Set the TV now** | [Your TV's page](tvs/README.md), or the [quick start](QUICK-START.md) for any TV (15 minutes for the basics) |
+| **Know which steps apply to you** (room, films, sound) | [Seven short questions](settings/decision-tree.md) |
+| **Understand what you are changing** | [Settings explained](settings/settings-explained.md), then the wiki below |
+
+Also useful: [menu names by brand](settings/names-by-brand.md) · [glossary](wiki/00-glossary.md) · [all sources, each with an assessment](sources/bibliography.md) · [suggest a correction or add your TV](CONTRIBUTING.md)
+
+On GitHub? The [website version](https://nunziolangiulli.github.io/home-cinema-guide/) adds search, the TV picker and tick boxes.
 
 ## Wiki
 
@@ -36,7 +36,8 @@ Every important claim carries one of these labels:
 
 | Label | Meaning |
 |---|---|
-| ✅ **Verified** | Confirmed by a primary source (standard, official document, independent measurement) |
+| ✅ **Verified** | Confirmed by a primary source (standard, official document, independent measurement, published study) or by simple arithmetic |
+| 🎬 **Reported** | An explainer video says so and it is consistent with what we know, but we have not confirmed it with a primary source yet |
 | ⚠️ **Simplified** | Essentially true but imprecise or incomplete; the note explains what is missing |
 | ❌ **Incorrect** | Contradicted by primary sources; the note gives the correct version |
 | ❓ **Unverified** | Plausible, but we found no reliable source; treat with caution |
@@ -47,10 +48,12 @@ Every important claim carries one of these labels:
 
 There is no single "right setting". There is a **reference** (how the film was approved in the grading suite: D65 white, standard gamma/EOTF, no added processing) and there are **justified deviations** from it (a bright room, panel limits, personal taste). This guide helps you know *when* you are deviating and *why*; it does not forbid it.
 
-## Project status
+## Where the information comes from
 
-First draft: November 2026. It cites 17 explainer videos from seven channels (Slidebean, HDTVTest, RTINGS, Digital Trends, Audioholics, Captain Disillusion, Technology Connections), all assessed in the [bibliography](sources/bibliography.md#4-video-explainers) and checked against standards, official documents and independent measurements.
+International standards (ITU, SMPTE), official documents (UHD Alliance, Dolby, manufacturers), independent measurements (RTINGS, HDTVTest), published studies and, for explanations and history, explainer videos from seven YouTube channels. Every source is listed with its limits in the [bibliography](sources/bibliography.md).
+
+The guide is being revised (since December 2026): claims that rested only on a video are now marked 🎬 until a primary source confirms them.
 
 ## License
 
-Text: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (proposed). The videos, images and trademarks mentioned belong to their owners; they are only cited and linked here.
+Text: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): you may reuse and adapt it if you credit the guide and keep the same license. The videos, images and trademarks mentioned belong to their owners; they are only cited and linked here.

@@ -21,10 +21,21 @@ theme:
     - search.highlight
     - toc.follow
     - content.code.copy
-  palette:
-    scheme: slate
-    primary: custom
-    accent: custom
+  palette:  # follows the system until the visitor uses the toggle
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to light mode
   font:
     text: Inter
     code: JetBrains Mono
@@ -34,7 +45,10 @@ theme:
   favicon: assets/favicon.svg
 
 extra_css:
-  - assets/stylesheets/extra.css?v=2  # bump v= when the stylesheet changes (browser cache)
+  - assets/stylesheets/extra.css?v=3  # bump v= when the stylesheet changes (browser cache)
+
+extra_javascript:
+  - assets/javascripts/tv.js?v=1  # bump v= when the script changes
 
 plugins:
   - search
@@ -60,8 +74,9 @@ validation:
 
 nav:
   - Home: README.md
-  - Quick start: QUICK-START.md
-  - Find your settings: settings/decision-tree.md
+  - Find your TV: tvs/README.md
+  - Quick start (any TV): QUICK-START.md
+  - Which steps apply to you: settings/decision-tree.md
   - Settings:
       - Settings explained: settings/settings-explained.md
       - Names by brand: settings/names-by-brand.md

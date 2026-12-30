@@ -2,9 +2,13 @@
 
 > Answer a few simple questions and follow the links. This page **does not add new advice**: every answer points to the section of the guide that explains what to set and why. If a summary here ever disagrees with the linked section, the linked section is right (and please [report it](../CONTRIBUTING.md)).
 
-Labels: ✅ verified · ⚠️ simplified · ❌ incorrect · ❓ unverified · 💬 opinion ([details](../README.md#how-to-read-the-reliability-labels)).
+Labels: ✅ verified · 🎬 reported · ⚠️ simplified · ❌ incorrect · ❓ unverified · 💬 opinion ([details](../README.md#how-to-read-the-reliability-labels)).
 
 **How to use it.** Go through the questions in order. Questions 1–2 decide most of the picture; questions 3–6 add targeted steps; question 7 is sound. Whatever you answer, start with [Before you start](../QUICK-START.md#before-you-start-5-minutes): update the firmware, photograph your menus, and judge the TV in your usual light.
+
+---
+
+**Is your TV in the list?** [Find your TV](../tvs/README.md) gives you a checklist with its own menu names; the questions below help with everything else.
 
 ---
 

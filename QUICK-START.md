@@ -1,6 +1,6 @@
 # Quick start: setting up your TV for films, step by step
 
-> This page tells you **what to do and in what order**. The **why** behind each step is in [Settings explained](settings/settings-explained.md) (linked next to each item). Exact menu names per brand are in [Names by brand](settings/names-by-brand.md).
+> This page tells you **what to do and in what order**. The **why** behind each step is in [Settings explained](settings/settings-explained.md) (linked next to each item). Is [your TV in the list](tvs/README.md)? Then use its own page: it has the exact menu names. For other TVs see [Names by brand](settings/names-by-brand.md).
 >
 > Not sure which steps apply to you? Answer a few questions in the [decision tree](settings/decision-tree.md).
 
@@ -92,7 +92,7 @@ Start HDR10 content (then Dolby Vision / HDR10+ if you have it) and repeat: mode
 On OLEDs and fast Mini-LEDs, 24 fps films can look jerky in pans. Before turning on any smoothing:
 
 1. Make sure the source really sends **24p** (see "Match frame rate" above) and that the TV shows frames evenly (LG: *Real Cinema* ON; others: "Film mode"/"Cinema" detection).
-2. If it still bothers you, use **the lowest level** of de-judder (e.g. LG *Cinematic Movement*, Samsung *Judder Reduction* 1–3, Sony *CineMotion*/Motionflow "True Cinema"). Know that this **is interpolation**, so a deviation from the original ([why](wiki/02-frame-rate-and-motion.md#judder-stutter-and-what-you-can-do)).
+2. If it still bothers you, use **the lowest level** of de-judder (e.g. LG *Cinematic Movement*, Samsung *Judder Reduction* 1–3, Sony *Motionflow* › Custom › *Smoothness (Film)*). Know that this **is interpolation**, so a deviation from the original ([why](wiki/02-frame-rate-and-motion.md#judder-stutter-and-what-you-can-do)).
 3. For sports and native 50/60 fps content, interpolation is a legitimate choice: create a **second memory** (e.g. "Standard" or "Sport" mode) for those.
 
 ---
@@ -102,8 +102,8 @@ On OLEDs and fast Mini-LEDs, 24 fps films can look jerky in pans. Before turning
 | What | Why |
 |---|---|
 | Remove direct **reflections** on the screen (lamps, windows opposite) | A reflection raises perceived black more than any setting can lower it |
-| In the evening, a **dim light behind the TV** (bias light), as neutral white as possible (around D65, ~6500 K) | Reduces eye strain and keeps contrast perception stable; it imitates the "surround" of grading suites ([wiki](wiki/03-color.md#the-reference-viewing-environment)) |
-| Distance: to see 1080p vs 4K differences you need to sit fairly close (the screen should fill roughly 30–40° of your field of view) | Further back, 4K is indistinguishable from 1080p ([wiki](wiki/01-image-pipeline.md#when-4k-is-actually-visible)) |
+| In the evening, a **dim light behind the TV** (bias light), as neutral white as possible (around D65, ~6500 K) | Makes blacks look deeper and imitates the "surround" of grading suites ([wiki](wiki/03-color.md#the-reference-viewing-environment)). It may also ease tired eyes a little: the one TV study we found measured modest effects ([LRC, 2006](https://www.sciencedaily.com/releases/2006/04/060425015643.htm)) |
+| Distance: on a 65" TV, 4K starts to pay off somewhere between 4 m and 2.6 m, and more the closer you sit | Further back, 1080p already shows all the detail your eyes can resolve ([table for other sizes](wiki/01-image-pipeline.md#when-4k-is-actually-visible)) |
 
 ---
 
@@ -157,7 +157,7 @@ Only after everything else. For most people the right tool is the **smartphone**
 [ ] Sharpness at the brand's neutral value
 [ ] Color temperature: Warm 2 / Warm 50 / Expert 1
 [ ] Gamma: 2.4/BT.1886 (dark) or 2.2 (light)
-[ ] Local dimming: Low/Medium without obvious blooming
+[ ] Local dimming: highest level without distracting halos
 [ ] "AI/dynamic" processing OFF
 [ ] Audio: eARC passthrough, center level, night mode if needed
 [ ] Privacy: ACR OFF, personalized ads OFF

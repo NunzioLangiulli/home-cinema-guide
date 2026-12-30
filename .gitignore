@@ -6,3 +6,6 @@ site/
 
 # Local notes for the assistant (never published)
 CLAUDE.md
+
+# Python cache
+__pycache__/

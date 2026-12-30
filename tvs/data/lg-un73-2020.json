@@ -1,0 +1,125 @@
+{
+  "slug": "lg-un73-2020",
+  "brand": "LG",
+  "series": "UN73",
+  "year": 2020,
+  "models": ["43UN73006LC"],
+  "match": ["UN73"],
+  "checked": "2026-12-30",
+  "facts": [
+    {"label": "Screen", "value": "4K LCD, IPS panel: low contrast, blacks look grey in a dark room", "source": "rtings_review"},
+    {"label": "Backlight", "value": "Direct, no local dimming", "source": "rtings_review"},
+    {"label": "Refresh rate", "value": "50 Hz (European model)", "source": "lg_product"},
+    {"label": "HDR", "value": "HDR10 and HLG; Dolby Vision is not in LG's specifications", "source": "lg_product"},
+    {"label": "HDR quality", "value": "Low peak brightness and no wide color gamut: good SDR settings matter more on this TV", "source": "rtings_review"},
+    {"label": "Sound", "value": "2 channels, 20 W, speakers facing down", "source": "lg_product"}
+  ],
+  "sources": {
+    "rtings": {"title": "RTINGS", "url": "https://www.rtings.com/tv/reviews/lg/un7300/settings"},
+    "rtings_review": {"title": "RTINGS review", "url": "https://www.rtings.com/tv/reviews/lg/un7300"},
+    "lg_product": {"title": "LG product page", "url": "https://www.lg.com/uk/tvs-soundbars/4k-uhd-tvs/43un73006lc"},
+    "lg_help": {"title": "LG picture help", "url": "https://www.lg.com/ca_en/support/product-support/troubleshoot/help-library/cs-CT52001643-1436490923929/"},
+    "filmmaker": {"title": "Filmmaker Mode FAQ", "url": "https://filmmakermode.com/faq/"}
+  },
+  "sections": [
+    {
+      "content": "sdr",
+      "title": "SDR: most films, series and TV",
+      "intro": "Play something that is **not** HDR, press the settings button on the remote and open **All Settings › Picture**. Set the picture mode first: the other values belong to the mode you are in, and some options change name with it.",
+      "screens": [
+        {
+          "path": ["Picture", "Picture Mode Settings"],
+          "settings": [
+            {"name": "Picture Mode", "dark": "(ISF) Expert (Dark Room)", "bright": "(ISF) Expert (Bright Room)", "why": "picture-mode", "source": "rtings", "menu": "official", "note": "The most accurate mode RTINGS found on this series. Filmmaker Mode is also there; we found no measurement comparing the two."},
+            {"name": "Backlight", "dark": "Lower it until white is comfortable", "bright": "Raise it as the room needs", "why": "panel-brightness", "source": "rtings", "menu": "seen", "note": "The only brightness control to change with the light in the room."},
+            {"name": "Contrast", "dark": "80", "bright": "80", "why": "contrast", "source": "rtings", "menu": "seen"},
+            {"name": "Brightness", "dark": "50", "bright": "50", "why": "brightness-black-point", "source": "rtings", "menu": "seen", "note": "This is the black level, not the light of the screen."},
+            {"name": "Sharpness", "dark": "10", "bright": "10", "why": "sharpness", "source": "rtings", "menu": "seen"},
+            {"name": "Colour", "dark": "50", "bright": "50", "why": "picture-enhancements", "source": "rtings", "menu": "seen"},
+            {"name": "Tint", "dark": "0", "bright": "0", "why": "picture-enhancements", "source": "rtings", "menu": "seen"}
+          ]
+        },
+        {
+          "path": ["Picture", "Picture Mode Settings", "Advanced Controls"],
+          "intro": "LG also calls this screen *Expert Control*, depending on the mode.",
+          "settings": [
+            {"name": "Dynamic Contrast", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "rtings", "menu": "seen"},
+            {"name": "Dynamic Colour", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "guide", "menu": "seen"},
+            {"name": "Colour Gamut", "dark": "Auto", "bright": "Auto", "why": "picture-enhancements", "source": "rtings", "menu": "seen"},
+            {"name": "Super Resolution", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "rtings", "menu": "seen"},
+            {"name": "Gamma", "dark": "2.4 or BT.1886 if offered, otherwise 2.2", "bright": "2.2", "why": "gamma", "source": "guide", "menu": "seen", "note": "RTINGS used 2.2. In Standard mode the options have names such as High1 instead of numbers."}
+          ]
+        },
+        {
+          "path": ["Picture", "Picture Mode Settings", "Advanced Controls", "White Balance"],
+          "intro": "In the Expert modes the color temperature is here. In Standard mode it is a slider in Picture Mode Settings instead.",
+          "settings": [
+            {"name": "Colour Temperature", "dark": "Warm 2", "bright": "Warm 2", "why": "color-temperature", "source": "rtings", "menu": "seen", "note": "The menu writes it Warm2."},
+            {"name": "Red, Green, Blue", "dark": "Leave at 0", "bright": "Leave at 0", "why": "color-temperature", "source": "guide", "menu": "seen", "note": "Change them only if you measure the screen, for example with a phone app. Never copy another TV's numbers: every panel is different."}
+          ]
+        },
+        {
+          "path": ["Picture", "Picture Mode Settings", "Advanced Controls", "Colour Management System"],
+          "settings": [
+            {"name": "Saturation, Tint, Luminance", "dark": "Leave at 0", "bright": "Leave at 0", "why": "color-temperature", "source": "guide", "menu": "seen", "note": "One set for each color. Like the white balance, only for people who measure the screen."}
+          ]
+        },
+        {
+          "path": ["Picture", "Picture Mode Settings", "Picture Options"],
+          "settings": [
+            {"name": "Noise Reduction", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "filmmaker", "menu": "seen", "note": "Low can help with old or poor recordings."},
+            {"name": "MPEG Noise Reduction", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "filmmaker", "menu": "seen"},
+            {"name": "Smooth Gradation", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "guide", "menu": "seen", "note": "Low if you see steps in skies and fog."},
+            {"name": "Black Level", "dark": "Auto", "bright": "Auto", "why": "hdmi-black-level-range", "source": "guide", "menu": "seen"},
+            {"name": "Real Cinema", "dark": "On", "bright": "On", "why": "match-frame-rate-and-dynamic-range", "source": "rtings", "menu": "seen", "note": "Shows 24-frame films evenly, without inventing frames."},
+            {"name": "Motion Eye Care", "dark": "Off", "bright": "Off", "why": "energy-saving-and-light-sensor", "source": "guide", "menu": "seen", "note": "It changes the brightness by itself, following the picture."},
+            {"name": "TruMotion", "dark": "Off", "bright": "Off", "why": "motion-interpolation", "source": "rtings", "menu": "seen", "note": "Sport: try User and raise De-Judder to taste."}
+          ]
+        },
+        {
+          "path": ["Picture", "Additional Settings"],
+          "settings": [
+            {"name": "Eye Comfort Mode", "dark": "Off", "bright": "Off", "why": "color-temperature", "source": "rtings", "menu": "seen", "note": "It tints the whole picture towards yellow."},
+            {"name": "FILMMAKER MODE Auto Change", "dark": "Off", "bright": "Off", "why": "picture-mode", "source": "guide", "menu": "seen", "note": "Leave it off to stay in the Expert mode you have just set."}
+          ]
+        },
+        {
+          "path": ["Energy Saving"],
+          "intro": "We have seen this menu on the TV, but not the path that leads to it: look in the Picture menu.",
+          "settings": [
+            {"name": "Energy Saving", "dark": "Off", "bright": "Off", "why": "energy-saving-and-light-sensor", "source": "rtings", "menu": "seen", "note": "The other options are Auto, Minimum, Medium, Maximum and Screen Off."}
+          ]
+        }
+      ]
+    },
+    {
+      "content": "hdr",
+      "title": "HDR: 4K films and series marked HDR",
+      "intro": "Start an HDR film first: the TV keeps separate values for HDR and changes them by itself, for example Backlight goes to 100. We have not seen these HDR menus on a real TV yet.",
+      "screens": [
+        {
+          "path": ["Picture", "Picture Mode Settings"],
+          "settings": [
+            {"name": "Picture Mode", "dark": "Filmmaker or Cinema", "bright": "Filmmaker or Cinema", "why": "picture-mode", "source": "guide", "menu": "unconfirmed", "note": "If HDR is too dark for you, RTINGS suggests Vivid: much brighter, but less faithful."},
+            {"name": "Backlight, Contrast and the other values", "dark": "Leave the HDR defaults", "bright": "Leave the HDR defaults", "why": "hdr-tone-mapping", "source": "rtings", "menu": "unconfirmed"},
+            {"name": "TruMotion", "dark": "Off", "bright": "Off", "why": "motion-interpolation", "source": "guide", "menu": "unconfirmed"},
+            {"name": "Real Cinema", "dark": "On", "bright": "On", "why": "match-frame-rate-and-dynamic-range", "source": "rtings", "menu": "unconfirmed"}
+          ]
+        },
+        {
+          "path": ["Picture", "Additional Settings"],
+          "settings": [
+            {"name": "HDMI Ultra HD Deep Colour", "dark": "On for the HDMI port of your player or console", "bright": "On for the HDMI port of your player or console", "why": "enhanced-hdmi-format", "source": "rtings", "menu": "seen", "note": "Needed for HDR from an external device. If an old device shows no picture, turn it off for that port."}
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "**Use the same values everywhere.** When you finish, choose *Apply to all inputs* at the bottom of Picture Mode Settings. *Reset*, just below, brings the current picture mode back to its factory values.",
+    "**The values come from the American version** of this TV (UN7300), tested by RTINGS in January 2021. The menu names come from a European one. We assume the values suit both; check black level and sharpness with [test patterns](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).",
+    "**Films at 24 frames per second.** RTINGS found that Real Cinema shows them evenly when the source sends 24p. LG lists the European model at 50 Hz and we have not confirmed that it does the same. ❓",
+    "**Grey blacks at night are the panel, not your settings.** A dim, neutral light behind the TV makes them less visible ([why](../wiki/03-color.md#the-reference-viewing-environment)).",
+    "**Dialogue hard to hear?** The TV has two small speakers facing down. Try the *Clear Voice* sound mode, or a soundbar ([more](../wiki/06-audio.md#why-dialogue-is-hard-to-understand))."
+  ]
+}

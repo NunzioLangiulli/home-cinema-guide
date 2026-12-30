@@ -17,11 +17,12 @@ For a normal viewer, buying a colorimeter and learning calibration software make
 ## What calibrating means
 
 Measuring what the screen produces (luminance and color) for a series of known signals and adjusting the controls until:
+
 - the **greyscale** is neutral (D65) at every level: **white balance**, first at 2 points (*gain* for highlights, *offset/bias* for low levels), then at 10 or 20 points for the levels in between;
 - **gamma/EOTF** follows the target (BT.1886 or 2.2 for SDR; PQ for HDR, up to the panel's limit);
 - **primary and secondary colors** (R, G, B, C, M, Y) sit where the gamut says: the **CMS** (color management system: hue, saturation, luminance).
 
-✅ The app developers' explainer video covers 2-point white balance ([video 24:57](https://youtu.be/Ki1QMLMkt0A?t=1497)) and the logic of calibration ([video 27:36](https://youtu.be/Ki1QMLMkt0A?t=1656)) clearly.
+The app developers' explainer video covers 2-point white balance ([video 24:57](https://youtu.be/Ki1QMLMkt0A?t=1497)) and the logic of calibration ([video 27:36](https://youtu.be/Ki1QMLMkt0A?t=1656)) clearly.
 
 ## Why a phone camera is the right idea
 
@@ -32,6 +33,7 @@ The key step, as the app's developers explain ([video 28:39](https://youtu.be/Ki
 ## The TV Calibrator app (iPhone)
 
 What the developer states ✅ ([FAQ](https://slidebean.com/tv-calibrator-support)):
+
 - **iPhone with iOS 18+**; the camera is the sensor. The app never connects to the TV: it tells you which setting to change, which way, and when you're on target; you change it with the remote.
 - Supported iPhone models have a **camera profile matched in advance to a professional colorimeter**; other models use a standard profile, and the app marks their readings as approximate. New profiles are added without an app update.
 - Stated clearly: iPhone readings "get you close, not lab-exact".
@@ -74,7 +76,7 @@ Before you start, set the YouTube quality to **2160p (4K)** in the player settin
 | ① Detail | Vertical and horizontal line gratings of 1, 2, 3 and 4 pixels | **4K source**: lower sharpness until the 1-px bars turn mushy, then raise it just until they are crisp: that is your neutral. 1-px bars only resolve with a 4K signal shown pixel for pixel ("Don't chase them" below 4K). |
 | ② Halos | A black and a white square, thin dark and light lines on grey | Raise sharpness until test ① looks crisp **from your seat**; stop the moment a glow or outline appears along these edges. |
 
-Assessment: ✅ a sound, brand-independent way to find the neutral point (the same principle as the sharpness patterns on calibration discs). ⚠️ Through YouTube the finest bars are already softened by compression and chroma subsampling, so the "neutral" found this way can come out slightly above the true neutral; if your brand's documented neutral (see [settings](../settings/settings-explained.md#sharpness)) differs, trust the halo test. Set Picture size to Just Scan/Fit first, or scaling will blur the 1-px bars.
+Assessment: 💬 a sound, brand-independent way to find the neutral point (the same principle as the sharpness patterns on calibration discs). ⚠️ Through YouTube the finest bars are already softened by compression and chroma subsampling, so the "neutral" found this way can come out slightly above the true neutral; if your brand's documented neutral (see [settings](../settings/settings-explained.md#sharpness)) differs, trust the halo test. Set Picture size to Just Scan/Fit first, or scaling will blur the 1-px bars.
 
 **2. TV Black Level Check** ([video 23:17](https://youtu.be/Ki1QMLMkt0A?t=1397))
 
@@ -84,9 +86,18 @@ Assessment: ✅ a sound, brand-independent way to find the neutral point (the sa
 | ② Shadow ramp | Two gradients from 0 to ~25 % of signal | Turn each **contrast enhancer** on in turn: if the first visible step moves right, it is crushing shadows; if the background turns grey, it is lifting them. |
 | Note on the pattern | "Background still grey at every setting?" | That is the LCD backlight, not the setting; judge in your usual room light. |
 
-Assessment: ✅ the shadow-ramp test is a useful, simple way to see what "enhancement" settings do, which calibration discs rarely explain to non-experts. ⚠️ The classic PLUGE (ITU-R BT.814) also includes bars *below* black, so you set black so that below-black is invisible and just-above-black is visible. This pattern has no below-black bars, so "1 % must vanish" sacrifices the first ~1 % above black; that is a small, conservative compromise, fine for most viewers, slightly darker shadows than the reference. ⚠️ Background "true black" relies on YouTube passing level 0 correctly (limited-range video); if 0 % and 1 % never separate at any setting, check the [HDMI black level](../settings/settings-explained.md#hdmi-black-level-range).
+Assessment: 💬 the shadow-ramp test is a useful, simple way to see what "enhancement" settings do, which calibration discs rarely explain to non-experts. ⚠️ The standard PLUGE ([ITU-R BT.814-4](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.814-4-201807-I!!PDF-E.pdf)) also includes bars *below* black, so you set black so that below-black is invisible and just-above-black is visible. This pattern has no below-black bars, so "1 % must vanish" sacrifices the first ~1 % above black; that is a small, conservative compromise, fine for most viewers, slightly darker shadows than the reference. ⚠️ Background "true black" relies on YouTube passing level 0 correctly (limited-range video); if 0 % and 1 % never separate at any setting, check the [HDMI black level](../settings/settings-explained.md#hdmi-black-level-range).
 
-**Status of the source code.** The developers said the code would be published on GitHub ([video 26:00](https://youtu.be/Ki1QMLMkt0A?t=1560)). ✅ It is now public: [github.com/slidebean/tv-calibrator](https://github.com/slidebean/tv-calibrator) (checked 2026-12-07; GitHub dates the repository and its last push to 24 November 2026; we did not find it on 25 November 2026, and the app page still does not link it). It contains the iPhone app, the calibration engine (`CalibrationKit`), the camera profiles and the Mac tool used to build them, with a short description of the method: each iPhone model's profile is fitted against a Calibrite Display Plus HL colorimeter on "several TVs" ([HOW-IT-WORKS](https://github.com/slidebean/tv-calibrator/blob/main/docs/HOW-IT-WORKS.md)). ⚠️ The license is **CC BY-NC 4.0** (attribution, non-commercial). The README calls it open source, but a non-commercial clause does not meet the usual [Open Source Definition](https://opensource.org/osd) (no restriction on fields of use): the code is public and reusable for non-commercial work. ❓ We have not reviewed the code itself, and the repository publishes no accuracy figures or list of the TVs used for the profiles.
+### What the source code tells us
+
+Version 1.1 read, not run, on 2026-12-30; the App Store had version 1.2 of 24 December 2026.
+
+✅ The code is public: [github.com/slidebean/tv-calibrator](https://github.com/slidebean/tv-calibrator), license CC BY-NC 4.0 (reuse with credit, not commercially).
+
+- **How it measures:** the app reads unprocessed (RAW) camera data from the center of the picture with focus and exposure locked, then converts it with a correction made for that phone model against a Calibrite Display Plus HL colorimeter ([HOW-IT-WORKS](https://github.com/slidebean/tv-calibrator/blob/main/docs/HOW-IT-WORKS.md)).
+- **How accurate it is:** the published profiles report an average error (ΔE) of 0.85 for the iPhone 15 Pro and 0.95 for the iPhone 18 Pro. ⚠️ That is on the same three TVs used to build them (an LG C5 OLED, one Mini-LED and one micro RGB). No error is published for any other TV.
+- **Which panels it knows:** there is no specific correction for QD-OLED or for ordinary LCD TVs. **Choose the right panel type in the app**: a comment in the code reports an error of about 11 ΔE with the wrong one.
+- **Which phones:** the code has dedicated profiles for two models; the 1.2 release notes add the iPhone 13, 17 and 17 Pro. Others use a generic profile.
 
 ### Getting the most out of it
 
@@ -99,7 +110,7 @@ Assessment: ✅ the shadow-ramp test is a useful, simple way to see what "enhanc
 
 ### Known limits (for transparency, not a reason to avoid it)
 
-- **Camera vs colorimeter.** Colorimeters use filters designed to match the eye's response (CIE functions); phone cameras use RGB filters designed for photos, plus image processing. The per-model profiles correct for this, and they work best on display types similar to the one used for profiling. Even professional colorimeters need per-technology corrections (WOLED, QD-OLED, quantum-dot LCD…). ❓ The app does not publish which panel types were used for profiling or its measured error; once the code is public, this can be assessed.
+- **Camera vs colorimeter.** Colorimeters use filters designed to match the eye's response (CIE functions); phone cameras use RGB filters designed for photos, plus image processing. The per-model profiles correct for this, and they work best on display types similar to the one used for profiling. Even professional colorimeters need per-technology corrections (WOLED, QD-OLED, quantum-dot LCD…). What the code shows about this is [above](#what-the-source-code-tells-us).
 - **Patterns via YouTube.** YouTube's compression can slightly alter levels and colors. Fine for white balance and levels; the downloadable files avoid it.
 
 ## Other phone-based options

@@ -24,11 +24,15 @@ jobs:
           python-version: "3.12"
       - name: Install MkDocs Material
         run: pip install "mkdocs-material>=9.5,<10"
+      - name: Check the TV files and build their pages
+        run: |
+          python tools/build_tvs.py
+          python tools/test_build_tvs.py
       - name: Collect the Markdown pages
         # The pages live at the repository root so they also read well on GitHub.
         run: |
           mkdir site_src
-          cp -r README.md QUICK-START.md CONTRIBUTING.md settings wiki sources assets site_src/
+          cp -r README.md QUICK-START.md CONTRIBUTING.md tvs settings wiki sources assets site_src/
       - name: Build
         env:
           NO_MKDOCS_2_WARNING: "1"
