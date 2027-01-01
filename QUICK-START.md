@@ -107,7 +107,7 @@ A **test pattern** is a simple picture, with bars and lines, that shows whether 
 
 No USB stick or computer? Open [our patterns for the TV's browser](https://nunziolangiulli.github.io/home-cinema-guide/tv/) on the TV: same videos, but good only for a quick check, because the browser may change the picture. Or use two similar patterns [in a YouTube video](wiki/08-calibration.md#the-same-checks-on-youtube) that you can open on the TV: a little less exact.
 
-Want to test HDR, codecs, motion and sound too? Download the whole [test pack](https://nunziolangiulli.github.io/home-cinema-guide/assets/test-pack/home-cinema-test-pack.zip) and follow [its page](wiki/16-test-files.md).
+Want to test HDR, codecs, motion and sound too? Download the whole [test pack](https://nunziolangiulli.github.io/home-cinema-guide/assets/test-pack/home-cinema-test-pack.zip) and follow [its page](wiki/16-test-files.md): ten steps in order, each video with the remedy on the screen.
 
 Do the steps **in this order**, in the light you normally have. The first three use our patterns.
 

@@ -248,7 +248,7 @@ In HDR lascialo al valore di fabbrica, di solito il massimo.
 
 ## Nitidezza
 
-**Che cosa scegliere:** il valore neutro della tua marca, in qualsiasi stanza. **0** su LG, Samsung, Panasonic, TCL e Hisense; **50** su quasi tutte le TV Sony. Se non trovi il tuo, usa un'[immagine di prova](../wiki/08-calibration.md#3-nitidezza-e-bordi-tagliati).
+**Che cosa scegliere:** il valore neutro della tua marca, in qualsiasi stanza. **0** su LG, Samsung, Panasonic, TCL e Hisense; **50** su quasi tutte le TV Sony. Alcuni modelli fanno eccezione, come la LG UN73 con 10: vale prima [la pagina della tua TV](../tvs/README.md). Se non trovi il tuo, usa un'[immagine di prova](../wiki/08-calibration.md#3-nitidezza-e-bordi-tagliati).
 
 **Che cosa fa.** **Non** aggiunge dettagli. Disegna una linea scura e una chiara lungo ogni bordo, e l'occhio la scambia per nitidezza.
 

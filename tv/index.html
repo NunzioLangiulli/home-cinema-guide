@@ -261,18 +261,19 @@
 
   /* ---------- Remote: arrows, OK (Enter), Back (461 on LG, 10009 on Samsung) ---------- */
   document.addEventListener("keydown", function (event) {
-    var key = event.keyCode, at = buttons.indexOf(document.activeElement);
+    var key = event.keyCode, at;
     if (current < 0) {
-      if (key === 40 || key === 38) {
-        at = at < 0 ? 0 : at + (key === 40 ? 1 : -1);
-        if (at < 0) return;                            // up from the first one: on to the buttons at the top
-        if (at < buttons.length) { buttons[at].focus(); event.preventDefault(); }
-      }
+      if (key < 37 || key > 40) return;                // the buttons at the top, the patterns, the links
+      var stops = [].slice.call(document.querySelectorAll("header button, #list button, #notes a")).filter(function (stop) { return stop.offsetWidth; });
+      at = stops.indexOf(document.activeElement);
+      var next = at < 0 ? buttons[0] : stops[at + (key > 38 ? 1 : -1)];
+      if (next) { next.focus(); event.preventDefault(); }
       return;
     }
     if (key === 37) step(-1);
     else if (key === 39) step(1);
-    else if (key === 27 || key === 8 || key === 461 || key === 10009) close();
+    else if (key === 27 || key === 8) close();
+    else if (key === 461 || key === 10009) setTimeout(close, 150);   // some TVs also go back by themselves: wait for that first
     else if (key === 13 && !bar.contains(document.activeElement)) { if (bar.hidden) showBar(); else hideBar(); }
     else { if (key === 38 || key === 40) showBar(); return; }
     event.preventDefault();

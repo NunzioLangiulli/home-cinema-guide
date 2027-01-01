@@ -113,7 +113,7 @@ class Files(unittest.TestCase):
     def test_videos_are_small(self):
         for name in p.PATTERNS:
             for kind in p.ENCODERS:
-                self.assertLess((p.FOLDER / kind / f"{name}.mp4").stat().st_size, 1_000_000, name)
+                self.assertLess((p.FOLDER / kind / f"{name}.mp4").stat().st_size, 1_000_000 if kind else 2_200_000, name)
 
     @unittest.skipUnless(shutil.which("ffmpeg"), "needs ffmpeg")
     def test_videos_decode_to_the_right_codes(self):

@@ -26,7 +26,7 @@ class Clips(unittest.TestCase):
         sizes = [(t.FOLDER / c).stat().st_size for c in t.CLIPS]
         self.assertGreater(min(sizes), 50_000)
         self.assertLess(max(sizes), 50_000_000)  # GitHub warns above 50 MB
-        self.assertLess(sum(sizes), 200_000_000)
+        self.assertLess(sum(sizes), 380_000_000)  # with the ZIP and the heavy clips the site stays below the 1 GB of GitHub Pages
 
     def test_containers(self):
         for clip in t.CLIPS:
@@ -39,11 +39,11 @@ class Clips(unittest.TestCase):
                 self.assertTrue(head.startswith({"mkv": b"\x1aE\xdf\xa3", "webm": b"\x1aE\xdf\xa3", "mpg": b"\x00\x00\x01\xba"}[kind]), clip)
 
     def test_codes_in_the_files(self):
-        for clip, code in (("2-hdr/dolby-vision-5-colors.mp4", b"dvh1"), ("2-hdr/dolby-vision-8.1-a-b.mp4", b"hvc1"), ("2-hdr/hdr10-levels.mp4", b"hvc1"),
+        for clip, code in (("2-hdr/dolby-vision-5-colors.mp4", b"dvh1"), ("2-hdr/dolby-vision-8.1-a-b.mp4", b"hvc1"), ("0-start-here/02-hdr10-levels.mp4", b"hvc1"),
                            ("3-codecs/av1-10bit-4k24.mp4", b"av01"), ("3-codecs/vvc-4k24.mp4", b"vvc1"), ("3-codecs/h264-4k24.mp4", b"avc1"),
-                           ("3-codecs/vp9-4k30.webm", b"V_VP9"), ("6-sound/dolby-digital-5.1.mp4", b"ac-3"), ("6-sound/dolby-digital-plus-5.1.mp4", b"ec-3"),
+                           ("3-codecs/vp9-4k30.webm", b"V_VP9"), ("6-sound/dolby-digital-5.1.mp4", b"ac-3"), ("0-start-here/10a-dolby-digital-plus-5.1.mp4", b"ec-3"),
                            ("6-sound/dolby-truehd-5.1.mkv", b"A_TRUEHD"), ("6-sound/dts-5.1.mkv", b"A_DTS"), ("6-sound/dts-hd-ma-5.1.mkv", b"A_DTS"),
-                           ("3-codecs/av1-film-grain-4k24.mp4", b"av01"), ("5-processing/pixel-exact-2160p.mp4", b"avc1"), ("6-sound/flac-5.1.mkv", b"A_FLAC"),
+                           ("3-codecs/av1-film-grain-4k24.mp4", b"av01"), ("0-start-here/03-pixel-exact-2160p.mp4", b"avc1"), ("6-sound/flac-5.1.mkv", b"A_FLAC"),
                            ("6-sound/pcm-7.1.mkv", b"A_PCM/INT/LIT")):
             self.assertTrue(code in (t.FOLDER / clip).read_bytes()[:65536], clip)
         for clip in ("2-hdr/dolby-vision-5-colors.mp4", "2-hdr/dolby-vision-8.1-a-b.mp4", "2-hdr/dolby-vision-8.1-hidden-text.mp4"):
@@ -59,11 +59,13 @@ class Clips(unittest.TestCase):
     @unittest.skipUnless(shutil.which("ffprobe"), "ffprobe is not installed")
     def test_formats(self):
         for clip in t.CLIPS:
-            out = subprocess.run(["ffprobe", "-v", "error", "-show_streams", "-of", "json", t.FOLDER / clip], capture_output=True, check=True)
-            streams = json.loads(out.stdout)["streams"]
+            out = subprocess.run(["ffprobe", "-v", "error", "-show_streams", "-show_format", "-of", "json", t.FOLDER / clip], capture_output=True, check=True)
+            found = json.loads(out.stdout)
+            streams = found["streams"]
+            self.assertAlmostEqual(float(found["format"]["duration"]), t.seconds_of(clip), delta=.2, msg=clip)
             video = next(s for s in streams if s["codec_type"] == "video")
-            name = clip.split("/")[1]
-            if clip.startswith("2-"):
+            name = t.plain(clip) + Path(clip).suffix
+            if clip.startswith("2-") or name in ("hdr10-levels.mp4", "local-dimming-hdr.mp4"):
                 self.assertEqual((video["codec_name"], video["width"], video["pix_fmt"]), ("hevc", 3840, "yuv420p10le"), clip)
                 if "vision-5" not in name:
                     self.assertEqual(video["color_transfer"], "arib-std-b67" if name.startswith("hlg") else "smpte2084", clip)
@@ -71,13 +73,11 @@ class Clips(unittest.TestCase):
                 size = 1080 if "1080" in name else 2160
                 self.assertEqual((video["height"], "10" in video["pix_fmt"]), (size, t.CODECS[name][3] == 10), clip)
                 self.assertEqual(video["r_frame_rate"], f"{t.CODECS[name][2]}/1", clip)
-            if clip.startswith("4-") or name == "noise-reduction-24.mp4":
+            if clip.startswith("4-") or name in ("noise-reduction-24.mp4", "pan-24.mp4", "pan-25.mp4"):
                 rate = re.search(r"-(23\.976|\d\d)(?=\.mp4|-)", name)[1]
                 self.assertEqual(video["r_frame_rate"], "24000/1001" if rate == "23.976" else rate + "/1", clip)
-            if clip.startswith("7-"):
-                hdr = "hdr" in name
-                self.assertEqual((video["codec_name"], video["pix_fmt"], video["color_transfer"]),
-                                 ("hevc", "yuv420p10le", "smpte2084") if hdr else ("h264", "yuv420p", "bt709"), clip)
+            if clip.startswith("0-") and "hdr" not in name:
+                self.assertEqual((video["codec_name"], video["pix_fmt"], video["color_transfer"]), ("h264", "yuv420p", "bt709"), clip)
             if name in t.SOUND:
                 sound = next(s for s in streams if s["codec_type"] == "audio")
                 self.assertEqual((sound["channels"], sound["sample_rate"]), ({"2.0": 2, "5.1": 6, "7.1": 8}[t.SOUND[name][1]], "48000"), clip)
@@ -90,27 +90,27 @@ class Motion(unittest.TestCase):
         def stays(moments):
             pictures = [moments(i) for i in range(720)]
             return [len(list(group)) for _, group in itertools.groupby(pictures)]
-        limping, uneven, smooth, blended, lost = (stays(fault[3]) for fault in t.FAULTS)
+        limping, uneven, smooth, blended, lost = (stays(moments) for moments, _ in t.FAULTS)
         self.assertEqual(set(zip(limping[0:-1:2], limping[1::2])), {(3, 2)})
         self.assertEqual(uneven[:5], [3, 2, 3, 2, 2])
         self.assertEqual(set(smooth), {1})
         self.assertEqual(set(blended), {1})
         for i in range(720):  # the two pictures weigh as much as they are near
-            self.assertAlmostEqual(sum(moment * share for moment, share in t.FAULTS[3][3](i)), i / 60)
-        self.assertEqual([round(t.FAULTS[4][3](i)[0][0] * 30) for i in range(24, 36, 2)], [12, 13, 13, 14, 15, 17])
+            self.assertAlmostEqual(sum(moment * share for moment, share in t.FAULTS[3][0](i)), i / 60)
+        self.assertEqual([round(t.FAULTS[4][0](i)[0][0] * 30) for i in range(24, 36, 2)], [12, 13, 13, 14, 15, 17])
         self.assertEqual((sorted(set(lost)), lost.count(4)), ([2, 4], 12))
 
     @unittest.skipUnless(shutil.which("ffmpeg"), "ffmpeg is not installed")
     def test_rhythm_in_the_file(self):
-        out = subprocess.run(["ffmpeg", "-v", "error", "-t", "24", "-i", t.FOLDER / "4-motion/faults-60.mp4", "-vf",
+        out = subprocess.run(["ffmpeg", "-v", "error", "-t", "60", "-i", t.FOLDER / "4-motion/faults-60.mp4", "-vf",
                               "crop=1920:32:0:600,extractplanes=y,scale=480:1:flags=area", "-pix_fmt", "gray", "-f", "rawvideo", "-"], capture_output=True, check=True).stdout
         rows = [out[i:i + 480] for i in range(0, len(out), 480)]
-        self.assertEqual(len(rows), 1440)
+        self.assertEqual(len(rows), 3600)  # the first two faults, 30 seconds each
         moved = [sum(abs(a - b) for a, b in zip(x, y)) > 2000 for x, y in zip(rows, rows[1:])]
-        for start, pattern in ((0, [1, 0, 1, 0, 0]), (720, [1, 0, 0, 1, 0, 1, 0, 1, 0, 0, 1, 0])):
-            part = [int(m) for m in moved[start:start + 719]]
+        for start, pattern in ((0, [1, 0, 1, 0, 0]), (1800, [1, 0, 0, 1, 0, 1, 0, 1, 0, 0, 1, 0])):
+            part = [int(m) for m in moved[start:start + 1799]]
             n = len(pattern)
-            self.assertTrue(any(part == [pattern[(i + k) % n] for i in range(719)] for k in range(n)), (start, part[:24]))
+            self.assertTrue(any(part == [pattern[(i + k) % n] for i in range(1799)] for k in range(n)), (start, part[:24]))
 
 
 class Pan(unittest.TestCase):
@@ -173,6 +173,34 @@ class Curves(unittest.TestCase):
         """The clips with words and the clips with scenes must not be swapped: only the first ones have a whole film stored without loss."""
         rates = {n: (t.FOLDER / f"2-hdr/{n}.mp4").stat().st_size for n in ("dolby-vision-8.1-hidden-text", "dolby-vision-8.1-a-b")}
         self.assertGreater(rates["dolby-vision-8.1-hidden-text"], rates["dolby-vision-8.1-a-b"] * 1.5)
+
+
+class Comfort(unittest.TestCase):
+    """Long enough to read and to act, and a repeat without a jump."""
+
+    def test_time_to_read(self):
+        self.assertEqual({t.plain(c) for c in t.CLIPS} & set(t.SECONDS), set(t.SECONDS))  # no length for a clip that is gone
+        for clip in t.CLIPS:
+            self.assertGreaterEqual(t.seconds_of(clip), 25, clip)
+
+    def test_loops(self):
+        for clip in t.CLIPS:
+            name, seconds = t.plain(clip), t.seconds_of(clip)
+            cycle = 20 if name.startswith("pan-") else 4 if name.startswith("motion-") else 4.25 if clip.startswith("3-") and "grain" not in name else 1
+            self.assertEqual(seconds % cycle, 0, clip)
+        self.assertEqual(t.SECONDS["sharp-motion-60"] * 60 % 640, 0)
+
+    def test_ten_steps_in_order(self):
+        steps = [c for c in t.CLIPS if c.startswith("0-")]
+        self.assertEqual(steps, sorted(steps))
+        for clip in steps:
+            self.assertIn(f"Step {int(Path(clip).name[:2])} of 10", t.TEXTS[t.plain(clip)][0] if t.plain(clip) in t.TEXTS else "Step 10 of 10", clip)
+
+    def test_short_lines(self):
+        for name, (title, english, italian) in t.TEXTS.items():
+            self.assertTrue(len(english) <= 2 and len(italian) <= 2, name)
+            for line in english + italian:
+                self.assertLessEqual(len(line), 100, (name, line))
 
 
 class Words(unittest.TestCase):

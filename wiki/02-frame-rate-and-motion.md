@@ -56,7 +56,7 @@ Somebody always has to adapt the film to the screen: the service, the box or the
 
 ### Find yours with two clips
 
-Play [pan-24](../assets/test-pack/4-motion/pan-24.mp4) from our [test files](16-test-files.md#motion-files), then compare it with [faults-60](../assets/test-pack/4-motion/faults-60.mp4), which shows five faults one after the other.
+Play [pan-24](../assets/test-pack/0-start-here/06a-pan-24.mp4) from our [test files](16-test-files.md#motion-files), then compare it with [faults-60](../assets/test-pack/4-motion/faults-60.mp4), which shows five faults one after the other.
 
 | What you see in the pan | What is happening | What to change |
 |---|---|---|
@@ -97,7 +97,7 @@ Play [pan-24](../assets/test-pack/4-motion/pan-24.mp4) from our [test files](16-
 - **3:2.** 60 ÷ 24 = 2.5. Pictures stay for 50.0 and 33.3 ms in turn: the unevenness repeats 12 times a second.
 - **25 into 60.** 60 ÷ 25 = 2.4. The pattern 3, 2, 3, 2, 2 takes 200 ms, so a small jolt comes back five times a second. A chip can recognize this pattern too, but none of the TVs that RTINGS compared removed the judder completely.
 - **24 into 50.** 50 − 2 × 24 = 2. Twice a second a picture stays for 60 ms instead of 40. The other way out is speed: 24 played at 25 is 4.2 % faster, and every picture lasts 40 ms. ✅ Kodi can do it with *Sync playback to display*, which turns the passthrough of sound off ([Kodi](https://kodi.wiki/view/Settings/Player/Videos)).
-- **23.976 and 24.** Many streaming films run at 24,000 ÷ 1,001 pictures a second. If the box sends exactly 24 Hz, one picture is shown twice every 1,001 ÷ 24 = 41.7 seconds. Our [pan-23.976-long](../assets/test-pack/4-motion/pan-23.976-long.mp4) lasts 90 seconds, long enough to catch it.
+- **23.976 and 24.** Many streaming films run at 24,000 ÷ 1,001 pictures a second. If the box sends exactly 24 Hz, one picture is shown twice every 1,001 ÷ 24 = 41.7 seconds. Our [pan-23.976-long](../assets/test-pack/4-motion/pan-23.976-long.mp4) lasts three minutes, long enough to catch it four times.
 - **60 and 50.** A clip at 60 sent in a 50 Hz signal loses ten pictures a second. Before you trust *faults-60*, check that the TV receives 60 Hz.
 - **Film mode** works by comparing neighboring pictures and looking for the regular trace of the copies ([US patent 8,619,187](https://patents.google.com/patent/US8619187B2/en)). It can lose the rhythm for a moment, so it is a second choice after the frequency change.
 - **Interpolation, how much is invented.** At 60 Hz only one picture in five comes from the film: positions 0, 2, 4… of the film fall on positions 0, 5, 10… of the screen. At 120 Hz the real ones are again one in five.

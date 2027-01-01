@@ -24,6 +24,7 @@ import functools
 import json
 import math
 import os
+import re
 import struct
 import subprocess
 import sys
@@ -35,6 +36,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_patterns as bp  # noqa: E402  (lettering and the five basic patterns)
 import dolby_vision_curves  # noqa: E402
+from test_pack_texts import TEXTS  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 FOLDER = ROOT / "assets/test-pack"
@@ -42,19 +44,87 @@ ARCHIVE = "home-cinema-test-pack.zip"
 TOP = "home-cinema-test-pack"
 RPU5 = Path(__file__).resolve().parent / "test_pack/dolby-vision-5-rpu.bin"
 HEAVY = Path(__file__).resolve().parent / "test_pack"  # one second of each heavy clip: heavy-40.mp4, heavy-80.mp4
-HEAVY_RATES, HEAVY_SECONDS = (40, 80), 10
+HEAVY_RATES, HEAVY_SECONDS = (40, 80), 20
 W, H = 3840, 2160
 EDGE = 240
 
 # What the pack holds -----------------------------------------------------------------------------
 # path: (title, what you must see or hear in English, the same in Italian)
 
+SECONDS = {  # how long each clip lasts. The box may show black for some seconds, then you read, then you change a setting while you look.
+    "sdr-no-badge": 90, "hdr10-levels": 180, "pixel-exact-2160p": 120, "black-words": 180, "white-words": 180, "pan-24": 180, "pan-25": 120,
+    "noise-reduction-24": 60, "constant-center": 96, "local-dimming-hdr": 180, "dolby-digital-plus-5.1": 54, "quiet-and-loud": 90,
+    "hdr10-says-1000-nits": 60, "hdr10-says-10000-nits": 60, "hdr10-hidden-text": 120, "hdr10plus-hidden-text": 90, "hdr10plus-a-b": 80,
+    "dolby-vision-8.1-hidden-text": 80, "dolby-vision-8.1-a-b": 80, "dolby-vision-5-colors": 80, "hlg-levels": 60,
+    "mpeg2-1080p25": 34, "hevc-10bit-4k60": 25.5, "av1-10bit-4k60": 25.5, "av1-film-grain-4k24": 60,  # the other codecs: CODEC_SECONDS
+    "motion-24": 120, "pan-23.976-long": 180, "faults-60": 150, "sharp-motion-60": 64,                # the other motion clips: 40
+    "pcm-2.0": 30, "pcm-7.1": 30, "bass-steps": 100, "lip-sync-pcm": 60, "lip-sync-dolby-digital": 60}  # the other sounds: 36
+CODEC_SECONDS = 68  # the white block needs 4.25 seconds to cross the screen: whole crossings, so that a repeat has no jump
+# What is drawn and encoded of the clips that repeat: the rest is the same data again, copied. Whole cycles of whatever moves, and an
+# even number of pictures where two colors take turns. Clips with sound are not here: their sound would stumble at each joint.
+CYCLES = {"hdr10-levels": 10, "hdr10-says-1000-nits": 10, "hdr10-says-10000-nits": 10, "hdr10-hidden-text": 30, "hdr10plus-hidden-text": 6, "hdr10plus-a-b": 8,
+          "dolby-vision-8.1-hidden-text": 8, "dolby-vision-8.1-a-b": 8, "dolby-vision-5-colors": 8, "hlg-levels": 10, "local-dimming-hdr": 20,
+          "h264-1080p24": 17, "h264-4k24": 17, "hevc-8bit-4k24": 17, "hevc-10bit-4k24": 17, "hevc-10bit-4k60": 8.5, "vp9-4k30": 17, "av1-10bit-4k24": 17,
+          "av1-10bit-4k60": 8.5, "av1-hdr10-4k24": 17, "vvc-4k24": 17, "av1-film-grain-4k24": 10,
+          "motion-23.976": 20, "motion-24": 20, "motion-25": 20, "motion-30": 20, "motion-50": 20, "motion-60": 20,
+          "pan-24": 20, "pan-25": 20, "pan-23.976-long": 20, "sharp-motion-60": 32,
+          "detail-540p": 30, "detail-720p": 30, "detail-1080p": 30, "detail-2160p": 30, "pixel-exact-2160p": 30, "constant-center": 24,
+          "sdr-no-badge": 30, "black-words": 30, "white-words": 30}
+
+
+def plain(target):
+    """Name of the clip without the number of its step: 06a-pan-24 is pan-24."""
+    return re.sub(r"^\d\d[ab]?-", "", Path(target).stem)
+
+
+def seconds_of(path):
+    """Length of a clip, for example 0-start-here/06a-pan-24.mp4. While a cycle is being made, in the folder "cycle": length of the cycle."""
+    group = {"3": CODEC_SECONDS, "4": 40, "5": 90, "6": 36}
+    name = plain(path)
+    if "cycle" in Path(path).parts:
+        return CYCLES[name]
+    return SECONDS[name] if name in SECONDS else group[str(path).replace("\\", "/").split("/")[-2][0]]
+
+
 LOST = ("It plays, and LOST FRAMES cannot be read in the gray box. If you read it, the device drops pictures.",
         "Parte, e nel riquadro grigio non si legge LOST FRAMES. Se la leggi, l'apparecchio perde immagini.")
 CLIPS = {
-    "2-hdr/hdr10-levels.mp4": (
-        "HDR10 levels", "HDR badge. Every shadow bar from 0.1 nits up is visible. Bright bars that vanish into the strip are details your TV clips.",
-        "Logo HDR. Si vedono tutte le barre scure da 0,1 nit in su. Le barre chiare che spariscono nella striscia sono dettagli che la TV taglia."),
+    "0-start-here/01-sdr-no-badge.mp4": (
+        "Normal video stays normal", "No HDR or Dolby Vision badge must appear. If it does, the box converts everything: turn on Match content for the dynamic range.",
+        "Non deve comparire il logo HDR o Dolby Vision. Se compare, il box converte tutto: attiva Adatta ai contenuti per l'intervallo dinamico."),
+    "0-start-here/02-hdr10-levels.mp4": (
+        "HDR10 levels", "HDR badge. In the dark you see the shadow bars from 0.5 nits up, on an OLED also the darker ones. Bright bars that vanish into the strip are details your TV clips.",
+        "Logo HDR. Al buio si vedono le barre scure da 0,5 nit in su, su un OLED anche quelle pi\u00f9 scure. Le barre chiare che spariscono nella striscia sono dettagli che la TV taglia."),
+    "0-start-here/03-pixel-exact-2160p.mp4": (
+        "Pixel by pixel", "From your seat you see an even gray. If you read NOT 4K, something on the way scales or sharpens the picture.",
+        "Dal divano vedi un grigio uniforme. Se leggi NOT 4K, qualcosa lungo la strada ridimensiona l'immagine o ne aumenta la nitidezza."),
+    "0-start-here/04-black-words.mp4": (
+        "Words in the black", "In the dark you read 4 %, and if possible 2 %. Missing: raise the black level. All missing: HDMI black level on Auto. BLACK TOO HIGH: the same, then lower the black level.",
+        "Al buio leggi 4 %, e se possibile 2 %. Mancano: alza il livello del nero. Mancano tutte: nero HDMI su Auto. BLACK TOO HIGH: lo stesso, poi abbassa il livello del nero."),
+    "0-start-here/05-white-words.mp4": (
+        "Words in the white", "You read all three words. One is missing: lower Contrast until it comes back.",
+        "Leggi tutte e tre le scritte. Ne manca una: abbassa il Contrasto finch\u00e9 torna."),
+    "0-start-here/06a-pan-24.mp4": (
+        "Slow pan, 24 fps", "The film test. The steps must all be equal. If they are uneven, turn on the frame-rate match of the box, and Real Cinema or Film mode on the TV.",
+        "La prova dei film. I passi devono essere tutti uguali. Se zoppicano, attiva l'adattamento della frequenza sul box, e Cinema reale o Film mode sulla TV."),
+    "0-start-here/06b-pan-25.mp4": (
+        "Slow pan, 25 fps", "The same for European series and TV channels. Equal steps: the TV gets 50 Hz.",
+        "Lo stesso per serie europee e canali TV. Passi uguali: alla TV arrivano 50 Hz."),
+    "0-start-here/07-noise-reduction-24.mp4": (
+        "Noise reduction", "From close up you read SOFT and STRONG, in shimmering grain. SOFT fades when you turn on Noise reduction: keep it off.",
+        "Da vicino leggi SOFT e STRONG, in una grana che brulica. SOFT sbiadisce quando accendi la riduzione del rumore: tienila spenta."),
+    "0-start-here/08-constant-center.mp4": (
+        "Constant center", "Only the surroundings change. If the center changes too, a picture enhancer is at work.",
+        "Cambia solo il contorno. Se cambia anche il centro, \u00e8 attivo un miglioramento immagine."),
+    "0-start-here/09-local-dimming-hdr.mp4": (
+        "Local dimming", "The word STARS stays readable and the white square has no large glow. Try the levels of Local dimming and keep the best. No such setting: skip it.",
+        "La parola STARS resta leggibile e il quadrato bianco non ha un grande alone. Prova i livelli del Local dimming e tieni il migliore. Se non c'\u00e8, salta questo file."),
+    "0-start-here/10a-dolby-digital-plus-5.1.mp4": (
+        "Dolby Digital Plus 5.1", "The noise comes only from the speaker that is lit. The soundbar or receiver shows Dolby Digital Plus, DD+ or Dolby D+.",
+        "Il rumore esce solo dal diffusore illuminato. La soundbar o il sintoamplificatore mostra Dolby Digital Plus, DD+ o Dolby D+."),
+    "0-start-here/10b-quiet-and-loud.mp4": (
+        "Quiet and loud", "Eight steps, each clearly louder than the one before. If the last ones are alike, turn off night mode and automatic volume.",
+        "Otto gradini, ognuno chiaramente pi\u00f9 forte del precedente. Se gli ultimi sono uguali, spegni la modalit\u00e0 notte e il volume automatico."),
     "2-hdr/hdr10-says-1000-nits.mp4": (
         "HDR10, label of 1,000 nits", "Compare with the next file: same picture, different label.",
         "Confrontalo con il file seguente: stessa immagine, etichetta diversa."),
@@ -102,14 +172,8 @@ CLIPS = {
     "4-motion/motion-30.mp4": ("30 fps", "", ""),
     "4-motion/motion-50.mp4": ("50 fps", "", ""),
     "4-motion/motion-60.mp4": ("60 fps", "", ""),
-    "4-motion/pan-24.mp4": (
-        "Slow pan, 24 fps", "The film test. The steps must all be equal. If they are uneven, turn on the frame-rate match of the box, and Real Cinema or Film mode on the TV.",
-        "La prova dei film. I passi devono essere tutti uguali. Se zoppicano, attiva l'adattamento della frequenza sul box, e Cinema reale o Film mode sulla TV."),
-    "4-motion/pan-25.mp4": (
-        "Slow pan, 25 fps", "The same for European series and TV channels. Equal steps: the TV gets 50 Hz.",
-        "Lo stesso per serie europee e canali TV. Passi uguali: alla TV arrivano 50 Hz."),
     "4-motion/pan-23.976-long.mp4": (
-        "Slow pan, 23.976 fps, 90 seconds", "The speed of many streaming films. One single hitch every 40 seconds or so is a rounding of the box: harmless.",
+        "Slow pan, 23.976 fps", "The speed of many streaming films. One single hitch every 40 seconds or so is a rounding of the box: harmless.",
         "La velocit\u00e0 di molti film in streaming. Un solo scatto ogni 40 secondi circa \u00e8 un arrotondamento del box: innocuo."),
     "4-motion/faults-60.mp4": (
         "Five motion faults, with the remedy", "Examples to learn from. Watch pan-24, then this: the fault that looks the same is yours, and the screen says what to change.",
@@ -121,25 +185,15 @@ CLIPS = {
     "5-processing/detail-720p.mp4": ("Detail, 720p", "", ""),
     "5-processing/detail-1080p.mp4": ("Detail, 1080p", "", ""),
     "5-processing/detail-2160p.mp4": ("Detail, 2160p (4K)", "", ""),
-    "5-processing/pixel-exact-2160p.mp4": (
-        "Pixel by pixel", "From your seat you see an even gray. If you read NOT 4K, something on the way scales or sharpens the picture.",
-        "Dal divano vedi un grigio uniforme. Se leggi NOT 4K, qualcosa lungo la strada ridimensiona l'immagine o ne aumenta la nitidezza."),
-    "5-processing/constant-center.mp4": (
-        "Constant center", "Only the surroundings change. If the center changes too, a picture enhancer is at work.",
-        "Cambia solo il contorno. Se cambia anche il centro, \u00e8 attivo un miglioramento immagine."),
     "6-sound/pcm-2.0.mkv": ("PCM stereo", "", ""),
     "6-sound/pcm-5.1.mkv": ("PCM 5.1", "", ""),
     "6-sound/pcm-7.1.mkv": ("PCM 7.1", "", ""),
     "6-sound/aac-5.1.mp4": ("AAC 5.1", "", ""),
     "6-sound/flac-5.1.mkv": ("FLAC 5.1", "", ""),
     "6-sound/dolby-digital-5.1.mp4": ("Dolby Digital 5.1", "", ""),
-    "6-sound/dolby-digital-plus-5.1.mp4": ("Dolby Digital Plus 5.1", "", ""),
     "6-sound/dolby-truehd-5.1.mkv": ("Dolby TrueHD 5.1", "", ""),
     "6-sound/dts-5.1.mkv": ("DTS 5.1", "", ""),
     "6-sound/dts-hd-ma-5.1.mkv": ("DTS-HD Master Audio 5.1", "", ""),
-    "6-sound/quiet-and-loud.mp4": (
-        "Quiet and loud", "Eight steps, each clearly louder than the one before. If the last ones are alike, turn off night mode and automatic volume.",
-        "Otto gradini, ognuno chiaramente pi\u00f9 forte del precedente. Se gli ultimi sono uguali, spegni la modalit\u00e0 notte e il volume automatico."),
     "6-sound/bass-steps.mp4": (
         "Bass, 200 to 25 Hz", "Ten steps, lower and lower. One that vanishes between two that you hear: move the subwoofer or change the crossover.",
         "Dieci gradini, sempre pi\u00f9 bassi. Se uno sparisce fra due che senti: sposta il subwoofer o cambia la frequenza di taglio."),
@@ -147,21 +201,6 @@ CLIPS = {
         "Lip sync, PCM", "Flash and click must come together.", "Lampo e clic devono arrivare insieme."),
     "6-sound/lip-sync-dolby-digital.mp4": (
         "Lip sync, Dolby Digital", "Flash and click must come together.", "Lampo e clic devono arrivare insieme."),
-    "7-settings/black-words.mp4": (
-        "Words in the black", "In the dark you read 4 %, and if possible 2 %. Missing: raise Brightness, the black level. All missing, or BLACK TOO HIGH: first the HDMI black level on Auto.",
-        "Al buio leggi 4 %, e se possibile 2 %. Mancano: alza la Luminosit\u00e0, cio\u00e8 il livello del nero. Mancano tutte, o leggi BLACK TOO HIGH: prima il nero HDMI su Auto."),
-    "7-settings/white-words.mp4": (
-        "Words in the white", "You read all three words. One is missing: lower Contrast until it comes back.",
-        "Leggi tutte e tre le scritte. Ne manca una: abbassa il Contrasto finch\u00e9 torna."),
-    "7-settings/noise-reduction-24.mp4": (
-        "Noise reduction", "From close up you read SOFT and STRONG, in shimmering grain. SOFT fades when you turn on Noise reduction: keep it off.",
-        "Da vicino leggi SOFT e STRONG, in una grana che brulica. SOFT sbiadisce quando accendi la riduzione del rumore: tienila spenta."),
-    "7-settings/sdr-no-badge.mp4": (
-        "Normal video stays normal", "No HDR or Dolby Vision badge must appear. If it does, the box converts everything: turn on Match content for the dynamic range.",
-        "Non deve comparire il logo HDR o Dolby Vision. Se compare, il box converte tutto: attiva Adatta ai contenuti per l'intervallo dinamico."),
-    "7-settings/local-dimming-hdr.mp4": (
-        "Local dimming", "The word STARS stays readable and the white square has no large glow. Try the levels of Local dimming and keep the best. No such setting: skip it.",
-        "La parola STARS resta leggibile e il quadrato bianco non ha un grande alone. Prova i livelli del Local dimming e tieni il migliore. Se non c'\u00e8, salta questo file."),
 }
 GROUPS = {  # shared instructions for the clips without their own
     "3-codecs": ("It plays and the white block runs smoothly. In the 10-bit files the sky has no wide bands.",
@@ -181,18 +220,16 @@ def see(path):
     return own if own[0] else GROUPS[path.split("/")[0]]
 
 
-TEN = [f"  {n}. {path}" for n, path in enumerate((
-    "7-settings/sdr-no-badge.mp4", "2-hdr/hdr10-levels.mp4", "5-processing/pixel-exact-2160p.mp4", "7-settings/black-words.mp4", "7-settings/white-words.mp4",
-    "4-motion/pan-24.mp4", "7-settings/noise-reduction-24.mp4", "5-processing/constant-center.mp4", "7-settings/local-dimming-hdr.mp4", "6-sound/dolby-digital-plus-5.1.mp4"), 1)]
+TEN = ["  " + path for path in CLIPS if path.startswith("0-")]
 
 
 def read_me():
     text = ["HOME CINEMA GUIDE - TEST PACK", "https://nunziolangiulli.github.io/home-cinema-guide/wiki/16-test-files/",
             "https://nunziolangiulli.github.io/home-cinema-guide/it/wiki/16-test-files/", "",
             "ENGLISH", "Copy this folder to a USB stick (FAT32 or exFAT) or to the memory of the TV, and play one file at a time.",
-            "First choose the picture mode for films and dim the lights. Then play these ten files in this order: they check the main settings.", *TEN, "",
+            "First choose the picture mode for films and dim the lights. Then play the files of the first folder in order: ten steps for the main settings.", *TEN, "",
             "ITALIANO", "Copia questa cartella su una chiavetta USB (FAT32 o exFAT) o nella memoria della TV, e apri un file per volta.",
-            "Prima scegli la modalit\u00e0 immagine dei film e abbassa le luci. Poi apri questi dieci file in quest'ordine: controllano le impostazioni principali.", *TEN, ""]
+            "Prima scegli la modalit\u00e0 immagine dei film e abbassa le luci. Poi apri in ordine i file della prima cartella: dieci passi per le impostazioni principali.", *TEN, ""]
     for path in CLIPS:
         text += [path, "  EN  " + see(path)[0], "  IT  " + see(path)[1]]
     text += ["", "Not in this pack: Dolby Atmos and DTS:X. The page has direct links.",
@@ -299,15 +336,20 @@ class Art:
             part += (np.asarray(value, np.float32) - part) * ink[:part.shape[0], :part.shape[1]]
             x += (high - low + bp.GAP) * size / 10
 
-    def words(self, title, english, italian, value, y=None):
-        """Title at the top, instructions at the bottom."""
-        self.text(EDGE, 236, title, 40, value)
-        self.text(W - EDGE, 236, "Home Cinema Guide", 30, value, "end")
-        y = y or 2020 - 84 * (len(english) + len(italian) - 1) - 28
-        assert y + 84 * (len(english) + len(italian) - 1) + 28 <= 2020, ("too low on the screen", title)
-        for i, line in enumerate([*english, *italian]):
-            assert bp.text_width(line, 42) <= W - 2 * EDGE, ("too long for the screen", line)
-            self.text(EDGE, y + 84 * i + (28 if i >= len(english) else 0), line, 42, value)
+    def words(self, clip, value, name="", title=""):
+        """Title at the top, two lines in each language at the bottom: the texts of `clip`, with `name` where they have {0}."""
+        texts = TEXTS[clip]
+        self.lines(title or texts[0].format(name), *([line.format(name) for line in lines] for lines in texts[1:]), value)
+
+    def lines(self, title, english, italian, value):
+        """Letters of 56 pixels on a 4K screen: on a 43-inch TV they are 14 mm high, readable from a sofa."""
+        assert bp.text_width(title, 52) < W - 2 * EDGE - 560, ("title too long", title)
+        assert len(english) == len(italian) == 2, title
+        self.text(EDGE, 236, title, 52, value)
+        self.text(W - EDGE, 236, "Home Cinema Guide", 36, value, "end")
+        for y, line in zip((1690, 1786, 1916, 2012), [*english, *italian]):
+            assert bp.text_width(line, 56) <= W - 2 * EDGE, ("too long for the screen", line)
+            self.text(EDGE, y, line, 56, value)
 
 
 def stencil(string, x, y, size, scale=1.0):
@@ -372,6 +414,7 @@ FINISH = ["-fflags", "+bitexact", "-map_metadata", "-1"]
 WEB = FINISH + ["-movflags", "+faststart"]
 
 
+SLOW = ":keyint=240"  # still pictures: fewer complete pictures, smaller files
 LOSSLESS = ":lossless=1"  # hidden words are one or two codes away from their background: nothing may move them
 LEVEL = ["-bsf:v", "hevc_metadata=level=5.1"]  # x265 declares "no level" for lossless video and a TV could refuse it; these files stay within 5.1
 
@@ -420,16 +463,12 @@ def levels_picture():
 
 def make_hdr10_levels(target):
     c = levels_picture()
-    c.words("HDR10 levels, in nits \u00b7 Livelli HDR10, in nit",
-            ["Shadows, in the dark: from 0.1 up you should see the bars. Many are missing: raise Brightness (the black level) one step at a time.",
-             "Bright strip: bars that vanish are details that your TV cuts off. On a TV that is not very bright this is normal."],
-            ["Ombre, al buio: da 0,1 in su dovresti vedere le barre. Ne mancano molte: alza la Luminosit\u00e0 (il livello del nero) di un passo alla volta.",
-             "Striscia chiara: le barre che spariscono sono dettagli che la TV taglia. Su una TV poco luminosa \u00e8 normale."], color(60), 1700)
+    c.words("hdr10-levels", color(60))
     light = unpq(c.a).max(2)
-    hdr_clip(target, 24, [(planes(c.a, "2020", 10), 30)], label(4000, 4000, math.ceil(light.mean())))
+    hdr_clip(target, 24, [(planes(c.a, "2020", 10), seconds_of(target))], label(4000, 4000, math.ceil(light.mean())), SLOW)
 
 
-def scene_picture(letter=None, title="", english=(), italian=()):
+def scene_picture(clip, letter=None, name=""):
     """A plain scene with known levels: a dim wall, a window, a lamp, a face-like patch and gray steps, up to 1,000 nits."""
     c = Art(color(2))
     c.rect(0, 1500, W, 660, color(.4))
@@ -441,18 +480,13 @@ def scene_picture(letter=None, title="", english=(), italian=()):
         c.rect(EDGE + i * 564, 1010, 528, 360, color(rgb, "709"))
     if letter:
         c.text(W // 2, 300, letter, 90, color(100), "middle")
-    c.words(title, list(english), list(italian), color(60), 1680)
+    c.words(clip, color(60), name)
     return c
 
 
 def make_label_clip(target, nits):
-    points = f"{nits:,}".replace(",", ".")
-    c = scene_picture(None, f"HDR10: the file says {nits:,} nits \u00b7 Il file dichiara {points} nit",
-                      ["Play this file and its twin one after the other. The picture is the same: only the label changes.",
-                       "Same brightness: your TV ignores the label. Different: it uses it."],
-                      ["Apri questo file e poi il suo gemello. L'immagine \u00e8 la stessa: cambia solo l'etichetta.",
-                       "Stessa luminosit\u00e0: la tua TV ignora l'etichetta. Diversa: la usa."])
-    hdr_clip(target, 24, [(planes(c.a, "2020", 10), 30)], label(nits, nits, 400 if nits == 1000 else 4000))
+    c = scene_picture(target.stem)
+    hdr_clip(target, 24, [(planes(c.a, "2020", 10), seconds_of(target))], label(nits, nits, 400 if nits == 1000 else 4000), SLOW)
 
 
 def make_hidden_hdr10(target):
@@ -465,27 +499,19 @@ def make_hidden_hdr10(target):
     yy, xx = np.mgrid[0:360, 0:W - 2 * EDGE]
     c.a[360:720, EDGE:W - EDGE] = (pq(np.array(100.)) * ((xx // 2 + yy // 2) % 2))[..., None]
     c.a[stencil("NOT HDR", 1920, 652, 200)] = color(50)
-    c.words("HDR10, hidden words \u00b7 HDR10, scritte nascoste",
-            ["Top box, from the sofa: even gray. You clearly read NOT HDR: turn on the enhanced HDMI format on the TV, HDR on the box.",
-             "Gray boxes, in the dark: 10 and BIT must be equally faint. Only one is there: 8 bits. On the box choose 10 or 12 bits, or Automatic."],
-            ["Riquadro in alto, dal divano: grigio uniforme. Se leggi bene NOT HDR: attiva il formato HDMI avanzato sulla TV e l'HDR sul box.",
-             "Riquadri grigi, al buio: 10 e BIT devono essere ugualmente deboli. Ce n'\u00e8 una sola: 8 bit. Sul box scegli 10 o 12 bit, o Automatico."], color(60), 1680)
+    c.words("hdr10-hidden-text", color(60))
     a, y, _, _ = split(planes(c.a, "2020", 10), W, H)
     for x, word, back, ink in ((1080, "10", 448, 451), (2760, "BIT", 446, 449)):
         y[820:1440, x - 800:x + 800] = back
         y[stencil(word, x, 1353, 400)] = ink
-    hdr_clip(target, FPS, [(a.tobytes(), 30)], label(1000, 1000, 400), LOSSLESS + ":keyint=240")  # a complete chessboard is heavy
+    hdr_clip(target, FPS, [(a.tobytes(), seconds_of(target))], label(1000, 1000, 400), LOSSLESS + ":keyint=720")  # a complete chessboard is heavy
 
 
-SCENE_SECONDS, SCENES, FPS = 4, 10, 24
+SCENE_SECONDS, FPS = 4, 24
 
 
 def scene_pair(name):
-    text = ([f"The letter changes every {SCENE_SECONDS} seconds, the picture never does.",
-             f"If the brightness jumps with the letter, your TV is using the {name} data."],
-            [f"La lettera cambia ogni {SCENE_SECONDS} secondi, l'immagine mai.",
-             f"Se la luminosit\u00e0 salta con la lettera, la tua TV sta usando i dati {name}."])
-    return [planes(scene_picture(letter, f"{name}: A and B \u00b7 A e B", *text).a, "2020", 10) for letter in "AB"]
+    return [planes(scene_picture("a-b", letter, name).a, "2020", 10) for letter in "AB"]
 
 
 def make_hdr10plus(target):
@@ -497,7 +523,7 @@ def make_hdr10plus(target):
     light = {"AverageRGB": 1200, "LuminanceDistributions": {
         "DistributionIndex": [1, 5, 10, 25, 50, 75, 90, 95, 99], "DistributionValues": [4, 10000, 100, 4, 20, 500, 2030, 7000, 10000]},
         "MaxScl": [10000, 10000, 10000]}
-    hdr10plus_clip(target, [((a, b)[i % 2], SCENE_SECONDS) for i in range(SCENES)], curves, light, label(1000, 1000, 400))
+    hdr10plus_clip(target, [((a, b)[i % 2], SCENE_SECONDS) for i in range(seconds_of(target) // SCENE_SECONDS)], curves, light, label(1000, 1000, 400))
 
 
 def make_hidden_hdr10plus(target):
@@ -506,17 +532,13 @@ def make_hidden_hdr10plus(target):
     The data declare a peak of 10,000 nits, so that even a very bright TV has to use the curve."""
     c = Art(0.0)
     c.a[stencil("HDR10+ OK", W // 2, 1060, 420)] = color(.2)
-    c.words("HDR10+, hidden words \u00b7 HDR10+, scritte nascoste",
-            ["HDR10+ OK lights up every 3 seconds in the middle of the screen: your TV is really using HDR10+.",
-             "Nothing lights up: it plays as HDR10. Normal if the TV lacks HDR10+ (all LG). Otherwise: box format on Automatic."],
-            ["HDR10+ OK si accende ogni 3 secondi al centro dello schermo: la tua TV usa davvero l'HDR10+.",
-             "Non si accende niente: viene letto come HDR10. Normale se la TV non ha l'HDR10+ (tutte le LG). Altrimenti: box su Automatico."], color(20), 1680)
+    c.words("hdr10plus-hidden-text", color(20))
     curves = {"A": {"KneePointX": 25, "KneePointY": 614, "Anchors": [300, 500, 650, 760, 840, 900, 940, 970, 1000]},
               "B": {"KneePointX": 1, "KneePointY": 3300, "Anchors": [1023] * 9}}
     light = {"AverageRGB": 10, "LuminanceDistributions": {
         "DistributionIndex": [1, 5, 10, 25, 50, 75, 90, 95, 99], "DistributionValues": [0, 100000, 100, 0, 0, 2, 2, 200, 100000]},
         "MaxScl": [100000, 100000, 100000]}
-    hdr10plus_clip(target, [(planes(c.a, "2020", 10), 3)] * SCENES, curves, light, label(10000, 10000, 400), LOSSLESS)
+    hdr10plus_clip(target, [(planes(c.a, "2020", 10), 3)] * (seconds_of(target) // 3), curves, light, label(10000, 10000, 400), LOSSLESS + ":keyint=144")
 
 
 def hdr10plus_clip(target, scenes, curves, light, static, extra=""):
@@ -545,15 +567,15 @@ def dovi(*args):
     run([os.environ.get("DOVI_TOOL", "dovi_tool"), *args])
 
 
-def dolby_scenes(folder):
-    """Dolby Vision metadata (CM v2.9) for ten scenes. The B scenes declare far brighter content and carry a darker trim
+def dolby_scenes(folder, scenes):
+    """Dolby Vision metadata (CM v2.9) for some scenes of four seconds. The B scenes declare far brighter content and carry a darker trim
     for every kind of screen: a TV that reads either of the two makes the picture darker."""
     def trims(slope, power):
         return [{"Level2": {"target_max_pq": t, "trim_slope": slope, "trim_offset": 2048, "trim_power": power,
                             "trim_chroma_weight": 2048, "trim_saturation_gain": 2048, "ms_weight": 2048}} for t in (2081, 2851, 3079, 3388)]
     shots = [{"start": i * SCENE_SECONDS * FPS, "duration": SCENE_SECONDS * FPS,
               "metadata_blocks": [{"Level1": {"min_pq": 0, "max_pq": (3079, 3696)[i % 2], "avg_pq": (1229, 2600)[i % 2]}}]
-              + trims(*((2048, 2048), (1200, 2700))[i % 2])} for i in range(SCENES)]
+              + trims(*((2048, 2048), (1200, 2700))[i % 2])} for i in range(scenes)]
     config = {"cm_version": "V29", "profile": "8.1", "source_min_pq": 7, "source_max_pq": 3696,
               "level6": {"max_display_mastering_luminance": 4000, "min_display_mastering_luminance": 1,
                          "max_content_light_level": 1000, "max_frame_average_light_level": 400}, "shots": shots}
@@ -569,9 +591,10 @@ def add_dolby_vision(folder, target, tag):
 
 def make_dolby_vision_8(target):
     a, b = scene_pair("Dolby Vision")
+    scenes = seconds_of(target) // SCENE_SECONDS
     with tempfile.TemporaryDirectory() as folder:
-        hdr_clip(Path(folder, "base.hevc"), FPS, [((a, b)[i % 2], SCENE_SECONDS) for i in range(SCENES)], label(4000, 1000, 400))
-        dolby_scenes(folder)
+        hdr_clip(Path(folder, "base.hevc"), FPS, [((a, b)[i % 2], SCENE_SECONDS) for i in range(scenes)], label(4000, 1000, 400))
+        dolby_scenes(folder, scenes)
         add_dolby_vision(folder, target, "hvc1")
 
 
@@ -584,11 +607,7 @@ COLOR_CURVE = [(0, None), (508, 400), (511, None)]  # a color code of 509 or 510
 
 def make_hidden_dolby_vision(target):
     c = Art(color(.3))
-    c.words("Dolby Vision 8.1, hidden words \u00b7 Dolby Vision 8.1, scritte nascoste",
-            ["Green words DOLBY VISION OK: your player and your TV really decode Dolby Vision.",
-             "White words HDR10 ONLY: normal if the TV has no Dolby Vision. Otherwise: enhanced HDMI format on, or another player."],
-            ["Scritta verde DOLBY VISION OK: il lettore e la TV decodificano davvero il Dolby Vision.",
-             "Scritta bianca HDR10 ONLY: normale se la TV non ha il Dolby Vision. Altrimenti: HDMI avanzato, o un altro lettore."], color(60), 1700)
+    c.words("dolby-vision-8.1-hidden-text", color(60))
     a, y, cb, cr = split(planes(c.a, "2020", 10), W, H)
     y[(y > BACK) & (y < 306)] = BACK  # soft edges of the small letters: the curve would light them up
     y[360:1540, EDGE:W - EDGE] = BACK
@@ -596,8 +615,8 @@ def make_hidden_dolby_vision(target):
     y[on], cb[small(on)], cr[small(on)] = APPEAR, 509, 509
     y[stencil("HDR10 ONLY", W // 2, 1360, 270)] = VANISH
     with tempfile.TemporaryDirectory() as folder:
-        hdr_clip(Path(folder, "base.hevc"), FPS, [(a.tobytes(), SCENE_SECONDS * SCENES)], label(1000, 1000, 400), LOSSLESS)
-        config = {"cm_version": "V29", "profile": "8.1", "length": SCENE_SECONDS * SCENES * FPS, "source_min_pq": 7, "source_max_pq": 3079,
+        hdr_clip(Path(folder, "base.hevc"), FPS, [(a.tobytes(), seconds_of(target))], label(1000, 1000, 400), LOSSLESS)
+        config = {"cm_version": "V29", "profile": "8.1", "length": seconds_of(target) * FPS, "source_min_pq": 7, "source_max_pq": 3079,
                   "level6": {"max_display_mastering_luminance": 1000, "min_display_mastering_luminance": 1,
                              "max_content_light_level": 1000, "max_frame_average_light_level": 400}}
         Path(folder, "scenes.json").write_text(json.dumps(config))
@@ -616,11 +635,7 @@ def ipt(signal):
 
 
 def make_dolby_vision_5(target):
-    c = scene_picture(None, "Dolby Vision, profile 5 \u00b7 Profilo 5",
-                      ["Green words DOLBY VISION OK, and patches in this order: skin, blue, green, red, yellow, gray.",
-                       "No words, and patches purple, green, brown, violet, pink: not decoded. Normal if the TV has no Dolby Vision."],
-                      ["Scritta verde DOLBY VISION OK, e riquadri in quest'ordine: pelle, blu, verde, rosso, giallo, grigio.",
-                       "Nessuna scritta, e riquadri viola, verde, marrone, violetto, rosa: non decodificato. Normale se la TV non ha il Dolby Vision."])
+    c = scene_picture("dolby-vision-5-colors")
     parts = np.empty_like(c.a)
     for y in range(0, H, 240):
         parts[y:y + 240] = ipt(c.a[y:y + 240].astype(float))
@@ -630,15 +645,16 @@ def make_dolby_vision_5(target):
         taken = (plane >= low) & (plane < low + (5 if plane is y else 3))
         assert taken.mean() < .01
         plane[taken] = free
-    y[1400:1600, EDGE:W - EDGE], p[700:800, EDGE // 2:(W - EDGE) // 2], t[700:800, EDGE // 2:(W - EDGE) // 2] = BACK, 512, 512
-    on = stencil("DOLBY VISION OK", W // 2, 1572, 130)
+    y[1390:1570, EDGE:W - EDGE], p[695:785, EDGE // 2:(W - EDGE) // 2], t[695:785, EDGE // 2:(W - EDGE) // 2] = BACK, 512, 512
+    on = stencil("DOLBY VISION OK", W // 2, 1545, 130)
     y[on], p[small(on)], t[small(on)] = APPEAR, 509, 509
     raw = a.tobytes()
-    frames = 30 * FPS
+    seconds = seconds_of(target)
+    frames = seconds * FPS
     with tempfile.TemporaryDirectory() as folder:
         run(source((W, H), 1, 10, full_range=True) + ["-r", FPS, "-c:v", "libx265", "-preset", "fast", "-x265-params",
-            HDR_X265.replace("hdr10=1:", "").replace("range=limited:colorprim=bt2020:colormatrix=bt2020nc", "range=full") + LOSSLESS] + LEVEL + [Path(folder, "base.hevc")], (raw for _ in range(30)))
-        dolby_scenes(folder)  # only to have valid light levels: the scenes are not used
+            HDR_X265.replace("hdr10=1:", "").replace("range=limited:colorprim=bt2020:colormatrix=bt2020nc", "range=full") + LOSSLESS] + LEVEL + [Path(folder, "base.hevc")], (raw for _ in range(seconds)))
+        dolby_scenes(folder, 2)  # only to have valid light levels: the scenes are not used
         edit = {"duplicate": [{"source": 0, "offset": 0, "length": frames - 1}], "min_pq": 7, "max_pq": 3079,
                 "level6": {"max_display_mastering_luminance": 1000, "min_display_mastering_luminance": 1,
                            "max_content_light_level": 1000, "max_frame_average_light_level": 400}}
@@ -658,17 +674,13 @@ def make_hlg(target):
     c.a[960:1100, EDGE:EDGE + 3360] = np.linspace(0, 1, 3360)[None, :, None]
     for i, rgb in enumerate(((.75, 0, 0), (0, .75, 0), (0, 0, .75), (0, .75, .75), (.75, 0, .75), (.75, .75, 0), (.38, .38, .38))):
         c.rect(EDGE + i * 480, 1190, 480, 260, rgb)
-    c.words("HLG, percent of the signal \u00b7 Percentuale del segnale",
-            ["The steps must climb without jumps, and the grays must be gray.",
-             "No HDR badge: it plays as normal video. On the TV, turn on the enhanced HDMI format; on the box, allow HLG."],
-            ["I gradini devono salire senza salti e i grigi essere grigi.",
-             "Nessun logo HDR: viene letto come video normale. Sulla TV attiva il formato HDMI avanzato; sul box, permetti l'HLG."], ink, 1700)
-    hdr_clip(target, 24, [(planes(c.a, "2020", 10), 30)], "", kind="hlg")
+    c.words("hlg-levels", ink)
+    hdr_clip(target, 24, [(planes(c.a, "2020", 10), seconds_of(target))], "", SLOW, kind="hlg")
 
 
 # Codec clips -------------------------------------------------------------------------------------
 
-SVT = ["-c:v", "libsvtav1", "-preset", "8", "-crf", "18", "-g", "48"]
+SVT = ["-c:v", "libsvtav1", "-preset", "8", "-crf", "18", "-g", "240"]
 # For the hidden words: SVT-AV1 stores their colors wrong in every second picture, and cannot read a table of film grain.
 AOM = ["-c:v", "libaom-av1", "-cpu-used", "8", "-row-mt", "1", "-tiles", "4x2", "-b:v", "0"]
 CODECS = {  # name on the screen, scale, fps, bits, kind, ffmpeg options
@@ -685,7 +697,6 @@ CODECS = {  # name on the screen, scale, fps, bits, kind, ffmpeg options
                            "mastering-display=G(0.1700,0.7970)B(0.1310,0.0460)R(0.7080,0.2920)WP(0.3127,0.3290)L(1000,0.0001):content-light=1000,400:enable-hdr=1"]),
     "vvc-4k24.mp4": ("VVC (H.266), 10 bit, 4K, 24", 1, 24, 10, "sdr", ["-c:v", "libvvenc", "-preset", "faster", "-qp", "20"]),
 }
-CODEC_SECONDS = 10
 
 
 def make_codec(target):
@@ -705,15 +716,8 @@ def make_codec(target):
         line = np.where((np.arange(round(480 * scale)) // n) % 2, 1., 0.).astype(np.float32)[None, :, None]
         c.a[y, x0:x0 + line.shape[1]] = tone(.15) + (tone(.75) - tone(.15)) * line
         c.text(EDGE + i * 570 + 240, 1310, f"{n} px", 32, tone(.6), "middle")
-    bands = (("Wide bands in the sky: turn off dynamic contrast and sharpening on the TV, and choose 10 bits or Automatic on the box.",
-              "Fasce larghe nel cielo: spegni contrasto dinamico e nitidezza sulla TV, e scegli 10 bit o Automatico sul box.") if bits > 8 else
-             ("Some bands in the sky are normal here: this file has 8 bits.",
-              "Qualche fascia nel cielo qui \u00e8 normale: questo file ha 8 bit."))
-    works = (("It plays, and the white block runs smoothly: this format works on your player.",
-              "Il video parte e il blocco bianco scorre fluido: il formato funziona sul tuo lettore.") if fps < 60 else
-             ("It plays, and you cannot read LOST FRAMES in the gray box: this format works on your player.",
-              "Il video parte e nel riquadro grigio non si legge LOST FRAMES: il formato funziona sul tuo lettore."))
-    c.words(name, [works[0], bands[0]], [works[1], bands[1]], tone(.7), 1700)
+    works, bands = TEXTS["codec-60" if fps == 60 else "codec"], TEXTS["bands-10" if bits > 8 else "bands-8"]
+    c.lines(name, works[1] + bands[1], works[2] + bands[2], tone(.7))
     if fps == 60:
         c.rect(1020, 440, 1800, 340, .3)
     matrix = "2020" if hdr else "709"
@@ -729,7 +733,7 @@ def make_codec(target):
         rests = lost_frames(raw, (c.w, c.h), stencil("LOST FRAMES", W // 2, 705, 170), 2 ** (bits - 8))
 
     def frames():
-        for i in range(CODEC_SECONDS * fps):
+        for i in range(round(seconds_of(target) * fps)):
             y = luma.copy()
             x = round(i * speed / fps) % (width + block) - block
             y[rows, max(x, 0):max(x + block, 0)] = white
@@ -752,11 +756,7 @@ def make_film_grain(target):
     """AV1 can store film grain as a recipe, which the decoder must follow. Ours gives strong grain to one shade of gray and none to the
     others: the letters have that shade, and differ from the background by less than 1 % of the signal."""
     c = Art(.08)
-    c.words("AV1, film grain \u00b7 Grana",
-            ["FILM GRAIN appears, in letters made of moving sand: your player draws the grain, as AV1 requires.",
-             "An even gray box, or a pale shadow of the letters: the player skips it. No setting changes this."],
-            ["Compare FILM GRAIN, in lettere fatte di sabbia in movimento: il lettore disegna la grana, come chiede l'AV1.",
-             "Un riquadro grigio uniforme, o un'ombra debole delle lettere: il lettore la salta. Nessuna impostazione lo cambia."], .7, 1700)
+    c.words("av1-film-grain-4k24", .7)
     a, y, _, _ = split(planes(c.a, "709", 10), W, H)
     y[420:1480, EDGE:W - EDGE] = 468
     y[stencil("FILM GRAIN", W // 2, 1195, 440)] = 476
@@ -768,8 +768,8 @@ def make_film_grain(target):
         here = os.getcwd()
         os.chdir(folder)
         try:
-            run(source((W, H), 24, 10) + AOM + ["-crf", "8", "-g", "48",
-                                          "-aom-params", "film-grain-table=grain.tbl"] + tagged("sdr") + WEB + [target], (a for _ in range(CODEC_SECONDS * 24)))
+            run(source((W, H), 24, 10) + AOM + ["-crf", "8", "-g", "240",
+                                          "-aom-params", "film-grain-table=grain.tbl"] + tagged("sdr") + WEB + [target], (a for _ in range(seconds_of(target) * 24)))
         finally:
             os.chdir(here)
 
@@ -781,15 +781,8 @@ def make_motion(target):
     name = target.stem.split("-")[1]
     fps = round(float(name))
     step, period = 600 // fps, 2400
-    cells = (("Cells: one at a time, in order. Film them with the slow motion of a phone: a skipped cell is a lost picture.",
-              "Caselle: una per volta, in ordine. Riprendile al rallentatore col telefono: una saltata \u00e8 un'immagine persa.") if fps < 60 else
-             ("If you can read LOST FRAMES at the top, pictures are being lost. Film the cells in slow motion: one skipped is one lost.",
-              "Se in alto leggi LOST FRAMES, si perdono immagini. Riprendi le caselle al rallentatore: una saltata \u00e8 un'immagine persa."))
     c = Art(.12, .5)
-    c.words(f"Motion, {name} pictures a second \u00b7 Movimento, {name} immagini al secondo",
-            [cells[0], "Fence: broken or trembling edges around the posts: motion smoothing is on. For films turn it off (TruMotion, Motionflow, Clarity)."],
-            [cells[1],
-             "Staccionata: bordi rotti o tremolanti intorno ai pali: l'interpolazione \u00e8 attiva. Per i film spegnila (TruMotion, Motionflow, Clarity)."], .7, 1700)
+    c.words("motion-60" if fps == 60 else "motion", .7, title=f"Motion · Movimento · {name}")
     base = np.floor(16 + 219 * c.a[..., 0] + .5).astype("u1")
     strip = Art(.3, .5)
     strip.a = np.full((300, period, 3), .3, np.float32)  # the moving band, in its own pixels
@@ -799,7 +792,7 @@ def make_motion(target):
         x = i * 600
         strip.a[40:150, x + 60:x + 170] = .75
         strip.a[170:270, x + 250:x + 255] = .9
-        strip.text((x + 230) * 2, 130 * 2, ("24 fps", "Film", "Cinema", "Judder")[i], 100, .9)
+        strip.text((x + 230) * 2, 130 * 2, (name + " fps", "Film", "Cinema", "Judder")[i], 100, .9)
     band = np.floor(16 + 219 * strip.a[..., 0] + .5).astype("u1")
     band = np.concatenate([band, band], 1)
     cell, per_row = 1680 // 30, 30
@@ -809,7 +802,7 @@ def make_motion(target):
         chroma = lost_frames(base.tobytes() + chroma[0], (1920, 1080), stencil("LOST FRAMES", 2420, 251, 64, .5), 1)
 
     def frames():
-        for i in range(20 * fps):
+        for i in range(seconds_of(target) * fps):
             y = base.copy()
             offset = i * step % period
             y[150:430] = band[:280, offset:offset + 1920]
@@ -887,10 +880,10 @@ def pan_maker():
     return view
 
 
-def still(title, english, italian, cells=0):
+def still(clip, cells=0):
     """The part of a 1080p picture that does not move, as three planes."""
     c = Art(.08, .5)
-    c.words(title, english, italian, .8)
+    c.words(clip, .8)
     a, y, cb, cr = split(planes(c.a, "709", 8), 1920, 1080, "u1")
     for n in range(cells):
         y[730:754, 120 + n * 70:120 + n * 70 + 62] = 40
@@ -913,96 +906,41 @@ MOVIE = ["-c:v", "libx264", "-preset", "slow", "-profile:v", "high", "-level", "
 
 
 def make_pan(target):
-    name = target.stem.split("-")[1]
-    fps, seconds = round(float(name)), 90 if "long" in target.stem else 30
-    film = ("Good: small steps, all equal. They are visible, and that is how film looks. On the TV: Real Cinema or Film mode on.",
-            "Bene: piccoli passi, tutti uguali. Si vedono, e il cinema \u00e8 fatto cos\u00ec. Sulla TV: Cinema reale o Film mode acceso.")
-    smooth = ("As smooth as live TV? Turn off motion smoothing: TruMotion, Picture Clarity, Motionflow.",
-              "Fluido come una diretta? Spegni l'interpolazione: TruMotion, Impostazioni nitidezza schermo, Motionflow.")
-    if "long" in target.stem:
-        english = ("One single hitch every 40 seconds or so: the box rounds 23.976 to 24. Harmless: there is nothing to change.",
-                   "Uneven steps, or two hitches a second: on the box set Match content frame rate to Always; in Kodi, Adjust display refresh rate.")
-        italian = ("Un solo scatto ogni 40 secondi circa: il box arrotonda 23,976 a 24. \u00c8 innocuo: non c'\u00e8 niente da cambiare.",
-                   "Passi che zoppicano, o due scatti al secondo: sul box, adattamento frequenza su Sempre; in Kodi, Adjust display refresh rate.")
-    elif fps == 25:
-        english = ("Uneven steps, as in fault 2 of faults-60? The box sends 60 Hz: Match content frame rate on Always, or 50 Hz by hand.", smooth[0])
-        italian = ("Passi che zoppicano, come nel difetto 2 di faults-60? Il box manda 60 Hz: adattamento della frequenza su Sempre, o 50 Hz a mano.", smooth[1])
-    else:
-        english = ("Uneven steps, or two hitches a second? On the box set Match content frame rate to Always; in Kodi, Adjust display refresh rate.", smooth[0])
-        italian = ("Passi che zoppicano, o due scatti al secondo? Sul box, adattamento frequenza su Sempre; in Kodi, Adjust display refresh rate.", smooth[1])
-    base = still(f"Slow pan, {name} pictures a second \u00b7 Panoramica lenta, {name.replace('.', ',')} immagini al secondo", [film[0], *english], [film[1], *italian], fps)
+    clip = plain(target)
+    name = clip.split("-")[1]
+    fps, seconds = round(float(name)), seconds_of(target)
+    base = still(clip, fps)
     view = pan_maker()
     rate = "24000/1001" if name == "23.976" else fps
-    run(source((1920, 1080), rate, 8) + MOVIE + ["-crf", "21" if seconds > 30 else "18"] + tagged("sdr") + WEB + [target],
+    run(source((1920, 1080), rate, 8) + MOVIE + ["-crf", "21"] + tagged("sdr") + WEB + [target],
         (place(base, view(i * PAN / fps, PAN / fps / 2), i % fps) for i in range(seconds * fps)))
 
 
-FAULTS = (  # title, advice in English and Italian, picture at the instant t as [(moment of the film, share)], blur in seconds
-    ("1 \u00b7 Uneven steps (3:2) \u00b7 Passi che zoppicano",
-     ["A film at 24 in a 60 Hz signal: its pictures last 50 and 33 thousandths of a second in turn.",
-      "Is pan-24 the same? On the box turn on Match content frame rate. Real Cinema or Film mode on the TV is not always enough.",
-      "Is this one even, here? Then your TV repairs the fault by itself."],
-     ["Un film a 24 in un segnale a 60 Hz: le immagini durano a turno 50 e 33 millesimi di secondo.",
-      "pan-24 \u00e8 uguale? Sul box attiva l'adattamento della frequenza. Cinema reale o Film mode sulla TV non sempre bastano.",
-      "Qui i passi sono regolari? Allora la TV ripara il difetto da sola."],
-     lambda i: [(i * 24 // 60 / 24, 1)], 1 / 48),
-    ("2 \u00b7 25 in 60 Hz \u00b7 Serie europee a 25",
-     ["A European series at 25 in a 60 Hz signal: a small jolt five times a second. TVs rarely repair it completely.",
-      "Is pan-25 the same? On the box turn on Match content frame rate, so that it sends 50 Hz.",
-      "If the app does not switch, set the resolution of the box to 2160p at 50 Hz while you watch."],
-     ["Una serie europea a 25 in un segnale a 60 Hz: una piccola scossa cinque volte al secondo. Le TV la riparano di rado del tutto.",
-      "pan-25 \u00e8 uguale? Sul box attiva l'adattamento della frequenza fotogrammi, cos\u00ec manda 50 Hz.",
-      "Se l'app non cambia frequenza, imposta il box su 2160p a 50 Hz mentre guardi."],
-     lambda i: [(i * 25 // 60 / 25, 1)], 1 / 50),
-    ("3 \u00b7 Smoothed \u00b7 Interpolato",
-     ["Invented pictures between the real ones: as smooth as a live broadcast. Good for sport, not the look of film.",
-      "Is pan-24 the same? Turn off TruMotion (LG), Picture Clarity (Samsung), Motionflow (Sony), Motion Clarity (TCL).",
-      "Do the steps bother you without it? Use its lowest level, and look at the fence in motion-24 for torn edges."],
-     ["Immagini inventate fra quelle vere: fluido come una diretta. Va bene per lo sport, non \u00e8 l'aspetto del cinema.",
-      "pan-24 \u00e8 uguale? Spegni TruMotion (LG), Impostazioni nitidezza schermo (Samsung), Motionflow (Sony), Motion Clarity (TCL).",
-      "Senza, i passi ti danno fastidio? Usa il livello pi\u00f9 basso, e cerca bordi strappati nella staccionata di motion-24."],
-     lambda i: [(i / 60, 1)], 1 / 120),
-    ("4 \u00b7 Blended \u00b7 Immagini fuse",
-     ["Two pictures mixed into one: upright edges look double while they move.",
-      "Is pan-24 the same? Some app or converter mixes the pictures: turn on Match content frame rate, try another player.",
-      "If only one film does it, the fault is in that film. No setting will help."],
-     ["Due immagini mescolate in una: i bordi verticali sembrano doppi mentre si muovono.",
-      "pan-24 \u00e8 uguale? Un'app o un convertitore mescola le immagini: attiva l'adattamento della frequenza, prova un altro lettore.",
-      "Se lo fa un film solo, il difetto \u00e8 in quel film. Nessuna impostazione lo toglie."],
-     lambda i: [(i * 24 // 60 / 24, 1 - i * 24 % 60 / 60), ((i * 24 // 60 + 1) / 24, i * 24 % 60 / 60)], 1 / 48),
-    ("5 \u00b7 Lost pictures \u00b7 Immagini perse",
-     ["Even motion, then a sudden jump once a second: the device does not keep up.",
-      "Is pan-24 the same? Copy the file to the internal memory, close the other apps, restart the box.",
-      "If it goes on, use the player in hardware mode, or a cable instead of Wi-Fi."],
-     ["Movimento regolare, poi un salto improvviso una volta al secondo: l'apparecchio non sta al passo.",
-      "pan-24 \u00e8 uguale? Copia il file nella memoria interna, chiudi le altre app, riavvia il box.",
-      "Se continua, usa il lettore in modalit\u00e0 hardware, o un cavo al posto del Wi-Fi."],
-     lambda i: [((i // 2 - (1 if i // 2 % 30 in (14, 15, 16) else 0)) / 30, 1)], 1 / 60),
+FAULTS = (  # picture at the instant t as [(moment of the film, share)], blur in seconds; the texts are fault-1 to fault-5
+    (lambda i: [(i * 24 // 60 / 24, 1)], 1 / 48),
+    (lambda i: [(i * 25 // 60 / 25, 1)], 1 / 50),
+    (lambda i: [(i / 60, 1)], 1 / 120),
+    (lambda i: [(i * 24 // 60 / 24, 1 - i * 24 % 60 / 60), ((i * 24 // 60 + 1) / 24, i * 24 % 60 / 60)], 1 / 48),
+    (lambda i: [((i // 2 - (1 if i // 2 % 30 in (14, 15, 16) else 0)) / 30, 1)], 1 / 60),
 )
 
 
 def make_faults(target):
     """Each fault is drawn into a 60 Hz file, so it looks the same on every TV that shows 60 pictures a second."""
-    view, seconds = pan_maker(), 12
+    view, seconds = pan_maker(), seconds_of(target) // len(FAULTS)
 
     def frames():
-        for title, english, italian, moments, blur in FAULTS:
-            base = still(title + "   (TV: 60 Hz, motion smoothing off \u00b7 interpolazione spenta)", english, italian)
+        for n, (moments, blur) in enumerate(FAULTS, 1):
+            base = still(f"fault-{n}")
             for i in range(seconds * 60):
                 mix = [(view(m * PAN + 400, blur * PAN), share) for m, share in moments(i) if share > 1e-9]
                 yield place(base, [sum(v[k] * share for v, share in mix) for k in range(3)])
-    run(source((1920, 1080), 60, 8) + MOVIE + ["-crf", "19"] + tagged("sdr") + WEB + [target], frames())
+    run(source((1920, 1080), 60, 8) + MOVIE + ["-crf", "21"] + tagged("sdr") + WEB + [target], frames())
 
 
 def make_sharp_motion(target):
     c = Art(.08, .5)
-    c.words("Sharpness in motion \u00b7 Nitidezza in movimento",
-            ["Words at four speeds. The file is perfectly sharp: the blur you see comes from the screen and from your eye following them.",
-             "Turn on LED Motion Clear, Clear Motion or black frame insertion: sharper, but darker, and it may flicker.",
-             "Keep it for sport, if you like it. For films turn it off: at 24 pictures a second it shows double edges."],
-            ["Scritte a quattro velocit\u00e0. Il file \u00e8 perfettamente nitido: la sfocatura viene dallo schermo e dall'occhio che le segue.",
-             "Attiva LED Motion Clear, Clear Motion o l'inserimento di fotogrammi neri: pi\u00f9 nitido, ma pi\u00f9 scuro, e pu\u00f2 sfarfallare.",
-             "Tienilo per lo sport, se ti piace. Per i film spegnilo: a 24 immagini al secondo mostra bordi doppi."], .8)
+    c.words("sharp-motion-60", .8)
     base = np.floor(16 + 219 * c.a[..., 0] + .5).astype("u1")
     rows = []
     for speed in (0, 300, 600, 960):
@@ -1013,7 +951,7 @@ def make_sharp_motion(target):
         rows.append((speed // 60, np.floor(16 + 219 * strip.a[..., 0] + .5).astype("u1")))
 
     def frames():
-        for i in range(20 * 60):
+        for i in range(seconds_of(target) * 60):
             y = base.copy()
             for k, (step, strip) in enumerate(rows):
                 y[150 + k * 142:276 + k * 142] = np.roll(strip, -i * step, 1)
@@ -1023,27 +961,21 @@ def make_sharp_motion(target):
 
 # Settings clips ----------------------------------------------------------------------------------
 
-def codes_clip(target, c, paint, seconds=20):
+def codes_clip(target, c, paint):
     """A still picture of 1080p in which `paint` sets exact codes, stored almost without loss."""
     a, y, _, _ = split(planes(c.a, "709", 8), 1920, 1080, "u1")
     paint(y)
     run(source((1920, 1080), 1, 8) + ["-r", 24, "-c:v", "libx264", "-qp", "1", "-profile:v", "high", "-level", "4.1"] + tagged("sdr") + WEB + [target],
-        (a.tobytes() for _ in range(seconds)))
+        (a.tobytes() for _ in range(seconds_of(target))))
 
 
 def make_black_words(target):
-    """Three words just above black (16 in video code), and one below it that a well set screen can't show."""
+    """Two words just above black (16 in video code), and one below it that a well set screen can't show."""
     c = Art(0, .5)
-    c.words("Words in the black \u00b7 Scritte nel nero",
-            ["In the dark you must read 4 %, and if possible 2 %. Missing: raise Brightness step by step, and stop when the background lights up.",
-             "Some TVs call it Black level. Careful: on LG TVs of 2020 the item Black Level is another setting, the HDMI one.",
-             "All the words missing, or BLACK TOO HIGH: first put the HDMI black level on Auto and the box on Automatic. Then adjust."],
-            ["Al buio devi leggere 4 %, e se possibile 2 %. Mancano: alza la Luminosit\u00e0 un passo alla volta, e fermati quando lo sfondo si accende.",
-             "Su alcune TV si chiama Livello del nero. Attenzione: sulle LG del 2020 la voce Livello nero \u00e8 un'altra, quella dell'HDMI.",
-             "Mancano tutte, o leggi BLACK TOO HIGH: prima metti il nero HDMI su Auto e il box su Automatico. Poi regola."], .3)
+    c.words("black-words", .3)
 
     def paint(y):
-        for x, word, code in ((800, "1 %", 18), (1920, "2 %", 20), (3040, "4 %", 25)):
+        for x, word, code in ((1240, "2 %", 20), (2600, "4 %", 25)):
             y[stencil(word, x, 800, 340, .5)] = code
         y[stencil("BLACK TOO HIGH", 1920, 1330, 260, .5)] = 5
     codes_clip(target, c, paint)
@@ -1051,14 +983,10 @@ def make_black_words(target):
 
 def make_white_words(target):
     c = Art(.1, .5)
-    c.words("Words in the white \u00b7 Scritte nel bianco",
-            ["You must read 92 %, 95 % and 98 %. One missing: lower Contrast until it comes back. Two missing: first HDMI black level on Auto.",
-             "The white looks blue: choose a warmer color temperature (Warm 2). A little yellow at first is normal: your eyes get used to it."],
-            ["Devi leggere 92 %, 95 % e 98 %. Ne manca una: abbassa il Contrasto finch\u00e9 torna. Ne mancano due: prima il nero HDMI su Auto.",
-             "Il bianco \u00e8 azzurrino: scegli una temperatura colore pi\u00f9 calda (Caldo 2). Un po' giallino all'inizio \u00e8 normale: l'occhio si abitua."], .75, 1740)
+    c.words("white-words", .75)
 
     def paint(y):
-        y[180:800, 120:1800] = 235
+        y[180:780, 120:1800] = 235
         for x, word, code in ((880, "92 %", 217), (1920, "95 %", 224), (2960, "98 %", 231)):
             y[stencil(word, x, 1090, 330, .5)] = code
     codes_clip(target, c, paint)
@@ -1068,25 +996,21 @@ def make_noise_reduction(target):
     """Two words with the same average light as their background, drawn only by grain that changes in each picture.
     A filter that averages neighboring pictures or pixels erases the weak one first, then the strong one."""
     c = Art(.08, .5)
-    c.words("Noise reduction \u00b7 Riduzione del rumore",
-            ["You must read both words, drawn in shimmering grain: it is what gives a film its texture. Go close to the screen.",
-             "Compare Noise reduction off and on. With it on, SOFT fades or smears: keep it off, and MPEG noise reduction too."],
-            ["Devi leggere tutte e due le parole, fatte di grana che brulica: \u00e8 quella che d\u00e0 materia a un film. Avvicinati allo schermo.",
-             "Confronta Riduzione del rumore spenta e accesa. Da accesa SOFT sbiadisce o si impasta: tienila spenta, e anche quella MPEG."], .75, 1740)
+    c.words("noise-reduction-24", .75)
     a, y, _, _ = split(planes(c.a, "709", 8), 1920, 1080, "u1")
-    y[180:800, 120:1800] = 110
+    y[180:780, 120:1800] = 110
     words = [(stencil("SOFT", 1920, 900, 330, .5), 5), (stencil("STRONG", 1920, 1500, 330, .5), 10)]
     rng = np.random.default_rng(9)
 
     def frames():
-        for _ in range(12 * 24):
+        for _ in range(seconds_of(target) * 24):
             b = a.copy()
             noise = rng.normal(0, 1, (1081, 1921)).astype(np.float32)
             noise = (noise[1:, 1:] + noise[:-1, 1:] + noise[1:, :-1] + noise[:-1, :-1]) / 2  # grains two pixels wide
             for where, strength in words:
                 b[:1920 * 1080].reshape(1080, 1920)[where] = np.clip(np.round(110 + strength * noise[where]), 60, 160)
             yield b.tobytes()
-    run(source((1920, 1080), 24, 8) + MOVIE + ["-crf", "19", "-tune", "grain"] + tagged("sdr") + WEB + [target], frames())
+    run(source((1920, 1080), 24, 8) + MOVIE + ["-crf", "23", "-tune", "grain"] + tagged("sdr") + WEB + [target], frames())
 
 
 def make_sdr_no_badge(target):
@@ -1096,14 +1020,8 @@ def make_sdr_no_badge(target):
     for k in range(11):
         c.rect(EDGE + k * 306, 790, 306, 300, k / 10)
     c.text(1920, 1380, "SDR", 220, .8, "middle")
-    c.words("Normal video stays normal \u00b7 Il video normale resta normale",
-            ["This file is SDR. The TV must not show an HDR or Dolby Vision badge, and must stay in its SDR picture mode.",
-             "If a badge appears, the box turns everything into HDR: choose Match content as its dynamic range. Then play hdr10-levels:",
-             "now the HDR badge must appear. If it doesn't, turn on the enhanced HDMI format of that port on the TV."],
-            ["Questo file \u00e8 SDR. La TV non deve mostrare il logo HDR o Dolby Vision, e deve restare nella modalit\u00e0 immagine SDR.",
-             "Se compare un logo, il box trasforma tutto in HDR: scegli Adatta ai contenuti come intervallo dinamico. Poi apri hdr10-levels:",
-             "ora il logo HDR deve comparire. Se non compare, attiva sulla TV il formato HDMI avanzato di quella presa."], .8)
-    codes_clip(target, c, lambda y: None, 15)
+    c.words("sdr-no-badge", .8)
+    codes_clip(target, c, lambda y: None)
 
 
 def make_local_dimming(target):
@@ -1114,22 +1032,18 @@ def make_local_dimming(target):
     for x, y in zip(rng.integers(EDGE, W - EDGE, 9000) // 4 * 4, rng.integers(320, 940, 9000) // 4 * 4):
         if where[y, x]:
             c.a[y:y + 4, x:x + 4] = color(float(rng.choice((3, 6, 12))))
-    c.words("Local dimming",
-            ["STARS must always be readable, also when the square is far away. The square must not drag a large glow behind it.",
-             "Stars vanish: Local dimming one step down. Large glow: keep the level with the smallest. No such setting, or OLED: nothing to do."],
-            ["STARS deve leggersi sempre, anche quando il quadrato \u00e8 lontano. Il quadrato non deve portarsi dietro un grande alone.",
-             "Le stelle spariscono: Local dimming un passo pi\u00f9 basso. Alone grande: tieni il livello col pi\u00f9 piccolo. TV senza, o OLED: niente da fare."], color(8), 1700)
+    c.words("local-dimming-hdr", color(8))
     a, y, _, _ = split(planes(c.a, "2020", 10), W, H)
     white = round(64 + 876 * float(pq(np.array(1000.))))
     path = W - 2 * EDGE - 200
 
     def frames():
-        for i in range(20 * FPS):
+        for i in range(seconds_of(target) * FPS):
             b = a.copy()
             x = EDGE + round(path * (1 - math.cos(2 * math.pi * i / (20 * FPS))) / 2)
             b[:W * H].reshape(H, W)[1160:1360, x:x + 200] = white
             yield b
-    hdr_clip(target, FPS, frames(), label(1000, 1000, 20), moving=True)
+    hdr_clip(target, FPS, frames(), label(1000, 1000, 20), SLOW, moving=True)
 
 
 # Processing clips --------------------------------------------------------------------------------
@@ -1149,18 +1063,14 @@ def make_detail(target):
         c.text(EDGE + 2360, 430 + sum((60, 44, 32, 24, 18, 13)[:i]) * 1.6 + 40 * i, "Film 1234567890", tall, .9)
     for i in range(12):  # slanted lines
         for k in range(900):
-            x, y = EDGE + 2360 + k, 980 + i * 32 + k * (i + 1) // 24
+            x, y = EDGE + 2360 + k, 980 + i * 32 + k * (i + 1) // 48
             c.a[y:y + 2, x] = .1 + .07 * i
-    c.words(f"Detail, {size}p \u00b7 Dettaglio, {size}p",
-            ["Play the four sizes, with super resolution (SR, AI-SR) off and then on.",
-             "Good: sharper letters. Outlines around them, or lines that the 2160p file does not have: lower it, or turn it off."],
-            ["Apri le quattro misure, con la super risoluzione (SR, AI-SR) spenta e poi accesa.",
-             "Bene: lettere pi\u00f9 nitide. Aloni intorno, o righe che il file a 2160p non ha: abbassala, o spegnila."], .95, 1700)
+    c.words("detail", .95, title=f"Detail · Dettaglio · {size}p")
     raw = planes(c.a, "709", 8)
     command = source((W, H), 1, 8)
     if size < H:
         command[command.index("-vf") + 1] += f",scale={size * 16 // 9}:{size}:flags=lanczos+accurate_rnd+full_chroma_int"
-    run(command + ["-r", 24, "-c:v", "libx264", "-crf", "8", "-profile:v", "high"] + tagged("sdr") + WEB + [target], (raw for _ in range(20)))
+    run(command + ["-r", 24, "-c:v", "libx264", "-crf", "8", "-g", "720", "-profile:v", "high"] + tagged("sdr") + WEB + [target], (raw for _ in range(seconds_of(target))))
 
 
 def make_pixel_exact(target):
@@ -1169,18 +1079,14 @@ def make_pixel_exact(target):
     dark, bright = .2, .75
     gray = ((dark ** 2.3 + bright ** 2.3) / 2) ** (1 / 2.3)  # 2.3 is between the usual TV gammas, 2.2 and 2.4
     c = Art(.08)
-    c.words("Pixel by pixel, 4K \u00b7 Pixel per pixel, 4K",
-            ["Sit at your usual distance. An even gray: every pixel of the file has its own pixel on the screen.",
-             "If you read NOT 4K: set the box to 2160p, the TV to Just Scan or Original size, and Sharpness to its neutral value."],
-            ["Siediti alla distanza di sempre. Grigio uniforme: ogni pixel del file ha il suo pixel sullo schermo.",
-             "Se leggi NOT 4K: imposta il box su 2160p, la TV su Adatta allo schermo (Just Scan), e la Nitidezza sul valore neutro."], .7, 1700)
+    c.words("pixel-exact-2160p", .7)
     yy, xx = np.mgrid[0:H, 0:W]
     board = np.where((xx + yy) % 2, dark, bright)
     board[stencil("NOT 4K", W // 2, 1285, 600)] = gray
     area = c.box(EDGE, 360, W - 2 * EDGE, 1180)
     c.a[area] = board[area][..., None]
-    run(source((W, H), 1, 8) + ["-r", 24, "-c:v", "libx264", "-qp", "4", "-profile:v", "high", "-level", "5.1"] + tagged("sdr") + WEB + [target],
-        (planes(c.a, "709", 8) for _ in range(20)))
+    run(source((W, H), 1, 8) + ["-r", 24, "-c:v", "libx264", "-qp", "4", "-g", "720", "-profile:v", "high", "-level", "5.1"] + tagged("sdr") + WEB + [target],
+        (planes(c.a, "709", 8) for _ in range(seconds_of(target))))
 
 
 def make_constant(target):
@@ -1208,14 +1114,10 @@ def make_constant(target):
             c.rect(1100 + k * 182, 640, 182, 260, .1 + .1 * k)
         for k, rgb in enumerate(((.78, .58, .48), (.25, .4, .7), (.3, .5, .25), (.7, .2, .18), (.85, .7, .2))):
             c.rect(1100 + k * 328, 980, 300, 300, rgb)
-        c.words(f"Constant center \u00b7 Centro costante: {name}",
-                ["The center is the same in every scene: only the surroundings change, every four seconds.",
-                 "If the center changes: turn off AI Picture, Dynamic contrast, Energy saving and the light sensor, one at a time."],
-                ["Il centro \u00e8 uguale in tutte le scene: cambia solo il contorno, ogni quattro secondi.",
-                 "Se il centro cambia: spegni Immagine AI, Contrasto dinamico, Risparmio energetico e sensore di luce, uno per volta."], .75, 1740)
+        c.words("constant-center", .75, title=TEXTS["constant-center"][0] + " · " + name)
         pictures += [planes(c.a, "709", 8)] * 4
     run(source((1920, 1080), 1, 8) + ["-r", 24, "-c:v", "libx264", "-crf", "12", "-profile:v", "high", "-level", "4.1"]
-        + tagged("sdr") + WEB + [target], pictures)
+        + tagged("sdr") + WEB + [target], pictures * (seconds_of(target) // len(pictures)))
 
 
 # Sound clips -------------------------------------------------------------------------------------
@@ -1230,9 +1132,9 @@ LAYOUTS = {"2.0": ("stereo", ("FL", "FR")), "5.1": ("5.1(side)", ("FL", "FR", "F
            "7.1": ("7.1", ("FL", "FR", "FC", "LFE", "BL", "BR", "SL", "SR"))}
 ROUND = ("FL", "FC", "FR", "SR", "BR", "BL", "SL", "LFE")  # once around the room, then the subwoofer
 SOUND = {  # file: (name on the screen, layout, ffmpeg options, what a receiver shows when it gets the original)
-    "pcm-2.0.mkv": ("PCM 2.0", "2.0", ["-c:a", "pcm_s24le"], "PCM"),
-    "pcm-5.1.mkv": ("PCM 5.1", "5.1", ["-c:a", "pcm_s24le"], "PCM, Multi"),
-    "pcm-7.1.mkv": ("PCM 7.1", "7.1", ["-c:a", "pcm_s24le"], "PCM, Multi"),
+    "pcm-2.0.mkv": ("PCM 2.0", "2.0", ["-c:a", "pcm_s16le"], "PCM"),
+    "pcm-5.1.mkv": ("PCM 5.1", "5.1", ["-c:a", "pcm_s16le"], "PCM, Multi"),
+    "pcm-7.1.mkv": ("PCM 7.1", "7.1", ["-c:a", "pcm_s16le"], "PCM, Multi"),
     "aac-5.1.mp4": ("AAC 5.1", "5.1", ["-c:a", "aac", "-b:a", "448k"], "PCM"),
     "flac-5.1.mkv": ("FLAC 5.1", "5.1", ["-c:a", "flac"], "PCM"),
     "dolby-digital-5.1.mp4": ("Dolby Digital 5.1", "5.1", ["-c:a", "ac3", "-b:a", "640k"], "Dolby Digital, DD, Dolby D"),
@@ -1261,31 +1163,9 @@ def write_wav(path, samples):
     path.write_bytes(v.view("u1").reshape(-1, 4)[:, :3].tobytes())
 
 
-def advice(name, shows):
-    """What the display of a receiver or soundbar should say, in English and Italian."""
-    if name.startswith("PCM"):
-        return (["PCM is not coded: there is nothing to decode. The receiver or soundbar shows PCM or Multi.",
-                 "Only left and right play: on the TV choose eARC and Pass through or Auto; on the box, Surround sound on Automatic."],
-                ["Il PCM non \u00e8 codificato: non c'\u00e8 niente da decodificare. Sul sintoamplificatore leggi PCM o Multi.",
-                 "Suonano solo sinistra e destra: sulla TV scegli eARC e Passthrough o Auto; sul box, audio surround su Automatico."])
-    if shows == "PCM":
-        return (["The player always decodes this format. The receiver or soundbar shows PCM, and that is right.",
-                 "No sound: this format is not supported."],
-                ["Questo formato lo decodifica sempre il lettore. Sul sintoamplificatore leggi PCM, ed \u00e8 giusto.",
-                 "Nessun suono: il formato non \u00e8 supportato."])
-    if "TrueHD" in shows or "DTS" in shows:
-        return ([f"Original sound passed on (passthrough): the receiver or soundbar shows {shows}.",
-                 "It shows PCM: the player decodes it, and on many boxes that is normal. No sound: this format is not supported."],
-                [f"Suono originale inoltrato (passthrough): il sintoamplificatore o la soundbar mostra {shows}.",
-                 "Mostra PCM: lo decodifica il lettore, e su molti box \u00e8 normale. Nessun suono: il formato non \u00e8 supportato."])
-    return ([f"Original sound passed on (passthrough): the receiver or soundbar shows {shows}.",
-             "It shows PCM: turn on Pass through or Auto in the sound output. No sound: this format is not supported, choose another track."],
-            [f"Suono originale inoltrato (passthrough): il sintoamplificatore o la soundbar mostra {shows}.",
-             "Mostra PCM: attiva Passthrough o Auto nell'uscita audio. Nessun suono: il formato non \u00e8 supportato, scegli un'altra traccia."])
-
-
 def make_sound(target):
-    name, layout, options, shows = SOUND[target.name]
+    name, layout, options, shows = SOUND[plain(target) + target.suffix]
+    texts = ("pcm-stereo" if name == "PCM 2.0" else "pcm" if name.startswith("PCM") else "always-pcm" if shows == "PCM" else "often-pcm" if "TrueHD" in shows or "DTS" in shows else "passed-on")
     code, channels = LAYOUTS[layout]
     order = [ch for ch in ROUND if ch in channels]
     pictures = []
@@ -1299,7 +1179,7 @@ def make_sound(target):
             on = ch == lit
             c.rect(x - 70, y - 50, 140, 130, (.95, .8, .2) if on else .3)
         c.text(1920, 850, PLACES[lit][0], 64, .95, "middle")
-        c.words(name, *advice(name, shows), .75, 1740)
+        c.words(texts, .75, shows, title=("Step 10 of 10 · Passo 10 di 10 · " if target.parent.name.startswith("0") else "") + name)
         pictures += [planes(c.a, "709", 8)] * TURN
     samples = np.zeros((len(order) * TURN * RATE, len(channels)))
     for i, ch in enumerate(order):
@@ -1307,6 +1187,9 @@ def make_sound(target):
         weak = target.name == "dts-5.1.mkv" and ch == "LFE"  # ffmpeg's DTS encoder loses about 6 dB in this channel
         sound = noise(*band, TURN - .5, -13.5 if weak else -20, i)
         samples[i * TURN * RATE:][:len(sound), channels.index(ch)] = sound
+    seconds = seconds_of(target)  # once more around the room
+    pictures = (pictures * seconds)[:seconds]
+    samples = np.tile(samples, (-(-seconds * RATE // len(samples)), 1))[:seconds * RATE]
     with_sound(target, (1920, 1080), 24, 1, pictures, samples, code, options)
 
 
@@ -1350,31 +1233,23 @@ def dts_hd_master_audio(samples, folder):
 
 def make_steps(target):
     """One sound a step, left and right together: louder and louder, or lower and lower."""
-    quiet = "quiet" in target.stem
+    quiet, turn = "quiet" in target.stem, 5
     values = [-60, -54, -48, -42, -36, -30, -24, -18] if quiet else [200, 160, 125, 100, 80, 63, 50, 40, 31.5, 25]
-    pictures, sounds = [], []
-    for i, value in enumerate(values):
+
+    def step(i, seconds, big):
         c = Art(.08, .5)
         for k in range(len(values)):
             tall = 90 + 90 * k if quiet else 850 - 80 * k
-            c.rect(EDGE + 40 + k * (3280 // len(values)), 1330 - tall, 3280 // len(values) - 40, tall, (.95, .8, .2) if k == i else .25)
-        c.text(W // 2, 1470, (f"{i + 1}   {value} dB" if quiet else f"{value:g} Hz").replace("-", "\u2212"), 90, .95, "middle")
-        if quiet:
-            c.words("Quiet and loud \u00b7 Piano e forte",
-                    ["Set the volume so that you just hear step 2. Each step must be clearly louder than the one before.",
-                     "Steps 6, 7 and 8 sound alike: turn off Night mode, Auto volume, Volume leveling and AI sound. Late at night they are useful."],
-                    ["Regola il volume in modo da sentire appena il gradino 2. Ognuno deve essere chiaramente pi\u00f9 forte del precedente.",
-                     "6, 7 e 8 sembrano uguali: spegni Modalit\u00e0 notte, Volume automatico, Livellamento e Audio AI. A notte fonda sono utili."], .75, 1740)
-        else:
-            c.words("Bass, step by step \u00b7 Bassi, gradino per gradino",
-                    ["All equally strong in the file. At the bottom they fade out: the limit of your speakers and of our ears. It is normal.",
-                     "One missing in the middle: move the subwoofer, or change its crossover. One that booms: take the subwoofer out of the corner."],
-                    ["Nel file hanno tutti la stessa forza. In fondo svaniscono: \u00e8 il limite dei diffusori e del nostro orecchio. \u00c8 normale.",
-                     "Ne manca uno in mezzo: sposta il subwoofer, o cambia frequenza di taglio o fase. Uno rimbomba: allontana il subwoofer dall'angolo."], .75, 1740)
-        pictures += [planes(c.a, "709", 8)] * TURN
-        one = noise(500, 2000, TURN - .5, value, 1) if quiet else noise(value / 2 ** (1 / 6), value * 2 ** (1 / 6), TURN - .5, -20, i)
-        sounds.append(np.concatenate([one, np.zeros(TURN * RATE - len(one))]))
-    with_sound(target, (1920, 1080), 24, 1, pictures, np.repeat(np.concatenate(sounds)[:, None], 2, 1), "stereo", ["-c:a", "aac", "-b:a", "256k"])
+            c.rect(EDGE + 40 + k * (3280 // len(values)), 1310 - tall, 3280 // len(values) - 40, tall, (.95, .8, .2) if k == i else .25)
+        c.text(W // 2, 1470, big.replace("-", "\u2212"), 100, .95, "middle")
+        c.words(plain(target), .75)
+        value = values[i]
+        one = noise(500, 2000, seconds - .5, value, 1) if quiet else noise(value / 2 ** (1 / 6), value * 2 ** (1 / 6), seconds - .5, -20, i)
+        return [planes(c.a, "709", 8)] * seconds, np.concatenate([one, np.zeros(seconds * RATE - len(one))])
+    once = [step(i, turn, f"{i + 1}   {value} dB" if quiet else f"{value:g} Hz") for i, value in enumerate(values)]
+    parts = ([step(1, 10, "SET THE VOLUME · REGOLA IL VOLUME")] if quiet else []) + once * 2
+    with_sound(target, (1920, 1080), 24, 1, [p for pictures, _ in parts for p in pictures],
+               np.repeat(np.concatenate([sound for _, sound in parts])[:, None], 2, 1), "stereo", ["-c:a", "aac", "-b:a", "256k"])
 
 
 def with_sound(target, size, fps, input_fps, pictures, samples, layout, options):
@@ -1389,13 +1264,13 @@ def with_sound(target, size, fps, input_fps, pictures, samples, layout, options)
         command = source(size, input_fps, 8)
         at = command.index("-vf")
         command[at:at] = kind
-        run(command + ["-r", fps, "-c:v", "libx264", "-crf", "16", "-profile:v", "high", "-level", "4.2", "-g", "48", *options]
+        run(command + ["-r", fps, "-c:v", "libx264", "-crf", "16", "-profile:v", "high", "-level", "4.2", "-g", "240", *options]
             + tagged("sdr") + (WEB if target.suffix == ".mp4" else FINISH) + [target], pictures)
 
 
 def make_lip_sync(target):
     """60 pictures a second. The needle crosses the zero of the scale, in milliseconds, exactly when the click sounds."""
-    fps, beat, beats = 60, 2, 10
+    fps, beat, beats = 60, 2, seconds_of(target) // 2
     c = Art(.08, .5)
     c.rect(EDGE, 900, 3360, 6, .5)
     for ms in range(-400, 401, 50):
@@ -1403,29 +1278,25 @@ def make_lip_sync(target):
         c.rect(x - 2, 860, 4, 46, .5)
         if ms % 100 == 0:
             c.text(x, 980, f"{ms}".replace("-", "\u2212"), 34, .6, "middle")
-    c.words("Lip sync \u00b7 Sincronia audio e video: " + ("PCM" if "pcm" in target.name else "Dolby Digital"),
-            ["Flash and click must come together. Read where the needle is when you hear the click.",
-             "Left of 0: the sound is early, raise the audio delay. Right: it is late, lower the delay or turn off the sound effects."],
-            ["Lampo e clic devono arrivare insieme. Leggi dov'\u00e8 la lancetta quando senti il clic.",
-             "A sinistra dello 0: il suono \u00e8 in anticipo, aumenta il ritardo audio. A destra: \u00e8 in ritardo, riducilo o spegni gli effetti audio."], .75, 1740)
+    c.words("lip-sync", .75, "PCM" if "pcm" in target.name else "Dolby Digital")
     base = np.floor(16 + 219 * c.a[..., 0] + .5).astype("u1")
     chroma = bytes([128]) * (1920 * 1080 // 2)
 
     def frames():
         for i in range(beat * beats * fps):
             y = base.copy()
-            ms = ((i + fps) % (beat * fps) - fps) * 1000 / fps  # -1000 to 983, zero at every beat after the first
+            ms = (i % (beat * fps) - fps) * 1000 / fps  # -1000 to 983, zero in the middle of every beat
             x = round(960 + ms * 2)
             if 4 <= x < 1916:
                 y[300:450, x - 3:x + 3] = 220
-            if ms == 0 and i:
+            if ms == 0:
                 y[520:760, 760:1160] = 235
             yield y.tobytes() + chroma
     samples = np.zeros((beat * beats * RATE, 6 if "dolby" in target.name else 2))
     t = np.arange(round(.03 * RATE)) / RATE
     click = .4 * np.sin(2 * math.pi * 1000 * t) * np.exp(-t * 90)
-    for k in range(1, beats):
-        where = slice(k * beat * RATE, k * beat * RATE + len(click))
+    for k in range(beats):
+        where = slice((k * beat + 1) * RATE, (k * beat + 1) * RATE + len(click))
         if samples.shape[1] == 6:
             samples[where, 2] = click
         else:
@@ -1433,7 +1304,7 @@ def make_lip_sync(target):
     if samples.shape[1] == 6:
         with_sound(target, (1920, 1080), fps, fps, frames(), samples, "5.1(side)", ["-c:a", "ac3", "-b:a", "640k"])
     else:
-        with_sound(target, (1920, 1080), fps, fps, frames(), samples, "stereo", ["-c:a", "pcm_s24le"])
+        with_sound(target, (1920, 1080), fps, fps, frames(), samples, "stereo", ["-c:a", "pcm_s16le"])
 
 
 # Heavy clips -------------------------------------------------------------------------------------
@@ -1443,11 +1314,7 @@ def make_lip_sync(target):
 def make_heavy(rate):
     """One second of 4K HEVC, 10 bits, at a constant `rate` in Mbps: fine noise, different in each picture, which cannot be compressed."""
     c = Art(.25)
-    c.words(f"Heavy 4K clip, {rate} Mbps \u00b7 Filmato 4K pesante, {rate} Mbps",
-            ["The blocks run smoothly: your device can keep up with this much data.",
-             "They stop or jerk: the chip, the USB stick or the network is too slow. Try the lighter file."],
-            ["I blocchi scorrono fluidi: il tuo apparecchio regge questa quantit\u00e0 di dati.",
-             "Si fermano o vanno a scatti: \u00e8 troppo lento il chip, la chiavetta o la rete. Prova il file pi\u00f9 leggero."], .8, 1700)
+    c.words("heavy", .8, rate)
     a, y, _, _ = split(planes(c.a, "709", 10), W, H)
     rng = np.random.default_rng(3)
 
@@ -1551,8 +1418,23 @@ def heavy(folder):
 # -------------------------------------------------------------------------------------------------
 
 def make(path):
+    """Draw and encode a clip, or one cycle of it, which is then written out as many times as needed without encoding it again."""
     target = FOLDER / path
     target.parent.mkdir(parents=True, exist_ok=True)
+    name = plain(path)
+    if name not in CYCLES:
+        draw(path, target)
+    else:
+        with tempfile.TemporaryDirectory() as folder:
+            cycle = Path(folder, "cycle", path)
+            cycle.parent.mkdir(parents=True)
+            draw(path, cycle)
+            run(["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", round(seconds_of(path) / CYCLES[name]) - 1, "-i", cycle, "-c", "copy", "-strict", "unofficial"]
+                + (WEB if target.suffix == ".mp4" else FINISH) + [target])
+    print("made", path, target.stat().st_size // 1024, "KB", flush=True)
+
+
+def draw(path, target):
     special = {"hdr10-levels": make_hdr10_levels, "hdr10-hidden-text": make_hidden_hdr10, "hdr10plus-hidden-text": make_hidden_hdr10plus,
                "dolby-vision-8.1-hidden-text": make_hidden_dolby_vision, "av1-film-grain-4k24": make_film_grain, "pixel-exact-2160p": make_pixel_exact,
                "hdr10plus-a-b": make_hdr10plus, "dolby-vision-8.1-a-b": make_dolby_vision_8,
@@ -1561,11 +1443,12 @@ def make(path):
                "noise-reduction-24": make_noise_reduction, "sdr-no-badge": make_sdr_no_badge, "local-dimming-hdr": make_local_dimming,
                "quiet-and-loud": make_steps, "bass-steps": make_steps,
                "hdr10-says-1000-nits": lambda t: make_label_clip(t, 1000), "hdr10-says-10000-nits": lambda t: make_label_clip(t, 10000)}
-    if target.stem in special:
-        special[target.stem](target)
+    name = plain(target)
+    if name in special:
+        special[name](target)
     elif path.startswith("3-"):
         make_codec(target)
-    elif path.startswith("4-motion/pan"):
+    elif name.startswith("pan"):
         make_pan(target)
     elif path.startswith("4-"):
         make_motion(target)
@@ -1575,7 +1458,6 @@ def make(path):
         make_lip_sync(target)
     else:
         make_sound(target)
-    print("made", path, target.stat().st_size // 1024, "KB", flush=True)
 
 
 def main(argv):

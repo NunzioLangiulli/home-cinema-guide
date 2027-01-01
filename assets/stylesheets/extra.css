@@ -431,3 +431,379 @@
 @media print {
   .md-typeset svg.hc-chart, .md-typeset img[src*="assets/charts/"] { break-inside: avoid; max-width: 440px; }
 }
+
+/* ---------- Spacing and highlights ------------------------------------- */
+/* Screen only: the printed pages keep the plain layout. */
+@media screen {
+/* Blur only where content scrolls behind (header, search) and on the side panels.
+   Nested or page-long blurred areas cost a lot on TV browsers and look the same without. */
+.md-content__inner,
+.md-typeset table:not([class]),
+.md-typeset :is(.admonition, details),
+.md-typeset pre > code {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+:is(.md-nav__link, .md-footer__link, .md-typeset a, .md-typeset summary):focus-visible {
+  outline: 2px solid var(--hc-accent);
+  outline-offset: 2px;
+}
+
+/* Headings: more space above than below, so each one belongs to its own section */
+.md-typeset h1 { margin-bottom: 0.7em; }
+.md-typeset h2 { margin: 1.9em 0 0.65em; }
+.md-typeset h3 { margin: 1.8em 0 0.55em; }
+.md-typeset h2 + h3 { margin-top: 1em; }
+.md-typeset .headerlink { position: absolute; } /* never wraps alone onto a second line */
+
+/* Page intro */
+[dir] .md-typeset blockquote {
+  margin: 0 0 1.4em;
+  padding: 0.8em 1.1em;
+  border-left: 3px solid var(--hc-accent);
+}
+.md-typeset blockquote > :first-child { margin-top: 0; }
+.md-typeset blockquote > :last-child { margin-bottom: 0; }
+
+/* Lists */
+.md-typeset :is(ul, ol) > li::marker { color: var(--hc-accent); }
+.md-typeset ol > li::marker { font-weight: 600; font-variant-numeric: tabular-nums; }
+/* The index on the home page: one ruled row per page, the link stands out */
+.md-typeset :is(#all-the-pages, #tutte-le-pagine) ~ :is(ul, ol) > li {
+  margin-bottom: 0;
+  padding: 0.42em 0;
+  border-bottom: 1px solid var(--hc-glass-border);
+  color: var(--md-default-fg-color--light);
+}
+.md-typeset :is(#all-the-pages, #tutte-le-pagine) ~ :is(ul, ol) > li:last-child { border-bottom: 0; }
+.md-typeset :is(#all-the-pages, #tutte-le-pagine) ~ :is(ul, ol) > li > a:first-child { font-weight: 600; }
+
+/* Tables: less padding, more text per line */
+.md-typeset table:not([class]) :is(th, td) { padding: 0.72em 0.95em; line-height: 1.55; }
+.md-typeset table:not([class]) th { min-width: 4rem; }
+.md-typeset table:not([class]) th:is(:empty, .tv-tick) { min-width: 0; }
+[dir] .md-typeset table[data-tv-table]:not([class]) th { color: var(--hc-th); }
+
+/* Collapsible boxes */
+.md-typeset details { margin: 1.3em 0; font-size: 0.74rem; overflow: hidden; }
+[dir] .md-typeset summary {
+  margin: 0 -0.6rem;
+  padding: 0.6rem 2.2rem 0.6rem 0.8rem;
+  background: var(--hc-accent-soft);
+  color: var(--hc-th);
+  font-weight: 600;
+}
+.md-typeset summary::before { display: none; } /* the pencil suggested "edit" */
+[dir] .md-typeset summary::after { top: calc(50% - 0.5rem); right: 0.7rem; background-color: var(--hc-accent); }
+.md-typeset summary:hover { color: var(--hc-link-hover); }
+
+/* Previous / next as two quiet cards */
+.md-footer__inner { gap: 0.8rem; padding: 0.4rem; }
+.md-footer__link {
+  align-items: center;
+  margin: 0.4rem 0 1rem;
+  padding: 0.2rem 0.3rem;
+  background: var(--hc-glass);
+  border: 1px solid var(--hc-glass-border);
+  border-radius: var(--hc-radius);
+  transition: border-color .15s ease, color .15s ease;
+}
+.md-footer__link:is(:hover, :focus) { opacity: 1; color: var(--hc-accent); border-color: var(--hc-accent); }
+.md-footer__title { margin: 0; padding: 0.2rem 0.5rem; font-size: 0.78rem; font-weight: 600; }
+.md-footer__direction { display: block; font-size: 0.62rem; font-weight: 400; opacity: 1; color: var(--md-default-fg-color--light); }
+
+/* Current page and current section: tinted row with an accent bar, not only blue text */
+.md-sidebar .md-nav__item > .md-nav__link--active {
+  color: var(--hc-accent);
+  background: linear-gradient(var(--hc-accent), var(--hc-accent)) 0 50% / 3px 62% no-repeat var(--hc-accent-soft);
+}
+.md-nav--primary .md-nav__link--active { font-weight: 600; }
+}
+
+/* Side panels. The contents panel also appears without the navigation, from 60em */
+@media screen and (min-width: 60em) {
+  .md-content { margin-top: 0; }
+  .md-sidebar--secondary { padding: 0.6rem 0; }
+  .md-sidebar--secondary .md-sidebar__scrollwrap {
+    background: var(--hc-glass);
+    border: 1px solid var(--hc-glass-border);
+    border-radius: var(--hc-radius);
+    box-shadow: inset 0 1px 0 var(--hc-glass-highlight), 0 12px 40px var(--hc-shadow);
+    max-height: max-content; /* a short list gets a short panel */
+    margin: 0 0.3rem;
+    padding: 0.5rem 0;
+  }
+  .md-nav--secondary { margin-bottom: 0; }
+  .md-nav--secondary > .md-nav__title {
+    position: static;
+    padding: 0.1rem 0.8rem 0.3rem;
+    background: none;
+    box-shadow: none;
+  }
+  .md-nav--secondary .md-nav__item > .md-nav__link,
+  .md-sidebar .md-nav--secondary .md-nav .md-nav__item > .md-nav__link {
+    margin: 1px 0.3rem;
+    padding: 0.2rem 0.5rem;
+    border-radius: 8px;
+  }
+  [dir] .md-nav--secondary .md-nav__list { padding: 0; }
+  .md-sidebar .md-nav--secondary .md-nav .md-nav__item > .md-nav__link { padding-left: 1.1rem; font-size: 0.66rem; }
+  .md-nav--secondary .md-nav { margin-bottom: 0; }
+  .md-sidebar .md-nav__link[href]:not(.md-nav__link--active):hover { background: var(--hc-accent-soft); }
+}
+
+/* Left navigation as a column */
+@media screen and (min-width: 76.25em) {
+  .md-content { margin: 0; }
+  .md-content__inner { margin-left: 0.7rem; margin-right: 0.7rem; }
+  .md-sidebar--primary { padding: 0.6rem 0; }
+  .md-sidebar--primary .md-sidebar__scrollwrap { max-height: max-content; margin: 0 0.3rem; padding: 0.5rem 0; }
+  .md-nav--primary, .md-nav--primary .md-nav { margin-bottom: 0; }
+  .md-nav--primary > .md-nav__title { display: none; } /* the header already shows the name */
+  .md-sidebar .md-nav--primary .md-nav__item > .md-nav__link[href] {
+    margin: 1px 0.4rem;
+    padding: 0.2rem 0.5rem;
+    border-radius: 8px;
+  }
+  [dir] .md-nav--primary .md-nav__list { padding: 0; }
+  [dir] .md-nav__item--section > .md-nav { margin: 0; }
+  .md-nav--primary .md-nav__item--section,
+  .md-nav__item--section + .md-nav__item {
+    margin: 0.5rem 0 0;
+    padding-top: 0.5rem;
+    border-top: 1px solid var(--hc-glass-border);
+  }
+  .md-sidebar .md-nav--primary .md-nav__item--section > .md-nav__link {
+    margin: 0 0.9rem 0.2rem;
+    font-size: 0.6rem;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--md-default-fg-color--light);
+    background: none;
+    box-shadow: none;
+  }
+}
+
+/* Drawer (phones, tablets and TV browsers) */
+@media screen and (max-width: 76.1875em) {
+  .md-nav--primary .md-nav__title { background-color: var(--hc-accent-soft); color: var(--hc-heading); }
+  .md-nav--primary .md-nav__link { padding: 0.55rem 0.8rem; }
+}
+@media screen and (max-width: 76.1875em) and (max-height: 40em) { /* TV browser: 540 px high */
+  .md-nav--primary .md-nav__title { height: 2.8rem; padding: 0.2rem 0.8rem 0.2rem 2.2rem; }
+  .md-nav--primary .md-nav__title[for="__drawer"] { padding-left: 0.8rem; }
+  .md-nav--primary .md-nav__title .md-logo { display: none; }
+  .md-nav--primary .md-nav__title .md-nav__icon { top: 0.6rem; }
+  .md-nav--primary .md-nav__link { padding: 0.4rem 0.8rem; }
+}
+/* File names of the test pack stay on one line, except on phones */
+@media screen and (min-width: 45em) {
+  .md-typeset td a:is([href$=".mp4"], [href$=".mkv"], [href$=".webm"]) { white-space: nowrap; }
+}
+@media screen and (max-width: 44.9em) {
+  .md-typeset .headerlink { display: none; }
+  .md-typeset table:not([class]) :is(th, td) { padding: 0.6em 0.7em; }
+}
+
+/* ---------- Small screens, wide tables, keyboard, print ----------------- */
+/* Phone search: a blurred header traps the fixed result list in its 48 px */
+@media screen and (max-width: 59.9844em) {
+  [data-md-toggle="search"]:checked ~ .md-header { -webkit-backdrop-filter: none; backdrop-filter: none; }
+}
+@media screen {
+  /* Header focus ring (the light/dark switch had none), current language, small gray text to AA, unbroken code */
+  .md-header :is(a, button):focus-visible { outline: 2px solid var(--hc-accent); outline-offset: -2px; border-radius: 8px; }
+  .md-header__option:has(:focus-visible) > label:not([hidden]) { outline: 2px solid var(--hc-accent); outline-offset: -2px; border-radius: 8px; }
+  .md-search__form:focus-within { border-color: var(--hc-accent); }
+  .md-select__link:is(:lang(en)[hreflang="en"], :lang(it)[hreflang="it"]) { color: var(--hc-accent); font-weight: 600; }
+  .tv-field input::placeholder { color: var(--md-default-fg-color--light); opacity: 1; }
+  .md-copyright { color: var(--md-default-fg-color--light); }
+  .md-typeset :not(pre) > code { white-space: nowrap; }
+}
+/* Laptops of 1220 to 1360 px: use the width that is there */
+@media screen and (min-width: 76.25em) {
+  .md-grid { max-width: min(67rem, 98vw); }
+}
+/* Tables of five columns: room for the text */
+@media screen and (min-width: 45em) {
+  .md-typeset table:not([class]):has(th:nth-child(5)) :is(th, td) { padding-left: 0.65em; padding-right: 0.65em; }
+}
+@media screen and (min-width: 45em) and (max-width: 84.99em) {
+  .md-typeset table:has(th:nth-child(5)) td a { white-space: normal; } /* file names may break: the text columns need the room */
+}
+/* Phone: tables of four or more columns as blocks (labels from the script) */
+@media screen and (max-width: 44.9em) {
+  .md-typeset table[data-stack]:not([class]) { display: block; }
+  [data-stack] thead { display: none; }
+  [data-stack] :is(tbody, td) { display: block; }
+  .md-typeset [data-stack] tr { display: block; padding: 0.6em 0; border-top: 1px solid var(--hc-glass-border); }
+  .md-typeset [data-stack]:not([class]) td { padding: 0.15em 0.9em; border: 0; }
+  .md-typeset [data-stack] td:first-child { font-weight: 600; }
+  [data-stack] td[data-label]:not(:first-child)::before { content: attr(data-label) ": "; color: var(--md-default-fg-color--light); }
+}
+/* Phone: each source of the bibliography as a block */
+@media screen and (max-width: 44.9em) {
+  .md-typeset :is(#bibliography, #bibliografia) ~ .md-typeset__scrollwrap table:not([class]):has(th:nth-child(3)) :is(tbody, tr, td) { display: block; }
+  .md-typeset :is(#bibliography, #bibliografia) ~ .md-typeset__scrollwrap table:not([class]):has(th:nth-child(3)) thead { display: none; }
+  .md-typeset :is(#bibliography, #bibliografia) ~ .md-typeset__scrollwrap table:not([class]):has(th:nth-child(3)) tr { padding: 0.5em 0; border-top: 1px solid var(--hc-glass-border); }
+  .md-typeset :is(#bibliography, #bibliografia) ~ .md-typeset__scrollwrap table:not([class]):has(th:nth-child(3)) td { padding: 0.15em 0.8em; border: 0; }
+}
+/* Print: from dark mode the same colors as from light mode; no heading alone, no split row */
+@media print {
+  [data-md-color-scheme="slate"] {
+    --md-default-fg-color--light: rgba(20, 28, 44, 0.72);
+    --md-typeset-color: rgba(20, 28, 44, 0.90);
+    --md-typeset-a-color: var(--hc-accent);
+  }
+  [dir] .md-typeset table[data-tv-table]:not([class]) th { color: var(--hc-th); }
+  .md-typeset :is(h1, h2, h3, h4) { break-after: avoid; }
+  .md-typeset tr { break-inside: avoid; }
+}
+
+/* ---------- Picture viewer (viewer.js) --------------------------------- */
+.hc-picture { display: block; margin: 1.2em 0; }
+.md-typeset .hc-picture > img,
+.md-typeset .hc-picture > svg { margin: 0; cursor: zoom-in; }
+.hc-picture__open {
+  margin-top: 0.3rem;
+  padding: 0.25rem 0.6rem 0.25rem 0.4rem;
+  font: inherit;
+  font-size: 0.66rem;
+  color: var(--md-typeset-a-color);
+  background: transparent;
+  border: 1px solid var(--hc-link-line);
+  border-radius: 8px;
+  cursor: pointer;
+}
+.hc-picture__open svg { width: 1.3em; height: 1.3em; margin-right: 0.3em; vertical-align: -0.3em; fill: currentColor; }
+.hc-picture__open:hover { background: var(--hc-accent-soft); }
+.hc-picture__open:focus,
+.hc-view__button:focus { outline: 3px solid var(--hc-accent); outline-offset: 2px; }
+
+.hc-view {
+  position: fixed;
+  top: 0; right: 0; bottom: 0; left: 0;
+  z-index: 20;
+  display: flex;
+  color: #17233a;
+  background: #ffffff;
+}
+.hc-view[hidden], .hc-view [hidden] { display: none; }
+.hc-viewing { overflow: hidden; }
+.hc-view__stage { position: relative; flex: 1 1 auto; }
+.hc-view__stage > * { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: contain; }
+/* A tall picture as wide as the screen: it scrolls */
+.hc-view__stage.hc-large { overflow: auto; }
+.hc-view__stage.hc-large > * { position: static; display: block; height: auto; }
+/* The buttons stay beside the picture, × first; under it on a phone held upright */
+.hc-view__bar { display: flex; flex-direction: column; align-items: center; padding: 0.7rem 0.7rem 0.7rem 0.3rem; }
+.hc-view__count { font-size: 0.65rem; }
+@media (max-aspect-ratio: 1/1) {
+  .hc-view { flex-direction: column; }
+  .hc-view__bar { flex-direction: row-reverse; justify-content: center; }
+}
+.hc-view__button {
+  width: 2.2rem;
+  height: 2.2rem;
+  margin: 0.25rem;
+  font: 1.3rem/1 Arial, sans-serif;
+  color: inherit;
+  background: #eef2f8;
+  border: 1px solid #9aa6ba;
+  border-radius: 8px;
+  cursor: pointer;
+}
+@media screen {
+  [data-md-color-scheme="slate"] .hc-view { color: #eceef5; background: #10131b; }
+  [data-md-color-scheme="slate"] .hc-view__button { background: #1d2230; border-color: #4a556c; }
+}
+@media print { .hc-view, .hc-picture__open { display: none !important; } }
+
+/* ---------- TV view (tvmode.js) ---------------------------------------- */
+.hc-tvbar, .hc-tvmenu { display: none; }
+.hc-tvbutton {
+  display: none;
+  margin: 0.4rem;
+  padding: 0.3rem 0.7rem;
+  font-size: 0.66rem;
+  color: inherit;
+  border: 1px solid var(--hc-glass-border);
+  border-radius: 8px;
+  cursor: pointer;
+}
+.hc-tvbutton:hover, .hc-tvbutton:focus { border-color: var(--hc-accent); outline: 2px solid var(--hc-accent); }
+@media screen and (min-width: 45em) { .hc-tvbutton { display: block; } }
+
+@media screen {
+  /* Sizes follow the width of the screen: 1rem is 25 px on 960 px and 50 px on 1920 px. */
+  html.hc-tv { font-size: 2.6vw; }
+  @media (max-width: 48em) { html.hc-tv { font-size: 125%; } } /* a saved TV view in a small window */
+  .hc-tv .md-header, .hc-tv .md-sidebar, .hc-tv .md-footer-meta, .hc-tv .md-top, .hc-tv .headerlink, .hc-tv .tv-print,
+  .hc-tv-menu .md-container { display: none !important; }
+  .hc-tv body { background-image: none; }
+  .hc-tv * { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+
+  .hc-tv .hc-tvbar {
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+    z-index: 6;
+    display: flex;
+    align-items: center;
+    padding: 0.35rem 5vw;
+    background: var(--hc-solid);
+    border-bottom: 1px solid var(--hc-glass-border);
+  }
+  .hc-tvbar span { flex: 1 1 auto; margin: 0 0.6rem; overflow: hidden; font-size: 0.72rem; white-space: nowrap; text-overflow: ellipsis; color: var(--md-default-fg-color--light); }
+  .hc-tvbar button, .hc-tvmenu button {
+    flex-shrink: 0;
+    padding: 0.25rem 0.8rem;
+    font-size: 0.76rem;
+    color: inherit;
+    background: var(--hc-accent-soft);
+    border: 1px solid var(--hc-link-line);
+    border-radius: 0.4rem;
+    cursor: pointer;
+  }
+
+  /* Links to a section: browsers before Chrome 69 (LG 2020) would hide the heading behind the bar */
+  @supports not (scroll-margin-top: 1px) {
+    .hc-tv .md-typeset :target::before { content: ""; display: block; height: 3.2rem; margin-top: -3.2rem; }
+  }
+
+  /* One wide column, inside the 5 % that some TVs cut off */
+  .hc-tv .md-grid { max-width: none; }
+  .hc-tv .md-main__inner { display: block; margin: 0; }
+  .hc-tv .md-content { max-width: none; margin: 0; overflow: visible; }
+  .hc-tv .md-content__inner { margin: 0 !important; padding: 0.8rem 5vw 1.6rem; background: none; border: none; border-radius: 0; box-shadow: none; }
+  .hc-tv .md-typeset { line-height: 1.55; }
+  .hc-tv .md-typeset table:not([class]), .hc-tv .tv-field label, .hc-tv .tv-choice > span, .hc-tv .tv-progress,
+  .hc-tv .hc-picture__open { font-size: 0.72rem; }
+  .hc-tv .md-footer__inner { padding: 0.4rem 5vw 5vh; }
+
+  /* Tables fit the width: a remote cannot scroll them sideways */
+  .hc-tv .md-typeset__scrollwrap { margin: 0; overflow: visible; }
+  .hc-tv .md-typeset__table { display: block; padding: 0; margin: 0 0 1em; }
+  .hc-tv .md-typeset table:not([class]) { display: table; width: 100%; overflow: visible; }
+  .hc-tv .md-typeset table:not([class]) th, .hc-tv .md-typeset table:not([class]) td { min-width: 0; padding: 0.4em 0.6em; overflow-wrap: break-word; }
+  .hc-tv .md-typeset .hc-picture > img, .hc-tv .md-typeset .hc-picture > svg { max-width: 62vw; }
+
+  /* Where you are: a thick ring, for the focus and for the pointer */
+  .hc-tv a:focus, .hc-tv a:hover, .hc-tv button:focus, .hc-tv button:hover, .hc-tv input:focus, .hc-tv select:focus,
+  .hc-tv summary:focus, .hc-tv summary:hover {
+    outline: 0.16rem solid var(--hc-accent) !important;
+    outline-offset: 0.1rem;
+    border-radius: 0.2rem;
+  }
+  .hc-tv a:focus { background: var(--hc-accent-soft); }
+  .hc-tv .tv-tick input { width: 1.3rem; height: 1.3rem; }
+
+  .hc-tv .hc-tvmenu:not([hidden]) { display: flex; flex-wrap: wrap; align-items: flex-start; padding: 0.8rem 5vw 5vh; }
+  .hc-tvmenu p { flex: 1 0 100%; margin: 0 0 0.4rem; }
+  .hc-tvmenu p button { margin-right: 0.6rem; }
+  .hc-tvmenu div { width: 50%; padding-right: 1.2rem; }
+  .hc-tvmenu h2 { margin: 0.4rem 0; font-size: 0.8rem; color: var(--hc-heading); }
+  .hc-tvmenu a { display: block; padding: 0.3rem 0.5rem; font-size: 0.8rem; color: var(--md-typeset-a-color); }
+  .hc-tvmenu a[aria-current] { font-weight: 700; color: var(--hc-heading); }
+}

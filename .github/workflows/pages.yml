@@ -30,6 +30,7 @@ jobs:
           python tools/test_build_tvs.py
           node tools/test_tv_finder.mjs
           node tools/test_tv_page.mjs
+          node tools/test_site_scripts.mjs
           python tools/build_charts.py
           python tools/test_build_charts.py
           python tools/build_patterns.py --check

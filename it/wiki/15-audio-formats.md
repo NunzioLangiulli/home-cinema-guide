@@ -177,7 +177,7 @@ In ordine di importanza: il missaggio, i diffusori e la loro posizione, la stanz
 | *TrueHD* senza *Atmos* | Il sintoamplificatore non ha l'Atmos, o è impostato per soli 5 diffusori | Controlla la disposizione dei diffusori |
 | Il suono si interrompe | Il cavo, o il box che riavvia l'audio | Cavo *High speed*; per prova, spegni l'adattamento della frequenza dei fotogrammi |
 
-**In Kodi** gli interruttori sono in *Impostazioni › Sistema › Audio › Consenti passthrough* (Settings › System › Audio › Allow passthrough), uno per formato. ✅ Non hanno effetto se *Sync playback to display* è attivo ([Kodi](https://kodi.wiki/view/Settings/System/Audio)). FLAC e AAC non vengono mai inoltrati.
+**In Kodi** gli interruttori sono in *Impostazioni › Sistema › Audio › Consenti passaggio senza conversione* (Settings › System › Audio › Allow passthrough), uno per formato. ✅ Non hanno effetto se *Sync playback to display* è attivo ([Kodi](https://kodi.wiki/view/Settings/System/Audio)). FLAC e AAC non vengono mai inoltrati.
 
 **Quali box inoltrano tutto?** ✅ NVIDIA dichiara il passthrough di TrueHD, DTS-HD e DTS:X per la sua [Shield TV Pro](https://www.nvidia.com/en-us/shield/shield-tv-pro/). Sugli altri box Android dipende dal produttore e dal firmware. ❓ I racconti nei forum si contraddicono, quindi prova il tuo.
 

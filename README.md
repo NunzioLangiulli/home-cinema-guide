@@ -18,6 +18,8 @@
 
 On GitHub? The [website version](https://nunziolangiulli.github.io/home-cinema-guide/) adds search, the TV picker and tick boxes.
 
+**On the TV?** Open the same website in the TV's browser. It switches to a *TV view*: large text, one column, arrows and OK to move. If it doesn't, press *TV view* at the top. Under each picture, *Full screen* opens it and Back or × closes it.
+
 ## All the pages
 
 **Set things up**

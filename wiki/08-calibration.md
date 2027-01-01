@@ -89,7 +89,7 @@ They are also in the larger **[test pack](https://nunziolangiulli.github.io/home
 ### Put them on your TV
 
 1. Copy the files to a USB stick, plug it into the TV and open the TV's media player. On an Android TV or box you can also [send them to its memory over Wi-Fi](16-test-files.md#put-the-files-on-the-tv-or-box).
-2. Play the video. It lasts one minute: set the player to repeat if it can.
+2. Play the video. It lasts three minutes: set the player to repeat if you need longer.
 3. **Check the picture mode.** The player may use its own one. Pick the mode you use for films.
 4. Set the room as you watch films: lights low or off.
 5. Adjust while the pattern is on the screen.

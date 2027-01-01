@@ -6,12 +6,12 @@
 
 1. **[Download the test pack (ZIP)](https://nunziolangiulli.github.io/home-cinema-guide/assets/test-pack/home-cinema-test-pack.zip)** and unzip it.
 2. **Put the folder on the TV or box:** by USB stick or [over Wi-Fi](#put-the-files-on-the-tv-or-box). The box's own memory is the better place.
-3. **Play one file at a time** and compare what you see with the tables below. Each video also says on the screen, in English and Italian, what to look for.
+3. **Start from the folder `0-start-here`.** Its files are the [ten steps](#check-your-settings-in-ten-steps), already in order. Each video says on the screen, in English and Italian, what to look for and what to change.
 4. **Test on the device you watch films with.** The TV's USB port tests the TV. A box tests the box, the cable and the TV together.
 
 Free to use and share (CC BY-SA 4.0). We computed every picture and sound; nothing is taken from films.
 
-❓ **Not yet tried on a real TV.** We checked every file on a computer: format, light levels, metadata, channels. If a file misbehaves on your TV, [tell us](../CONTRIBUTING.md) the model and the file name.
+❓ **Not yet checked one by one on a real TV.** We checked every file on a computer: format, light levels, metadata, channels. If a file misbehaves on your TV, [tell us](../CONTRIBUTING.md) the model and the file name.
 
 ## Put the files on the TV or box
 
@@ -22,7 +22,7 @@ Free to use and share (CC BY-SA 4.0). We computed every picture and sound; nothi
 | **Network** | TVs and boxes with Kodi or a similar player | Share the folder from a computer and open it in the player |
 | **Link** | Boxes with a browser or the *Downloader* app | Type the address of a single file |
 
-**Why the internal memory is better.** A slow stick can make a video jerk, and you would blame the codec. ✅ LocalSend saves on the internal memory of a TV, even when a disk is connected ([LocalSend, request 1299](https://github.com/localsend/localsend/issues/1299)). The pack is about 105 MB to download and 170 MB unpacked.
+**Why the internal memory is better.** A slow stick can make a video jerk, and you would blame the codec. ✅ LocalSend saves on the internal memory of a TV, even when a disk is connected ([LocalSend, request 1299](https://github.com/localsend/localsend/issues/1299)). The pack is about 225 MB to download and 337 MB unpacked.
 
 ❓ On LG and Samsung TVs we found no official way to copy videos to the internal memory. Use a stick there: our files are small, and nearly any stick is fast enough.
 
@@ -32,32 +32,54 @@ Free to use and share (CC BY-SA 4.0). We computed every picture and sound; nothi
 
 The player matters as much as the TV.
 
+- **In a hurry, on a Google TV box?** Use Just Player for the ten steps, with *Auto frame rate matching* and *Repeat toggle* on. Use Kodi for the sound formats. 💬
 - **The TV's own media player** is the right one for the TV's formats.
-- **On an Android box, Kodi** is a good start: it decodes in hardware, passes sound on, and is free. Turn on *Allow passthrough* and the formats of your soundbar ([settings](15-audio-formats.md#when-the-format-does-not-arrive)), and *Adjust display refresh rate* for the motion files.
+- **On an Android box, Kodi** is a good start: it decodes in hardware, passes sound on, and is free. Turn on *Allow passthrough* and the formats of your soundbar ([settings](15-audio-formats.md#when-the-format-does-not-arrive)), and *Adjust display refresh rate* for the motion files: *On start / stop*.
 - **VLC** plays almost anything, but it often decodes by itself. A file that works in VLC may still not be supported by the device. 💬
+- **Just Player** is a small free player for Android boxes. It stays open when a video ends, and then offers the next file of the folder.
 - **Netflix, YouTube and the other apps** have players of their own. If a format works here, the TV can do it; the app must still offer it.
+
+### Make it comfortable
+
+Every video lasts long enough to read it and change a setting: one to three minutes where there is something to adjust, about half a minute to a minute where you only look or listen. Four habits save you from starting them again:
+
+- **Use the TV's own remote for the TV's settings:** its menu opens on top of the video. For the settings of the box you must leave the video and start it again.
+- **Pause only the still pictures:** *sdr-no-badge*, *hdr10-levels*, *pixel-exact*, *black-words*, *white-words*, *detail*. In all the others the change or the movement is the test. ❓ On some devices the controls cover the text, or the screen saver starts: then let the video repeat instead.
+- **Let the video repeat.** Nearly all of them join up, so you hardly notice the start.
+- **Wait for the picture.** When the format changes, the TV can go black for a few seconds. The videos show everything from the first picture to the last, so you lose little.
+
+| Player | Repeat | When a video ends | Worth turning on |
+|---|---|---|---|
+| **[Just Player](https://github.com/moneytoo/Player)** | Hold down the gear to open the settings, turn on *Repeat toggle*, restart the app: a repeat button appears | It stays open | *Auto frame rate matching*: it is off at first |
+| **[VLC](https://docs.videolan.me/vlc-user/android/3.X/en/video/video_player.html)** | *Repeat mode*, in the options of the player | It goes back to the list ❓ | – |
+| **Kodi** | In the playlist window, not among the buttons of the video | It goes back to the list | *Delay after change of refresh rate*, about 5 seconds, if the start is always black (settings level *Advanced* or *Expert*) |
+
+❓ We read this in the documents and in the code of the three players; we have not tried it on a TV.
 
 ## Check your settings in ten steps
 
-First choose the picture mode you use for films, and dim the lights. Then follow this order: each step relies on the ones before. Most videos also say on the screen what to change.
+First choose the picture mode you use for films, and dim the lights. Then play the folder `0-start-here` from top to bottom: each step relies on the ones before. Count on about half an hour.
 
 | | Play | It is right if | If not, on the box | If not, on the TV |
 |---|---|---|---|---|
-| 1 | [sdr-no-badge](../assets/test-pack/7-settings/sdr-no-badge.mp4) | No HDR or Dolby Vision badge | Turn on *Match content* (dynamic range) | Turn off *SDR to HDR* |
-| 2 | [hdr10-levels](../assets/test-pack/2-hdr/hdr10-levels.mp4) | The HDR badge appears | Allow the HDR formats | [Enhanced HDMI format](../settings/settings-explained.md#enhanced-hdmi-format) on, for that port (*HDMI Deep Colour* on LG) |
-| 3 | [pixel-exact-2160p](../assets/test-pack/5-processing/pixel-exact-2160p.mp4) | From your seat, an even gray | Output at 2160p | *Just Scan*; lower *Sharpness* |
-| 4 | [black-words](../assets/test-pack/7-settings/black-words.mp4) | In the dark you read *4 %*, and if possible *2 %*, but not *BLACK TOO HIGH* | Color format on automatic | All words missing, or the picture washed out: [HDMI black level](../settings/settings-explained.md#hdmi-black-level-range) on Auto first. Then *Brightness*, the [black level](../settings/settings-explained.md#brightness-black-point) |
-| 5 | [white-words](../assets/test-pack/7-settings/white-words.mp4) | You read all three percentages | – | Lower [Contrast](../settings/settings-explained.md#contrast) |
-| 6 | [pan-24](../assets/test-pack/4-motion/pan-24.mp4) · [pan-25](../assets/test-pack/4-motion/pan-25.mp4) | Small steps, all equal | *Match content frame rate* on *Always*, **and** *Adjust display refresh rate* in Kodi | *Real Cinema* or *Film mode* on, [motion smoothing](../settings/settings-explained.md#motion-interpolation) off |
-| 7 | [noise-reduction-24](../assets/test-pack/7-settings/noise-reduction-24.mp4) | From close up you read *SOFT* and *STRONG* | AI picture functions off, if the box has them | *Noise reduction* and *MPEG noise reduction* off |
-| 8 | [constant-center](../assets/test-pack/5-processing/constant-center.mp4) | The center never changes | AI picture functions off, if the box has them | [Picture enhancements](../settings/settings-explained.md#picture-enhancements) and light sensor off |
-| 9 | [local-dimming-hdr](../assets/test-pack/7-settings/local-dimming-hdr.mp4) | *STARS* stays readable, with a small glow around the square | – | Try the levels of [Local dimming](../settings/settings-explained.md#local-dimming). Skip this step if your TV has none |
-| 10 | [dolby-digital-plus-5.1](../assets/test-pack/6-sound/dolby-digital-plus-5.1.mp4) · [quiet-and-loud](../assets/test-pack/6-sound/quiet-and-loud.mp4) | Each speaker plays when it lights up on the screen; each step is louder than the one before | *Surround sound* on automatic | [eARC or ARC](06-audio.md#hdmi-arc-earc-or-optical) on; *night mode* and *automatic volume* off |
+| 1 | [sdr-no-badge](../assets/test-pack/0-start-here/01-sdr-no-badge.mp4) | No HDR or Dolby Vision badge | Turn on *Match content* (dynamic range) | Turn off *SDR to HDR* |
+| 2 | [hdr10-levels](../assets/test-pack/0-start-here/02-hdr10-levels.mp4) | The HDR badge appears | Allow the HDR formats | [Enhanced HDMI format](../settings/settings-explained.md#enhanced-hdmi-format) on, for that port (*HDMI Ultra HD Deep Colour* on LG) |
+| 3 | [pixel-exact-2160p](../assets/test-pack/0-start-here/03-pixel-exact-2160p.mp4) | From your seat, an even gray | Output at 2160p | *Just Scan*; lower *Sharpness* |
+| 4 | [black-words](../assets/test-pack/0-start-here/04-black-words.mp4) | In the dark you read *4 %*, and if possible *2 %*, but not *BLACK TOO HIGH* | Color format on automatic | All the words missing, or the picture washed out: [HDMI black level](../settings/settings-explained.md#hdmi-black-level-range) on Auto first. Then the [black level](../settings/settings-explained.md#brightness-black-point) |
+| 5 | [white-words](../assets/test-pack/0-start-here/05-white-words.mp4) | You read all three percentages | – | Lower [Contrast](../settings/settings-explained.md#contrast) |
+| 6 | [pan-24](../assets/test-pack/0-start-here/06a-pan-24.mp4) · [pan-25](../assets/test-pack/0-start-here/06b-pan-25.mp4) | Small steps, all equal | *Match content frame rate* on *Always*, **and** in the player: *Auto frame rate matching* in Just Player, *Adjust display refresh rate* in Kodi | *Real Cinema* or *Film mode* on, [motion smoothing](../settings/settings-explained.md#motion-interpolation) off |
+| 7 | [noise-reduction-24](../assets/test-pack/0-start-here/07-noise-reduction-24.mp4) | From close up you read *SOFT* and *STRONG* | AI picture functions off, if the box has them | *Noise reduction* and *MPEG noise reduction* off |
+| 8 | [constant-center](../assets/test-pack/0-start-here/08-constant-center.mp4) | The center never changes | AI picture functions off, if the box has them | [Picture enhancements](../settings/settings-explained.md#picture-enhancements) and light sensor off |
+| 9 | [local-dimming-hdr](../assets/test-pack/0-start-here/09-local-dimming-hdr.mp4) | *STARS* stays readable, with a small glow around the square | – | Try the levels of [Local dimming](../settings/settings-explained.md#local-dimming). Skip this step if your TV has none |
+| 10 | [dolby-digital-plus-5.1](../assets/test-pack/0-start-here/10a-dolby-digital-plus-5.1.mp4) · [quiet-and-loud](../assets/test-pack/0-start-here/10b-quiet-and-loud.mp4) | Each speaker plays when it lights up on the screen; each step is louder than the one before | *Surround sound* on automatic | [eARC or ARC](06-audio.md#hdmi-arc-earc-or-optical) on; *night mode* and *automatic volume* off |
 
 - **Step 4, LG TVs of 2020:** the item *Black Level* is the HDMI one. The black level is *Brightness*.
+- **Step 4, *BLACK TOO HIGH* never appears, whatever you do?** Some boxes cut the signal below black. Lower the black level until *2 %* disappears, then go back one step.
 - **Step 4, LCD TVs:** in the dark black always looks a little gray. That is the panel, not a setting.
 - **Step 6 still uneven, but the TV's information screen says 24 Hz?** It may be the limit of the panel: there is nothing left to set.
+- **Step 8 still changes with everything off?** It is probably the TV's own power or backlight control. 💬 There may be nothing left to set.
 - **Step 10, only the TV's own speakers:** everything comes from two. Normal.
+- **Then repeat for HDR.** The TV keeps separate settings for HDR. Play *hdr10-levels* again and, while it is on the screen, turn off motion smoothing, noise reduction and the picture enhancements there too. Leave brightness and contrast as they are.
 
 **Using a box?** Do all ten through the box, then look at [what to expect from it](../settings/players.md#what-a-google-tv-streamer-can-play).
 
@@ -74,8 +96,8 @@ Some videos hide words that appear only when a format is really decoded, or only
 | **10** and **BIT**, in the dark | [hdr10-hidden-text](../assets/test-pack/2-hdr/hdr10-hidden-text.mp4) | Equally faint: all 10 bits arrive. One clear, one missing: only 8 bits are left |
 | **FILM GRAIN**, in moving sand | [av1-film-grain-4k24](../assets/test-pack/3-codecs/av1-film-grain-4k24.mp4) | The player draws the grain that AV1 asks for |
 | **LOST FRAMES** | [hevc-10bit-4k60](../assets/test-pack/3-codecs/hevc-10bit-4k60.mp4) · [av1-10bit-4k60](../assets/test-pack/3-codecs/av1-10bit-4k60.mp4) · [motion-60](../assets/test-pack/4-motion/motion-60.mp4) | The device drops pictures |
-| **BLACK TOO HIGH** | [black-words](../assets/test-pack/7-settings/black-words.mp4) | The black level is too high: black is gray |
-| **NOT 4K** | [pixel-exact-2160p](../assets/test-pack/5-processing/pixel-exact-2160p.mp4) | Something scales or sharpens the picture: 1080p output, cut edges, or *Sharpness* too high |
+| **BLACK TOO HIGH** | [black-words](../assets/test-pack/0-start-here/04-black-words.mp4) | The black level is too high: black is gray |
+| **NOT 4K** | [pixel-exact-2160p](../assets/test-pack/0-start-here/03-pixel-exact-2160p.mp4) | Something scales or sharpens the picture: 1080p output, cut edges, or *Sharpness* too high |
 
 ⚠️ **From your seat, not with your nose on the screen.** *NOT HDR* and *NOT 4K* hide in a pattern of tiny dots that your eye must blend. A faint trace of them is normal. They count only if you read them easily.
 
@@ -90,7 +112,7 @@ Some videos hide words that appear only when a format is really decoded, or only
 
 ## Basic files
 
-Folder `1-basics`. Start here: black, white, sharpness, grays and shape. They are explained step by step in [Calibration](08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).
+Folder `1-basics`: black, white, sharpness, grays and shape. Useful if you want to go beyond the ten steps. They are explained step by step in [Calibration](08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).
 
 Before you trust them, do **four checks**:
 
@@ -101,13 +123,13 @@ Before you trust them, do **four checks**:
 
 ## HDR files
 
-Folder `2-hdr`. All in 4K, 10 bits, 24 pictures per second.
+Folder `2-hdr`; *hdr10-levels* is in `0-start-here`. All in 4K, 10 bits, 24 pictures per second.
 
 | File | It works if | It doesn't if |
 |---|---|---|
-| [hdr10-levels](../assets/test-pack/2-hdr/hdr10-levels.mp4) | The HDR badge appears; all shadow bars from 0.1 nits up are visible in the dark | No badge, pale gray picture |
+| [hdr10-levels](../assets/test-pack/0-start-here/02-hdr10-levels.mp4) | The HDR badge appears; in the dark you see the shadow bars from 0.5 nits up. On an OLED also the darker ones | No badge, pale gray picture |
 | [hdr10-hidden-text](../assets/test-pack/2-hdr/hdr10-hidden-text.mp4) | The top box is an even gray; *10* and *BIT* are equally faint | You clearly read *NOT HDR*; only one of *10* and *BIT* is there |
-| [hdr10-says-1000-nits](../assets/test-pack/2-hdr/hdr10-says-1000-nits.mp4) and [hdr10-says-10000-nits](../assets/test-pack/2-hdr/hdr10-says-10000-nits.mp4) | *Not a fault either way.* Different brightness: your TV uses the HDR10 label. Same: it ignores it | |
+| [hdr10-says-1000-nits](../assets/test-pack/2-hdr/hdr10-says-1000-nits.mp4) and [hdr10-says-10000-nits](../assets/test-pack/2-hdr/hdr10-says-10000-nits.mp4) | *Not a fault either way.* Photograph both with the phone, at the same exposure. Different brightness: your TV uses the HDR10 label. Same: it ignores it | |
 | [hdr10plus-hidden-text](../assets/test-pack/2-hdr/hdr10plus-hidden-text.mp4) | *HDR10+ OK* lights up every 3 seconds | The screen stays almost black |
 | [hdr10plus-a-b](../assets/test-pack/2-hdr/hdr10plus-a-b.mp4) | HDR10+ badge, and the brightness jumps when the letter changes | Only HDR10, and nothing moves |
 | [dolby-vision-8.1-hidden-text](../assets/test-pack/2-hdr/dolby-vision-8.1-hidden-text.mp4) | *DOLBY VISION OK* in green | *HDR10 ONLY* in white |
@@ -115,7 +137,7 @@ Folder `2-hdr`. All in 4K, 10 bits, 24 pictures per second.
 | [dolby-vision-5-colors](../assets/test-pack/2-hdr/dolby-vision-5-colors.mp4) | *DOLBY VISION OK* in green; skin, blue, green, red, yellow, gray, in this order | No words; purple, green, brown, violet, pink; only the gray is right |
 | [hlg-levels](../assets/test-pack/2-hdr/hlg-levels.mp4) | HDR or HLG badge, steps without jumps | No badge, washed-out colors |
 
-**How the A/B files work.** The picture never changes. Only the hidden notes do: scene A asks for a normal picture, scene B for a much darker one. If you see a jump, the notes are being used. We exaggerated them on purpose, so don't judge the beauty of the picture.
+**How the A/B files work.** If your TV doesn't support the format, nothing jumps: that is normal. The picture never changes. Only the hidden notes do: scene A asks for a normal picture, scene B for a much darker one. If you see a jump, the notes are being used. We exaggerated them on purpose, so don't judge the beauty of the picture.
 
 ⚠️ A very bright TV may have little to adapt, and the jump may be small. A TV in *Dolby Vision Vivid* or with its own dynamic tone mapping can hide it: use the cinema mode.
 
@@ -125,7 +147,7 @@ What the formats are: [HDR formats, one by one](12-hdr-formats.md).
 
 ## Codec files
 
-Folder `3-codecs`. The same scene in every format, ten seconds each.
+Folder `3-codecs`. The same scene in every format. The clips last from 25 seconds to a minute, and repeat without a visible jump.
 
 | File | What it tells you |
 |---|---|
@@ -147,27 +169,27 @@ Folder `3-codecs`. The same scene in every format, ten seconds each.
 
 **What they are for.** A video is a stream of data. For a film in 4K, Netflix asks for a line of [15 Mbps](https://help.netflix.com/en/node/306); a 4K disc often needs 50 to 80 and more. 💬 A weak chip, a slow USB stick or a poor Wi-Fi may play the first and stumble on the second. Play the clip: if the blocks run smoothly, your device copes with that much data.
 
-| Clip, 10 seconds | Size | If it runs smoothly |
+| Clip, 20 seconds | Size | If it runs smoothly |
 |---|---|---|
-| [HEVC 4K, 40 Mbps](https://nunziolangiulli.github.io/home-cinema-guide/assets/test-pack/heavy/hevc-4k24-40mbps.mp4) | 50 MB | Streaming is no problem, nor are most films in files |
-| [HEVC 4K, 80 Mbps](https://nunziolangiulli.github.io/home-cinema-guide/assets/test-pack/heavy/hevc-4k24-80mbps.mp4) | 106 MB | It copes with most 4K discs too |
+| [HEVC 4K, 40 Mbps](https://nunziolangiulli.github.io/home-cinema-guide/assets/test-pack/heavy/hevc-4k24-40mbps.mp4) | 96 MB | Streaming is no problem, nor are most films in files |
+| [HEVC 4K, 80 Mbps](https://nunziolangiulli.github.io/home-cinema-guide/assets/test-pack/heavy/hevc-4k24-80mbps.mp4) | 206 MB | It copes with most 4K discs too |
 
-They are not in the ZIP, because of their size. Copy them next to the other files. To find the exact limit, [Jellyfin](#clips-made-by-others) has clips at many more data rates.
+They are not in the ZIP, because of their size. Copy them next to the other files. Let them repeat. To test the Wi-Fi, play them over the network for a few minutes: a player stores the first seconds in its memory. To find the exact limit, [Jellyfin](#clips-made-by-others) has clips at many more data rates.
 
 What the codecs are: [Video codecs, one by one](13-video-codecs.md).
 
 ## Motion files
 
-Folder `4-motion`.
+Folder `4-motion`; *pan-24* and *pan-25* are in `0-start-here`.
 
 **Slow pans**, for films: a street at dusk slides by slowly, as in a film shot. Look at the lamp posts.
 
 | File | Good | What to change if it isn't |
 |---|---|---|
-| [pan-24](../assets/test-pack/4-motion/pan-24.mp4) | Small steps, all equal. They are visible, and that is how film looks | Uneven, or two small hitches a second: *match frame rate* on the box; *Real Cinema* or *Film mode* on the TV helps on some models. Too smooth: motion smoothing off |
-| [pan-25](../assets/test-pack/4-motion/pan-25.mp4) | The same, for European series and TV channels | Uneven only here: the box sends 60 Hz. *Match frame rate*, or 50 Hz by hand |
-| [pan-23.976-long](../assets/test-pack/4-motion/pan-23.976-long.mp4) | 90 seconds at the speed of many streaming films | One single hitch every 40 seconds or so is harmless. Two a second mean a 50 Hz signal: *match frame rate* |
-| [faults-60](../assets/test-pack/4-motion/faults-60.mp4) | *Nothing to pass here.* Five faults, 12 seconds each, with the remedy on the screen: uneven steps, 25 in 60, smoothed, blended, lost pictures | The fault that looks like your *pan-24* is yours |
+| [pan-24](../assets/test-pack/0-start-here/06a-pan-24.mp4) | Small steps, all equal. They are visible, and that is how film looks | Uneven, or two small hitches a second: *match frame rate* on the box; *Real Cinema* or *Film mode* on the TV helps on some models. Too smooth: motion smoothing off |
+| [pan-25](../assets/test-pack/0-start-here/06b-pan-25.mp4) | The same, for European series and TV channels | Uneven only here: the box sends 60 Hz. *Match frame rate*, or 50 Hz by hand |
+| [pan-23.976-long](../assets/test-pack/4-motion/pan-23.976-long.mp4) | Three minutes at the speed of many streaming films | One single hitch every 40 seconds or so is harmless. Two a second mean a 50 Hz signal: *match frame rate* |
+| [faults-60](../assets/test-pack/4-motion/faults-60.mp4) | *Nothing to pass here.* Five faults, 30 seconds each, with the remedy on the screen: uneven steps, 25 in 60, smoothed, blended, lost pictures | The fault that looks like your *pan-24* is yours |
 | [sharp-motion-60](../assets/test-pack/4-motion/sharp-motion-60.mp4) | You read the moving words at 300 pixels a second | Blur comes from the screen. *LED Motion Clear* or *Clear Motion* helps for sport; for films leave it off |
 
 ⚠️ Play *faults-60* and *sharp-motion-60* with the TV receiving 60 Hz and motion smoothing off. At 50 Hz they lose pictures of their own. One single hitch now and then is harmless here too.
@@ -192,31 +214,33 @@ Folder `5-processing`.
 |---|---|
 | [540p](../assets/test-pack/5-processing/detail-540p.mp4), [720p](../assets/test-pack/5-processing/detail-720p.mp4), [1080p](../assets/test-pack/5-processing/detail-1080p.mp4), [2160p](../assets/test-pack/5-processing/detail-2160p.mp4) | Play them with *Super Resolution* or *AI-SR* off, then on. Sharper letters are good. Outlines, and lines that the 2160p file doesn't have, are invented |
 
-*pixel-exact-2160p* and *constant-center* are steps 3 and 8 of [Check your settings](#check-your-settings-in-ten-steps).
+**In a hurry?** Play only 1080p, off and on, then 2160p as the reference.
+
+*pixel-exact-2160p* and *constant-center*, in `0-start-here`, are steps 3 and 8 of [Check your settings](#check-your-settings-in-ten-steps).
 
 What the functions do: [Picture processing](14-picture-processing.md).
 
 ## Settings files
 
-Folder `7-settings`: *sdr-no-badge*, *black-words*, *white-words*, *noise-reduction-24* and *local-dimming-hdr*. They are steps 1, 4, 5, 7 and 9 of [Check your settings](#check-your-settings-in-ten-steps), with the remedy for each. Each one answers a single question: is this setting right?
+*sdr-no-badge*, *black-words*, *white-words*, *noise-reduction-24* and *local-dimming-hdr* are steps 1, 4, 5, 7 and 9 of [Check your settings](#check-your-settings-in-ten-steps), in `0-start-here`. Each one answers a single question: is this setting right?
 
 ❓ **Local dimming only exists on some TVs.** Without it the whole screen brightens a little in the dark, whatever you choose: nothing to set. On an OLED there is no glow at all.
 
 ## Sound files
 
-Folder `6-sound`. A soft noise comes from one speaker at a time, while the screen shows which one.
+Folder `6-sound`; *dolby-digital-plus-5.1* and *quiet-and-loud* are in `0-start-here`. A soft noise comes from one speaker at a time, while the screen shows which one. The round repeats, because the start can get lost while the soundbar changes format.
 
 | File | The soundbar or receiver should show |
 |---|---|
 | [pcm-2.0](../assets/test-pack/6-sound/pcm-2.0.mkv) · [pcm-5.1](../assets/test-pack/6-sound/pcm-5.1.mkv) · [pcm-7.1](../assets/test-pack/6-sound/pcm-7.1.mkv) | PCM, or *Multi PCM* |
 | [dolby-digital-5.1](../assets/test-pack/6-sound/dolby-digital-5.1.mp4) | Dolby Digital |
-| [dolby-digital-plus-5.1](../assets/test-pack/6-sound/dolby-digital-plus-5.1.mp4) | Dolby Digital Plus, DD+ |
+| [dolby-digital-plus-5.1](../assets/test-pack/0-start-here/10a-dolby-digital-plus-5.1.mp4) | Dolby Digital Plus, DD+ |
 | [dolby-truehd-5.1](../assets/test-pack/6-sound/dolby-truehd-5.1.mkv) | Dolby TrueHD |
 | [dts-5.1](../assets/test-pack/6-sound/dts-5.1.mkv) | DTS |
 | [dts-hd-ma-5.1](../assets/test-pack/6-sound/dts-hd-ma-5.1.mkv) | DTS-HD MA, or *DTS-HD Master*. If it shows only DTS, the lossless part is lost on the way |
 | [aac-5.1](../assets/test-pack/6-sound/aac-5.1.mp4) · [flac-5.1](../assets/test-pack/6-sound/flac-5.1.mkv) | PCM: the player decodes them, and that is right |
 | [lip-sync-pcm](../assets/test-pack/6-sound/lip-sync-pcm.mkv) · [lip-sync-dolby-digital](../assets/test-pack/6-sound/lip-sync-dolby-digital.mp4) | Flash and click together |
-| [quiet-and-loud](../assets/test-pack/6-sound/quiet-and-loud.mp4) | *Nothing to read: listen.* Eight steps, 6 dB apart. If the last ones sound alike, *night mode* or *automatic volume* is on |
+| [quiet-and-loud](../assets/test-pack/0-start-here/10b-quiet-and-loud.mp4) | *Listen.* First ten seconds to set the volume, then eight steps, 6 dB apart, twice. If the last ones sound alike, *night mode* or *automatic volume* is on |
 | [bass-steps](../assets/test-pack/6-sound/bass-steps.mp4) | *Listen.* Ten steps from 200 down to 25 Hz. They fade at the bottom: normal. One missing in the middle: move the subwoofer or change its crossover |
 
 **How to read the result:**
@@ -299,13 +323,13 @@ Results change with updates, so write them down with the date.
 - **Pixel by pixel.** A chessboard of single pixels at 20 % and 75 % of the signal, and letters in the one gray with the same average light. Any scaling averages signals instead of light, and the board gets darker than the letters.
 - **Pans.** 288 pixels a second on a picture 1,920 wide: 12 pixels for each picture at 24. Each picture is blurred like a camera with a 180° shutter. Measured in the finished file: every step of *pan-24* is 12 pixels.
 - **Faults.** All five are drawn into a 60 Hz file, so that they don't depend on the box; film mode or smoothing on the TV can still change them. Measured: pictures stay 3 and 2 frames in fault 1; 3, 2, 3, 2 and 2 in fault 2; the third moves at every frame; the last jumps by two steps once a second.
-- **Words in the black and in the white.** Codes 18, 20 and 25 on black 16, and the warning at code 5, below black, where a well set TV shows nothing. Codes 217, 224 and 231 on white 235.
-- **Noise reduction.** The letters have the same average as the background; only their grain differs, with a spread of 5 and 10 codes. A strong noise filter (ffmpeg's *nlmeans* with s=3, p=5, r=9) cuts that of *SOFT* to 1.2 and that of *STRONG* to 6.6; a mild one (*hqdn3d*) cuts *SOFT* to 3.9. So compare with the function off and on.
+- **Words in the black and in the white.** Codes 20 and 25 on black 16, that is 2 % and 4 % of the signal, and the warning at code 5, below black, where a well set TV shows nothing. Codes 217, 224 and 231 on white 235.
+- **Noise reduction.** The letters have the same average as the background; only their grain differs, with a spread of 5 and 10 codes. A strong noise filter (ffmpeg's *nlmeans* with s=3, p=5, r=9) cuts that of *SOFT* to 1.3 and that of *STRONG* to 6.6; a mild one (*hqdn3d*) cuts *SOFT* to 3.8. So compare with the function off and on.
 - **Quiet and loud:** noise from −60 to −18 dBFS. **Bass:** narrow bands of noise, all within 2 dB of −20 dBFS.
-- **DTS-HD Master Audio:** core by ffmpeg at 1,509 kbps, lossless part by dcaxll. Decoded with ffmpeg, all 864,000 samples of the six channels are identical to the original.
-- **Heavy clips:** fine noise, which can't be compressed, at a constant rate. One second repeated ten times: 39.7 and 84.8 Mbps measured.
+- **DTS-HD Master Audio:** core by ffmpeg at 1,509 kbps, lossless part by dcaxll. Decoded with ffmpeg, all 1,728,000 samples of the six channels are identical to the original.
+- **Heavy clips:** fine noise, which can't be compressed, at a constant rate. One second repeated twenty times: 38.6 and 82.5 Mbps measured.
 - **HLG:** percentages of the signal from 2 to 100.
-- **Sound:** pink noise from 500 to 2,000 Hz at −20 dBFS, 35 to 80 Hz for the subwoofer channel; 48 kHz. ffmpeg's DTS encoder weakens the subwoofer channel, so there we made it 6.5 dB louder; after decoding it is within 2 dB of the other files from 35 to 65 Hz. Dolby Digital at 640 kbps, Dolby Digital Plus at 768, DTS at 1,509.
+- **Sound:** pink noise from 500 to 2,000 Hz at −20 dBFS, 35 to 80 Hz for the subwoofer channel; 48 kHz; PCM in 16 bits, since here the channels are the test. ffmpeg's DTS encoder weakens the subwoofer channel, so there we made it 6.5 dB louder; after decoding it is within 2 dB of the other files from 35 to 65 Hz. Dolby Digital at 640 kbps, Dolby Digital Plus at 768, DTS at 1,509.
 - ⚠️ The TrueHD and DTS encoders of ffmpeg are marked *experimental*. The files decode correctly on a computer, and the TrueHD comes back bit for bit. If a receiver refuses them, try a clip from the Kodi list before you blame the receiver.
 - **Trademarks:** Dolby, Dolby Vision, Dolby Atmos, DTS, DTS:X and HDR10+ belong to their owners, who did not make or approve these files.
 

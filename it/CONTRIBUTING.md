@@ -87,7 +87,7 @@ Anche le immagini in `assets/patterns/` sono nostre. `python tools/build_pattern
 
 I filmati in `assets/test-pack/` li crea `python tools/build_test_pack.py --make`, che richiede numpy, ffmpeg, [dovi_tool](https://github.com/quietvoid/dovi_tool) e, per il DTS-HD, [dcaxll](https://github.com/tinof/NuvioTV-Fork). Aggiungi una parte del nome, per esempio `hlg`, per creare solo quel filmato. `--zip` li raccoglie in uno ZIP; lo fa da solo il sito, quindi lo ZIP non è nel repository. Poi esegui `python tools/test_build_test_pack.py` con ffmpeg installato: senza, i controlli su formati e ritmo vengono saltati.
 
-`tv/index.html` le mostra nel browser di una TV. Le TV tengono browser vecchi per anni, quindi la pagina usa solo quello che un browser del 2018 conosce; `node tools/test_tv_page.mjs` lo controlla.
+`tv/index.html` le mostra nel browser di una TV. Le TV tengono browser vecchi per anni, quindi la pagina usa solo quello che un browser del 2018 conosce; `node tools/test_tv_page.mjs` lo controlla. Il resto del sito ha una *Vista TV* per gli stessi browser, in `assets/javascripts/tvmode.js`; `viewer.js`, accanto, apre le immagini a schermo intero.
 
 ## Struttura
 
@@ -101,6 +101,7 @@ sources/                  bibliografia, con una valutazione di ogni fonte
 tv/                       immagini di prova per il browser della TV
 it/                       le stesse pagine in italiano
 assets/                   grafici, immagini e filmati di prova, stili e script del sito
+overrides/                una piccola modifica al modello del sito, per la Vista TV
 tools/                    script che creano pagine delle TV, grafici, immagini e filmati di prova, con i loro test
 mkdocs.yml, mkdocs.it.yml configurazione del sito (GitHub Pages), una per lingua
 .github/workflows/        controllo dei link e pubblicazione del sito
@@ -118,6 +119,7 @@ Prima di una pull request, esegui i controlli per quello che hai toccato:
 | Un'immagine di prova | `python tools/build_patterns.py`, `python tools/test_build_patterns.py` |
 | Un filmato di prova | `python tools/build_test_pack.py --make NOME`, `python tools/test_build_test_pack.py` |
 | La pagina per il browser della TV | `node tools/test_tv_page.mjs` |
+| Il visualizzatore di immagini o la Vista TV | `node tools/test_site_scripts.mjs` |
 | Una pagina qualsiasi | `python tools/translations.py` |
 | Lo script delle traduzioni | `python tools/test_translations.py` |
 

@@ -56,7 +56,7 @@ Qualcuno deve sempre adattare il film allo schermo: il servizio, il box o la TV.
 
 ### Trova il tuo caso con due filmati
 
-Apri [pan-24](../../assets/test-pack/4-motion/pan-24.mp4) dai nostri [file di prova](16-test-files.md#file-del-movimento), poi confrontalo con [faults-60](../../assets/test-pack/4-motion/faults-60.mp4), che mostra cinque difetti uno dopo l'altro.
+Apri [pan-24](../../assets/test-pack/0-start-here/06a-pan-24.mp4) dai nostri [file di prova](16-test-files.md#file-del-movimento), poi confrontalo con [faults-60](../../assets/test-pack/4-motion/faults-60.mp4), che mostra cinque difetti uno dopo l'altro.
 
 | Che cosa vedi nella panoramica | Che cosa succede | Che cosa cambiare |
 |---|---|---|
@@ -97,7 +97,7 @@ Apri [pan-24](../../assets/test-pack/4-motion/pan-24.mp4) dai nostri [file di pr
 - **3:2.** 60 ÷ 24 = 2,5. Le immagini restano a turno 50,0 e 33,3 ms: l'irregolarità si ripete 12 volte al secondo.
 - **25 in 60.** 60 ÷ 25 = 2,4. Lo schema 3, 2, 3, 2, 2 dura 200 ms, quindi una piccola scossa torna cinque volte al secondo. Un chip può riconoscere anche questo schema, ma nessuna delle TV confrontate da RTINGS ha eliminato del tutto il judder.
 - **24 in 50.** 50 − 2 × 24 = 2. Due volte al secondo un'immagine resta 60 ms invece di 40. L'altra via d'uscita è la velocità: 24 riprodotti a 25 sono il 4,2 % più veloci, e ogni immagine dura 40 ms. ✅ Kodi può farlo con *Sync playback to display*, che però disattiva il passthrough dell'audio ([Kodi](https://kodi.wiki/view/Settings/Player/Videos)).
-- **23,976 e 24.** Molti film in streaming vanno a 24.000 ÷ 1.001 immagini al secondo. Se il box manda esattamente 24 Hz, un'immagine viene mostrata due volte ogni 1.001 ÷ 24 = 41,7 secondi. Il nostro [pan-23.976-long](../../assets/test-pack/4-motion/pan-23.976-long.mp4) dura 90 secondi, abbastanza per accorgersene.
+- **23,976 e 24.** Molti film in streaming vanno a 24.000 ÷ 1.001 immagini al secondo. Se il box manda esattamente 24 Hz, un'immagine viene mostrata due volte ogni 1.001 ÷ 24 = 41,7 secondi. Il nostro [pan-23.976-long](../../assets/test-pack/4-motion/pan-23.976-long.mp4) dura tre minuti, abbastanza per vederlo quattro volte.
 - **60 e 50.** Un filmato a 60 mandato in un segnale a 50 Hz perde dieci immagini al secondo. Prima di fidarti di *faults-60*, controlla che alla TV arrivino 60 Hz.
 - **La modalità film** confronta le immagini vicine e cerca la traccia regolare delle copie ([brevetto US 8,619,187](https://patents.google.com/patent/US8619187B2/en)). Può perdere il ritmo per un momento, quindi viene dopo il cambio di frequenza.
 - **Interpolazione, quanto è inventato.** A 60 Hz solo un'immagine su cinque viene dal film: le posizioni 0, 2, 4… del film cadono sulle posizioni 0, 5, 10… dello schermo. A 120 Hz quelle vere sono ancora una su cinque.

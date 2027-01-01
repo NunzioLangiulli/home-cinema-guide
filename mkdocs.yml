@@ -11,6 +11,7 @@ docs_dir: site_src
 
 theme:
   name: material
+  custom_dir: overrides  # main.html: the TV view before the first paint
   language: en
   features:
     - navigation.instant
@@ -45,12 +46,14 @@ theme:
   favicon: assets/favicon.svg
 
 extra_css:
-  - assets/stylesheets/extra.css?v=5  # bump v= when the stylesheet changes (browser cache)
+  - assets/stylesheets/extra.css?v=6  # bump v= when the stylesheet changes (browser cache)
 
 extra_javascript:
-  - assets/javascripts/tv.js?v=2  # bump v= when a script changes
-  - assets/javascripts/charts.js?v=1
+  - assets/javascripts/tv.js?v=3  # bump v= when a script changes
+  - assets/javascripts/charts.js?v=2
   - assets/javascripts/language.js?v=1
+  - assets/javascripts/viewer.js?v=1  # pictures full size; tvmode.js needs it
+  - assets/javascripts/tvmode.js?v=1
 
 extra:
   alternate:  # the language menu; the Italian site is built by mkdocs.it.yml into it/

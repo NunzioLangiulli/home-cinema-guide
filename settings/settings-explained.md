@@ -248,7 +248,7 @@ In HDR, leave it at the default, usually the maximum.
 
 ## Sharpness
 
-**Set it to:** the neutral value of your brand, in every room. **0** on LG, Samsung, Panasonic, TCL and Hisense; **50** on most Sony TVs. If you can't find yours, use a [test pattern](../wiki/08-calibration.md#3-sharpness-and-cut-off-edges).
+**Set it to:** the neutral value of your brand, in every room. **0** on LG, Samsung, Panasonic, TCL and Hisense; **50** on most Sony TVs. Some models differ, such as 10 on the LG UN73: [your TV's page](../tvs/README.md) comes first. If you can't find yours, use a [test pattern](../wiki/08-calibration.md#3-sharpness-and-cut-off-edges).
 
 **What it does.** It does **not** add detail. It draws a dark and a light line along every edge, and your eye takes that for sharpness.
 

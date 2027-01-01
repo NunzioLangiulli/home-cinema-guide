@@ -26,6 +26,11 @@
     (children || []).forEach(function (c) { node.append(c); });
     return node;
   }
+  /* Node.replaceChildren is missing in the browsers of older TVs (Chrome 68 on a 2020 LG). */
+  function fill(node, children) {
+    node.textContent = "";
+    children.forEach(function (c) { node.append(c); });
+  }
   function store(key, value) {           // storage can be blocked: then nothing is remembered
     try {
       if (value === undefined) return JSON.parse(localStorage.getItem(key));
@@ -72,8 +77,13 @@
     var answer = el("p", { className: "tv-answer" });
     answer.setAttribute("role", "status");
 
+    function offer(tv, exact) {
+      fill(answer, [
+        el("a", { className: "md-button md-button--primary", href: new URL(tv.url, BASE), textContent: t9n.setup + tv.brand + " " + tv.name }),
+        exact ? "" : el("span", { textContent: t9n.close[0] + tv.models.join(", ") + t9n.close[1] })]);
+    }
     input.addEventListener("input", function () {
-      answer.replaceChildren();
+      answer.textContent = "";
       if (plain(input.value).length < 4) return;
       var hit = findModel(tvs, input.value);
       if (!hit) {
@@ -82,16 +92,19 @@
           el("a", { href: new URL("settings/names-by-brand/", BASE), textContent: t9n.names }), ".");
         return;
       }
-      answer.append(
-        el("a", { className: "md-button md-button--primary", href: new URL(hit.tv.url, BASE), textContent: t9n.setup + hit.tv.brand + " " + hit.tv.name }),
-        hit.exact ? "" : el("span", { textContent: t9n.close[0] + hit.tv.models.join(", ") + t9n.close[1] }));
+      offer(hit.tv, hit.exact);
     });
-    select.addEventListener("change", function () { if (select.value) location.href = new URL(select.value, BASE); });
+    // Only offers the page: with a remote, each press of Down on the list is already a change.
+    select.addEventListener("change", function () {
+      answer.textContent = "";
+      var tv = tvs.find(function (t) { return t.url === select.value; });
+      if (tv) offer(tv, true);
+    });
 
-    box.replaceChildren(
+    fill(box, [
       el("div", { className: "tv-field" }, [el("label", { htmlFor: "tv-model", textContent: t9n.model }), input]),
       el("div", { className: "tv-field" }, [el("label", { htmlFor: "tv-list", textContent: t9n.list }), select]),
-      answer);
+      answer]);
     box.classList.add("tv-panel");
   }
 
@@ -149,11 +162,11 @@
       store(key, state);
     }
 
-    box.replaceChildren(
+    fill(box, [
       choice(t9n.room, [["dark", t9n.dark], ["bright", t9n.bright]], state.room, function (v) { state.room = v; update(); }),
       choice(t9n.watching, [["sdr", "SDR"], ["hdr", "HDR"]], state.content, function (v) { state.content = v; update(); }),
       el("button", { type: "button", className: "tv-print", textContent: t9n.print, onclick: function () { window.print(); } }),
-      progress);
+      progress]);
     box.classList.add("tv-panel");
     update();
   }

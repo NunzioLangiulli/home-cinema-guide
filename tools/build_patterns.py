@@ -28,7 +28,7 @@ ROOT = Path(__file__).resolve().parent.parent
 FOLDER = ROOT / "assets/patterns"
 ARCHIVE = "home-cinema-patterns.zip"
 W, H = 3840, 2160
-SECONDS = 60
+SECONDS, TIMES = 60, 3  # one minute is drawn and encoded; the videos for the media player hold it three times
 
 
 def full(percent):
@@ -418,7 +418,7 @@ ENCODERS = {
 
 
 def video(name, draw, kind=""):
-    """One minute of the pattern, as HEVC or H.264. The luma codes go in as they are: no conversion."""
+    """One minute of the pattern, as HEVC for the media player (three times, without encoding again) or H.264 for the browser. The luma codes go in as they are: no conversion."""
     chroma = bytes([128]) * (W * H // 2)
     on = b"".join(draw(limited).rows) + chroma
     off = b"".join(draw(limited, False).rows) + chroma if name in BLINK else on
@@ -437,7 +437,17 @@ def video(name, draw, kind=""):
     process.stdin.close()
     if process.wait():
         raise RuntimeError(f"ffmpeg failed on {name}")
+    if not kind:
+        lengthen(target)
     print("wrote", target.name, target.stat().st_size // 1024, "KB")
+
+
+def lengthen(target):
+    minute = target.with_name("minute.mp4")
+    target.replace(minute)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", str(TIMES - 1), "-i", str(minute), "-c", "copy",
+                    "-fflags", "+bitexact", "-map_metadata", "-1", "-movflags", "+faststart", str(target)], check=True)
+    minute.unlink()
 
 
 def archive():

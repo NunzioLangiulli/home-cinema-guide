@@ -87,7 +87,7 @@ The patterns in `assets/patterns/` are ours too. `python tools/build_patterns.py
 
 The clips in `assets/test-pack/` are drawn by `python tools/build_test_pack.py --make`, which needs numpy, ffmpeg, [dovi_tool](https://github.com/quietvoid/dovi_tool) and, for DTS-HD, [dcaxll](https://github.com/tinof/NuvioTV-Fork). Add part of a name, such as `hlg`, to make only that clip. `--zip` packs them; the site does this by itself, so the ZIP is not in the repository. Then run `python tools/test_build_test_pack.py` with ffmpeg installed: without it, the checks on formats and rhythm are skipped.
 
-`tv/index.html` shows them in a TV's browser. TVs keep old browsers for years, so the page uses only what a 2018 browser knows; `node tools/test_tv_page.mjs` checks it.
+`tv/index.html` shows them in a TV's browser. TVs keep old browsers for years, so the page uses only what a 2018 browser knows; `node tools/test_tv_page.mjs` checks it. The rest of the site has a *TV view* for the same browsers, in `assets/javascripts/tvmode.js`; `viewer.js`, beside it, opens the pictures full screen.
 
 ## Structure
 
@@ -101,6 +101,7 @@ sources/                  bibliography, with an assessment of every source
 tv/                       test patterns for the TV's own browser
 it/                       the same pages in Italian
 assets/                   charts, test patterns and clips, styles and scripts of the site
+overrides/                one small change to the site's template, for the TV view
 tools/                    scripts that build the TV pages, charts, patterns and clips, with their tests
 mkdocs.yml, mkdocs.it.yml website configuration (GitHub Pages), one per language
 .github/workflows/        link check and site publishing
@@ -118,6 +119,7 @@ Before a pull request, run the checks for what you touched:
 | A test pattern | `python tools/build_patterns.py`, `python tools/test_build_patterns.py` |
 | A test clip | `python tools/build_test_pack.py --make NAME`, `python tools/test_build_test_pack.py` |
 | The page for the TV's browser | `node tools/test_tv_page.mjs` |
+| The picture viewer or the TV view | `node tools/test_site_scripts.mjs` |
 | Any page | `python tools/translations.py` |
 | The translation script | `python tools/test_translations.py` |
 

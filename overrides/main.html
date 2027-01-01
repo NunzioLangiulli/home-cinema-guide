@@ -1,0 +1,16 @@
+{# overrides/main.html: two things that must happen before Material's own script and before the first paint. #}
+{% extends "base.html" %}
+{% block extrahead %}
+<script>
+  /* Back closes an open picture or menu (viewer.js). Registered first, or Material loads the page again. */
+  addEventListener("popstate", function (event) { if (window.hcBack && hcBack()) event.stopImmediatePropagation(); });
+  /* TV view: the saved choice, otherwise on for a TV: known names, Android without a touch screen,
+     or the 960 x 540 screen of an Android TV that says it is a computer (tvmode.js, tvmode.css). */
+  (function (name, choice) {
+    try { choice = localStorage.getItem("hc-tv-view"); } catch (e) { /* storage blocked */ }
+    if (choice ? choice === "1" : /Web0S|SMART-TV|SmartTV|Tizen|Android TV|Google ?TV|BRAVIA|\bAFT|VIDAA/.test(name) ||
+        /Android/.test(name) && navigator.maxTouchPoints === 0 || screen.width === 960 && screen.height === 540 && !navigator.maxTouchPoints)
+      document.documentElement.classList.add("hc-tv");
+  })(navigator.userAgent);
+</script>
+{% endblock %}

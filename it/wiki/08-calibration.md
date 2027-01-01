@@ -89,7 +89,7 @@ Le trovi anche nel **[pacchetto di prova](https://nunziolangiulli.github.io/home
 ### Come portarle sulla TV
 
 1. Copia i file su una chiavetta USB, inseriscila nella TV e apri il lettore multimediale. Su una TV o un box Android puoi anche [mandarli nella memoria interna via Wi-Fi](16-test-files.md#come-mettere-i-file-sulla-tv-o-sul-box).
-2. Avvia il video. Dura un minuto: se il lettore lo permette, imposta la ripetizione.
+2. Avvia il video. Dura tre minuti: se te ne servono di più, imposta la ripetizione nel lettore.
 3. **Controlla la modalità immagine.** Il lettore può usarne una sua. Scegli quella che usi per i film.
 4. Prepara la stanza come quando guardi un film: luci basse o spente.
 5. Regola mentre l'immagine di prova è sullo schermo.

@@ -18,6 +18,8 @@
 
 Stai leggendo su GitHub? La [versione sul sito](https://nunziolangiulli.github.io/home-cinema-guide/it/) ha in più la ricerca, la scelta della TV e le caselle da spuntare.
 
+**Sei sulla TV?** Apri lo stesso sito nel browser della TV. Passa da solo alla *Vista TV*: testo grande, una sola colonna, ci si muove con le frecce e OK. Se non succede, premi *Vista TV* in alto. Sotto ogni immagine, *Schermo intero* la apre e Indietro o × la chiude.
+
 ## Tutte le pagine
 
 **Regolare**
