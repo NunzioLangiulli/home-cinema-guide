@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TV test patterns – Home Cinema Guide</title>
+<meta name="description" content="Full-screen test patterns to open in the TV's own browser with the remote.">
+<link rel="icon" href="../assets/favicon.svg">
+<!-- Made for the browsers inside TVs, some of them from 2018: plain CSS and ES5 JavaScript, no outside files.
+     Keep it that way: no flex gap, clamp(), inset, arrow functions, let or const. -->
+<style>
+  /* Dark when the browser does not say what the system prefers, as on older TVs. */
+  :root { --back: #0b0d12; --card: #171b24; --line: #39414f; --text: #eef1f6; --soft: #b7c0cf; --accent: #8fc1ff; --on-accent: #0b1a2e; }
+  @media (prefers-color-scheme: light) {
+    :root { --back: #f4f6fa; --card: #ffffff; --line: #b9c2d0; --text: #16202e; --soft: #47536a; --accent: #1a5fb8; --on-accent: #ffffff; }
+  }
+  html[data-theme="dark"] { --back: #0b0d12; --card: #171b24; --line: #39414f; --text: #eef1f6; --soft: #b7c0cf; --accent: #8fc1ff; --on-accent: #0b1a2e; }
+  html[data-theme="light"] { --back: #f4f6fa; --card: #ffffff; --line: #b9c2d0; --text: #16202e; --soft: #47536a; --accent: #1a5fb8; --on-accent: #ffffff; }
+
+  * { box-sizing: border-box; }
+  html { font-size: 1.3vw; }
+  body { margin: 0; padding: 4vh 5vw; background: var(--back); color: var(--text); font: 1rem/1.45 "Helvetica Neue", Arial, sans-serif; }
+  html[lang="en"] [lang="it"], html[lang="it"] [lang="en"] { display: none; }
+  h1 { margin: 0; font-size: 1.9rem; line-height: 1.2; }
+  a { color: var(--accent); }
+  button { font: inherit; color: inherit; background: var(--card); border: 2px solid var(--line); border-radius: .5rem; cursor: pointer; }
+  button:hover, button:focus { border-color: var(--accent); outline: 4px solid var(--accent); outline-offset: 2px; }
+
+  header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 3vh; }
+  header button { margin-left: .7rem; padding: .45rem .9rem; }
+  header div { flex-shrink: 0; }
+  main { display: flex; align-items: flex-start; }
+  #list { flex: 1 1 58%; margin: 0; padding: 0; list-style: none; }
+  #list button { display: flex; align-items: center; width: 100%; margin-bottom: 1.5vh; padding: 1.5vh 1.2rem; text-align: left; }
+  #list b { flex-shrink: 0; width: 2.4rem; height: 2.4rem; margin-right: 1.1rem; border-radius: 50%; background: var(--accent); color: var(--on-accent); font-size: 1.3rem; line-height: 2.4rem; text-align: center; }
+  #list strong { display: block; font-size: 1.25rem; line-height: 1.3; }
+  #list small { display: block; font-size: .95rem; color: var(--soft); }
+  #notes { flex: 1 1 42%; padding-left: 4vw; }
+  #notes h2 { margin: 0 0 .4rem; font-size: 1.15rem; }
+  #notes ol, #notes ul { margin: 0 0 1.2rem; padding-left: 1.4rem; }
+  #notes li { margin-bottom: .45rem; }
+  #notes p { margin: 0 0 .9rem; }
+
+  #viewer { position: fixed; top: 0; left: 0; z-index: 9; width: 100%; height: 100%; overflow: hidden; background: #000; }
+  #viewer[hidden], #bar[hidden], #viewer img[hidden], #viewer video[hidden], #bar p[hidden] { display: none; }
+  #viewer video, #viewer img { display: block; width: 100%; height: 100%; object-fit: contain; }
+  #bar { position: absolute; left: 50%; top: 2%; max-width: 46%; transform: translateX(-50%); padding: .8rem 1rem; border: 2px solid #39414f; border-radius: .6rem; background: #171b24; color: #eef1f6; text-align: center; }
+  #bar button { margin: .2rem .4rem; padding: .5rem 1.1rem; background: #0b0d12; border-color: #5a667a; }
+  #bar p { margin: .5rem 0 0; }
+  #viewer.quiet { cursor: none; }
+
+  @media (max-width: 800px) {
+    html { font-size: 16px; }
+    header, main { display: block; }
+    header div { margin-top: .8rem; }
+    header button { margin: 0 .7rem 0 0; }
+    #notes { padding: 1rem 0 0; }
+  }
+  @media print { body { background: #fff; color: #000; } }
+</style>
+</head>
+<body>
+<header>
+  <h1><span lang="en">Test patterns on your TV</span><span lang="it">Immagini di prova sulla TV</span></h1>
+  <div>
+    <button type="button" id="language"><span lang="en">Italiano</span><span lang="it">English</span></button>
+    <button type="button" id="theme"><span lang="en">Light / dark</span><span lang="it">Chiaro / scuro</span></button>
+  </div>
+</header>
+<main>
+  <ul id="list">
+    <li><button type="button" data-file="1-black-level"><b>1</b><span>
+      <strong><span lang="en">Black level</span><span lang="it">Livello del nero</span></strong>
+      <small><span lang="en">Lower it until the bars below 0 just disappear. 2 % stays visible.</span><span lang="it">Abbassalo finché le barre sotto lo 0 spariscono appena. Il 2 % resta visibile.</span></small></span></button></li>
+    <li><button type="button" data-file="2-white-level"><b>2</b><span>
+      <strong><span lang="en">White level</span><span lang="it">Livello del bianco</span></strong>
+      <small><span lang="en">Bars up to 98 % must be visible. If not, lower Contrast.</span><span lang="it">Devi vedere le barre fino al 98 %. Se no, abbassa Contrasto.</span></small></span></button></li>
+    <li><button type="button" data-file="3-sharpness"><b>3</b><span>
+      <strong><span lang="en">Sharpness and edges</span><span lang="it">Nitidezza e bordi</span></strong>
+      <small><span lang="en">No halos around the shapes, and a white line on all four sides.</span><span lang="it">Niente aloni intorno alle forme, e una riga bianca su tutti e quattro i lati.</span></small></span></button></li>
+    <li><button type="button" data-file="4-gray-steps"><b>4</b><span>
+      <strong><span lang="en">Gray steps</span><span lang="it">Scala di grigi</span></strong>
+      <small><span lang="en">A check: every step different, and all of them gray.</span><span lang="it">Un controllo: gradini tutti diversi, e tutti grigi.</span></small></span></button></li>
+    <li><button type="button" data-file="5-shape"><b>5</b><span>
+      <strong><span lang="en">Shape</span><span lang="it">Proporzioni</span></strong>
+      <small><span lang="en">A check: the circle must be round.</span><span lang="it">Un controllo: il cerchio deve essere rotondo.</span></small></span></button></li>
+  </ul>
+  <section id="notes">
+    <h2><span lang="en">Before you start</span><span lang="it">Prima di cominciare</span></h2>
+    <ol lang="en">
+      <li>Choose the <strong>picture mode you use for films</strong>. The browser may have its own.</li>
+      <li>Set the lights as you do for a film.</li>
+      <li>Open a pattern, then the TV's picture menu: the pattern stays behind it.</li>
+    </ol>
+    <ol lang="it">
+      <li>Scegli la <strong>modalità immagine che usi per i film</strong>. Il browser può averne una sua.</li>
+      <li>Metti le luci come quando guardi un film.</li>
+      <li>Apri un'immagine, poi apri il menu immagine della TV: l'immagine resta dietro.</li>
+    </ol>
+    <h2><span lang="en">With the remote</span><span lang="it">Con il telecomando</span></h2>
+    <ul lang="en">
+      <li><strong>Left, right:</strong> other patterns. <strong>OK:</strong> buttons. <strong>Back:</strong> this list.</li>
+    </ul>
+    <ul lang="it">
+      <li><strong>Sinistra, destra:</strong> altre immagini. <strong>OK:</strong> pulsanti. <strong>Indietro:</strong> questo elenco.</li>
+    </ul>
+    <h2><span lang="en">Can you trust it?</span><span lang="it">Ci si può fidare?</span></h2>
+    <p lang="en">A TV's browser may change black, white or sharpness. We have not tested this page on a real TV yet. If a USB stick gives another result, trust the stick.</p>
+    <p lang="en">Bars below 0 never there? Lower the black level until 2 % disappears, then raise it until you just see it.</p>
+    <p lang="it">Il browser della TV può cambiare nero, bianco o nitidezza. Non abbiamo ancora provato questa pagina su una TV vera. Se con la chiavetta USB il risultato è diverso, fidati della chiavetta.</p>
+    <p lang="it">Le barre sotto lo 0 non compaiono mai? Abbassa il livello del nero finché il 2 % sparisce, poi alzalo finché lo vedi appena.</p>
+    <p lang="en">Step by step, on your phone: <a href="../wiki/08-calibration/#by-eye-patterns-for-black-level-and-sharpness">how to read the patterns</a> · <a href="../tvs/">your TV's menus</a></p>
+    <p lang="it">Passo per passo, sul telefono: <a href="../it/wiki/08-calibration/#immagini-di-prova-per-nero-e-nitidezza">come leggere le immagini</a> · <a href="../it/tvs/">i menu della tua TV</a></p>
+  </section>
+</main>
+
+<div id="viewer" hidden>
+  <div id="stage"></div>
+  <div id="bar">
+    <button type="button" id="previous">◀ <span lang="en">Previous</span><span lang="it">Precedente</span></button>
+    <button type="button" id="close"><span lang="en">List</span><span lang="it">Elenco</span></button>
+    <button type="button" id="next"><span lang="en">Next</span><span lang="it">Successiva</span> ▶</button>
+    <p id="still" hidden><span lang="en">The video does not play here, so this is a still picture. Judge sharpness with a USB stick.</span><span lang="it">Qui il video non parte: questa è un'immagine fissa. Giudica la nitidezza con una chiavetta USB.</span></p>
+    <p id="small" hidden><span lang="en">The browser does not fill the screen. Judge sharpness and edges with a USB stick.</span><span lang="it">Il browser non riempie lo schermo. Giudica nitidezza e bordi con una chiavetta USB.</span></p>
+  </div>
+</div>
+<noscript>
+  <p>Videos: <a href="../assets/patterns/h264/1-black-level.mp4">1</a> · <a href="../assets/patterns/h264/2-white-level.mp4">2</a> · <a href="../assets/patterns/h264/3-sharpness.mp4">3</a> · <a href="../assets/patterns/h264/4-gray-steps.mp4">4</a> · <a href="../assets/patterns/h264/5-shape.mp4">5</a></p>
+</noscript>
+<script>
+(function () {
+  "use strict";
+  var FOLDER = "../assets/patterns/", BAR_SECONDS = 6, WAIT_SECONDS = 20;
+  var page = document.documentElement;
+  function id(name) { return document.getElementById(name); }
+
+  /* ---------- Language and theme, kept for the next visit ---------- */
+  function saved(key) { try { return localStorage.getItem(key); } catch (e) { return null; } }
+  function save(key, value) { try { localStorage.setItem(key, value); } catch (e) { /* private mode */ } }
+
+  function setLanguage(code) {
+    page.lang = code;
+    document.title = code === "it" ? "Immagini di prova per la TV – Guida Home Cinema" : "TV test patterns – Home Cinema Guide";
+  }
+  var asked = /[?&]lang=(it|en)/.exec(location.search);
+  setLanguage(asked ? asked[1] : saved("patterns-language") || (/^it/i.test(navigator.language || "") ? "it" : "en"));
+  id("language").onclick = function () { setLanguage(page.lang === "it" ? "en" : "it"); save("patterns-language", page.lang); };
+
+  if (saved("patterns-theme")) page.setAttribute("data-theme", saved("patterns-theme"));
+  id("theme").onclick = function () {
+    var light = page.getAttribute("data-theme") ? page.getAttribute("data-theme") === "light"
+      : !!window.matchMedia && matchMedia("(prefers-color-scheme: light)").matches;
+    page.setAttribute("data-theme", light ? "dark" : "light");
+    save("patterns-theme", light ? "dark" : "light");
+  };
+
+  /* ---------- Full screen ---------- */
+  var viewer = id("viewer"), stage = id("stage"), bar = id("bar");
+  function fullScreen() { return document.fullscreenElement || document.webkitFullscreenElement; }
+  function enterFullScreen() {
+    var ask = viewer.requestFullscreen || viewer.webkitRequestFullscreen;
+    if (!ask || fullScreen()) return;
+    var answer = ask.call(viewer);
+    if (answer && answer["catch"]) answer["catch"](function () { /* refused: the pattern fills the window */ });
+  }
+  function leaveFullScreen() {
+    var leave = document.exitFullscreen || document.webkitExitFullscreen;
+    if (leave && fullScreen()) leave.call(document);
+  }
+  function checkSize() {
+    id("small").hidden = !!fullScreen() || (window.innerWidth >= screen.width - 2 && window.innerHeight >= screen.height - 2);
+  }
+
+  /* ---------- Patterns ---------- */
+  var buttons = [].slice.call(document.querySelectorAll("#list button"));
+  var current = -1, last = 0, barTimer, waitTimer;
+
+  function showBar() {
+    bar.hidden = false; viewer.className = "";
+    clearTimeout(barTimer);
+    barTimer = setTimeout(hideBar, BAR_SECONDS * 1000);
+  }
+  function hideBar() {
+    clearTimeout(barTimer);
+    bar.hidden = true; viewer.className = "quiet";
+  }
+
+  function showPicture(name) {
+    var img = document.createElement("img");
+    clearTimeout(waitTimer);
+    img.src = FOLDER + name + ".png"; img.alt = "";
+    stage.innerHTML = ""; stage.appendChild(img);
+    id("still").hidden = false;
+    showBar();
+  }
+
+  function draw(index) {
+    var name = buttons[index].getAttribute("data-file"), video = document.createElement("video");
+    current = index;
+    clearTimeout(waitTimer);
+    id("still").hidden = true;
+    video.muted = true; video.loop = true; video.autoplay = true;
+    video.setAttribute("muted", ""); video.setAttribute("playsinline", "");
+    [["h264/", "avc1.640033"], ["", "hvc1.1.6.L150.90"]].forEach(function (kind) {
+      var source = document.createElement("source");
+      source.src = FOLDER + kind[0] + name + ".mp4";
+      source.type = 'video/mp4; codecs="' + kind[1] + '"';
+      video.appendChild(source);
+    });
+    function fail() { if (video.parentNode) showPicture(name); }
+    video.lastChild.addEventListener("error", fail);   // no source can be played
+    video.addEventListener("error", fail);             // or it broke while playing
+    video.addEventListener("playing", function () { if (video.parentNode) clearTimeout(waitTimer); });
+    waitTimer = setTimeout(fail, WAIT_SECONDS * 1000);
+    stage.innerHTML = ""; stage.appendChild(video);
+    var started = video.play();
+    if (started && started["catch"]) started["catch"](function () { /* the error events decide */ });
+    showBar();
+  }
+  function step(by) { draw((current + by + buttons.length) % buttons.length); }
+
+  function open(index) {
+    viewer.hidden = false;
+    history.pushState({ pattern: true }, "");          // so that the remote's Back key returns to the list
+    enterFullScreen();
+    draw(index);
+    setTimeout(checkSize, 1200);
+  }
+  function hide() {
+    if (current < 0) return;
+    last = current; current = -1;
+    clearTimeout(waitTimer); clearTimeout(barTimer);
+    stage.innerHTML = ""; viewer.hidden = true;
+    leaveFullScreen();
+    buttons[last].focus();                             // refused while still in full screen: see below
+  }
+  function close() { if (current >= 0) history.back(); }
+
+  window.addEventListener("popstate", hide);
+  ["fullscreenchange", "webkitfullscreenchange"].forEach(function (name) {
+    document.addEventListener(name, function () {
+      if (fullScreen()) checkSize();
+      else if (current >= 0) close();
+      else buttons[last].focus();
+    });
+  });
+  buttons.forEach(function (button, index) { button.onclick = function () { open(index); }; });
+  id("previous").onclick = function () { step(-1); };
+  id("next").onclick = function () { step(1); };
+  id("close").onclick = close;
+  stage.onclick = function () { if (bar.hidden) showBar(); else hideBar(); };
+  viewer.addEventListener("mousemove", function (event) { if (event.movementX || event.movementY) showBar(); });
+
+  /* ---------- Remote: arrows, OK (Enter), Back (461 on LG, 10009 on Samsung) ---------- */
+  document.addEventListener("keydown", function (event) {
+    var key = event.keyCode, at = buttons.indexOf(document.activeElement);
+    if (current < 0) {
+      if (key === 40 || key === 38) {
+        at = at < 0 ? 0 : at + (key === 40 ? 1 : -1);
+        if (at < 0) return;                            // up from the first one: on to the buttons at the top
+        if (at < buttons.length) { buttons[at].focus(); event.preventDefault(); }
+      }
+      return;
+    }
+    if (key === 37) step(-1);
+    else if (key === 39) step(1);
+    else if (key === 27 || key === 8 || key === 461 || key === 10009) close();
+    else if (key === 13 && !bar.contains(document.activeElement)) { if (bar.hidden) showBar(); else hideBar(); }
+    else { if (key === 38 || key === 40) showBar(); return; }
+    event.preventDefault();
+  });
+  buttons[0].focus();
+})();
+</script>
+</body>
+</html>

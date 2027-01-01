@@ -93,6 +93,10 @@ Black level, white level and sharpness can be set by eye. You only have to say w
 5. Adjust while the pattern is on the screen.
 6. If your TV keeps separate settings for each input, copy the values to the other inputs. The player or box you watch films with is the best place to test, if it can open the files.
 
+**No USB stick?** Open this address in the TV's web browser: **[nunziolangiulli.github.io/home-cinema-guide/tv](https://nunziolangiulli.github.io/home-cinema-guide/tv/)**. It shows the same videos in full screen, with large buttons for the remote. Type it once, then save it as a favorite.
+
+❓ We have not tried that page on a real TV. A TV's browser may use its own picture mode, and may change black, white or sharpness. If the stick gives another result, trust the stick.
+
 ⚠️ These patterns are for normal video (SDR). They do not switch the TV to HDR.
 
 ### 1. Black level
@@ -156,7 +160,7 @@ If the 1-pixel lines look like flat gray, or show waves, the picture is being sc
 <details markdown="1">
 <summary>For experts: the codes in the files, and how they compare with the ITU pattern</summary>
 
-- **Videos:** HEVC Main, 8 bit, 3840 × 2160, 24 fps, BT.709, limited range. Black is code 16 and white 235.
+- **Videos:** HEVC Main, 8 bit, 3840 × 2160, 24 fps, BT.709, limited range. Black is code 16 and white 235. The page for the TV's browser plays H.264 copies with the same codes.
 - **Black pattern:** −2 % is code 12, −1 % is 14, then 18, 20, 23, 25 and 27 for 1 to 5 %. ✅ The PLUGE signal in BT.814-4 uses 12, 16 and 20 in 8 bit, so our −2 % and 2 % bars are its two stripes. Annex 3 says to set black so that the darker stripe just disappears while the brighter one stays visible, in the viewing conditions of BT.500 or BT.2035.
 - **What differs from BT.814-4:** we add bars between and above the two stripes, we use numbers and text, and the bars blink. The layout and the higher-level patch are not those of the standard, so do not use this file to line up a studio monitor.
 - **White pattern:** 224, 226, 228, 231 and 233 for 95 to 99 %. We stop at white. The AVS HD 709 manual suggests keeping the codes above 235 visible too, if it costs you nothing.

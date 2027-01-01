@@ -60,7 +60,7 @@ Fonte: guide utente LG per webOS 24 e 25, cioè per le TV del 2024 e del 2025: [
 | [Luce del pannello](settings-explained.md#luminosità-del-pannello) | Luminosità | Brightness | Buio: bassa. Luce: più alta. HDR: massimo |
 | [Livello del nero](settings-explained.md#luminosità-livello-del-nero) | Dettagli ombre | Shadow Detail | 0, controllato con un'immagine di prova |
 | [Livello del nero HDMI](settings-explained.md#livello-del-nero-hdmi-range) | Livello di nero HDMI | HDMI Black Level | Auto |
-| [Nitidezza](settings-explained.md#nitidezza) | Nitidezza | Sharpness | 0 |
+| [Nitidezza](settings-explained.md#nitidezza) | Nitidezza | Sharpness | 0; 5 su alcuni modelli del 2024 *(prova)* |
 | [Temperatura colore](settings-explained.md#temperatura-colore) | Toni colore | Colour Tone | Il tono più caldo, Warm2 *(prova)* |
 | [Gamma](settings-explained.md#gamma) | Gamma | Gamma | Buio: BT.1886. Luce: 2.2 *(prova)* |
 | [Local dimming](settings-explained.md#local-dimming) | Attenuazione locale (Neo QLED) | Local Dimming (Neo QLED) | Alto, un livello in meno se gli aloni ti disturbano |
@@ -68,7 +68,7 @@ Fonte: guide utente LG per webOS 24 e 25, cioè per le TV del 2024 e del 2025: [
 | [HDMI avanzato](settings-explained.md#formato-hdmi-avanzato) | Segnale di ingresso Plus | Input Signal Plus | On, per la porta del lettore |
 | [Tone mapping HDR](settings-explained.md#tone-mapping-hdr) | Mappatura dei toni HDR | HDR Tone Mapping | Static (statica); Active (attiva) se il film sembra troppo scuro *(prova)* |
 
-Fonte: e-manual Samsung di agosto 2025 per le TV del 2024 e del 2025 (S95D, S90D, QN90D, DU8000, S95F, S90F, QN90F, U8000F), in [inglese](https://www.samsung.com/uk/support/model/QE55S95FATXXU/) e in [italiano](https://www.samsung.com/it/support/model/QE55S95FATXZT/). Non elenca le opzioni di *Toni colore*, *Gamma* e *Mappatura dei toni HDR*: quelle con *(prova)* vengono da [RTINGS](https://www.rtings.com/tv/reviews/samsung/s95f-oled/settings).
+Fonte: e-manual Samsung di agosto 2025 per le TV del 2024 e del 2025 (S95D, S90D, QN90D, Q60D, DU8000, S95F, S90F, QN90F, Q7F, U8000F), in [inglese](https://www.samsung.com/uk/support/model/QE55S95FATXXU/) e in [italiano](https://www.samsung.com/it/support/model/QE55S95FATXZT/). Non elenca le opzioni di *Toni colore*, *Gamma* e *Mappatura dei toni HDR*: quelle con *(prova)* vengono da [RTINGS](https://www.rtings.com/tv/reviews/samsung/s95f-oled/settings).
 
 ⚠️ *Ottimizzatore contrasto* (Contrast Enhancer) non è il local dimming: cambia l'immagine scena per scena. Disattivalo.
 
@@ -88,7 +88,7 @@ Fonte: e-manual Samsung di agosto 2025 per le TV del 2024 e del 2025 (S95D, S90D
 | [Livello del nero HDMI](settings-explained.md#livello-del-nero-hdmi-range) | Gamma video HDMI | HDMI video range | Auto |
 | [Nitidezza](settings-explained.md#nitidezza) | Nitidezza | Sharpness | 50; 60 sulla BRAVIA 7 e sulla A95L *(prova)* |
 | [Temperatura colore](settings-explained.md#temperatura-colore) | Temp. Colore | Colour temperature | SDR: Esperto 1 (Expert 1). HDR: Esperto 2 (Expert 2) *(prova)* |
-| [Gamma](settings-explained.md#gamma) | Gamma | Gamma | Buio: −2. Luce: 0. HDR: 0 *(prova)* |
+| [Gamma](settings-explained.md#gamma) | Gamma | Gamma | Buio: −2. Luce: 0. HDR: 0; 1 sulla BRAVIA 5 *(prova)* |
 | [Local dimming](settings-explained.md#local-dimming) | Luminosità automatica per aree (dimming) | Auto local dimming | Alto, un livello in meno se gli aloni ti disturbano |
 | [Riduzione del banding](settings-explained.md#miglioramenti-dellimmagine) | ❓ | Smooth gradation *(prova)* | Disattiva; Basso se nei cieli vedi dei gradini |
 | [HDMI avanzato](settings-explained.md#formato-hdmi-avanzato) | Formato segnale HDMI, oppure Formato segnale HDMI/VRR | HDMI signal format, oppure HDMI signal format/VRR | Formato avanzato (Enhanced format), per la porta del lettore |

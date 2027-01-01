@@ -27,11 +27,11 @@ Stai leggendo su GitHub? La [versione sul sito](https://nunziolangiulli.github.i
 - [Le impostazioni spiegate](settings/settings-explained.md): che cosa fa ogni impostazione e che cosa scegliere, in una stanza buia e in una luminosa
 - [Nomi delle impostazioni per marca](settings/names-by-brand.md): come la tua marca chiama ogni impostazione
 - [Lettori e box per lo streaming](settings/players.md): Apple TV, Google TV, Fire TV, lettori di dischi, console, cavi, e quale abbonamento dà il 4K
-- [Immagini di prova](wiki/08-calibration.md#immagini-di-prova-per-nero-e-nitidezza): le nostre, gratuite, da mettere su una chiavetta USB
+- [Immagini di prova](wiki/08-calibration.md#immagini-di-prova-per-nero-e-nitidezza): le nostre, gratuite, da mettere su una chiavetta USB o da aprire [nel browser della TV](https://nunziolangiulli.github.io/home-cinema-guide/tv/)
 
 **Capire (la wiki)**
 
-1. [Il percorso dell'immagine](wiki/01-image-pipeline.md): come scegliere la versione migliore di un film, 4K nativo e upscaling, remaster, grana e AI, disco o streaming
+1. [Il percorso dell'immagine](wiki/01-image-pipeline.md): come scegliere la versione migliore di un film, 4K nativo e upscaling, remaster, grana e IA, disco o streaming
 2. [Fotogrammi e movimento](wiki/02-frame-rate-and-motion.md): i 24 fotogrammi al secondo, che cosa fa andare a scatti i film, il motion smoothing
 3. [Colore](wiki/03-color.md): il bianco giusto, gamma 2.2 o 2.4, quali colori può mostrare la TV, perché la Filmmaker Mode sembra scura
 4. [HDR](wiki/04-hdr.md): che cosa aggiunge, il tone mapping, HDR10 / HDR10+ / Dolby Vision, i nuovi formati del 2026
@@ -71,7 +71,7 @@ Non esiste una sola "impostazione giusta". Esiste un **riferimento**: l'immagine
 
 Standard internazionali (ITU, SMPTE), documenti ufficiali (UHD Alliance, Dolby, produttori), misure indipendenti (RTINGS, HDTVTest, FlatpanelsHD), studi pubblicati e, per le spiegazioni e la storia, video divulgativi. Ogni fonte è elencata con i suoi limiti nella [bibliografia](sources/bibliography.md).
 
-**A che punto siamo, dicembre 2026.** La guida è stata rivista pagina per pagina. Le affermazioni che si basano solo su un video sono segnate con 🎬 finché una fonte più solida non le conferma. Prezzi, abbonamenti, nomi dei menu e versioni delle app cambiano in fretta: ogni pagina dice quando li abbiamo controllati. Hai trovato qualcosa di non aggiornato? [Scrivici](CONTRIBUTING.md).
+**A che punto siamo, gennaio 2027.** La guida è stata rivista pagina per pagina. Le affermazioni che si basano solo su un video sono segnate con 🎬 finché una fonte più solida non le conferma. Prezzi, abbonamenti, nomi dei menu e versioni delle app cambiano in fretta: ogni pagina dice quando li abbiamo controllati. Hai trovato qualcosa di non aggiornato? [Scrivici](CONTRIBUTING.md).
 
 Quasi tutte le figure sono calcoli nostri, disegnati dagli script in [`tools/charts`](https://github.com/NunzioLangiulli/home-cinema-guide/tree/main/tools/charts); le formule sono nel codice.
 

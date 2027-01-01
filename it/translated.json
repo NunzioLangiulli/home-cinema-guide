@@ -1,7 +1,7 @@
 {
- "README.md": "23930870e9263c5c",
- "QUICK-START.md": "eadb120628b0fb0b",
- "CONTRIBUTING.md": "6f4da259e33a4eb5",
+ "README.md": "8fa36b2f74612a7c",
+ "QUICK-START.md": "88d8d72e9953d2b5",
+ "CONTRIBUTING.md": "792350adfb16b06e",
  "tvs/hisense-a6q-2025.md": "2bea6275ca95cfb1",
  "tvs/hisense-e7q-2025.md": "a0ecd51f088bcc90",
  "tvs/hisense-u7n-2024.md": "7c6d0e260960420e",
@@ -43,9 +43,9 @@
  "tvs/tcl-c8l-2026.md": "6c700f7aeba93b00",
  "tvs/xiaomi-tv-s-mini-led-2025.md": "703fc0cf892a3cc0",
  "settings/decision-tree.md": "43e0232481cbffde",
- "settings/names-by-brand.md": "935f5df419196098",
+ "settings/names-by-brand.md": "0d455d05823aa1a3",
  "settings/players.md": "af31d9a84a24d7a5",
- "settings/settings-explained.md": "942fd1fdce442673",
+ "settings/settings-explained.md": "e94a6c20f1dc1c2f",
  "wiki/00-glossary.md": "b5ba061b2671d867",
  "wiki/01-image-pipeline.md": "dfd2dfd1938bab1b",
  "wiki/02-frame-rate-and-motion.md": "2cd74ba8125d88d9",
@@ -54,9 +54,9 @@
  "wiki/05-aspect-ratios.md": "b8101793f8cf4473",
  "wiki/06-audio.md": "c9ba77edada7c3df",
  "wiki/07-privacy-acr.md": "b3a4762e41510503",
- "wiki/08-calibration.md": "03947ace21bc49d4",
+ "wiki/08-calibration.md": "e14606663f23a429",
  "wiki/09-tv-panels.md": "1df2f77b490bb60e",
  "wiki/10-room-and-distance.md": "c05cd19d9dae70ce",
  "wiki/11-popular-claims.md": "c9e57563fdd52250",
- "sources/bibliography.md": "ac84fe2e865eeb80"
+ "sources/bibliography.md": "f76d76fe235043df"
 }

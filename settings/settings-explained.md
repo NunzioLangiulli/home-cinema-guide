@@ -257,7 +257,7 @@ In HDR, leave it at the default, usually the maximum.
 <details markdown="1">
 <summary>For experts: neutral values, and sharpening against compression</summary>
 
-- RTINGS gives 0 for LG, Samsung, TCL, Hisense and Vizio, and 50 for Sony ([calibration guide](https://www.rtings.com/tv/learn/how-to-calibrate-your-tv)). On the Sony BRAVIA 7 and A95L it used 60, and on a 2020 LG LCD 10 ([settings](https://www.rtings.com/tv/reviews/lg/un7300/settings)). Its page for your exact model is the best reference.
+- RTINGS gives 0 for LG, Samsung, TCL, Hisense and Vizio, and 50 for Sony ([calibration guide](https://www.rtings.com/tv/learn/how-to-calibrate-your-tv)). On the Sony BRAVIA 7 and A95L it used 60, on three Samsung TVs of 2024 (S95D, Q60D, DU8000) 5, and on a 2020 LG LCD 10 ([settings](https://www.rtings.com/tv/reviews/lg/un7300/settings)). Its page for your exact model is the best reference.
 - ✅ On recent LG OLEDs the factory value of 10 leaves 4K untouched but sharpens HD, so 0 is the safe choice ([HDTVTest, 2025](https://youtu.be/YQ9E7RK0gDM?t=184)).
 - ⚠️ A video suggests more sharpness to "compensate for streaming compression" ([video 19:28](https://youtu.be/Ki1QMLMkt0A?t=1168)). Compression removes fine detail, and no filter brings it back. Even when the exact blur is known, a little noise ruins the reconstruction 🎬 ([*CD / Blur*, 2025](https://youtu.be/xDLxFGXuPEc?t=376)). The gain is an impression, and the blocks get sharper too. The same video does say that sharpening "doesn't create new detail".
 

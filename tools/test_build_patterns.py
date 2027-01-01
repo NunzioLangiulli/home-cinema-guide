@@ -4,6 +4,7 @@ import struct
 import subprocess
 import unittest
 import zipfile
+from itertools import product
 
 import build_patterns as p
 
@@ -111,13 +112,14 @@ class Files(unittest.TestCase):
 
     def test_videos_are_small(self):
         for name in p.PATTERNS:
-            self.assertLess((p.FOLDER / f"{name}.mp4").stat().st_size, 1_000_000, name)
+            for kind in p.ENCODERS:
+                self.assertLess((p.FOLDER / kind / f"{name}.mp4").stat().st_size, 1_000_000, name)
 
     @unittest.skipUnless(shutil.which("ffmpeg"), "needs ffmpeg")
     def test_videos_decode_to_the_right_codes(self):
-        for name, draw in p.PATTERNS.items():
-            for second, show in ((1, True), (3.5, False)):
-                raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(second), "-i", str(p.FOLDER / f"{name}.mp4"),
+        for kind, (name, draw), (second, show) in product(p.ENCODERS, p.PATTERNS.items(), ((1, True), (3.5, False))):
+            with self.subTest(kind=kind, name=name, second=second):
+                raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(second), "-i", str(p.FOLDER / kind / f"{name}.mp4"),
                                       "-frames:v", "1", "-f", "rawvideo", "-pix_fmt", "yuv420p", "-"],
                                      capture_output=True, check=True).stdout
                 self.assertEqual(len(raw), p.W * p.H * 3 // 2, name)

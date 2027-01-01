@@ -85,6 +85,8 @@ I grafici li disegna Python, a partire dalle formule degli standard o da misure 
 
 Anche le immagini in `assets/patterns/` sono nostre. `python tools/build_patterns.py` le disegna. Aggiungi `--video` per i video, che richiedono [ffmpeg](https://ffmpeg.org/). Poi esegui `python tools/test_build_patterns.py`.
 
+`tv/index.html` le mostra nel browser di una TV. Le TV tengono browser vecchi per anni, quindi la pagina usa solo quello che un browser del 2018 conosce; `node tools/test_tv_page.mjs` lo controlla.
+
 ## Struttura
 
 ```
@@ -94,6 +96,7 @@ settings/                 ogni impostazione spiegata, nomi per marca, lettori, d
 wiki/                     concetti (una pagina per argomento)
 tvs/                      una pagina per TV, creata da tvs/data/
 sources/                  bibliografia, con una valutazione di ogni fonte
+tv/                       immagini di prova per il browser della TV
 it/                       le stesse pagine in italiano
 assets/                   grafici, immagini di prova, stili e script del sito
 tools/                    script che creano pagine delle TV, grafici e immagini di prova, con i loro test
@@ -111,6 +114,7 @@ Prima di una pull request, esegui i controlli per quello che hai toccato:
 | La ricerca delle TV | `node tools/test_tv_finder.mjs` |
 | Un grafico | `python tools/build_charts.py`, `python tools/test_build_charts.py` |
 | Un'immagine di prova | `python tools/build_patterns.py`, `python tools/test_build_patterns.py` |
+| La pagina per il browser della TV | `node tools/test_tv_page.mjs` |
 | Una pagina qualsiasi | `python tools/translations.py` |
 | Lo script delle traduzioni | `python tools/test_translations.py` |
 

@@ -5,6 +5,7 @@ The pictures need only Python. The videos also need ffmpeg with libx265; without
   Pictures  8-bit grayscale PNG, full range: 0 % is 0, 100 % is 255.
   Videos    HEVC Main, 24 fps, BT.709, limited range: 0 % is 16, 100 % is 235, so they can hold
             bars below black. Percentages are rounded to the nearest code.
+            The copies in h264/ are for the page tv/index.html: more browsers can play them.
 
 The black bars of the video follow the PLUGE signal of ITU-R BT.814-4 (codes 12, 16 and 20 in table 2)
 and add finer steps. The layout, the lettering and the texts are ours. License: CC BY-SA 4.0.
@@ -404,22 +405,30 @@ def decode(data):
     return [raw[i + 1:i + step] for i in range(0, len(raw), step)]
 
 
-def video(name, draw):
-    """One minute of the pattern as HEVC. The luma codes go in as they are: no conversion."""
+ENCODERS = {
+    "": ["-c:v", "libx265", "-preset", "fast", "-tag:v", "hvc1",
+         "-x265-params", "log-level=error:info=0:qp=8:ipratio=1:pbratio=1:bframes=0:keyint=720:min-keyint=24:scenecut=0:sao=0"
+         ":deblock=-6,-6:aq-mode=0:cutree=0:psy-rd=0:psy-rdoq=0"
+         ":range=limited:colorprim=bt709:transfer=bt709:colormatrix=bt709"],
+    "h264": ["-c:v", "libx264", "-preset", "slow", "-profile:v", "high", "-level", "5.1",
+             "-x264-params", "qp=6:ipratio=1:bframes=0:keyint=720:min-keyint=24:scenecut=0:no-deblock=1:aq-mode=0:mbtree=0:no-psy=1"],
+}
+
+
+def video(name, draw, kind=""):
+    """One minute of the pattern, as HEVC or H.264. The luma codes go in as they are: no conversion."""
     chroma = bytes([128]) * (W * H // 2)
     on = b"".join(draw(limited).rows) + chroma
     off = b"".join(draw(limited, False).rows) + chroma if name in BLINK else on
-    target = FOLDER / f"{name}.mp4"
+    target = FOLDER / kind / f"{name}.mp4"
+    target.parent.mkdir(exist_ok=True)
     command = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "yuv420p", "-s", f"{W}x{H}",
                "-framerate", "1", "-i", "-",
                # without these tags ffmpeg converts the picture, and the bars below black are lost
                "-vf", "setparams=range=tv:colorspace=bt709:color_primaries=bt709:color_trc=bt709",
-               "-r", "24", "-c:v", "libx265", "-preset", "fast",
-               "-x265-params", "log-level=error:info=0:qp=8:ipratio=1:pbratio=1:bframes=0:keyint=720:min-keyint=24:scenecut=0:sao=0"
-               ":deblock=-6,-6:aq-mode=0:cutree=0:psy-rd=0:psy-rdoq=0"
-               ":range=limited:colorprim=bt709:transfer=bt709:colormatrix=bt709",
+               "-r", "24", *ENCODERS[kind],
                "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
-               "-tag:v", "hvc1", "-fflags", "+bitexact", "-map_metadata", "-1", "-movflags", "+faststart", str(target)]
+               "-fflags", "+bitexact", "-map_metadata", "-1", "-movflags", "+faststart", str(target)]
     process = subprocess.Popen(command, stdin=subprocess.PIPE)
     for second in range(SECONDS):
         process.stdin.write(off if second % 4 == 3 else on)
@@ -459,6 +468,7 @@ def main(argv):
             return 1
         for name, draw in PATTERNS.items():
             video(name, draw)
+            video(name, draw, "h264")
     archive()
     return 0
 

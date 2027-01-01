@@ -105,7 +105,7 @@ A **test pattern** is a simple picture, with bars and lines, that shows whether 
 2. Copy the videos to a USB stick and plug it into the TV.
 3. Open them with the TV's media player. **Check the picture mode:** it must be the one you chose in Level 1.
 
-No USB stick or computer? Two similar patterns are [in a YouTube video](wiki/08-calibration.md#the-same-checks-on-youtube) that you can open on the TV. They are a little less exact.
+No USB stick or computer? Open [our patterns for the TV's browser](https://nunziolangiulli.github.io/home-cinema-guide/tv/) on the TV: same videos, but the browser may change the picture a little. Or use two similar patterns [in a YouTube video](wiki/08-calibration.md#the-same-checks-on-youtube) that you can open on the TV: a little less exact.
 
 Do the steps **in this order**, in the light you normally have. The first three use our patterns.
 

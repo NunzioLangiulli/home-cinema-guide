@@ -105,7 +105,7 @@ Un'**immagine di prova** è un'immagine semplice, fatta di barre e linee, che mo
 2. Copia i video su una chiavetta USB e inseriscila nella TV.
 3. Aprili con il lettore multimediale della TV. **Controlla la modalità immagine:** deve essere quella scelta al livello 1.
 
-Non hai una chiavetta o un computer? Due immagini simili si trovano [in un video di YouTube](wiki/08-calibration.md#le-stesse-prove-su-youtube) che puoi aprire sulla TV. Sono un po' meno precise.
+Non hai una chiavetta o un computer? Apri sulla TV [le nostre immagini per il browser della TV](https://nunziolangiulli.github.io/home-cinema-guide/tv/): i video sono gli stessi, ma il browser può cambiare un po' l'immagine. Oppure usa due immagini simili [in un video di YouTube](wiki/08-calibration.md#le-stesse-prove-su-youtube) che puoi aprire sulla TV: sono un po' meno precise.
 
 Segui i passaggi **in quest'ordine**, con la luce che hai di solito. I primi tre usano le nostre immagini.
 
@@ -162,7 +162,7 @@ Il *gamma* decide quanto sono scure le ombre.
 
 ### 7. "Miglioramenti" dell'immagine: tutti spenti
 
-Disattiva tutto ciò che promette un'immagine migliore: contrasto dinamico, colore dinamico o brillante, super risoluzione, riduzione del rumore, immagine AI.
+Disattiva tutto ciò che promette un'immagine migliore: contrasto dinamico, colore dinamico o brillante, super risoluzione, riduzione del rumore, immagine con l'IA.
 
 Un'eccezione: se vedi spesso delle strisce nei cieli, metti *Gradazione cromatica* o *Correzione gradazione* (in inglese *Smooth Gradation*) sul livello **più basso**.
 

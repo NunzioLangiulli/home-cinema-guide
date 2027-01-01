@@ -1,6 +1,6 @@
 # Le impostazioni spiegate, una per una
 
-> Che cosa fa ogni impostazione della TV, che cosa scegliere e che cosa succede se la lasci com'è. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nel [README](../README.md#come-leggere-le-etichette-di-affidabilità).
+> Che cosa fa ogni impostazione della TV, che cosa scegliere e che cosa succede se la lasci com'è. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#come-leggere-le-etichette-di-affidabilità).
 
 ## Che cosa fare
 
@@ -257,7 +257,7 @@ In HDR lascialo al valore di fabbrica, di solito il massimo.
 <details markdown="1">
 <summary>Per esperti: i valori neutri, e la nitidezza contro la compressione</summary>
 
-- RTINGS indica 0 per LG, Samsung, TCL, Hisense e Vizio, e 50 per Sony ([guida alla calibrazione](https://www.rtings.com/tv/learn/how-to-calibrate-your-tv)). Sulle Sony BRAVIA 7 e A95L ha usato 60, e 10 su un LCD LG del 2020 ([impostazioni](https://www.rtings.com/tv/reviews/lg/un7300/settings)). Il riferimento migliore è la sua pagina per il tuo modello esatto.
+- RTINGS indica 0 per LG, Samsung, TCL, Hisense e Vizio, e 50 per Sony ([guida alla calibrazione](https://www.rtings.com/tv/learn/how-to-calibrate-your-tv)). Sulle Sony BRAVIA 7 e A95L ha usato 60, 5 su tre Samsung del 2024 (S95D, Q60D, DU8000) e 10 su un LCD LG del 2020 ([impostazioni](https://www.rtings.com/tv/reviews/lg/un7300/settings)). Il riferimento migliore è la sua pagina per il tuo modello esatto.
 - ✅ Sugli OLED LG recenti il valore di fabbrica, 10, lascia intatto il 4K ma aumenta la nitidezza dell'HD: 0 è quindi la scelta sicura ([HDTVTest, 2025](https://youtu.be/YQ9E7RK0gDM?t=184)).
 - ⚠️ Un video suggerisce più nitidezza per "compensare la compressione dello streaming" ([video 19:28](https://youtu.be/Ki1QMLMkt0A?t=1168)). La compressione toglie i dettagli fini, e nessun filtro li riporta indietro. Anche quando si conosce con esattezza la sfocatura, basta un po' di rumore per rovinare la ricostruzione 🎬 ([*CD / Blur*, 2025](https://youtu.be/xDLxFGXuPEc?t=376)). Il guadagno è un'impressione, e diventano più nitidi anche i blocchi. Lo stesso video dice comunque che la nitidezza "non crea nuovi dettagli".
 

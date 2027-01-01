@@ -60,7 +60,7 @@ Source: LG user guides for webOS 24 and 25, for the 2024 and 2025 TVs: [OLED C4]
 | [Panel light](settings-explained.md#panel-brightness) | Brightness | Luminosità | Dark: low. Bright: higher. HDR: maximum |
 | [Black level](settings-explained.md#brightness-black-point) | Shadow Detail | Dettagli ombre | 0, checked with a pattern |
 | [HDMI black level](settings-explained.md#hdmi-black-level-range) | HDMI Black Level | Livello di nero HDMI | Auto |
-| [Sharpness](settings-explained.md#sharpness) | Sharpness | Nitidezza | 0 |
+| [Sharpness](settings-explained.md#sharpness) | Sharpness | Nitidezza | 0; 5 on some 2024 models *(test)* |
 | [Color temperature](settings-explained.md#color-temperature) | Colour Tone | Toni colore | Warm2 *(test)* |
 | [Gamma](settings-explained.md#gamma) | Gamma | Gamma | Dark: BT.1886. Bright: 2.2 *(test)* |
 | [Local dimming](settings-explained.md#local-dimming) | Local Dimming (Neo QLED) | Attenuazione locale (Neo QLED) | High, one step down if halos bother you |
@@ -68,7 +68,7 @@ Source: LG user guides for webOS 24 and 25, for the 2024 and 2025 TVs: [OLED C4]
 | [Enhanced HDMI](settings-explained.md#enhanced-hdmi-format) | Input Signal Plus | Segnale di ingresso Plus | On, for the port of your player |
 | [HDR tone mapping](settings-explained.md#hdr-tone-mapping) | HDR Tone Mapping | Mappatura dei toni HDR | Static; Active if the film looks too dark *(test)* |
 
-Source: Samsung e-manual of August 2025 for the 2024 and 2025 TVs (S95D, S90D, QN90D, DU8000, S95F, S90F, QN90F, U8000F), in [English](https://www.samsung.com/uk/support/model/QE55S95FATXXU/) and [Italian](https://www.samsung.com/it/support/model/QE55S95FATXZT/). It does not list the options of *Colour Tone*, *Gamma* and *HDR Tone Mapping*: those marked *(test)* come from [RTINGS](https://www.rtings.com/tv/reviews/samsung/s95f-oled/settings).
+Source: Samsung e-manual of August 2025 for the 2024 and 2025 TVs (S95D, S90D, QN90D, Q60D, DU8000, S95F, S90F, QN90F, Q7F, U8000F), in [English](https://www.samsung.com/uk/support/model/QE55S95FATXXU/) and [Italian](https://www.samsung.com/it/support/model/QE55S95FATXZT/). It does not list the options of *Colour Tone*, *Gamma* and *HDR Tone Mapping*: those marked *(test)* come from [RTINGS](https://www.rtings.com/tv/reviews/samsung/s95f-oled/settings).
 
 ⚠️ *Contrast Enhancer* (Ottimizzatore contrasto) is not local dimming: it changes the picture scene by scene. Turn it off.
 
@@ -87,14 +87,14 @@ Source: Samsung e-manual of August 2025 for the 2024 and 2025 TVs (S95D, S90D, Q
 | [Black level](settings-explained.md#brightness-black-point) | Black level | Intensità del nero | 50, checked with a pattern |
 | [HDMI black level](settings-explained.md#hdmi-black-level-range) | HDMI video range | Gamma video HDMI | Auto |
 | [Sharpness](settings-explained.md#sharpness) | Sharpness | Nitidezza | 50; 60 on the BRAVIA 7 and A95L *(test)* |
-| [Color temperature](settings-explained.md#color-temperature) | Colour temperature | Temp. Colore | SDR: Expert 1 (Esperto 1). HDR: Expert 2 *(test)* |
-| [Gamma](settings-explained.md#gamma) | Gamma | Gamma | Dark: −2. Bright: 0. HDR: 0 *(test)* |
+| [Color temperature](settings-explained.md#color-temperature) | Colour temperature | Temp. Colore | SDR: Expert 1 (Esperto 1). HDR: Expert 2 (Esperto 2) *(test)* |
+| [Gamma](settings-explained.md#gamma) | Gamma | Gamma | Dark: −2. Bright: 0. HDR: 0; 1 on the BRAVIA 5 *(test)* |
 | [Local dimming](settings-explained.md#local-dimming) | Auto local dimming | Luminosità automatica per aree (dimming) | High, one step down if halos bother you |
 | [Banding reduction](settings-explained.md#picture-enhancements) | Smooth gradation *(test)* | ❓ | Off; Low if skies show steps |
 | [Enhanced HDMI](settings-explained.md#enhanced-hdmi-format) | HDMI signal format, or HDMI signal format/VRR | Formato segnale HDMI, or Formato segnale HDMI/VRR | Enhanced format (Formato avanzato), for the port of your player |
 | [HDR tone mapping](settings-explained.md#hdr-tone-mapping) | HDR tone mapping *(test)* | ❓ | Gradation preferred; Brightness preferred if the film looks too dark |
 
-Source: Sony Help Guides for Google TVs in English and Italian: [BRAVIA 3 II, 2026](https://helpguide.sony.net/tv/naep2/v1/en/print.html) ([Italian](https://helpguide.sony.net/tv/naep2/v1/it/print.html)), which lists every picture item; [2025 edition](https://helpguide.sony.net/tv/maep2/v1/en/print.html) ([Italian](https://helpguide.sony.net/tv/maep2/v1/it/print.html)), which doesn't say which models it covers; [BRAVIA 9, 8, 8 II, 7, 5 and A95L](https://helpguide.sony.net/tv/maep1/v1/en/print.html) ([Italian](https://helpguide.sony.net/tv/maep1/v1/it/print.html)), which names only the groups. *(test)*: RTINGS, for example on the [BRAVIA 8](https://www.rtings.com/tv/reviews/sony/bravia-8-oled/settings) and the [BRAVIA 7](https://www.rtings.com/tv/reviews/sony/bravia-7-qled/settings). The −2 is RTINGS' choice for a dark room on the BRAVIA 5 and 8 II; that it suits the other models is our inference. The Italian guides do not list the color temperature values: *Esperto 1* is our translation.
+Source: Sony Help Guides for Google TVs in English and Italian: [BRAVIA 3 II, 2026](https://helpguide.sony.net/tv/naep2/v1/en/print.html) ([Italian](https://helpguide.sony.net/tv/naep2/v1/it/print.html)), which lists every picture item; [2025 edition](https://helpguide.sony.net/tv/maep2/v1/en/print.html) ([Italian](https://helpguide.sony.net/tv/maep2/v1/it/print.html)), which doesn't say which models it covers; [BRAVIA 9, 8, 8 II, 7, 5 and A95L](https://helpguide.sony.net/tv/maep1/v1/en/print.html) ([Italian](https://helpguide.sony.net/tv/maep1/v1/it/print.html)), which names only the groups. *(test)*: RTINGS, for example on the [BRAVIA 8](https://www.rtings.com/tv/reviews/sony/bravia-8-oled/settings) and the [BRAVIA 7](https://www.rtings.com/tv/reviews/sony/bravia-7-qled/settings). The −2 is RTINGS' choice for a dark room on the BRAVIA 5 and 8 II; that it suits the other models is our inference. The Italian guides do not list the color temperature values: *Esperto 1* and *Esperto 2* are our translation.
 
 ⚠️ *Adv. contrast enhancer* (Super contrasto) is not local dimming. Turn it off.
 

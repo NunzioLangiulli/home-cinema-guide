@@ -1,6 +1,6 @@
 # Audio
 
-> Come capire le parole, come collegare gli apparecchi e che cosa vogliono dire i nomi dei formati. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nel [README](../README.md#come-leggere-le-etichette-di-affidabilità).
+> Come capire le parole, come collegare gli apparecchi e che cosa vogliono dire i nomi dei formati. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#come-leggere-le-etichette-di-affidabilità).
 
 ## Che cosa fare
 

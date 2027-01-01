@@ -27,7 +27,7 @@ On GitHub? The [website version](https://nunziolangiulli.github.io/home-cinema-g
 - [Settings explained](settings/settings-explained.md): what each setting does and what to choose, in a dark and in a bright room
 - [Names by brand](settings/names-by-brand.md): what your brand calls each setting
 - [Players and streaming boxes](settings/players.md): Apple TV, Google TV, Fire TV, disc players, consoles, cables, and which plan gives 4K
-- [Test patterns](wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness): our own, free, for a USB stick
+- [Test patterns](wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness): our own, free, for a USB stick or [the TV's browser](https://nunziolangiulli.github.io/home-cinema-guide/tv/)
 
 **Understand (the wiki)**
 
@@ -71,7 +71,7 @@ There is no single "right setting". There is a **reference**: the picture as the
 
 International standards (ITU, SMPTE), official documents (UHD Alliance, Dolby, manufacturers), independent measurements (RTINGS, HDTVTest, FlatpanelsHD), published studies and, for explanations and history, explainer videos. Every source is listed with its limits in the [bibliography](sources/bibliography.md).
 
-**Status, December 2026.** The guide was revised page by page. Claims that rest only on a video are marked 🎬 until a stronger source confirms them. Prices, plans, menu names and app versions change quickly: each page says when they were checked. Found something out of date? [Tell us](CONTRIBUTING.md).
+**Status, January 2027.** The guide was revised page by page. Claims that rest only on a video are marked 🎬 until a stronger source confirms them. Prices, plans, menu names and app versions change quickly: each page says when they were checked. Found something out of date? [Tell us](CONTRIBUTING.md).
 
 Most figures are our own calculations, drawn by the scripts in [`tools/charts`](https://github.com/NunzioLangiulli/home-cinema-guide/tree/main/tools/charts); the formulas are in the code.
 

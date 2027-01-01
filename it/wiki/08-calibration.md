@@ -1,6 +1,6 @@
 # Calibrazione
 
-> Come avvicinare una TV al riferimento: prima a occhio con le immagini di prova, poi con un telefono, poi con uno strumento. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nel [README](../README.md#come-leggere-le-etichette-di-affidabilità).
+> Come avvicinare una TV al riferimento: prima a occhio con le immagini di prova, poi con un telefono, poi con uno strumento. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#come-leggere-le-etichette-di-affidabilità).
 
 ## In breve
 
@@ -93,6 +93,10 @@ Livello del nero, livello del bianco e nitidezza si possono regolare a occhio. D
 5. Regola mentre l'immagine di prova è sullo schermo.
 6. Se la TV ha impostazioni separate per ogni ingresso, copia i valori sugli altri. La prova più affidabile è quella fatta con il lettore o il box con cui guardi i film, se riesce ad aprire i file.
 
+**Non hai una chiavetta USB?** Apri questo indirizzo nel browser web della TV: **[nunziolangiulli.github.io/home-cinema-guide/tv](https://nunziolangiulli.github.io/home-cinema-guide/tv/)**. Mostra gli stessi video a schermo intero, con pulsanti grandi per il telecomando. Scrivilo una volta, poi salvalo tra i preferiti.
+
+❓ Non abbiamo provato quella pagina su una TV vera. Il browser della TV può usare una sua modalità immagine, e può cambiare nero, bianco o nitidezza. Se con la chiavetta il risultato è diverso, fidati della chiavetta.
+
 ⚠️ Queste immagini di prova sono per i video normali (SDR). Non fanno passare la TV in HDR.
 
 ### 1. Livello del nero
@@ -156,7 +160,7 @@ Se le righe da 1 pixel sembrano un grigio uniforme, o mostrano delle onde, l'imm
 <details markdown="1">
 <summary>Per esperti: i codici nei file e il confronto con l'immagine ITU</summary>
 
-- **Video:** HEVC Main, 8 bit, 3840 × 2160, 24 fps, BT.709, Limited range. Il nero è il codice 16, il bianco il 235.
+- **Video:** HEVC Main, 8 bit, 3840 × 2160, 24 fps, BT.709, Limited range. Il nero è il codice 16, il bianco il 235. La pagina per il browser della TV usa copie in H.264 con gli stessi codici.
 - **Immagine per il nero:** −2 % è il codice 12, −1 % il 14, poi 18, 20, 23, 25 e 27 per le barre da 1 a 5 %. ✅ Il segnale PLUGE di BT.814-4 usa 12, 16 e 20 a 8 bit, quindi le nostre barre a −2 % e 2 % sono le sue due strisce. L'allegato 3 dice di regolare il nero in modo che la striscia più scura sparisca appena e quella più chiara resti visibile, nelle condizioni di visione di BT.500 o BT.2035.
 - **Che cosa cambia rispetto a BT.814-4:** aggiungiamo barre tra le due strisce e sopra di esse, usiamo numeri e testo, e le barre lampeggiano. La disposizione e il riquadro più luminoso non sono quelli dello standard, quindi non usare questo file per allineare un monitor da studio.
 - **Immagine per il bianco:** 224, 226, 228, 231 e 233 per le barre da 95 a 99 %. Ci fermiamo al bianco. Il manuale di AVS HD 709 suggerisce di tenere visibili anche i codici sopra 235, se non ci rimetti niente.
