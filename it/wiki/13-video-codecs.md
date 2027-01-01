@@ -31,7 +31,7 @@ Ogni generazione usa blocchi più grandi e flessibili e più modi di prevedere. 
 | **VVC / H.266** | 2020 | Le nuove trasmissioni in Brasile | 8 o 10 | Sì | Poche TV e pochi box recenti |
 | **AV2** | 2026 | Ancora da nessuna parte | 8 o 10 | Sì | Nessuna TV, che noi sappiamo ❓ |
 
-✅ Gli anni sono quelli della prima edizione di ogni standard: [H.262](https://www.itu.int/rec/T-REC-H.262/en) (luglio 1995), [H.264](https://www.itu.int/rec/T-REC-H.264/en) (maggio 2003), [H.265](https://www.itu.int/rec/T-REC-H.265/en) (aprile 2013), [VP9](https://www.webmproject.org/vp9/) (giugno 2013), [AV1](https://aomedia.org/press%20releases/the-alliance-for-open-media-kickstarts-video-innovation-era-with-av1-release) (marzo 2018), [H.266](https://www.itu.int/rec/T-REC-H.266/en) (agosto 2020), [AV2](https://www.techspot.com/news/112690-av2-promises-30-better-compression-than-av1-costs.html) (giugno 2026).
+✅ Gli anni sono quelli della prima edizione di ogni standard: [H.262](https://www.itu.int/rec/T-REC-H.262/en) (luglio 1995), [H.264](https://www.itu.int/rec/T-REC-H.264/en) (maggio 2003), [H.265](https://www.itu.int/rec/T-REC-H.265/en) (aprile 2013), [VP9](https://www.webmproject.org/vp9/) (giugno 2013), [AV1](https://aomedia.org/press%20releases/the-alliance-for-open-media-kickstarts-video-innovation-era-with-av1-release/) (marzo 2018), [H.266](https://www.itu.int/rec/T-REC-H.266/en) (agosto 2020), [AV2](https://www.techspot.com/news/112690-av2-promises-30-better-compression-than-av1-costs.html) (giugno 2026).
 
 ## Quanto fa risparmiare ognuno
 
@@ -92,7 +92,7 @@ Ogni generazione usa blocchi più grandi e flessibili e più modi di prevedere. 
 
 ## AV1
 
-**Storia.** ✅ Nel settembre 2015 Google, Netflix, Amazon, Microsoft, Mozilla, Intel e Cisco [fondarono l'Alliance for Open Media](https://aomedia.org/press%20releases/alliance-to-deliver-next-generation-open-media-formats). L'AV1 uscì nel marzo 2018, costruito sul VP9 ([Library of Congress](https://www.loc.gov/preservation/digital/formats/fdd/fdd000541.shtml)). Secondo la stampa, Google lo richiede sui nuovi apparecchi Android TV dal 31 marzo 2021 ([9to5Google](https://9to5google.com/2021/01/16/google-android-tv-av1-codec-requirement/)).
+**Storia.** ✅ Nel settembre 2015 Google, Netflix, Amazon, Microsoft, Mozilla, Intel e Cisco [fondarono l'Alliance for Open Media](https://aomedia.org/press%20releases/alliance-to-deliver-next-generation-open-media-formats/). L'AV1 uscì nel marzo 2018, costruito sul VP9 ([Library of Congress](https://www.loc.gov/preservation/digital/formats/fdd/fdd000541.shtml)). Secondo la stampa, Google lo richiede sui nuovi apparecchi Android TV dal 31 marzo 2021 ([9to5Google](https://9to5google.com/2021/01/16/google-android-tv-av1-codec-requirement/)).
 
 | Punti forti | Punti deboli |
 |---|---|
