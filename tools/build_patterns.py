@@ -80,6 +80,8 @@ GLYPHS = {
 for letter, base, middle in (("\u00e0", "a", 3), ("\u00e8", "e", 3), ("\u00ec", "\u0131", 0), ("\u00f2", "o", 3.1), ("\u00f9", "u", 2.7)):
     GLYPHS[letter] = (GLYPHS["i"].split("|")[0] if base == "\u0131" else GLYPHS[base]) + f"|L {middle - 1.4} 10.4 {middle + .5} 8.9"
 GLYPHS["\u00e9"] = GLYPHS["e"] + "|L 4.4 10.4 2.5 8.9"
+GLYPHS["\u00c8"] = GLYPHS["E"] + "|L 1.6 13.2 3.5 11.7"
+GLYPHS["?"] = "A 2.6 7.6 2.5 2.4 165 -60|L 3.85 5.52 2.6 4.3 2.6 2.9|L 2.6 .1 2.6 0"
 GAP, SPACE, STROKE = 2.0, 3.2, 1.05  # between letters, width of a space, thickness of the strokes
 
 

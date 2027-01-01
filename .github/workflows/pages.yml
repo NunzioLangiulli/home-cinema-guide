@@ -24,7 +24,7 @@ jobs:
           python-version: "3.12"
       - name: Install MkDocs Material
         run: pip install "mkdocs-material>=9.5,<10"
-      - name: Check and build the TV pages and the charts, check the test patterns and the translation
+      - name: Check and build the TV pages and the charts, check the test patterns, the test clips and the translation
         run: |
           python tools/build_tvs.py
           python tools/test_build_tvs.py
@@ -34,6 +34,7 @@ jobs:
           python tools/test_build_charts.py
           python tools/build_patterns.py --check
           python tools/test_build_patterns.py
+          python tools/test_build_test_pack.py
           python tools/test_translations.py
           python tools/translations.py
       - name: Collect the Markdown pages
@@ -45,6 +46,11 @@ jobs:
           cp -r it/. site_src_it/      # Italian pages, charts and TV index go over the shared files
           # The test patterns exist once in the repository; the Italian site has its own copy.
           find site_src_it -name "*.md" -exec sed -i 's#](\.\./\(\(\.\./\)*assets/patterns/\)#](\1#g' {} +
+          # The test clips are large, so only the English site holds them, with a ZIP of all of them.
+          rm -r site_src_it/assets/test-pack
+          find site_src_it -name "*.md" -exec sed -i 's#](\(\.\./\)*assets/test-pack/#](https://nunziolangiulli.github.io/home-cinema-guide/assets/test-pack/#g' {} +
+          python tools/build_test_pack.py --zip site_src/assets/test-pack/home-cinema-test-pack.zip
+          python tools/build_test_pack.py --heavy site_src/assets/test-pack/heavy
           # The link to the other language points to a README on GitHub, to a home page on the site.
           sed -i 's#](it/README.md)#](it/)#' site_src/README.md
           sed -i 's#](\.\./README.md)#](../)#' site_src_it/README.md

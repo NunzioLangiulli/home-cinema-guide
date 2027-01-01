@@ -24,6 +24,8 @@ Vai a: [Numeri](#numeri) · [da A a B](#da-a-a-b) · [da C a D](#da-c-a-d) · [d
 | **ACR** | Riconoscimento automatico dei contenuti: la TV capisce che cosa stai guardando, HDMI compreso, e lo comunica a un server | [Privacy](07-privacy-acr.md#che-cosè-lacr) |
 | **Adatta ai contenuti** (match content) | Un'impostazione del lettore che invia ogni film così com'è, con la sua frequenza di fotogrammi e il suo formato di luminosità | [Lettori](../settings/players.md#perché-il-lettore-conta) |
 | **Adattamento cromatico** (chromatic adaptation) | Gli occhi che si abituano alla luce intorno, finché il suo colore sembra bianco | [Colore](03-color.md#perché-locchio-non-sa-giudicare-il-bianco) |
+| **AI-PQ** | La TV riconosce la scena e cambia da sola colore, luminosità e nitidezza; qui PQ vuol dire *picture quality*, qualità dell'immagine | [Elaborazione](14-picture-processing.md#ai-pq) |
+| **AI-SR** | Super risoluzione fatta da una rete neurale: indovina dettagli che il file non contiene | [Elaborazione](14-picture-processing.md#super-risoluzione-e-ai-sr) |
 | **ALLM** | Bassa latenza automatica: la console dice alla TV di passare alla modalità gioco. Per i film non serve | [La pagina di una TV Sony](../tvs/sony-bravia-3-2024.md) |
 | **Alone** (halo, blooming) | Il chiarore intorno a un oggetto luminoso su sfondo scuro, nelle TV LCD | [Pannelli](09-tv-panels.md#perché-le-cose-luminose-hanno-un-alone) |
 | **Altezza dell'immagine, H** (picture height) | Un modo di indicare la distanza di visione: quante volte l'altezza dello schermo | [Stanza](10-room-and-distance.md#quando-il-4k-si-vede-davvero) |
@@ -34,13 +36,13 @@ Vai a: [Numeri](#numeri) · [da A a B](#da-a-a-b) · [da C a D](#da-c-a-d) · [d
 | **Atmos** | Vedi *Dolby Atmos* | [Audio](06-audio.md#canali-e-oggetti) |
 | **Audio secondario** (secondary audio) | I suoni dei menu e i commenti che un lettore di dischi mescola al film. Disattivalo per conservare l'Atmos | [Lettori](../settings/players.md#lettori-blu-ray-4k) |
 | **Audio spaziale** (spatial audio) | Un suono in cuffia che sembra arrivare dalla stanza intorno a te | [Audio](06-audio.md#cuffie) |
-| **AV1** | Un metodo più recente per comprimere il video, usato da alcuni servizi di streaming | [Percorso dell'immagine](01-image-pipeline.md#rimasterizzazioni-grana-e-ia) |
-| **AVC (H.264)** | Il metodo di compressione video di quasi tutti i Blu-ray HD; a parità di qualità richiede più dati dell'HEVC | [Percorso dell'immagine](01-image-pipeline.md#la-compressione-il-vero-collo-di-bottiglia) |
+| **AV1** | Un metodo più recente e gratuito per comprimere il video, usato da Netflix, YouTube e Prime Video | [Codec](13-video-codecs.md#av1) |
+| **AVC (H.264)** | Il metodo di compressione video di quasi tutti i Blu-ray HD; a parità di qualità richiede più dati dell'HEVC | [Codec](13-video-codecs.md#h264-avc) |
 | **Banding** | Strisce visibili dove un cielo o un'ombra dovrebbero sfumare in modo graduale; nascono da troppo pochi gradini o da troppa compressione | [Percorso dell'immagine](01-image-pipeline.md#il-banding-non-dipende-dal-gamut) |
 | **Bed** | La parte di una traccia Atmos che resta in canali fissi, accanto ai suoni che si muovono | [Audio](06-audio.md#canali-e-oggetti) |
 | **Bilanciamento del bianco** (white balance) | Correggere il bianco e i grigi finché non tendono più a nessun colore | [Calibrazione](08-calibration.md#che-cosa-vuol-dire-calibrare) |
 | **Bitrate** | Quanti dati usa il film ogni secondo, in megabit (Mbps) | [Percorso dell'immagine](01-image-pipeline.md#la-compressione-il-vero-collo-di-bottiglia) |
-| **Bitstream, passthrough** | Inviare l'audio codificato originale così com'è: a decodificarlo pensa la soundbar o il sintoamplificatore | [Audio](06-audio.md#impostazioni-pratiche) |
+| **Bitstream, passthrough** | Inviare l'audio codificato originale così com'è: a decodificarlo pensa la soundbar o il sintoamplificatore | [Formati audio](15-audio-formats.md#decodificare-o-inoltrare) |
 | **Blocco DNS** (DNS blocking) | La rete di casa che si rifiuta di cercare gli indirizzi dei sistemi di tracciamento conosciuti | [Privacy](07-privacy-acr.md#cleanyourtv-il-progetto-della-comunità-da-seguire) |
 | **Blooming** | Vedi *Alone* | [Pannelli](09-tv-panels.md#perché-le-cose-luminose-hanno-un-alone) |
 | **BT.1886** | Lo standard che stabilisce quanto deve essere luminoso ogni gradino di un'immagine normale (SDR): è vicino al gamma 2.4 | [Colore](03-color.md#24-o-22) |
@@ -57,11 +59,12 @@ Vai a: [Numeri](#numeri) · [da A a B](#da-a-a-b) · [da C a D](#da-c-a-d) · [d
 | **Candela al metro quadrato** | Vedi *Nit* | [HDR](04-hdr.md#che-cosa-aggiunge-lhdr) |
 | **Cavo ottico** (optical, Toslink) | Un cavo più vecchio, solo per l'audio; va bene per lo stereo e il Dolby Digital, non per l'Atmos | [Audio](06-audio.md#hdmi-arc-earc-o-cavo-ottico) |
 | **CMS** | Gestione del colore: i comandi della TV che correggono i colori principali uno per uno. Usali solo con una sonda o un'app | [Calibrazione](08-calibration.md#che-cosa-vuol-dire-calibrare) |
-| **Codec** | Il metodo usato per comprimere immagini o suono, per esempio HEVC o Dolby Digital | [Percorso dell'immagine](01-image-pipeline.md#la-compressione-il-vero-collo-di-bottiglia) |
+| **Codec** | Il metodo usato per comprimere immagini o suono, per esempio HEVC o Dolby Digital | [Codec](13-video-codecs.md) |
 | **Codifica a matrice** (matrix encoding) | Un vecchio modo di nascondere quattro canali audio dentro due | [Audio](06-audio.md#breve-storia) |
 | **Color crosstalk** | Nelle TV Mini-LED RGB, un piccolo dettaglio che prende il colore della luce che ha dietro | [Pannelli](09-tv-panels.md#mini-led-rgb-e-micro-rgb) |
 | **Color grading** (grading) | Decidere i colori e la luminosità di ogni scena, l'ultimo passaggio creativo di un film | [Percorso dell'immagine](01-image-pipeline.md#il-viaggio-di-un-film) |
 | **Colorimetro** (colorimeter) | Un piccolo sensore che si appoggia allo schermo e ne misura il colore | [Calibrazione](08-calibration.md#per-appassionati-che-vogliono-misurare) |
+| **Contenitore** (container) | Il tipo di file che tiene insieme immagini, suono e sottotitoli, come MP4 o MKV; non dice niente sulla qualità | [Codec](13-video-codecs.md#codec-contenitore-formato) |
 | **Contrasto** (contrast) | Quante volte il bianco è più luminoso del nero. Nei menu delle TV la parola indica di solito il livello del bianco | [Pannelli](09-tv-panels.md#va-o-ips) |
 | **Contrasto nativo** (native contrast) | Il contrasto di un LCD senza l'aiuto del local dimming | [Pannelli](09-tv-panels.md#va-o-ips) |
 | **CRI** | Indice di resa cromatica: quanto sono naturali i colori sotto una lampada, fino a 100 | [Stanza](10-room-and-distance.md#una-luce-dietro-la-tv) |
@@ -79,7 +82,7 @@ Vai a: [Numeri](#numeri) · [da A a B](#da-a-a-b) · [da C a D](#da-c-a-d) · [d
 | **Dolby Atmos** | Audio con le posizioni dei suoni, altezza compresa, che il tuo apparecchio distribuisce ai diffusori che hai | [Audio](06-audio.md#canali-e-oggetti) |
 | **Dolby Digital, Dolby Digital Plus** | Audio surround compresso: il primo per DVD, TV e cavi ottici, il secondo per lo streaming | [Audio](06-audio.md#i-formati) |
 | **Dolby TrueHD** | L'audio surround dei Blu-ray che non perde nulla dell'originale | [Audio](06-audio.md#i-formati) |
-| **Dolby Vision** | Un formato HDR che contiene istruzioni per ogni scena, per aiutare la TV a mostrarla | [HDR](04-hdr.md#hdr10-hdr10-dolby-vision) |
+| **Dolby Vision** | Un formato HDR che contiene istruzioni per ogni scena, per aiutare la TV a mostrarla | [Formati HDR](12-hdr-formats.md#dolby-vision) |
 | **Downmix** | Ridurre molti canali audio a pochi, per esempio un 5.1 ai due altoparlanti della TV | [Audio](06-audio.md#perché-i-dialoghi-si-capiscono-male) |
 | **DRC, modalità notte** (night mode) | Abbassare i suoni forti e alzare quelli deboli, per ascoltare a basso volume | [Audio](06-audio.md#loudness-perché-il-volume-sale-e-scende) |
 | **DTS, DTS-HD, DTS:X** | Una famiglia di formati surround, quasi sempre su disco: compresso, senza perdita e con le posizioni come l'Atmos | [Audio](06-audio.md#i-formati) |
@@ -115,9 +118,9 @@ Vai a: [Numeri](#numeri) · [da A a B](#da-a-a-b) · [da C a D](#da-c-a-d) · [d
 | **HDCP** | La protezione anticopia dell'HDMI. Per il 4K ogni apparecchio della catena deve avere la versione 2.2 | [Lettori](../settings/players.md#cavo-e-porta-hdmi) |
 | **HDR** | High dynamic range: un'immagine con alte luci più luminose, più colori e gradini più fini del video normale | [HDR](04-hdr.md#che-cosa-aggiunge-lhdr) |
 | **HDR10, HDR10+** | Due formati HDR: il primo ha una sola serie di istruzioni per tutto il film, il secondo le cambia a ogni scena | [HDR](04-hdr.md#hdr10-hdr10-dolby-vision) |
-| **HEVC (H.265)** | Il metodo di compressione video dei Blu-ray 4K e di quasi tutto lo streaming in 4K | [Percorso dell'immagine](01-image-pipeline.md#la-compressione-il-vero-collo-di-bottiglia) |
+| **HEVC (H.265)** | Il metodo di compressione video dei Blu-ray 4K e di quasi tutto lo streaming in 4K | [Codec](13-video-codecs.md#hevc-h265) |
 | **HGiG** | Un'opzione HDR per i videogiochi: ad adattare l'immagine allo schermo è la console, non la TV. Non è per i film | [Impostazioni](../settings/settings-explained.md#tone-mapping-hdr) |
-| **HLG** | La curva HDR fatta per la TV in diretta; funziona anche sugli schermi più vecchi | [HDR](04-hdr.md#le-curve) |
+| **HLG** | La curva HDR fatta per la TV in diretta; funziona anche sugli schermi più vecchi | [Formati HDR](12-hdr-formats.md#hlg) |
 | **ID pubblicità** (advertising ID) | Un numero che identifica la tua TV per gli inserzionisti; puoi azzerarlo o eliminarlo | [Privacy](07-privacy-acr.md#id-pubblicità) |
 | **IMAX** | Pellicola con un fotogramma circa dieci volte più grande del classico 35 mm, e i cinema costruiti per la sua immagine alta | [Formati](05-aspect-ratios.md#imax-e-i-film-che-cambiano-formato) |
 | **Impronta** (fingerprint) | Un codice breve calcolato dall'immagine o dal suono, usato per riconoscere che cosa stai guardando | [Privacy](07-privacy-acr.md#che-cosè-lacr) |
@@ -149,6 +152,7 @@ Vai a: [Numeri](#numeri) · [da A a B](#da-a-a-b) · [da C a D](#da-c-a-d) · [d
 | **Lux** | L'unità per la luce che cade su una superficie: circa 10 in uno studio di cinema, circa 100 in un soggiorno | [Stanza](10-room-and-distance.md#la-luce-nella-stanza) |
 | **Master** | Il film finito, da cui si ricavano tutte le versioni | [Percorso dell'immagine](01-image-pipeline.md#il-viaggio-di-un-film) |
 | **MaxCLL, MaxFALL** | Due numeri di un film HDR10: il suo punto più luminoso e il suo fotogramma più luminoso in media | [HDR](04-hdr.md#tone-mapping) |
+| **MEMC** | Motion estimation, motion compensation: il nome tecnico del *motion smoothing* | [Elaborazione](14-picture-processing.md#memc-il-motion-smoothing) |
 | **Metadati** (metadata) | Informazioni che viaggiano con il film e dicono alla TV come mostrarlo | [HDR](04-hdr.md#hdr10-hdr10-dolby-vision) |
 | **Micro RGB** | Un altro nome per *Mini-LED RGB* | [Pannelli](09-tv-panels.md#mini-led-rgb-e-micro-rgb) |
 | **MicroLED** | Uno schermo costosissimo, con un minuscolo LED per ogni punto di colore; non è un Mini-LED né un Micro RGB | [Pannelli](09-tv-panels.md#proiettori-laser-tv-e-microled) |
@@ -202,6 +206,7 @@ Vai a: [Numeri](#numeri) · [da A a B](#da-a-a-b) · [da C a D](#da-c-a-d) · [d
 | **Stop** | Un raddoppio della luce; serve a misurare la gamma dinamica | [HDR](04-hdr.md#le-curve) |
 | **Stutter** | Scatti regolari ma visibili nel movimento, perché un film ha solo 24 immagini al secondo | [Movimento](02-frame-rate-and-motion.md#judder-stutter-e-che-cosa-puoi-fare) |
 | **Super 35** | Girare con obiettivi normali su tutta la larghezza della pellicola 35 mm, poi ritagliare il formato finale | [Formati](05-aspect-ratios.md#come-un-film-largo-entra-in-una-pellicola-stretta) |
+| **Super risoluzione, SR** | Un upscaling che ridisegna più nitidi anche bordi e trame | [Elaborazione](14-picture-processing.md#super-risoluzione-e-ai-sr) |
 | **Temperatura colore** (color temperature) | L'impostazione che rende il bianco più caldo (giallino) o più freddo (tendente al blu) | [Impostazioni](../settings/settings-explained.md#temperatura-colore) |
 | **Tone mapping** | Il modo in cui la TV adatta un film troppo luminoso alla luce che riesce a dare | [HDR](04-hdr.md#tone-mapping) |
 | **Tone mapping dinamico** (dynamic tone mapping) | Un tone mapping che la TV cambia scena per scena: di solito più luminoso, meno fedele | [Impostazioni](../settings/settings-explained.md#tone-mapping-hdr) |
@@ -209,7 +214,9 @@ Vai a: [Numeri](#numeri) · [da A a B](#da-a-a-b) · [da C a D](#da-c-a-d) · [d
 | **Upscaling** (upscale) | Ingrandire un'immagine al computer: più pixel, nessun dettaglio vero in più | [Percorso dell'immagine](01-image-pipeline.md#4k-nativo-o-2k-ingrandito) |
 | **VA** | Schermi LCD con neri migliori, ma più deboli se li guardi di lato | [Pannelli](09-tv-panels.md#va-o-ips) |
 | **VIDAA** | Il sistema dei menu delle TV Hisense vendute in Europa | [Privacy](07-privacy-acr.md#disattivarlo-funziona) |
+| **VP9** | Il metodo gratuito di Google per comprimere il video, usato da YouTube per il 4K | [Codec](13-video-codecs.md#vp9) |
 | **VRR** | Frequenza di aggiornamento variabile: lo schermo segue la velocità di un videogioco, che cambia di continuo. Ai film non serve | [Movimento](02-frame-rate-and-motion.md#judder-stutter-e-che-cosa-puoi-fare) |
+| **VVC (H.266)** | Il successore dell'HEVC: richiede ancora meno dati, ma pochi apparecchi lo leggono | [Codec](13-video-codecs.md#vvc-h266) |
 | **WOLED** | Il tipo di OLED di quasi tutte le TV LG, Philips e Panasonic: luce bianca con filtri colorati | [Pannelli](09-tv-panels.md#colore) |
 | **YCbCr, RGB** | Due modi di inviare il colore via HDMI. Per i film di solito si usa YCbCr | [Lettori](../settings/players.md#che-cosa-fare) |
 | **Zona** (zone) | Un gruppo di LED di un LCD che si accende e si abbassa insieme | [Pannelli](09-tv-panels.md#perché-le-cose-luminose-hanno-un-alone) |

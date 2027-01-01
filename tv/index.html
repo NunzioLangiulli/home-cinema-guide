@@ -30,16 +30,18 @@
   header button { margin-left: .7rem; padding: .45rem .9rem; }
   header div { flex-shrink: 0; }
   main { display: flex; align-items: flex-start; }
-  #list { flex: 1 1 58%; margin: 0; padding: 0; list-style: none; }
+  #left { flex: 1 1 58%; }
+  #list { margin: 0; padding: 0; list-style: none; }
   #list button { display: flex; align-items: center; width: 100%; margin-bottom: 1.5vh; padding: 1.5vh 1.2rem; text-align: left; }
   #list b { flex-shrink: 0; width: 2.4rem; height: 2.4rem; margin-right: 1.1rem; border-radius: 50%; background: var(--accent); color: var(--on-accent); font-size: 1.3rem; line-height: 2.4rem; text-align: center; }
   #list strong { display: block; font-size: 1.25rem; line-height: 1.3; }
   #list small { display: block; font-size: .95rem; color: var(--soft); }
   #notes { flex: 1 1 42%; padding-left: 4vw; }
-  #notes h2 { margin: 0 0 .4rem; font-size: 1.15rem; }
+  #trust { padding-top: 1vh; }
+  #trust h2, #notes h2 { margin: 0 0 .4rem; font-size: 1.15rem; }
   #notes ol, #notes ul { margin: 0 0 1.2rem; padding-left: 1.4rem; }
   #notes li { margin-bottom: .45rem; }
-  #notes p { margin: 0 0 .9rem; }
+  #trust p, #notes p { margin: 0 0 .9rem; }
 
   #viewer { position: fixed; top: 0; left: 0; z-index: 9; width: 100%; height: 100%; overflow: hidden; background: #000; }
   #viewer[hidden], #bar[hidden], #viewer img[hidden], #viewer video[hidden], #bar p[hidden] { display: none; }
@@ -68,6 +70,7 @@
   </div>
 </header>
 <main>
+  <div id="left">
   <ul id="list">
     <li><button type="button" data-file="1-black-level"><b>1</b><span>
       <strong><span lang="en">Black level</span><span lang="it">Livello del nero</span></strong>
@@ -85,6 +88,12 @@
       <strong><span lang="en">Shape</span><span lang="it">Proporzioni</span></strong>
       <small><span lang="en">A check: the circle must be round.</span><span lang="it">Un controllo: il cerchio deve essere rotondo.</span></small></span></button></li>
   </ul>
+  <section id="trust">
+    <h2><span lang="en">Can you trust it?</span><span lang="it">Ci si può fidare?</span></h2>
+    <p lang="en"><strong>For a quick check, not as a reference.</strong> A TV's browser may change black, white or sharpness. In pattern 3 the white line must be on all four sides, and the thinnest lines separate. In pattern 1 the bars −2 and −1 must appear when you raise the black level. If one fails, use a USB stick.</p>
+    <p lang="it"><strong>Per un controllo veloce, non come riferimento.</strong> Il browser della TV può cambiare nero, bianco o nitidezza. Nell'immagine 3 la riga bianca deve essere su tutti e quattro i lati, e le righe più sottili separate. Nell'immagine 1 le barre −2 e −1 devono comparire quando alzi il livello del nero. Se manca qualcosa, usa una chiavetta USB.</p>
+  </section>
+  </div>
   <section id="notes">
     <h2><span lang="en">Before you start</span><span lang="it">Prima di cominciare</span></h2>
     <ol lang="en">
@@ -104,13 +113,12 @@
     <ul lang="it">
       <li><strong>Sinistra, destra:</strong> altre immagini. <strong>OK:</strong> pulsanti. <strong>Indietro:</strong> questo elenco.</li>
     </ul>
-    <h2><span lang="en">Can you trust it?</span><span lang="it">Ci si può fidare?</span></h2>
-    <p lang="en">A TV's browser may change black, white or sharpness. We have not tested this page on a real TV yet. If a USB stick gives another result, trust the stick.</p>
-    <p lang="en">Bars below 0 never there? Lower the black level until 2 % disappears, then raise it until you just see it.</p>
-    <p lang="it">Il browser della TV può cambiare nero, bianco o nitidezza. Non abbiamo ancora provato questa pagina su una TV vera. Se con la chiavetta USB il risultato è diverso, fidati della chiavetta.</p>
-    <p lang="it">Le barre sotto lo 0 non compaiono mai? Abbassa il livello del nero finché il 2 % sparisce, poi alzalo finché lo vedi appena.</p>
-    <p lang="en">Step by step, on your phone: <a href="../wiki/08-calibration/#by-eye-patterns-for-black-level-and-sharpness">how to read the patterns</a> · <a href="../tvs/">your TV's menus</a></p>
-    <p lang="it">Passo per passo, sul telefono: <a href="../it/wiki/08-calibration/#immagini-di-prova-per-nero-e-nitidezza">come leggere le immagini</a> · <a href="../it/tvs/">i menu della tua TV</a></p>
+    <p lang="en"><strong>Bars below 0 never there?</strong> Lower the black level until 2 % disappears, then raise it until you just see it.</p>
+    <p lang="it"><strong>Le barre sotto lo 0 non compaiono mai?</strong> Abbassa il livello del nero finché il 2 % sparisce, poi alzalo finché lo vedi appena.</p>
+    <p lang="en">Step by step, on your phone: <a href="../wiki/08-calibration/#by-eye-patterns-for-black-level-and-sharpness">how to read the patterns</a> · <a href="../tvs/">your TV's menus</a> · <a href="../wiki/16-test-files/">files for HDR, codecs and sound</a></p>
+    <p lang="it">Passo per passo, sul telefono: <a href="../it/wiki/08-calibration/#immagini-di-prova-per-nero-e-nitidezza">come leggere le immagini</a> · <a href="../it/tvs/">i menu della tua TV</a> · <a href="../it/wiki/16-test-files/">file per HDR, codec e audio</a></p>
+    <p lang="en">We have not tested this page on a real TV yet.</p>
+    <p lang="it">Non abbiamo ancora provato questa pagina su una TV vera.</p>
   </section>
 </main>
 

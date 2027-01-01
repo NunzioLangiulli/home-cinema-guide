@@ -330,10 +330,12 @@ La differenza si sente? ❓ Non abbiamo trovato prove in cieco pubblicate che co
 | **Dolby TrueHD** | Senza perdita, può portare l'Atmos | 18 Mbps ([Dolby](https://professional.dolby.com/tv/dolby-truehd/)) | Blu-ray |
 | **Dolby AC-4** | Con perdita, può portare l'Atmos | Variabile; circa il 50 % più efficiente del Dolby Digital Plus, dice [Dolby](https://professional.dolby.com/siteassets/technologies/dolbt_atmos_ac-4_whitepaper.pdf) | Trasmissioni più recenti e dispositivi mobili ❓ |
 | **DTS** | Con perdita, 5.1 | 1,5 Mbps ([ETSI](https://www.etsi.org/deliver/etsi_ts/102100_102199/102114/01.06.01_60/ts_102114v010601p.pdf)) | DVD, Blu-ray |
-| **DTS-HD Master Audio** | Senza perdita, può portare il DTS:X | Circa 24,5 Mbps ❓ | Blu-ray |
+| **DTS-HD Master Audio** | Senza perdita, può portare il DTS:X | 24,5 Mbps ([DTS](https://www.fast-and-wide.com/images/stories/White_papers/dts_hd_whitepaper.pdf)) | Blu-ray |
 | **PCM** | Non compresso | 36,9 Mbps per il 7.1 a 192 kHz (calcolato) | Dischi, console, file da studio |
 
 **Atmos e DTS:X non sono codec.** Sono informazioni in più che viaggiano dentro uno dei formati qui sopra.
+
+**Per saperne di più:** la storia, i punti forti e deboli di ognuno, e che cosa fare quando un formato non arriva, sono in [I formati audio, uno per uno](15-audio-formats.md). Per scoprire che cosa riproducono davvero la TV, il box e la soundbar, usa i [file di prova audio](16-test-files.md#file-audio).
 
 **Eclipsa Audio** è un rivale più recente e aperto, creato da Google e Samsung. Funziona sulle [TV Samsung dal 2025](https://news.samsung.com/uk/samsung-brings-eclipsa-audio-3d-technology-developed-with-google-to-2025-tvs-and-soundbars), e le TV LG del 2026 sanno riprodurre il formato su cui si basa ([What Hi-Fi](https://www.whathifi.com/tv-home-cinema/televisions/lgs-latest-oled-tvs-include-an-alternative-to-dolby-atmos-made-by-its-biggest-rival)). Si trova soprattutto su YouTube, quindi per i film non cambia ancora niente. 💬
 
@@ -344,8 +346,8 @@ Nello streaming il DTS:X è più raro. Disney+ lo usa da maggio 2024 per i suoi 
 
 - ⚠️ "Il TrueHD non era compatibile con gli apparecchi vecchi, il DTS-HD sì" ([video 26:23](https://youtu.be/SNwoI6531us?t=1583)) è vero a metà. Una traccia DTS-HD contiene un nucleo DTS normale, che i vecchi decoder sanno leggere. Una traccia TrueHD non ce l'ha, quindi i Blu-ray devono affiancarle una traccia Dolby Digital ([High-Def Digest](https://www.highdefdigest.com/news/show/High-Def_FAQ_Blu-ray_and_HD_DVD_Audio_Explained/1064); anche [Dolby](https://professional.dolby.com/tv/dolby-truehd/) descrive una traccia di accompagnamento a 640 kbps). In un modo o nell'altro, gli apparecchi vecchi suonano.
 - I 6,1 Mbps del Dolby Digital Plus si ricavano dal campo che indica la dimensione dei suoi blocchi: 2048 parole da 16 bit ogni 256 campioni a 48 kHz = 6,144 Mbps.
-- 🎬 Sui DVD il DTS poteva usare 1,5 Mbps, quasi quattro volte il Dolby Digital ([video 25:18](https://youtu.be/SNwoI6531us?t=1518)). ❓ Si dice che molti DVD usino per il DTS la metà (754 kbps); non abbiamo una fonte.
-- ❓ I 24,5 Mbps del DTS-HD Master Audio sono citati ovunque; non li abbiamo trovati in un documento DTS.
+- 🎬 Sui DVD il DTS poteva usare 1,5 Mbps, quasi quattro volte il Dolby Digital ([video 25:18](https://youtu.be/SNwoI6531us?t=1518)). ✅ Molti DVD usavano la metà, 768 kbps, per risparmiare spazio ([documento tecnico DTS](https://www.fast-and-wide.com/images/stories/White_papers/dts_hd_whitepaper.pdf), 2006).
+- ✅ I 24,5 Mbps del DTS-HD Master Audio sono il limite su Blu-ray; su HD DVD era 18 ([documento tecnico DTS](https://www.fast-and-wide.com/images/stories/White_papers/dts_hd_whitepaper.pdf)).
 - **File da studio.** L'Atmos per i cinema e per i master da studio viaggia come IAB (immersive audio bitstream, [SMPTE ST 2098-2](https://pub.smpte.org/latest/st2098-2/st2098-2-2022.pdf)). Nel formato master IMF deve essere a 24 bit e non compresso ([SMPTE ST 2067-201](https://pub.smpte.org/pub/st2067-201/index.html), letto solo un estratto dal motore di ricerca).
 
 </details>

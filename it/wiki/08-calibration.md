@@ -76,6 +76,8 @@ Livello del nero, livello del bianco e nitidezza si possono regolare a occhio. D
 
 **[Scarica tutte le immagini di prova (ZIP)](../../assets/patterns/home-cinema-patterns.zip)**, oppure una alla volta. Usa il video; l'immagine fissa serve solo se il video non parte.
 
+Le trovi anche nel **[pacchetto di prova](https://nunziolangiulli.github.io/home-cinema-guide/assets/test-pack/home-cinema-test-pack.zip)** completo, insieme ai file per HDR, codec, movimento e audio ([che cosa contiene](16-test-files.md)).
+
 | Immagine di prova | Che cosa regola | Video | Immagine fissa |
 |---|---|---|---|
 | 1. Livello del nero | *Livello del nero* ([altri nomi](#1-livello-del-nero)) | [MP4](../../assets/patterns/1-black-level.mp4) | [PNG](../../assets/patterns/1-black-level.png) |
@@ -86,16 +88,23 @@ Livello del nero, livello del bianco e nitidezza si possono regolare a occhio. D
 
 ### Come portarle sulla TV
 
-1. Copia i file su una chiavetta USB, inseriscila nella TV e apri il lettore multimediale.
+1. Copia i file su una chiavetta USB, inseriscila nella TV e apri il lettore multimediale. Su una TV o un box Android puoi anche [mandarli nella memoria interna via Wi-Fi](16-test-files.md#come-mettere-i-file-sulla-tv-o-sul-box).
 2. Avvia il video. Dura un minuto: se il lettore lo permette, imposta la ripetizione.
 3. **Controlla la modalità immagine.** Il lettore può usarne una sua. Scegli quella che usi per i film.
 4. Prepara la stanza come quando guardi un film: luci basse o spente.
 5. Regola mentre l'immagine di prova è sullo schermo.
 6. Se la TV ha impostazioni separate per ogni ingresso, copia i valori sugli altri. La prova più affidabile è quella fatta con il lettore o il box con cui guardi i film, se riesce ad aprire i file.
 
-**Non hai una chiavetta USB?** Apri questo indirizzo nel browser web della TV: **[nunziolangiulli.github.io/home-cinema-guide/tv](https://nunziolangiulli.github.io/home-cinema-guide/tv/)**. Mostra gli stessi video a schermo intero, con pulsanti grandi per il telecomando. Scrivilo una volta, poi salvalo tra i preferiti.
+**Prima di fidarti di quello che vedi, fai quattro controlli:**
 
-❓ Non abbiamo provato quella pagina su una TV vera. Il browser della TV può usare una sua modalità immagine, e può cambiare nero, bianco o nitidezza. Se con la chiavetta il risultato è diverso, fidati della chiavetta.
+- [ ] La modalità immagine è quella che usi per i film.
+- [ ] Nell'immagine 3 la riga bianca più esterna si vede su tutti e quattro i lati.
+- [ ] Nell'immagine 3 le righe da 1 pixel sono righe separate e non un grigio uniforme.
+- [ ] Nell'immagine 1 le barre −2 e −1 compaiono quando alzi il livello del nero. Se non compaiono mai, usa la barra del 2 %.
+
+**Non hai una chiavetta USB? Solo per un controllo veloce:** apri questo indirizzo nel browser web della TV: **[nunziolangiulli.github.io/home-cinema-guide/tv](https://nunziolangiulli.github.io/home-cinema-guide/tv/)**. Mostra gli stessi video a schermo intero, con pulsanti grandi per il telecomando. Scrivilo una volta, poi salvalo tra i preferiti.
+
+⚠️ **Non usarla come riferimento.** Il browser della TV può usare una sua modalità immagine, tagliare le barre sotto il nero, ridimensionare l'immagine o cambiarne i colori. I quattro controlli ti dicono se lo fa. Se con la chiavetta il risultato è diverso, fidati della chiavetta. ❓ Non abbiamo provato la pagina su una TV vera.
 
 ⚠️ Queste immagini di prova sono per i video normali (SDR). Non fanno passare la TV in HDR.
 

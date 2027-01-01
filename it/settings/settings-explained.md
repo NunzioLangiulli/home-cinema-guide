@@ -70,6 +70,8 @@ Esempi di nomi: *TruMotion* (LG), *Impostazioni nitidezza schermo* (Samsung, in 
 
 **Se senza questa funzione i film vanno a scatti,** prima controlla che il lettore invii i film [alla loro velocità](#adattare-fotogrammi-e-intervallo-dinamico). Se i movimenti lenti della cinepresa ti danno ancora fastidio, prova il livello **più basso**: *Movimento Cinematico* su LG, *Judder Reduction* da 1 a 3 su Samsung, *Fluidità (Film)* su Sony. Inventa dei fotogrammi, ma pochi. È una scelta tua, non un errore.
 
+**Controlla** con *pan-24* e *faults-60* dei [file di prova](../wiki/16-test-files.md#file-del-movimento): il secondo mostra che aspetto ha ogni difetto.
+
 Alcune TV hanno anche una voce come *LED Motion Clear* o *Clear Motion*. Spegne per un istante la luce dello schermo tra un fotogramma e l'altro. Il movimento sembra più nitido, ma l'immagine diventa più scura e può sfarfallare. Per i film lasciala disattivata.
 
 <details markdown="1">
@@ -180,6 +182,8 @@ Esempi di nomi: *Livello del nero* (LG, Panasonic; su TCL *Black Level*), *Inten
 
 Se le ombre sono troppo scure solo quando le lampade sono accese, non toccare questa impostazione. Usa il [gamma](#gamma).
 
+**Controlla** con *black-words*, nei [file di prova](../wiki/16-test-files.md#controlla-le-impostazioni-in-dieci-passi).
+
 <details markdown="1">
 <summary>Per esperti: lo standard, e le immagini senza barre sotto il nero</summary>
 
@@ -228,6 +232,8 @@ Se la voce è grigia e non puoi cambiarla, non devi fare nulla. Samsung la rende
 **Come si controlla.** Con la nostra [immagine per il bianco](../wiki/08-calibration.md#2-livello-del-bianco), tutte le barre fino al **98 %** devono essere visibili. Se una si confonde con il bianco, abbassa *Contrasto* finché ricompare.
 
 In HDR lascialo al valore di fabbrica, di solito il massimo.
+
+**Controlla** con *white-words*, nei [file di prova](../wiki/16-test-files.md#controlla-le-impostazioni-in-dieci-passi).
 
 <details markdown="1">
 <summary>Per esperti: codici e dominanti</summary>
@@ -347,6 +353,8 @@ Calcolo nostro; il modello e i suoi limiti sono in [I pannelli delle TV](../wiki
 
 **Come si giudica.** Guarda una scena notturna con i sottotitoli bianchi, a luci spente, dal tuo solito posto.
 
+**Controlla** con *local-dimming-hdr*, nei [file di prova](../wiki/16-test-files.md#controlla-le-impostazioni-in-dieci-passi).
+
 <details markdown="1">
 <summary>Per esperti: eccezioni e nomi simili</summary>
 
@@ -364,7 +372,7 @@ Calcolo nostro; il modello e i suoi limiti sono in [I pannelli delle TV](../wiki
 
 **Che cosa scegliere:** Disattiva per tutti, in qualsiasi stanza. Colore e tinta restano al valore neutro, di solito a metà della scala. Lo spazio colore resta su *Auto*.
 
-**Che cosa fanno.** È una famiglia di funzioni che "migliorano" l'immagine scena per scena. I nomi sono molti, i tipi pochi:
+**Che cosa fanno.** È una famiglia di funzioni che "migliorano" l'immagine scena per scena. I nomi sono molti, i tipi pochi ([come funzionano AI-PQ, AI-SR e MEMC](../wiki/14-picture-processing.md)):
 
 | Tipo | Esempi di nomi | Che cosa fa a un film |
 |---|---|---|
@@ -386,6 +394,8 @@ Calcolo nostro; il modello e i suoi limiti sono in [I pannelli delle TV](../wiki
 - la *super risoluzione*, per i DVD e le sorgenti molto morbide. 💬
 
 In una stanza luminosa, prima di usare qualsiasi ottimizzatore del contrasto, prova la [luminosità del pannello](#luminosità-del-pannello) e il [gamma 2.2](#gamma).
+
+**Controlla** con *noise-reduction-24* e *constant-center*, nei [file di prova](../wiki/16-test-files.md#controlla-le-impostazioni-in-dieci-passi).
 
 <details markdown="1">
 <summary>Per esperti: fonti, strisce e grana</summary>
@@ -438,6 +448,8 @@ Disegno nostro.
 **Se le lasci disattivate.** I movimenti lenti della cinepresa avanzano a piccoli scatti, e i film normali vengono mostrati come se fossero HDR, con colori e luminosità strani.
 
 Quando parte un film lo schermo può diventare nero per un secondo o due. È il cambio di formato, non un guasto.
+
+**Controlla** con *pan-24* e *pan-25* (passi regolari) e *sdr-no-badge* (nessun logo HDR), nei [file di prova](../wiki/16-test-files.md#controlla-le-impostazioni-in-dieci-passi). Tutti gli altri modi di adattare i fotogrammi sono [qui](../wiki/02-frame-rate-and-motion.md#tutti-i-modi-di-far-entrare-24-immagini-in-una-tv).
 
 <details markdown="1">
 <summary>Per esperti: l'esempio dell'Apple TV, il QMS, e perché il VRR non è la risposta</summary>

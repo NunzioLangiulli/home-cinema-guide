@@ -14,7 +14,7 @@
 | Audio | Automatico su un box per lo streaming; *Bitstream* su un lettore di dischi | Surround e Atmos arrivano alla [soundbar o al sintoamplificatore](../wiki/06-audio.md#impostazioni-pratiche) |
 | App e abbonamento | Il piano con il 4K, e il consumo dati su Alto o Automatico | I piani più economici spesso si fermano a 1080p |
 
-Poi fai partire un film che sai essere in HDR. Per un attimo la TV dovrebbe mostrare un simbolo HDR o Dolby Vision. Se non compare, vai a [Perché il film è in SDR, in HD o in stereo?](#perché-il-film-è-in-sdr-in-hd-o-in-stereo)
+Poi fai partire un film che sai essere in HDR. Per un attimo la TV dovrebbe mostrare un simbolo HDR o Dolby Vision. Per provare tutti i formati, uno per volta, usa i [file di prova](../wiki/16-test-files.md). Se non compare, vai a [Perché il film è in SDR, in HD o in stereo?](#perché-il-film-è-in-sdr-in-hd-o-in-stereo)
 
 Vai al tuo apparecchio: [app della TV](#le-app-della-tv) · [Apple TV 4K](#apple-tv-4k) · [Google TV](#google-tv-streamer-e-chromecast) · [Fire TV](#amazon-fire-tv) · [NVIDIA Shield](#nvidia-shield) · [Roku](#roku) · [lettori di dischi](#lettori-blu-ray-4k) · [PlayStation 5](#playstation-5) · [Xbox](#xbox-series-x-e-s) · [computer](#computer) · [Sky e NOW](#sky-e-now)
 
@@ -88,6 +88,23 @@ Qui non ci sono cavi HDMI né box da impostare: l'app e la TV sono lo stesso app
 ✅ È l'app che deve chiedere il cambio. Lo dice il testo stesso dei menu di Android ([codice sorgente di Android](https://android.googlesource.com/platform/packages/apps/TvSettings/+/refs/heads/main/Settings/res/values/strings.xml)). Nel 2023 Netflix è stata la prima grande app a farlo, mentre Disney+, Prime Video e Apple TV non lo facevano ancora ([What Hi-Fi](https://www.whathifi.com/news/netflixs-latest-update-on-google-and-android-tvs-adds-this-highly-requested-picture-setting)). ❓ Non abbiamo trovato un elenco più recente.
 
 Le TV con Google TV integrato usano lo stesso sistema, ma ogni marca può cambiare i nomi dei menu.
+
+### Che cosa sa leggere un Google TV Streamer
+
+Così sai quali risultati dei nostri [file di prova](../wiki/16-test-files.md) sono normali.
+
+| | Dovrebbe funzionare | È normale se non va |
+|---|---|---|
+| **Video** | ✅ H.264, HEVC, VP9 e AV1, fino al 4K a 60 ([elenco di Google per chi fa app](https://developers.google.com/cast/docs/media)) | Il VVC: Google non lo elenca |
+| **HDR** | ✅ HDR10, HDR10+, HLG e Dolby Vision ([Google](https://support.google.com/chromecast/answer/3046409?hl=en)) | I formati che mancano alla **tua TV**. Le TV LG non hanno l'HDR10+; alcune non hanno il Dolby Vision |
+| **Audio** | ✅ Dolby Digital, Dolby Digital Plus, Dolby Atmos ([Google](https://support.google.com/chromecast/answer/3046409?hl=en)) | TrueHD e tutti i DTS così come sono: Google non li elenca. Kodi può decodificarli e mandare PCM; se arrivano tutti i canali non è verificato ❓ |
+| **Film a 24** | Passi regolari in *pan-24*, con Kodi e *Adjust display refresh rate* attivo | Passi zoppicanti in un'app che non chiede il cambio |
+
+⚠️ **Atmos:** l'[elenco di Google per chi fa app](https://developers.google.com/cast/docs/media) aggiunge *no passthrough*. Che cosa arrivi a una soundbar non l'abbiamo verificato ❓: apri uno dei [filmati Atmos](../wiki/16-test-files.md#che-cosa-il-pacchetto-non-può-contenere) e leggi il suo display.
+
+✅ Con il metodo abituale di Android, un cambio di frequenza richiede sia l'impostazione sia la richiesta dell'app ([Android per sviluppatori](https://developer.android.com/media/optimize/performance/frame-rate)). Quindi un filmato regolare in Kodi non dimostra che lo siano tutte le app. Confronta: avvia un film nell'app e leggi la frequenza sulla schermata informativa della TV.
+
+❓ Non abbiamo provato questo box di persona. La tabella mette insieme quello che Google dichiara.
 
 ## Amazon Fire TV
 

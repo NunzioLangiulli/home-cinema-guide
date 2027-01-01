@@ -48,6 +48,64 @@ You do not always need a 120 Hz TV: many 60 Hz sets can drop to 48 Hz for films.
 
 </details>
 
+## Every way to fit 24 pictures into a TV
+
+Somebody always has to adapt the film to the screen: the service, the box or the TV. Each has its own way, and each way leaves its own mark.
+
+![Chart with nine timelines of the same fifth of a second. In a 60 Hz signal, and for films also at 50 Hz, some pictures stay longer than others; at a matching frequency all last the same; motion smoothing fills the gaps with invented pictures; blending mixes two pictures; black frames alternate with pictures; a lost picture leaves the one before on the screen for twice as long](../assets/charts/motion-methods.svg)
+
+### Find yours with two clips
+
+Play [pan-24](../assets/test-pack/4-motion/pan-24.mp4) from our [test files](16-test-files.md#motion-files), then compare it with [faults-60](../assets/test-pack/4-motion/faults-60.mp4), which shows five faults one after the other.
+
+| What you see in the pan | What is happening | What to change |
+|---|---|---|
+| Small steps, all equal | The film arrives and is shown as it is | Nothing |
+| Uneven steps, like fault 1 | 24 pictures in a 60 Hz signal | Box: *match frame rate*. *Real Cinema*, *Film mode* or *CineMotion* on the TV repair it only on some models |
+| Even steps, but two small hitches a second | 24 pictures in a 50 Hz signal, common in Europe | Box: *match frame rate* |
+| Steps even at 24 and uneven at 25, like fault 2 | 25 pictures in a 60 Hz signal | Box: *match frame rate*, or 50 Hz by hand while you watch |
+| As smooth as a live broadcast, like fault 3 | Motion smoothing | Turn it off, or use the lowest step |
+| Double edges, like fault 4 | Two pictures mixed, or black frames | Another player or app; turn off *black frame insertion* |
+| A sudden jump now and then, like fault 5 | Lost pictures | Internal memory instead of USB or Wi-Fi; another player; restart |
+| One single hitch every 40 seconds or so | A film at 23.976 sent as 24 | Nothing: it is harmless |
+
+### The methods, one by one
+
+| Method | Who does it | How it works | Judgment for films |
+|---|---|---|---|
+| **Even repetition** | TV | Each picture is shown 2, 3 or 5 times: 24 at 48, 72 or 120 Hz; 25 at 50 or 100 | The ideal: nothing is added |
+| **3:2 pulldown** | Box or service | Pictures are shown 3 and 2 times in turn, to fill 60 Hz | Uneven, but many TVs can repair it |
+| **24 into 50** | Box | Each picture is shown twice, but two a second are shown three times | Two small hitches a second: change the frequency |
+| **25 into 60** | Box | Pictures are shown 3, 2, 3, 2 and 2 times | Uneven, and no TV tested by RTINGS repairs it fully |
+| **Frequency change** (*match frame rate*) | Box, if the app asks | The signal itself becomes 24, 50 or 60 Hz | The best answer. The screen may go black for a second or two |
+| **QMS** | Box and TV together | The same change, without the black screen | As good, more comfortable. Both devices must have it |
+| **VRR** | Console or computer and TV | The screen waits for each picture | Made for games; for films, match the frame rate instead |
+| **Film mode** (*Real Cinema*, *CineMotion*) | TV | On many TVs it recognizes the 3:2 pattern and shows the 24 originals evenly. Others, such as LG's UN7300, do it only when they receive 24 Hz ([RTINGS](https://www.rtings.com/tv/reviews/lg/un7300/settings)) | On, but change the frequency first |
+| **Speed change** | Service or channel, some players | 24 is played at 25, 4 % faster; or 23.976 at 24, 0.1 % faster | Even motion. The first shortens the film and raises the voices |
+| **Blending** | Converters, some apps | Two neighboring pictures are mixed into one | Blurred, double edges. Avoid |
+| **Motion smoothing** (interpolation, [MEMC](14-picture-processing.md#memc-motion-smoothing)) | TV, some boxes | New pictures are calculated between the real ones | Smooth, but no longer the film. Off |
+| **Black frames** (BFI, *LED Motion Clear*) | TV | The light goes off for an instant between pictures | Sharper movement, darker picture. Off |
+| **Lost pictures** | Nobody on purpose | A slow device skips a picture | A fault: remove the cause |
+
+✅ The two conditions of the box: with Android's usual method, a change with a black screen needs **your setting** and **the app's request** ([Android for developers](https://developer.android.com/media/optimize/performance/frame-rate)). So the setting can be right and a film can still move unevenly, because of the app. Some players, such as Kodi, have a setting of their own.
+
+✅ QMS keeps the picture on while only the frame rate changes, by using the mechanism of VRR ([HDMI Licensing Administrator](https://www.hdmi.org/spec21sub/quickmediaswitching)).
+
+<details markdown="1">
+<summary>For experts: the numbers behind the methods</summary>
+
+- **3:2.** 60 ÷ 24 = 2.5. Pictures stay for 50.0 and 33.3 ms in turn: the unevenness repeats 12 times a second.
+- **25 into 60.** 60 ÷ 25 = 2.4. The pattern 3, 2, 3, 2, 2 takes 200 ms, so a small jolt comes back five times a second. A chip can recognize this pattern too, but none of the TVs that RTINGS compared removed the judder completely.
+- **24 into 50.** 50 − 2 × 24 = 2. Twice a second a picture stays for 60 ms instead of 40. The other way out is speed: 24 played at 25 is 4.2 % faster, and every picture lasts 40 ms. ✅ Kodi can do it with *Sync playback to display*, which turns the passthrough of sound off ([Kodi](https://kodi.wiki/view/Settings/Player/Videos)).
+- **23.976 and 24.** Many streaming films run at 24,000 ÷ 1,001 pictures a second. If the box sends exactly 24 Hz, one picture is shown twice every 1,001 ÷ 24 = 41.7 seconds. Our [pan-23.976-long](../assets/test-pack/4-motion/pan-23.976-long.mp4) lasts 90 seconds, long enough to catch it.
+- **60 and 50.** A clip at 60 sent in a 50 Hz signal loses ten pictures a second. Before you trust *faults-60*, check that the TV receives 60 Hz.
+- **Film mode** works by comparing neighboring pictures and looking for the regular trace of the copies ([US patent 8,619,187](https://patents.google.com/patent/US8619187B2/en)). It can lose the rhythm for a moment, so it is a second choice after the frequency change.
+- **Interpolation, how much is invented.** At 60 Hz only one picture in five comes from the film: positions 0, 2, 4… of the film fall on positions 0, 5, 10… of the screen. At 120 Hz the real ones are again one in five.
+- **Black frames and 24.** At 60 flashes a second each film picture flashes two or three times. Your eye follows the movement and keeps moving between the flashes, so the same picture lands on two or three places of the retina: double or triple edges. 💬 With one flash per picture the edges would be single, but 24 flashes a second would flicker unbearably. ✅ The gain in sharpness and the loss of light are described by [TV Technology](https://www.tvtechnology.com/opinions/hd-monitors). ✅ On LG and Samsung OLEDs, with this function on, the TV no longer removes judder unless you add motion smoothing ([RTINGS](https://www.rtings.com/tv/tests/motion/24p)).
+- **Measure it with a phone.** In the *pan* clips one cell lights for each picture. Film them in slow motion and count how many frames of the phone each cell stays on. Or take a photo with an exposure of one second, with the phone resting on something: equal cells mean even motion; cells in turn brighter and darker mean 3:2.
+
+</details>
+
 ## Interpolation and the soap opera effect
 
 Motion smoothing guesses pictures that were never filmed and puts them between the real ones. Movement becomes fluid, and films start to look like live TV. The name comes from soap operas, which were shot on video at 50 or 60 pictures per second 🎬 ([video 07:39](https://youtu.be/CFol4HFxVec?t=459)).

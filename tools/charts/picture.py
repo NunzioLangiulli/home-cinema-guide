@@ -215,5 +215,58 @@ def cadence_chart():
                  T("How long each film frame stays on the screen", "Quanto resta sullo schermo ogni fotogramma del film"), 330, b)
 
 
+def held(rate, hz, span=200):
+    """Film pictures shown by a screen that only repeats them: (start, length, picture), in milliseconds."""
+    ticks = [n * rate // hz for n in range(round(span * hz / 1000))]
+    return [(ticks.index(k) * 1000 / hz, ticks.count(k) * 1000 / hz, k) for k in sorted(set(ticks))]
+
+
+def motion_rows():
+    """The same fifth of a second of a pan, treated in nine ways: (name, [(start, length, label, kind, tip)])."""
+    def plain(rate, hz):
+        pieces = held(rate, hz)
+        uneven = len({round(d, 3) for _, d, _ in pieces[:-1]}) > 1
+        longest = max(d for _, d, _ in pieces)
+        return [(t, d, "ABCDEF"[k], "f2" if uneven and d == longest else "f1", "") for t, d, k in pieces]
+    sixty = 1000 / 60
+    film = 1000 / 24
+    return (
+        (T("24 in 60 Hz: 3 and 2 times", "24 in 60 Hz: 3 e 2 volte"), plain(24, 60)),
+        (T("24 in 50 Hz: 2 times, but two a second 3 times", "24 in 50 Hz: 2 volte, ma due al secondo 3 volte"), plain(24, 50)),
+        (T("25 in 60 Hz: 3, 2, 3, 2, 2", "25 in 60 Hz: 3, 2, 3, 2, 2"), plain(25, 60)),
+        (T("24 in 24, 48, 72 or 120 Hz: even", "24 in 24, 48, 72 o 120 Hz: regolare"), plain(24, 120)),
+        (T("25 in 50 Hz: even", "25 in 50 Hz: regolare"), plain(25, 50)),
+        (T("Motion smoothing: most pictures are invented", "Interpolazione: quasi tutte le immagini sono inventate"),
+         [(n * sixty, sixty, "ABCDEF"[n * 2 // 5] if n % 5 == 0 else "", "f1" if n % 5 == 0 else "f3",
+           "" if n % 5 == 0 else T("Invented picture", "Immagine inventata")) for n in range(12)]),
+        (T("Blending: two pictures in one", "Fusione: due immagini in una"),
+         [(n * sixty, sixty, "ABCDEF"[n * 2 // 5] + ("+" + "ABCDEF"[n * 2 // 5 + 1] if n % 5 else ""), "f1" if n % 5 == 0 else "f2", "") for n in range(12)]),
+        (T("Black frames between pictures, here at 120 Hz", "Fotogrammi neri fra le immagini, qui a 120 Hz"),
+         [(n * 1000 / 120, 1000 / 120, "", "black" if n % 2 else "f1", T("Black", "Nero") if n % 2 else "") for n in range(24)]),
+        (T("A lost picture: C is missing, B stays twice as long", "Un'immagine persa: manca C, B resta il doppio"),
+         [(0, film, "A", "f1", ""), (film, 2 * film, "B", "f2", ""), (3 * film, film, "D", "f1", ""), (4 * film, 200 - 4 * film, "E", "f1", "")]),
+    )
+
+
+def motion_chart():
+    left, w, total = 18, 444, 200
+    b = []
+    for row, (name, pieces) in enumerate(motion_rows()):
+        y = 82 + row * 50
+        b.append(text(left, y - 6, name, "ink"))
+        for t, d, label, kind, tip in pieces:
+            d = min(d, total - t)
+            x0, x1 = left + t / total * w, left + (t + d) / total * w
+            gap = 0 if kind == "black" else 1
+            tip = tip or T(f"Picture {label or 'on'}: {d:.1f} ms", f"Immagine {label or 'accesa'}: {num(d, '.1f')} ms")
+            b.append(f'<g><title>{tip}</title><rect class="{kind}" x="{x0 + gap:.1f}" y="{y}" width="{x1 - x0 - 2 * gap:.1f}" height="20" rx="{0 if kind == "black" else 3}"/>'
+                     + (text((x0 + x1) / 2, y + 14.5, label, "on" + kind[1], "middle") if label else "") + "</g>")
+    y = 82 + 9 * 50 - 8
+    for x, kind, label in ((left, "f1", T("Picture of the film", "Immagine del film")), (left + 150, "f2", T("Too long, or mixed", "Troppo lunga, o mista")), (left + 310, "f3", T("Invented", "Inventata"))):
+        b.append(f'<rect class="{kind}" x="{x}" y="{y - 10}" width="12" height="12" rx="3"/>' + text(x + 18, y, label))
+    return chart(T("Nine ways to show the same pan", "Nove modi di mostrare la stessa panoramica"),
+                 T("A fifth of a second. Each letter is a picture of the film", "Un quinto di secondo. Ogni lettera è un'immagine del film"), 540, b)
+
+
 CHARTS = {"gamut": gamut_chart, "gamma": gamma_chart, "pq-curve": pq_chart,
-          "tone-mapping": tone_chart, "cadence": cadence_chart}
+          "tone-mapping": tone_chart, "cadence": cadence_chart, "motion-methods": motion_chart}

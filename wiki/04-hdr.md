@@ -88,6 +88,8 @@ For films they all use PQ. The difference is the extra information (**metadata**
 
 **What to do:** with the TV's own apps, nothing. The TV and the service agree on the best format both support. On a disc player, on an NVIDIA Shield or in the Netflix app, check that Dolby Vision or HDR is on ([Players](../settings/players.md)). Keep the right picture mode active in each format, because TVs store them separately.
 
+**More:** history, strong and weak points and a full comparison, HLG included, are in [HDR formats, one by one](12-hdr-formats.md). The [HDR test files](16-test-files.md#hdr-files) show which formats your TV really uses.
+
 **In Europe Disney+ is a special case:** in 2026 it lost Dolby Vision, and on many devices 4K and HDR too, in eleven countries, Italy included ([details](../settings/players.md#which-plan-gives-4k-hdr-and-atmos)).
 
 <details markdown="1">

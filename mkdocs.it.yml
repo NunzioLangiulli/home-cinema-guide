@@ -50,6 +50,11 @@ nav:
       - Pannelli delle TV: wiki/09-tv-panels.md
       - Stanza e distanza: wiki/10-room-and-distance.md
       - Luoghi comuni alla prova: wiki/11-popular-claims.md
+      - I formati HDR, uno per uno: wiki/12-hdr-formats.md
+      - I codec video, uno per uno: wiki/13-video-codecs.md
+      - L'elaborazione dell'immagine: wiki/14-picture-processing.md
+      - I formati audio, uno per uno: wiki/15-audio-formats.md
+      - File di prova: wiki/16-test-files.md
   - Fonti:
       - Bibliografia: sources/bibliography.md
   - Contribuire: CONTRIBUTING.md

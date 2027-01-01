@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="hc-chart" viewBox="0 0 480 290" width="480" height="290" role="img" aria-label="The sound is decoded once: where?. The display of the soundbar tells you which path is in use">
+<style>
+.hc-chart{--c-bg:#ffffff;--c-ink:#17233a;--c-mute:#56627a;--c-grid:#dde3ec;--c-1:#2075d6;--c-2:#f47230;--c-3:#00b894;font-family:Inter,system-ui,"Segoe UI",Roboto,sans-serif}
+@media screen and (prefers-color-scheme:dark){.hc-chart{--c-bg:#10131b;--c-ink:#eceef5;--c-mute:#a3abbd;--c-grid:#2a3040;--c-1:#2675d8;--c-2:#e76624;--c-3:#00a888}}
+.hc-chart .bg{fill:var(--c-bg)}
+.hc-chart text{fill:var(--c-mute);font-size:12.5px}
+.hc-chart .title{fill:var(--c-ink);font-size:15px;font-weight:600}
+.hc-chart .ink{fill:var(--c-ink);font-weight:600}
+.hc-chart .clear{paint-order:stroke;stroke:var(--c-bg);stroke-width:4px;stroke-linejoin:round}
+.hc-chart .on1{fill:#ffffff;font-weight:600}
+.hc-chart .on2{fill:#1a1005;font-weight:600}
+.hc-chart .grid{stroke:var(--c-grid);stroke-width:1;fill:none}
+.hc-chart .line{stroke-width:2;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.hc-chart .hit{fill:transparent}
+.hc-chart .s1{stroke:var(--c-1)}.hc-chart .s2{stroke:var(--c-2)}.hc-chart .s3{stroke:var(--c-3)}
+.hc-chart .f1{fill:var(--c-1)}.hc-chart .f2{fill:var(--c-2)}.hc-chart .f3{fill:var(--c-3)}
+.hc-chart .outline{stroke:var(--c-mute);stroke-width:1.5;fill:none}
+.hc-chart .ink-dot{fill:var(--c-ink)}
+.hc-chart .soft1{fill:var(--c-1);opacity:.18}.hc-chart .soft2{fill:var(--c-2);opacity:.18}.hc-chart .soft3{fill:var(--c-3);opacity:.18}
+.hc-chart .panel{fill:var(--c-grid)}.hc-chart .black{fill:#000000}.hc-chart .white{fill:#ffffff}
+.hc-chart .dash{stroke-dasharray:5 4}
+.hc-chart .dot{stroke:var(--c-bg);stroke-width:2}
+</style>
+<rect class="bg" width="480" height="290" rx="12"/>
+<text x="18.0" y="28.0" class="title" text-anchor="start">The sound is decoded once: where?</text><text x="18.0" y="47.0" text-anchor="start">The display of the soundbar tells you which path is in use</text>
+<text x="18.0" y="78.0" class="ink" text-anchor="start">1. Decoding in the player</text>
+<rect class="panel" x="18" y="92" width="78" height="62" rx="8"/><text x="57.0" y="119.0" class="ink" text-anchor="middle">Film</text><text x="57.0" y="136.0" text-anchor="middle">Atmos</text>
+<path class="line s3" d="M100.0 123.0L134.0 123.0"/><path class="f3" d="M141 123l-9 -5v10z"/>
+<rect class="panel" x="146" y="92" width="92" height="62" rx="8"/><text x="192.0" y="119.0" class="ink" text-anchor="middle">TV or box</text><text x="192.0" y="136.0" text-anchor="middle">decodes</text>
+<path class="line s1" d="M242.0 123.0L294.0 123.0"/><path class="f1" d="M301 123l-9 -5v10z"/>
+<text x="271.0" y="112.0" text-anchor="middle">PCM</text>
+<rect class="panel" x="306" y="92" width="166" height="62" rx="8"/><text x="389.0" y="119.0" class="ink" text-anchor="middle">Soundbar</text><text x="389.0" y="136.0" text-anchor="middle">shows PCM</text>
+<text x="18.0" y="196.0" class="ink" text-anchor="start">2. Passthrough</text>
+<rect class="panel" x="18" y="210" width="78" height="62" rx="8"/><text x="57.0" y="237.0" class="ink" text-anchor="middle">Film</text><text x="57.0" y="254.0" text-anchor="middle">Atmos</text>
+<path class="line s3" d="M100.0 241.0L134.0 241.0"/><path class="f3" d="M141 241l-9 -5v10z"/>
+<rect class="panel" x="146" y="210" width="92" height="62" rx="8"/><text x="192.0" y="237.0" class="ink" text-anchor="middle">TV or box</text><text x="192.0" y="254.0" text-anchor="middle">passes it on</text>
+<path class="line s3" d="M242.0 241.0L294.0 241.0"/><path class="f3" d="M301 241l-9 -5v10z"/>
+<text x="271.0" y="230.0" text-anchor="middle">original</text>
+<rect class="panel" x="306" y="210" width="166" height="62" rx="8"/><text x="389.0" y="237.0" class="ink" text-anchor="middle">Soundbar</text><text x="389.0" y="254.0" text-anchor="middle">decodes, shows Atmos</text>
+</svg>

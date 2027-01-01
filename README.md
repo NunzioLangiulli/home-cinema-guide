@@ -28,6 +28,7 @@ On GitHub? The [website version](https://nunziolangiulli.github.io/home-cinema-g
 - [Names by brand](settings/names-by-brand.md): what your brand calls each setting
 - [Players and streaming boxes](settings/players.md): Apple TV, Google TV, Fire TV, disc players, consoles, cables, and which plan gives 4K
 - [Test patterns](wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness): our own, free, for a USB stick or [the TV's browser](https://nunziolangiulli.github.io/home-cinema-guide/tv/)
+- [Test files](wiki/16-test-files.md): one [ZIP](https://nunziolangiulli.github.io/home-cinema-guide/assets/test-pack/home-cinema-test-pack.zip) to see which HDR formats, codecs and sound formats your TV, box and soundbar really play, and to check your settings in ten steps
 
 **Understand (the wiki)**
 
@@ -42,6 +43,11 @@ On GitHub? The [website version](https://nunziolangiulli.github.io/home-cinema-g
 9. [TV panels](wiki/09-tv-panels.md): LCD, Mini-LED and OLED, what each does well, burn-in, how to choose
 10. [Room, distance and light](wiki/10-room-and-distance.md): where to put the TV, the sofa and the lamps
 11. [Popular claims, checked](wiki/11-popular-claims.md): what you hear in shops and videos, true or false
+12. [HDR formats, one by one](wiki/12-hdr-formats.md): HDR10, HDR10+, Dolby Vision and HLG, history and comparison
+13. [Video codecs, one by one](wiki/13-video-codecs.md): from MPEG-2 to AV1 and VVC
+14. [Picture processing](wiki/14-picture-processing.md): super resolution, AI-SR, AI-PQ and motion smoothing (MEMC)
+15. [Audio formats, one by one](wiki/15-audio-formats.md): Dolby, DTS, PCM and the others, decoding and passthrough
+16. [Test files](wiki/16-test-files.md): your settings checked in ten steps, what each file shows, how to copy it to the TV, and where to find Atmos and DTS:X clips
 
 **Look things up**
 

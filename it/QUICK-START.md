@@ -103,9 +103,11 @@ Un'**immagine di prova** è un'immagine semplice, fatta di barre e linee, che mo
 
 1. Da un computer scarica [le nostre immagini di prova](../assets/patterns/home-cinema-patterns.zip) ed estrai i file.
 2. Copia i video su una chiavetta USB e inseriscila nella TV.
-3. Aprili con il lettore multimediale della TV. **Controlla la modalità immagine:** deve essere quella scelta al livello 1.
+3. Aprili con il lettore multimediale della TV. **Controlla la modalità immagine:** deve essere quella scelta al livello 1. Poi fai gli altri tre dei [quattro controlli](wiki/08-calibration.md#come-portarle-sulla-tv).
 
-Non hai una chiavetta o un computer? Apri sulla TV [le nostre immagini per il browser della TV](https://nunziolangiulli.github.io/home-cinema-guide/tv/): i video sono gli stessi, ma il browser può cambiare un po' l'immagine. Oppure usa due immagini simili [in un video di YouTube](wiki/08-calibration.md#le-stesse-prove-su-youtube) che puoi aprire sulla TV: sono un po' meno precise.
+Non hai una chiavetta o un computer? Apri sulla TV [le nostre immagini per il browser della TV](https://nunziolangiulli.github.io/home-cinema-guide/tv/): i video sono gli stessi, ma vanno bene solo per un controllo veloce, perché il browser può cambiare l'immagine. Oppure usa due immagini simili [in un video di YouTube](wiki/08-calibration.md#le-stesse-prove-su-youtube) che puoi aprire sulla TV: sono un po' meno precise.
+
+Vuoi provare anche HDR, codec, movimento e audio? Scarica tutto il [pacchetto di prova](https://nunziolangiulli.github.io/home-cinema-guide/assets/test-pack/home-cinema-test-pack.zip) e segui [la sua pagina](wiki/16-test-files.md).
 
 Segui i passaggi **in quest'ordine**, con la luce che hai di solito. I primi tre usano le nostre immagini.
 

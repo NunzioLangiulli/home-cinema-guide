@@ -76,6 +76,8 @@ Black level, white level and sharpness can be set by eye. You only have to say w
 
 **[Download all the patterns (ZIP)](../assets/patterns/home-cinema-patterns.zip)**, or one at a time. Use the video, and the picture only if the video does not play.
 
+They are also in the larger **[test pack](https://nunziolangiulli.github.io/home-cinema-guide/assets/test-pack/home-cinema-test-pack.zip)**, together with files for HDR, codecs, motion and sound ([what is in it](16-test-files.md)).
+
 | Pattern | What it sets | Video | Picture |
 |---|---|---|---|
 | 1. Black level | *Black level* ([other names](#1-black-level)) | [MP4](../assets/patterns/1-black-level.mp4) | [PNG](../assets/patterns/1-black-level.png) |
@@ -86,16 +88,23 @@ Black level, white level and sharpness can be set by eye. You only have to say w
 
 ### Put them on your TV
 
-1. Copy the files to a USB stick, plug it into the TV and open the TV's media player.
+1. Copy the files to a USB stick, plug it into the TV and open the TV's media player. On an Android TV or box you can also [send them to its memory over Wi-Fi](16-test-files.md#put-the-files-on-the-tv-or-box).
 2. Play the video. It lasts one minute: set the player to repeat if it can.
 3. **Check the picture mode.** The player may use its own one. Pick the mode you use for films.
 4. Set the room as you watch films: lights low or off.
 5. Adjust while the pattern is on the screen.
 6. If your TV keeps separate settings for each input, copy the values to the other inputs. The player or box you watch films with is the best place to test, if it can open the files.
 
-**No USB stick?** Open this address in the TV's web browser: **[nunziolangiulli.github.io/home-cinema-guide/tv](https://nunziolangiulli.github.io/home-cinema-guide/tv/)**. It shows the same videos in full screen, with large buttons for the remote. Type it once, then save it as a favorite.
+**Before you trust what you see, do four checks:**
 
-❓ We have not tried that page on a real TV. A TV's browser may use its own picture mode, and may change black, white or sharpness. If the stick gives another result, trust the stick.
+- [ ] The picture mode is the one you use for films.
+- [ ] In pattern 3, the outer white line is visible on all four sides.
+- [ ] In pattern 3, the 1-pixel lines are separate lines and not flat gray.
+- [ ] In pattern 1, the bars −2 and −1 appear when you raise the black level. If they never do, use the 2 % bar.
+
+**No USB stick? A quick check only.** Open this address in the TV's web browser: **[nunziolangiulli.github.io/home-cinema-guide/tv](https://nunziolangiulli.github.io/home-cinema-guide/tv/)**. It shows the same videos in full screen, with large buttons for the remote. Type it once, then save it as a favorite.
+
+⚠️ **Don't use it as your reference.** A TV's browser may use its own picture mode, cut off the bars below black, scale the picture or change its colors. The four checks tell you whether it does. If the stick gives another result, trust the stick. ❓ We have not tried the page on a real TV.
 
 ⚠️ These patterns are for normal video (SDR). They do not switch the TV to HDR.
 

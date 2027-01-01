@@ -28,6 +28,7 @@ Stai leggendo su GitHub? La [versione sul sito](https://nunziolangiulli.github.i
 - [Nomi delle impostazioni per marca](settings/names-by-brand.md): come la tua marca chiama ogni impostazione
 - [Lettori e box per lo streaming](settings/players.md): Apple TV, Google TV, Fire TV, lettori di dischi, console, cavi, e quale abbonamento dà il 4K
 - [Immagini di prova](wiki/08-calibration.md#immagini-di-prova-per-nero-e-nitidezza): le nostre, gratuite, da mettere su una chiavetta USB o da aprire [nel browser della TV](https://nunziolangiulli.github.io/home-cinema-guide/tv/)
+- [File di prova](wiki/16-test-files.md): uno [ZIP](https://nunziolangiulli.github.io/home-cinema-guide/assets/test-pack/home-cinema-test-pack.zip) per vedere quali formati HDR, codec e formati audio riproducono davvero la TV, il box e la soundbar, e per controllare le impostazioni in dieci passi
 
 **Capire (la wiki)**
 
@@ -42,6 +43,11 @@ Stai leggendo su GitHub? La [versione sul sito](https://nunziolangiulli.github.i
 9. [I pannelli delle TV](wiki/09-tv-panels.md): LCD, Mini-LED e OLED, i punti forti di ciascuno, il burn-in, come scegliere
 10. [Stanza, distanza e luce](wiki/10-room-and-distance.md): dove mettere la TV, il divano e le lampade
 11. [Luoghi comuni alla prova](wiki/11-popular-claims.md): quello che si sente nei negozi e nei video, vero o falso
+12. [I formati HDR, uno per uno](wiki/12-hdr-formats.md): HDR10, HDR10+, Dolby Vision e HLG, storia e confronto
+13. [I codec video, uno per uno](wiki/13-video-codecs.md): dall'MPEG-2 all'AV1 e al VVC
+14. [L'elaborazione dell'immagine](wiki/14-picture-processing.md): super risoluzione, AI-SR, AI-PQ e motion smoothing (MEMC)
+15. [I formati audio, uno per uno](wiki/15-audio-formats.md): Dolby, DTS, PCM e gli altri, decodifica e passthrough
+16. [File di prova](wiki/16-test-files.md): le tue impostazioni controllate in dieci passi, che cosa mostra ogni file, come copiarlo sulla TV e dove trovare i filmati in Atmos e DTS:X
 
 **Consultare**
 

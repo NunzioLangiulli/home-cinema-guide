@@ -330,10 +330,12 @@ Can you hear the difference? ❓ We found no published blind test of TrueHD agai
 | **Dolby TrueHD** | Lossless, can carry Atmos | 18 Mbps ([Dolby](https://professional.dolby.com/tv/dolby-truehd/)) | Blu-ray |
 | **Dolby AC-4** | Lossy, can carry Atmos | Varies; about 50 % more efficient than Dolby Digital Plus, says [Dolby](https://professional.dolby.com/siteassets/technologies/dolbt_atmos_ac-4_whitepaper.pdf) | Newer broadcasts and mobile devices ❓ |
 | **DTS** | Lossy, 5.1 | 1.5 Mbps ([ETSI](https://www.etsi.org/deliver/etsi_ts/102100_102199/102114/01.06.01_60/ts_102114v010601p.pdf)) | DVD, Blu-ray |
-| **DTS-HD Master Audio** | Lossless, can carry DTS:X | About 24.5 Mbps ❓ | Blu-ray |
+| **DTS-HD Master Audio** | Lossless, can carry DTS:X | 24.5 Mbps ([DTS](https://www.fast-and-wide.com/images/stories/White_papers/dts_hd_whitepaper.pdf)) | Blu-ray |
 | **PCM** | Uncompressed | 36.9 Mbps for 7.1 at 192 kHz (calculated) | Discs, consoles, studio files |
 
 **Atmos and DTS:X are not codecs.** They are extra information that travels inside one of the formats above.
+
+**More:** history, strong and weak points of each one, and what to do when a format does not arrive, are in [Audio formats, one by one](15-audio-formats.md). To find out what your TV, box and soundbar really play, use the [sound test files](16-test-files.md#sound-files).
 
 **Eclipsa Audio** is a newer, open rival made by Google and Samsung. It works on [Samsung TVs from 2025](https://news.samsung.com/uk/samsung-brings-eclipsa-audio-3d-technology-developed-with-google-to-2025-tvs-and-soundbars), and LG's 2026 TVs can play the format behind it ([What Hi-Fi](https://www.whathifi.com/tv-home-cinema/televisions/lgs-latest-oled-tvs-include-an-alternative-to-dolby-atmos-made-by-its-biggest-rival)). You meet it mostly on YouTube, so for films it changes nothing yet. 💬
 
@@ -344,8 +346,8 @@ DTS:X is rarer in streaming. Disney+ has used it since May 2024 for its IMAX Enh
 
 - ⚠️ "TrueHD was not backward compatible, DTS-HD was" ([video 26:23](https://youtu.be/SNwoI6531us?t=1583)) is half the story. A DTS-HD track contains a normal DTS core that old decoders can play. A TrueHD track has none, so Blu-rays must also carry a Dolby Digital track next to it ([High-Def Digest](https://www.highdefdigest.com/news/show/High-Def_FAQ_Blu-ray_and_HD_DVD_Audio_Explained/1064); [Dolby](https://professional.dolby.com/tv/dolby-truehd/) also describes a 640 kbps companion). Either way, old equipment gets sound.
 - The 6.1 Mbps of Dolby Digital Plus follows from the size field in its frames: 2048 words of 16 bits every 256 samples at 48 kHz = 6.144 Mbps.
-- 🎬 On DVD, DTS could use 1.5 Mbps, almost four times as much as Dolby Digital ([video 25:18](https://youtu.be/SNwoI6531us?t=1518)). ❓ Many DVDs are said to use half that rate for DTS (754 kbps); we have no source for it.
-- ❓ The 24.5 Mbps for DTS-HD Master Audio is quoted everywhere; we did not find it in a DTS document.
+- 🎬 On DVD, DTS could use 1.5 Mbps, almost four times as much as Dolby Digital ([video 25:18](https://youtu.be/SNwoI6531us?t=1518)). ✅ Many DVDs used half that rate, 768 kbps, to save space ([DTS white paper](https://www.fast-and-wide.com/images/stories/White_papers/dts_hd_whitepaper.pdf), 2006).
+- ✅ The 24.5 Mbps of DTS-HD Master Audio are the limit on Blu-ray; on HD DVD it was 18 ([DTS white paper](https://www.fast-and-wide.com/images/stories/White_papers/dts_hd_whitepaper.pdf)).
 - **Studio files.** Atmos for cinemas and for studio masters travels as IAB (immersive audio bitstream, [SMPTE ST 2098-2](https://pub.smpte.org/latest/st2098-2/st2098-2-2022.pdf)). In the IMF master format it must be 24-bit and uncompressed ([SMPTE ST 2067-201](https://pub.smpte.org/pub/st2067-201/index.html), search excerpt only).
 
 </details>

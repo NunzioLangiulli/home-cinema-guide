@@ -14,3 +14,7 @@ __pycache__/
 # Local knowledge graph (graphify), not published
 graphify-out/
 .graphifyignore
+
+# Made by the site build, too large for the repository
+assets/test-pack/*.zip
+assets/test-pack/heavy/

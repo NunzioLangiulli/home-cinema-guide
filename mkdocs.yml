@@ -101,6 +101,11 @@ nav:
       - TV panels: wiki/09-tv-panels.md
       - Room and distance: wiki/10-room-and-distance.md
       - Popular claims, checked: wiki/11-popular-claims.md
+      - HDR formats, one by one: wiki/12-hdr-formats.md
+      - Video codecs, one by one: wiki/13-video-codecs.md
+      - Picture processing: wiki/14-picture-processing.md
+      - Audio formats, one by one: wiki/15-audio-formats.md
+      - Test files: wiki/16-test-files.md
   - Sources:
       - Bibliography: sources/bibliography.md
   - Contributing: CONTRIBUTING.md

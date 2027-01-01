@@ -24,6 +24,8 @@ Jump to: [Numbers](#numbers) · [A to B](#a-to-b) · [C to D](#c-to-d) · [E to 
 | **Academy ratio** | The 1.37 shape, almost square, that Hollywood agreed on in 1932 | [Aspect ratios](05-aspect-ratios.md#a-short-history-of-aspect-ratios) |
 | **ACR** | Automatic content recognition: the TV works out what you are watching, HDMI included, and tells a server | [Privacy](07-privacy-acr.md#what-acr-is) |
 | **Advertising ID** | A number that identifies your TV to advertisers; you can reset or delete it | [Privacy](07-privacy-acr.md#advertising-id) |
+| **AI-PQ** | The TV recognizes the scene and changes color, brightness and sharpness by itself; PQ here means *picture quality* | [Processing](14-picture-processing.md#ai-pq) |
+| **AI-SR** | Super resolution done by a neural network: it guesses detail that the file does not have | [Processing](14-picture-processing.md#super-resolution-and-ai-sr) |
 | **ALLM** | Auto low latency mode: a console tells the TV to switch to its game mode. Not needed for films | [A Sony TV page](../tvs/sony-bravia-3-2024.md) |
 | **Anamorphic** | A lens that squeezes a wide picture onto narrower film; a second lens widens it again in the cinema | [Aspect ratios](05-aspect-ratios.md#how-a-wide-film-fits-on-narrow-film) |
 | **APL** | Average picture level: how bright the whole picture is on average. A high one makes many TVs dim themselves (see *ABL*) | [TV panels](09-tv-panels.md#brightness-a-small-lamp-or-a-snowy-field) |
@@ -31,8 +33,8 @@ Jump to: [Numbers](#numbers) · [A to B](#a-to-b) · [C to D](#c-to-d) · [E to 
 | **Aspect ratio** | The width of a picture divided by its height, such as 1.78 or 2.39 | [Aspect ratios](05-aspect-ratios.md#why-there-are-bars) |
 | **Atmos** | See *Dolby Atmos* | [Audio](06-audio.md#channels-and-objects) |
 | **AV receiver** | The box that decodes surround sound and powers the speakers | [Audio](06-audio.md#practical-settings) |
-| **AV1** | A newer way to compress video, used by some streaming services | [Image pipeline](01-image-pipeline.md#remasters-grain-and-ai) |
-| **AVC (H.264)** | The way video is compressed on most HD Blu-rays; it needs more data than HEVC for the same quality | [Image pipeline](01-image-pipeline.md#compression-the-real-bottleneck) |
+| **AV1** | A newer, free way to compress video, used by Netflix, YouTube and Prime Video | [Codecs](13-video-codecs.md#av1) |
+| **AVC (H.264)** | The way video is compressed on most HD Blu-rays; it needs more data than HEVC for the same quality | [Codecs](13-video-codecs.md#h264-avc) |
 | **Backlight** | The lamp behind an LCD screen. OLED screens have none | [TV panels](09-tv-panels.md#two-ways-to-make-a-picture) |
 | **Banding** | Visible stripes where a sky or a shadow should change smoothly, caused by too few steps or too much compression | [Image pipeline](01-image-pipeline.md#banding-is-not-a-gamut-problem) |
 | **Bass management** | Sending the deep bass of all the speakers to the subwoofer | [Audio](06-audio.md#the-subwoofer) |
@@ -40,7 +42,7 @@ Jump to: [Numbers](#numbers) · [A to B](#a-to-b) · [C to D](#c-to-d) · [E to 
 | **Bias light** | A dim, neutral light on the wall behind the TV; it makes blacks look deeper | [Room](10-room-and-distance.md#a-light-behind-the-tv) |
 | **Bit depth** | How many steps each color has. 8 bits give 219 steps from black to white, 10 bits give 876 | [Image pipeline](01-image-pipeline.md#banding-is-not-a-gamut-problem) |
 | **Bitrate** | How much data the film uses each second, in megabits (Mbps) | [Image pipeline](01-image-pipeline.md#compression-the-real-bottleneck) |
-| **Bitstream, passthrough** | Sending the original coded sound untouched, so that the soundbar or receiver decodes it | [Audio](06-audio.md#practical-settings) |
+| **Bitstream, passthrough** | Sending the original coded sound untouched, so that the soundbar or receiver decodes it | [Audio formats](15-audio-formats.md#decode-or-pass-on) |
 | **Black level** | How dark the TV shows black. Too high turns black gray, too low hides detail in the shadows | [Settings](../settings/settings-explained.md#brightness-black-point) |
 | **Blooming** | See *Halo* | [TV panels](09-tv-panels.md#why-bright-things-have-a-halo) |
 | **BT.1886** | The standard that says how bright each step of a normal (SDR) picture should be: close to gamma 2.4 | [Color](03-color.md#24-or-22) |
@@ -57,10 +59,11 @@ Jump to: [Numbers](#numbers) · [A to B](#a-to-b) · [C to D](#c-to-d) · [E to 
 | **Chroma subsampling** | Storing color with less detail than brightness, because the eye hardly notices (see *4:4:4*) | [Image pipeline](01-image-pipeline.md#chroma-subsampling-444-422-420) |
 | **Chromatic adaptation** | Your eyes getting used to the light around them, until its color looks white | [Color](03-color.md#why-the-eye-cant-judge-white) |
 | **CMS** | Color management system: TV controls that correct each main color one by one. Use them only with a meter or an app | [Calibration](08-calibration.md#what-calibrating-means) |
-| **Codec** | The method used to compress picture or sound, such as HEVC or Dolby Digital | [Image pipeline](01-image-pipeline.md#compression-the-real-bottleneck) |
+| **Codec** | The method used to compress picture or sound, such as HEVC or Dolby Digital | [Codecs](13-video-codecs.md) |
 | **Color crosstalk** | On RGB Mini-LED TVs, a small detail taking the color of the light behind it | [TV panels](09-tv-panels.md#rgb-mini-led-and-micro-rgb) |
 | **Color temperature** | The TV setting that makes white warmer (yellowish) or cooler (bluish) | [Settings](../settings/settings-explained.md#color-temperature) |
 | **Colorimeter** | A small sensor, hung on the screen, that measures its color | [Calibration](08-calibration.md#for-enthusiasts-who-want-to-measure) |
+| **Container** | The file type that holds picture, sound and subtitles, such as MP4 or MKV; it says nothing about quality | [Codecs](13-video-codecs.md#codec-container-format) |
 | **Contrast** | How many times brighter white is than black. In TV menus the word usually means the level of white | [TV panels](09-tv-panels.md#va-or-ips) |
 | **CRI** | Color rendering index: how natural colors look under a lamp, up to 100 | [Room](10-room-and-distance.md#a-light-behind-the-tv) |
 | **Crossover** | The pitch below which the subwoofer takes over, usually 80 Hz | [Audio](06-audio.md#the-subwoofer) |
@@ -78,7 +81,7 @@ Jump to: [Numbers](#numbers) · [A to B](#a-to-b) · [C to D](#c-to-d) · [E to 
 | **Dolby Atmos** | Sound with positions, heights included, that your device sends to the speakers you have | [Audio](06-audio.md#channels-and-objects) |
 | **Dolby Digital, Dolby Digital Plus** | Compressed surround sound: the first for DVD, TV and optical cables, the second for streaming | [Audio](06-audio.md#the-formats) |
 | **Dolby TrueHD** | Surround sound on Blu-ray that loses nothing of the original | [Audio](06-audio.md#the-formats) |
-| **Dolby Vision** | An HDR format that carries instructions for each scene, to help the TV show it | [HDR](04-hdr.md#hdr10-hdr10-dolby-vision) |
+| **Dolby Vision** | An HDR format that carries instructions for each scene, to help the TV show it | [HDR formats](12-hdr-formats.md#dolby-vision) |
 | **Downmix** | Squeezing many sound channels into fewer, for example 5.1 into the two speakers of a TV | [Audio](06-audio.md#why-dialogue-is-hard-to-understand) |
 | **DRC, night mode** | Making loud sounds quieter and quiet ones louder, so that you can listen at low volume | [Audio](06-audio.md#loudness-why-the-volume-jumps) |
 | **DTS, DTS-HD, DTS:X** | A family of surround formats, mostly on discs: compressed, lossless, and with positions like Atmos | [Audio](06-audio.md#the-formats) |
@@ -117,9 +120,9 @@ Jump to: [Numbers](#numbers) · [A to B](#a-to-b) · [C to D](#c-to-d) · [E to 
 | **HDMI black level (range)** | The setting that makes player and TV agree on which numbers mean black and white | [Settings](../settings/settings-explained.md#hdmi-black-level-range) |
 | **HDR** | High dynamic range: a picture with brighter highlights, more colors and finer steps than normal video | [HDR](04-hdr.md#what-hdr-adds) |
 | **HDR10, HDR10+** | Two HDR formats: the first has one set of instructions for the whole film, the second changes them by scene | [HDR](04-hdr.md#hdr10-hdr10-dolby-vision) |
-| **HEVC (H.265)** | The way video is compressed on 4K Blu-ray and most 4K streams | [Image pipeline](01-image-pipeline.md#compression-the-real-bottleneck) |
+| **HEVC (H.265)** | The way video is compressed on 4K Blu-ray and most 4K streams | [Codecs](13-video-codecs.md#hevc-h265) |
 | **HGiG** | An HDR option for video games: the console, not the TV, fits the picture to the screen. Not for films | [Settings](../settings/settings-explained.md#hdr-tone-mapping) |
-| **HLG** | The HDR curve made for live TV; it also works on older screens | [HDR](04-hdr.md#the-curves) |
+| **HLG** | The HDR curve made for live TV; it also works on older screens | [HDR formats](12-hdr-formats.md#hlg) |
 | **IMAX** | Film with a frame about ten times larger than classic 35 mm, and the cinemas built for its tall picture | [Aspect ratios](05-aspect-ratios.md#imax-and-films-that-change-shape) |
 | **Interpolation** | See *Motion smoothing* | [Motion](02-frame-rate-and-motion.md#interpolation-and-the-soap-opera-effect) |
 | **IPS, ADS** | LCD screens that look good from the side but have grayer blacks | [TV panels](09-tv-panels.md#va-or-ips) |
@@ -147,6 +150,7 @@ Jump to: [Numbers](#numbers) · [A to B](#a-to-b) · [C to D](#c-to-d) · [E to 
 | **Match content** | A player setting that sends each film as it is, in its own frame rate and brightness format | [Players](../settings/players.md#why-the-player-matters) |
 | **Matrix encoding** | An older way to hide four sound channels inside two | [Audio](06-audio.md#a-short-history) |
 | **MaxCLL, MaxFALL** | Two numbers in an HDR10 film: its brightest point and its brightest frame on average | [HDR](04-hdr.md#tone-mapping) |
+| **MEMC** | Motion estimation, motion compensation: the technical name of *motion smoothing* | [Processing](14-picture-processing.md#memc-motion-smoothing) |
 | **Metadata** | Information that travels with the film and tells the TV how to show it | [HDR](04-hdr.md#hdr10-hdr10-dolby-vision) |
 | **Micro RGB** | Another name for *RGB Mini-LED* | [TV panels](09-tv-panels.md#rgb-mini-led-and-micro-rgb) |
 | **MicroLED** | A very expensive screen with a tiny LED for each point of color; not the same as Mini-LED or Micro RGB | [TV panels](09-tv-panels.md#projectors-laser-tv-and-microled) |
@@ -202,13 +206,16 @@ Jump to: [Numbers](#numbers) · [A to B](#a-to-b) · [C to D](#c-to-d) · [E to 
 | **Stop** | A doubling of light; a way to count dynamic range | [HDR](04-hdr.md#the-curves) |
 | **Stutter** | Even but visible steps in movement, because a film has only 24 pictures per second | [Motion](02-frame-rate-and-motion.md#judder-stutter-and-what-you-can-do) |
 | **Super 35** | Filming with normal lenses on the full width of 35 mm film, then cropping to the final shape | [Aspect ratios](05-aspect-ratios.md#how-a-wide-film-fits-on-narrow-film) |
+| **Super resolution (SR)** | Upscaling that also redraws edges and textures sharper | [Processing](14-picture-processing.md#super-resolution-and-ai-sr) |
 | **Tone mapping** | How a TV fits a film that is too bright for it into the light it can give | [HDR](04-hdr.md#tone-mapping) |
 | **TV-led, player-led** | Who fits a Dolby Vision film to the screen: the TV, or the player | [Players](../settings/players.md#4k-blu-ray-players) |
 | **Upfiring speaker** | A speaker that bounces sound off the ceiling, to imitate one above you | [Audio](06-audio.md#atmos-in-practice) |
 | **Upscale** | Enlarging a picture by computer: more pixels, no more real detail | [Image pipeline](01-image-pipeline.md#native-4k-or-upscaled-2k) |
 | **VA** | LCD screens with better blacks, but weaker when seen from the side | [TV panels](09-tv-panels.md#va-or-ips) |
 | **VIDAA** | The menu system of Hisense TVs sold in Europe | [Privacy](07-privacy-acr.md#does-turning-it-off-work) |
+| **VP9** | Google's free way to compress video, used by YouTube for 4K | [Codecs](13-video-codecs.md#vp9) |
 | **VRR** | Variable refresh rate: the screen follows the changing speed of a video game. Films do not need it | [Motion](02-frame-rate-and-motion.md#judder-stutter-and-what-you-can-do) |
+| **VVC (H.266)** | The successor of HEVC: it needs even less data, but few devices play it | [Codecs](13-video-codecs.md#vvc-h266) |
 | **White balance** | Correcting white and grays until they have no tint | [Calibration](08-calibration.md#what-calibrating-means) |
 | **WOLED** | The OLED type of most LG, Philips and Panasonic TVs: white light with color filters | [TV panels](09-tv-panels.md#color) |
 | **YCbCr, RGB** | Two ways to send color over HDMI. YCbCr is the usual one for films | [Players](../settings/players.md#what-to-do) |

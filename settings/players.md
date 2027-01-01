@@ -14,7 +14,7 @@
 | Sound | Automatic on a streaming box; *Bitstream* on a disc player | Surround and Atmos reach your [soundbar or receiver](../wiki/06-audio.md#practical-settings) |
 | App and plan | The plan with 4K, and data use on High or Automatic | The cheaper plans often stop at 1080p |
 
-Then play a film you know is in HDR. Your TV should show an HDR or Dolby Vision badge for a moment. If it doesn't, go to [Why does my film play in SDR, HD or stereo?](#why-does-my-film-play-in-sdr-hd-or-stereo)
+Then play a film you know is in HDR. Your TV should show an HDR or Dolby Vision badge for a moment. To try every format, one at a time, use the [test files](../wiki/16-test-files.md). If it doesn't, go to [Why does my film play in SDR, HD or stereo?](#why-does-my-film-play-in-sdr-hd-or-stereo)
 
 Jump to your device: [TV apps](#the-tvs-own-apps) · [Apple TV 4K](#apple-tv-4k) · [Google TV](#google-tv-streamer-and-chromecast) · [Fire TV](#amazon-fire-tv) · [NVIDIA Shield](#nvidia-shield) · [Roku](#roku) · [Disc players](#4k-blu-ray-players) · [PlayStation 5](#playstation-5) · [Xbox](#xbox-series-x-and-s) · [Computer](#computer) · [Sky and NOW](#sky-and-now)
 
@@ -88,6 +88,23 @@ There is no HDMI cable and no box to set: the app and the TV are one device. Che
 ✅ The app has to ask for the change. Android's own menu text says so ([Android source code](https://android.googlesource.com/platform/packages/apps/TvSettings/+/refs/heads/main/Settings/res/values/strings.xml)). In 2023 Netflix was the first big app to do it, while Disney+, Prime Video and Apple TV still didn't ([What Hi-Fi](https://www.whathifi.com/news/netflixs-latest-update-on-google-and-android-tvs-adds-this-highly-requested-picture-setting)). ❓ We found no newer list.
 
 TVs with Google TV built in use the same system, but each brand can rename the menus.
+
+### What a Google TV Streamer can play
+
+So that you know which results of our [test files](../wiki/16-test-files.md) are normal.
+
+| | It should work | It is normal if it doesn't |
+|---|---|---|
+| **Video** | ✅ H.264, HEVC, VP9 and AV1, up to 4K at 60 ([Google's list for app makers](https://developers.google.com/cast/docs/media)) | VVC: Google doesn't list it |
+| **HDR** | ✅ HDR10, HDR10+, HLG and Dolby Vision ([Google](https://support.google.com/chromecast/answer/3046409?hl=en)) | Formats that **your TV** lacks. LG TVs have no HDR10+; some TVs have no Dolby Vision |
+| **Sound** | ✅ Dolby Digital, Dolby Digital Plus, Dolby Atmos ([Google](https://support.google.com/chromecast/answer/3046409?hl=en)) | TrueHD and every DTS as they are: Google doesn't list them. Kodi can decode them and send PCM; whether all the channels arrive is unverified ❓ |
+| **Films at 24** | Even steps in *pan-24*, with Kodi and *Adjust display refresh rate* on | Uneven steps in an app that doesn't ask for the change |
+
+⚠️ **Atmos:** Google's [list for app makers](https://developers.google.com/cast/docs/media) adds *no passthrough*. What reaches a soundbar is something we have not verified ❓: play one of the [Atmos clips](../wiki/16-test-files.md#what-the-pack-cant-contain) and read its display.
+
+✅ With Android's usual method, a change of frequency needs both the setting and the app's request ([Android for developers](https://developer.android.com/media/optimize/performance/frame-rate)). So a clip that runs evenly in Kodi doesn't prove that every app does. Compare: start a film in the app and read the frequency on the TV's information screen.
+
+❓ We have not tried this box ourselves. The table puts together what Google declares.
 
 ## Amazon Fire TV
 

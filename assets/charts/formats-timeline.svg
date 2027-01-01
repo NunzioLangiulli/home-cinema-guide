@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="hc-chart" viewBox="0 0 480 549" width="480" height="549" role="img" aria-label="When each format arrived. First edition of the standard, or first public use">
+<style>
+.hc-chart{--c-bg:#ffffff;--c-ink:#17233a;--c-mute:#56627a;--c-grid:#dde3ec;--c-1:#2075d6;--c-2:#f47230;--c-3:#00b894;font-family:Inter,system-ui,"Segoe UI",Roboto,sans-serif}
+@media screen and (prefers-color-scheme:dark){.hc-chart{--c-bg:#10131b;--c-ink:#eceef5;--c-mute:#a3abbd;--c-grid:#2a3040;--c-1:#2675d8;--c-2:#e76624;--c-3:#00a888}}
+.hc-chart .bg{fill:var(--c-bg)}
+.hc-chart text{fill:var(--c-mute);font-size:12.5px}
+.hc-chart .title{fill:var(--c-ink);font-size:15px;font-weight:600}
+.hc-chart .ink{fill:var(--c-ink);font-weight:600}
+.hc-chart .clear{paint-order:stroke;stroke:var(--c-bg);stroke-width:4px;stroke-linejoin:round}
+.hc-chart .on1{fill:#ffffff;font-weight:600}
+.hc-chart .on2{fill:#1a1005;font-weight:600}
+.hc-chart .grid{stroke:var(--c-grid);stroke-width:1;fill:none}
+.hc-chart .line{stroke-width:2;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.hc-chart .hit{fill:transparent}
+.hc-chart .s1{stroke:var(--c-1)}.hc-chart .s2{stroke:var(--c-2)}.hc-chart .s3{stroke:var(--c-3)}
+.hc-chart .f1{fill:var(--c-1)}.hc-chart .f2{fill:var(--c-2)}.hc-chart .f3{fill:var(--c-3)}
+.hc-chart .outline{stroke:var(--c-mute);stroke-width:1.5;fill:none}
+.hc-chart .ink-dot{fill:var(--c-ink)}
+.hc-chart .soft1{fill:var(--c-1);opacity:.18}.hc-chart .soft2{fill:var(--c-2);opacity:.18}.hc-chart .soft3{fill:var(--c-3);opacity:.18}
+.hc-chart .panel{fill:var(--c-grid)}.hc-chart .black{fill:#000000}.hc-chart .white{fill:#ffffff}
+.hc-chart .dash{stroke-dasharray:5 4}
+.hc-chart .dot{stroke:var(--c-bg);stroke-width:2}
+</style>
+<rect class="bg" width="480" height="549" rx="12"/>
+<text x="18.0" y="28.0" class="title" text-anchor="start">When each format arrived</text><text x="18.0" y="47.0" text-anchor="start">First edition of the standard, or first public use</text>
+<text x="18.0" y="78.0" class="ink" text-anchor="start">Video codecs</text>
+<g><title>MPEG-2: 1995</title><path class="grid" d="M24.0 99.0L456.0 99.0"/><circle class="dot f1" cx="80.8" cy="99" r="5.5"/><text x="90.8" y="103.5" class="clear" text-anchor="start">MPEG-2, 1995</text></g>
+<g><title>H.264: 2003</title><path class="grid" d="M24.0 120.0L456.0 120.0"/><circle class="dot f1" cx="171.8" cy="120" r="5.5"/><text x="181.8" y="124.5" class="clear" text-anchor="start">H.264, 2003</text></g>
+<g><title>HEVC, VP9: 2013</title><path class="grid" d="M24.0 141.0L456.0 141.0"/><circle class="dot f1" cx="285.5" cy="141" r="5.5"/><text x="275.5" y="145.5" class="clear" text-anchor="end">HEVC, VP9, 2013</text></g>
+<g><title>AV1: 2018</title><path class="grid" d="M24.0 162.0L456.0 162.0"/><circle class="dot f1" cx="342.3" cy="162" r="5.5"/><text x="332.3" y="166.5" class="clear" text-anchor="end">AV1, 2018</text></g>
+<g><title>VVC: 2020</title><path class="grid" d="M24.0 183.0L456.0 183.0"/><circle class="dot f1" cx="365.1" cy="183" r="5.5"/><text x="355.1" y="187.5" class="clear" text-anchor="end">VVC, 2020</text></g>
+<g><title>AV2: 2026</title><path class="grid" d="M24.0 204.0L456.0 204.0"/><circle class="dot f1" cx="433.3" cy="204" r="5.5"/><text x="423.3" y="208.5" class="clear" text-anchor="end">AV2, 2026</text></g>
+<text x="18.0" y="236.0" class="ink" text-anchor="start">HDR formats</text>
+<g><title>Dolby Vision: 2014</title><path class="grid" d="M24.0 257.0L456.0 257.0"/><circle class="dot f2" cx="296.8" cy="257" r="5.5"/><text x="286.8" y="261.5" class="clear" text-anchor="end">Dolby Vision, 2014</text></g>
+<g><title>HDR10, HLG: 2015</title><path class="grid" d="M24.0 278.0L456.0 278.0"/><circle class="dot f2" cx="308.2" cy="278" r="5.5"/><text x="298.2" y="282.5" class="clear" text-anchor="end">HDR10, HLG, 2015</text></g>
+<g><title>HDR10+: 2017</title><path class="grid" d="M24.0 299.0L456.0 299.0"/><circle class="dot f2" cx="330.9" cy="299" r="5.5"/><text x="320.9" y="303.5" class="clear" text-anchor="end">HDR10+, 2017</text></g>
+<g><title>Dolby Vision 2: 2026</title><path class="grid" d="M24.0 320.0L456.0 320.0"/><circle class="dot f2" cx="433.3" cy="320" r="5.5"/><text x="423.3" y="324.5" class="clear" text-anchor="end">Dolby Vision 2, 2026</text></g>
+<text x="18.0" y="352.0" class="ink" text-anchor="start">Sound formats</text>
+<g><title>Dolby Digital: 1992</title><path class="grid" d="M24.0 373.0L456.0 373.0"/><circle class="dot f3" cx="46.7" cy="373" r="5.5"/><text x="56.7" y="377.5" class="clear" text-anchor="start">Dolby Digital, 1992</text></g>
+<g><title>DTS: 1993</title><path class="grid" d="M24.0 394.0L456.0 394.0"/><circle class="dot f3" cx="58.1" cy="394" r="5.5"/><text x="68.1" y="398.5" class="clear" text-anchor="start">DTS, 1993</text></g>
+<g><title>Dolby Digital Plus: 2004</title><path class="grid" d="M24.0 415.0L456.0 415.0"/><circle class="dot f3" cx="183.2" cy="415" r="5.5"/><text x="193.2" y="419.5" class="clear" text-anchor="start">Dolby Digital Plus, 2004</text></g>
+<g><title>TrueHD, DTS-HD: 2006</title><path class="grid" d="M24.0 436.0L456.0 436.0"/><circle class="dot f3" cx="205.9" cy="436" r="5.5"/><text x="215.9" y="440.5" class="clear" text-anchor="start">TrueHD, DTS-HD, 2006</text></g>
+<g><title>Atmos: 2012</title><path class="grid" d="M24.0 457.0L456.0 457.0"/><circle class="dot f3" cx="274.1" cy="457" r="5.5"/><text x="264.1" y="461.5" class="clear" text-anchor="end">Atmos, 2012</text></g>
+<g><title>AC-4: 2014</title><path class="grid" d="M24.0 478.0L456.0 478.0"/><circle class="dot f3" cx="296.8" cy="478" r="5.5"/><text x="286.8" y="482.5" class="clear" text-anchor="end">AC-4, 2014</text></g>
+<g><title>DTS:X: 2015</title><path class="grid" d="M24.0 499.0L456.0 499.0"/><circle class="dot f3" cx="308.2" cy="499" r="5.5"/><text x="298.2" y="503.5" class="clear" text-anchor="end">DTS:X, 2015</text></g>
+<path class="outline" d="M24.0 515.0L456.0 515.0"/>
+<path class="outline" d="M24.0 515.0L24.0 520.0"/>
+<text x="24.0" y="535.0" text-anchor="middle">1990</text>
+<path class="outline" d="M80.8 515.0L80.8 520.0"/>
+<text x="80.8" y="535.0" text-anchor="middle">1995</text>
+<path class="outline" d="M137.7 515.0L137.7 520.0"/>
+<text x="137.7" y="535.0" text-anchor="middle">2000</text>
+<path class="outline" d="M194.5 515.0L194.5 520.0"/>
+<text x="194.5" y="535.0" text-anchor="middle">2005</text>
+<path class="outline" d="M251.4 515.0L251.4 520.0"/>
+<text x="251.4" y="535.0" text-anchor="middle">2010</text>
+<path class="outline" d="M308.2 515.0L308.2 520.0"/>
+<text x="308.2" y="535.0" text-anchor="middle">2015</text>
+<path class="outline" d="M365.1 515.0L365.1 520.0"/>
+<text x="365.1" y="535.0" text-anchor="middle">2020</text>
+<path class="outline" d="M421.9 515.0L421.9 520.0"/>
+<text x="421.9" y="535.0" text-anchor="middle">2025</text>
+</svg>

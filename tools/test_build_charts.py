@@ -4,7 +4,7 @@ import unittest
 import xml.etree.ElementTree as ET
 
 import build_charts as c
-from charts import aspect, audio, calibration, panels, pipeline, players, privacy, room
+from charts import aspect, audio, calibration, formats, panels, pipeline, players, privacy, room
 from charts import picture as p
 
 
@@ -39,6 +39,15 @@ class Formulas(unittest.TestCase):
 
 
 class NumbersInTheFigures(unittest.TestCase):
+    def test_motion_methods(self):
+        self.assertEqual([round(d * 60 / 1000) for _, d, _ in p.held(24, 60)], [3, 2, 3, 2, 2])
+        self.assertEqual([round(d * 60 / 1000) for _, d, _ in p.held(25, 60)], [3, 2, 3, 2, 2])
+        self.assertEqual({round(d, 1) for _, d, _ in p.held(24, 120)[:-1]}, {41.7})
+        self.assertEqual([round(d * 50 / 1000) for _, d, _ in p.held(24, 50, 1000)].count(3), 2)
+        for name, pieces in p.motion_rows():
+            self.assertAlmostEqual(sum(piece[1] for piece in pieces), 200, 6, name)
+            self.assertAlmostEqual(pieces[-1][0] + pieces[-1][1], 200, 6, name)
+
     def test_pipeline(self):
         f = pipeline
         self.assertEqual((round(f.MASTER), round(f.MASTER / f.DCP)), (7644, 31))
@@ -48,6 +57,13 @@ class NumbersInTheFigures(unittest.TestCase):
         self.assertEqual([round(100 * f.values_per_pixel(*s) / 3) for s in f.SCHEMES.values()], [100, 67, 50])
         self.assertEqual((round(f.median(f.UHD_DISCS)), round(f.median(f.HD_DISCS))), (78, 35))
         self.assertEqual([round(f.step_in_light(.05, b)) for b in (8, 10)], [23, 6])
+
+    def test_formats(self):
+        self.assertEqual([round(100 * v) for _, v in formats.SAVINGS], [100, 41, 34, 24])  # quoted in wiki/13
+        for _, _, items in formats.LANES:
+            years = [y for y, _ in items]
+            self.assertEqual(years, sorted(years))
+            self.assertTrue(formats.FIRST < years[0] and years[-1] < formats.LAST)
 
     def test_aspect(self):
         f = aspect

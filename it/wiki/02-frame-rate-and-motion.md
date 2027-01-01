@@ -48,6 +48,64 @@ Non sempre serve una TV a 120 Hz: molte TV a 60 Hz sanno scendere a 48 Hz per i 
 
 </details>
 
+## Tutti i modi di far entrare 24 immagini in una TV
+
+Qualcuno deve sempre adattare il film allo schermo: il servizio, il box o la TV. Ognuno ha il suo modo, e ogni modo lascia il suo segno.
+
+![Grafico con nove linee del tempo dello stesso quinto di secondo. In un segnale a 60 Hz, e per i film anche a 50 Hz, alcune immagini restano più di altre; alla frequenza giusta durano tutte uguali; l'interpolazione riempie i vuoti con immagini inventate; la fusione mescola due immagini; i fotogrammi neri si alternano alle immagini; un'immagine persa lascia sullo schermo la precedente per il doppio del tempo](../assets/charts/motion-methods.svg)
+
+### Trova il tuo caso con due filmati
+
+Apri [pan-24](../../assets/test-pack/4-motion/pan-24.mp4) dai nostri [file di prova](16-test-files.md#file-del-movimento), poi confrontalo con [faults-60](../../assets/test-pack/4-motion/faults-60.mp4), che mostra cinque difetti uno dopo l'altro.
+
+| Che cosa vedi nella panoramica | Che cosa succede | Che cosa cambiare |
+|---|---|---|
+| Piccoli passi, tutti uguali | Il film arriva e viene mostrato com'è | Niente |
+| Passi che zoppicano, come il difetto 1 | 24 immagini in un segnale a 60 Hz | Box: *adattamento della frequenza fotogrammi*. *Cinema reale*, *Film mode* o *CineMotion* sulla TV lo riparano solo su alcuni modelli |
+| Passi regolari, ma due piccoli scatti al secondo | 24 immagini in un segnale a 50 Hz, comune in Europa | Box: *adattamento della frequenza fotogrammi* |
+| Passi regolari a 24 e zoppicanti a 25, come il difetto 2 | 25 immagini in un segnale a 60 Hz | Box: *adattamento della frequenza fotogrammi*, o 50 Hz a mano mentre guardi |
+| Fluido come una diretta, come il difetto 3 | Motion smoothing | Spegnilo, o usa il livello più basso |
+| Bordi doppi, come il difetto 4 | Due immagini mescolate, o fotogrammi neri | Un altro lettore o un'altra app; spegni l'*inserimento di fotogrammi neri* |
+| Un salto improvviso ogni tanto, come il difetto 5 | Immagini perse | Memoria interna al posto di USB o Wi-Fi; un altro lettore; riavvia |
+| Un solo scatto ogni 40 secondi circa | Un film a 23,976 mandato a 24 | Niente: è innocuo |
+
+### I metodi, uno per uno
+
+| Metodo | Chi lo fa | Come funziona | Giudizio per i film |
+|---|---|---|---|
+| **Ripetizione regolare** | TV | Ogni immagine è mostrata 2, 3 o 5 volte: 24 a 48, 72 o 120 Hz; 25 a 50 o 100 | L'ideale: non si aggiunge niente |
+| **3:2 pulldown** | Box o servizio | Le immagini sono mostrate a turno 3 e 2 volte, per riempire i 60 Hz | Irregolare, ma molte TV lo riparano |
+| **24 in 50** | Box | Ogni immagine è mostrata due volte, ma due al secondo sono mostrate tre volte | Due piccoli scatti al secondo: cambia la frequenza |
+| **25 in 60** | Box | Le immagini sono mostrate 3, 2, 3, 2 e 2 volte | Irregolare, e nessuna TV provata da RTINGS lo ripara del tutto |
+| **Cambio di frequenza** (*adattamento della frequenza fotogrammi*) | Box, se l'app lo chiede | Il segnale stesso passa a 24, 50 o 60 Hz | La risposta migliore. Lo schermo può restare nero per un secondo o due |
+| **QMS** | Box e TV insieme | Lo stesso cambio, senza lo schermo nero | Altrettanto buono, più comodo. Devono averlo tutti e due |
+| **VRR** | Console o computer e TV | Lo schermo aspetta ogni immagine | Nato per i giochi; per i film è meglio adattare la frequenza |
+| **Modalità film** (*Cinema reale*, *CineMotion*) | TV | Su molte TV riconosce lo schema 3:2 e mostra i 24 originali a passo regolare. Altre, come la UN7300 di LG, lo fanno solo se ricevono 24 Hz ([RTINGS](https://www.rtings.com/tv/reviews/lg/un7300/settings)) | Accesa, ma prima cambia la frequenza |
+| **Cambio di velocità** | Servizio o canale TV, alcuni lettori | I 24 vanno a 25, il 4 % più veloci; o i 23,976 a 24, lo 0,1 % più veloci | Movimento regolare. Il primo accorcia il film e rende le voci più acute |
+| **Fusione** (blending) | Convertitori, alcune app | Due immagini vicine vengono mescolate in una | Bordi sfocati e doppi. Da evitare |
+| **Motion smoothing** (interpolazione, [MEMC](14-picture-processing.md#memc-il-motion-smoothing)) | TV, alcuni box | Fra un'immagine vera e l'altra ne vengono calcolate di nuove | Fluido, ma non è più il film. Spento |
+| **Fotogrammi neri** (BFI, *LED Motion Clear*) | TV | La luce si spegne per un istante fra un'immagine e l'altra | Movimento più nitido, immagine più scura. Spenti |
+| **Immagini perse** | Nessuno di proposito | Un apparecchio lento salta un'immagine | Un difetto: elimina la causa |
+
+✅ Le due condizioni del box: con il metodo abituale di Android, un cambio che passa per lo schermo nero richiede **la tua impostazione** e **la richiesta dell'app** ([Android per sviluppatori](https://developer.android.com/media/optimize/performance/frame-rate)). Quindi l'impostazione può essere giusta e un film può zoppicare lo stesso, per colpa dell'app. Alcuni lettori, come Kodi, hanno un'impostazione propria.
+
+✅ Il QMS tiene accesa l'immagine quando cambia solo il numero di fotogrammi al secondo, e per farlo usa il meccanismo del VRR ([HDMI Licensing Administrator](https://www.hdmi.org/spec21sub/quickmediaswitching)).
+
+<details markdown="1">
+<summary>Per esperti: i numeri dietro i metodi</summary>
+
+- **3:2.** 60 ÷ 24 = 2,5. Le immagini restano a turno 50,0 e 33,3 ms: l'irregolarità si ripete 12 volte al secondo.
+- **25 in 60.** 60 ÷ 25 = 2,4. Lo schema 3, 2, 3, 2, 2 dura 200 ms, quindi una piccola scossa torna cinque volte al secondo. Un chip può riconoscere anche questo schema, ma nessuna delle TV confrontate da RTINGS ha eliminato del tutto il judder.
+- **24 in 50.** 50 − 2 × 24 = 2. Due volte al secondo un'immagine resta 60 ms invece di 40. L'altra via d'uscita è la velocità: 24 riprodotti a 25 sono il 4,2 % più veloci, e ogni immagine dura 40 ms. ✅ Kodi può farlo con *Sync playback to display*, che però disattiva il passthrough dell'audio ([Kodi](https://kodi.wiki/view/Settings/Player/Videos)).
+- **23,976 e 24.** Molti film in streaming vanno a 24.000 ÷ 1.001 immagini al secondo. Se il box manda esattamente 24 Hz, un'immagine viene mostrata due volte ogni 1.001 ÷ 24 = 41,7 secondi. Il nostro [pan-23.976-long](../../assets/test-pack/4-motion/pan-23.976-long.mp4) dura 90 secondi, abbastanza per accorgersene.
+- **60 e 50.** Un filmato a 60 mandato in un segnale a 50 Hz perde dieci immagini al secondo. Prima di fidarti di *faults-60*, controlla che alla TV arrivino 60 Hz.
+- **La modalità film** confronta le immagini vicine e cerca la traccia regolare delle copie ([brevetto US 8,619,187](https://patents.google.com/patent/US8619187B2/en)). Può perdere il ritmo per un momento, quindi viene dopo il cambio di frequenza.
+- **Interpolazione, quanto è inventato.** A 60 Hz solo un'immagine su cinque viene dal film: le posizioni 0, 2, 4… del film cadono sulle posizioni 0, 5, 10… dello schermo. A 120 Hz quelle vere sono ancora una su cinque.
+- **Fotogrammi neri e 24.** Con 60 lampi al secondo ogni immagine del film lampeggia due o tre volte. L'occhio segue il movimento e continua a muoversi fra un lampo e l'altro, quindi la stessa immagine cade su due o tre punti della retina: bordi doppi o tripli. 💬 Con un lampo per immagine i bordi sarebbero singoli, ma 24 lampi al secondo sfarfallerebbero in modo insopportabile. ✅ Il guadagno di nitidezza e la perdita di luce sono descritti da [TV Technology](https://www.tvtechnology.com/opinions/hd-monitors). ✅ Sugli OLED di LG e Samsung, con questa funzione accesa, la TV non elimina più il judder, a meno di aggiungere l'interpolazione ([RTINGS](https://www.rtings.com/tv/tests/motion/24p)).
+- **Misuralo con un telefono.** Nei filmati *pan* si accende una casella per ogni immagine. Riprendile al rallentatore e conta per quanti fotogrammi del telefono resta accesa ognuna. Oppure scatta una foto con un tempo di posa di un secondo, con il telefono appoggiato: caselle uguali vogliono dire movimento regolare; caselle a turno più chiare e più scure vogliono dire 3:2.
+
+</details>
+
 ## Interpolazione ed effetto telenovela
 
 Il motion smoothing immagina fotogrammi che nessuno ha mai girato e li infila tra quelli veri. Il movimento diventa fluido e il film comincia a sembrare una diretta TV. In inglese si chiama *soap opera effect*, in italiano effetto telenovela: le soap opera erano girate in video, a 50 o 60 immagini al secondo 🎬 ([video 07:39](https://youtu.be/CFol4HFxVec?t=459)).

@@ -103,9 +103,11 @@ A **test pattern** is a simple picture, with bars and lines, that shows whether 
 
 1. On a computer, download [our test patterns](assets/patterns/home-cinema-patterns.zip) and unpack the file.
 2. Copy the videos to a USB stick and plug it into the TV.
-3. Open them with the TV's media player. **Check the picture mode:** it must be the one you chose in Level 1.
+3. Open them with the TV's media player. **Check the picture mode:** it must be the one you chose in Level 1. Then do the other three of the [four checks](wiki/08-calibration.md#put-them-on-your-tv).
 
-No USB stick or computer? Open [our patterns for the TV's browser](https://nunziolangiulli.github.io/home-cinema-guide/tv/) on the TV: same videos, but the browser may change the picture a little. Or use two similar patterns [in a YouTube video](wiki/08-calibration.md#the-same-checks-on-youtube) that you can open on the TV: a little less exact.
+No USB stick or computer? Open [our patterns for the TV's browser](https://nunziolangiulli.github.io/home-cinema-guide/tv/) on the TV: same videos, but good only for a quick check, because the browser may change the picture. Or use two similar patterns [in a YouTube video](wiki/08-calibration.md#the-same-checks-on-youtube) that you can open on the TV: a little less exact.
+
+Want to test HDR, codecs, motion and sound too? Download the whole [test pack](https://nunziolangiulli.github.io/home-cinema-guide/assets/test-pack/home-cinema-test-pack.zip) and follow [its page](wiki/16-test-files.md).
 
 Do the steps **in this order**, in the light you normally have. The first three use our patterns.
 

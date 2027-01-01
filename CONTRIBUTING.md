@@ -85,6 +85,8 @@ The charts are drawn by Python from the formulas in the standards or from publis
 
 The patterns in `assets/patterns/` are ours too. `python tools/build_patterns.py` draws the pictures. Add `--video` for the videos, which need [ffmpeg](https://ffmpeg.org/). Then run `python tools/test_build_patterns.py`.
 
+The clips in `assets/test-pack/` are drawn by `python tools/build_test_pack.py --make`, which needs numpy, ffmpeg, [dovi_tool](https://github.com/quietvoid/dovi_tool) and, for DTS-HD, [dcaxll](https://github.com/tinof/NuvioTV-Fork). Add part of a name, such as `hlg`, to make only that clip. `--zip` packs them; the site does this by itself, so the ZIP is not in the repository. Then run `python tools/test_build_test_pack.py` with ffmpeg installed: without it, the checks on formats and rhythm are skipped.
+
 `tv/index.html` shows them in a TV's browser. TVs keep old browsers for years, so the page uses only what a 2018 browser knows; `node tools/test_tv_page.mjs` checks it.
 
 ## Structure
@@ -98,8 +100,8 @@ tvs/                      one page per TV, made from tvs/data/
 sources/                  bibliography, with an assessment of every source
 tv/                       test patterns for the TV's own browser
 it/                       the same pages in Italian
-assets/                   charts, test patterns, styles and scripts of the site
-tools/                    scripts that build the TV pages, charts and patterns, with their tests
+assets/                   charts, test patterns and clips, styles and scripts of the site
+tools/                    scripts that build the TV pages, charts, patterns and clips, with their tests
 mkdocs.yml, mkdocs.it.yml website configuration (GitHub Pages), one per language
 .github/workflows/        link check and site publishing
 ```
@@ -114,6 +116,7 @@ Before a pull request, run the checks for what you touched:
 | The TV finder | `node tools/test_tv_finder.mjs` |
 | A chart | `python tools/build_charts.py`, `python tools/test_build_charts.py` |
 | A test pattern | `python tools/build_patterns.py`, `python tools/test_build_patterns.py` |
+| A test clip | `python tools/build_test_pack.py --make NAME`, `python tools/test_build_test_pack.py` |
 | The page for the TV's browser | `node tools/test_tv_page.mjs` |
 | Any page | `python tools/translations.py` |
 | The translation script | `python tools/test_translations.py` |

@@ -70,6 +70,8 @@ Examples of names: *TruMotion* (LG), *Picture Clarity* (Samsung), *Motionflow* (
 
 **If films look jerky with it off,** first check that your player sends films [at their own speed](#match-frame-rate-and-dynamic-range). If slow camera movements still bother you, try the **lowest** step: *Cinematic Movement* on LG, *Judder Reduction* at 1 to 3 on Samsung, *Smoothness (Film)* on Sony. It does invent pictures, but few. That is your choice to make, not a mistake.
 
+**Check it** with *pan-24* and *faults-60* from the [test files](../wiki/16-test-files.md#motion-files): the second shows what each fault looks like.
+
 Some TVs also have an item such as *LED Motion Clear* or *Clear Motion*. It switches the light of the screen off for an instant between pictures. Movement looks sharper, but the picture gets darker and can flicker. Leave it off for films.
 
 <details markdown="1">
@@ -180,6 +182,8 @@ Examples of names: *Black Level* (LG, Panasonic, Sony, TCL), *Shadow Detail* (Sa
 
 If the shadows are too dark only when the lamps are on, don't touch this setting. Use [gamma](#gamma).
 
+**Check it** with *black-words*, in the [test files](../wiki/16-test-files.md#check-your-settings-in-ten-steps).
+
 <details markdown="1">
 <summary>For experts: the standard, and patterns without bars below black</summary>
 
@@ -228,6 +232,8 @@ If the item is gray and you can't change it, there is nothing to do. Samsung all
 **How to check it.** With our [white pattern](../wiki/08-calibration.md#2-white-level), every bar up to **98 %** must be visible. If one melts into the white, lower *Contrast* until it comes back.
 
 In HDR, leave it at the default, usually the maximum.
+
+**Check it** with *white-words*, in the [test files](../wiki/16-test-files.md#check-your-settings-in-ten-steps).
 
 <details markdown="1">
 <summary>For experts: codes and tints</summary>
@@ -347,6 +353,8 @@ Our calculation; the model and its limits are in [TV panels](../wiki/09-tv-panel
 
 **How to judge it.** Play a night scene with white subtitles, lights off, from your usual seat.
 
+**Check it** with *local-dimming-hdr*, in the [test files](../wiki/16-test-files.md#check-your-settings-in-ten-steps).
+
 <details markdown="1">
 <summary>For experts: exceptions and similar names</summary>
 
@@ -364,7 +372,7 @@ Our calculation; the model and its limits are in [TV panels](../wiki/09-tv-panel
 
 **Set it to:** Off for all of them, in every room. Color and tint stay at their neutral value, usually the middle of the scale. Color space stays on *Auto*.
 
-**What they do.** This is a family of functions that "improve" the picture scene by scene. The names are many, the kinds are few:
+**What they do.** This is a family of functions that "improve" the picture scene by scene. The names are many, the kinds are few ([how AI-PQ, AI-SR and MEMC work](../wiki/14-picture-processing.md)):
 
 | Kind | Examples of names | What it does to a film |
 |---|---|---|
@@ -386,6 +394,8 @@ Our calculation; the model and its limits are in [TV panels](../wiki/09-tv-panel
 - *Super resolution*, for DVDs and very soft sources. 💬
 
 In a bright room, try [panel brightness](#panel-brightness) and [gamma 2.2](#gamma) before any contrast enhancer.
+
+**Check it** with *noise-reduction-24* and *constant-center*, in the [test files](../wiki/16-test-files.md#check-your-settings-in-ten-steps).
 
 <details markdown="1">
 <summary>For experts: sources, stripes and grain</summary>
@@ -438,6 +448,8 @@ Our own drawing.
 **If you leave them off.** Slow camera movements advance in small jerks, and normal films are shown as if they were HDR, with odd colors and brightness.
 
 The screen may go black for a second or two when a film starts. That is the switch taking place, not a fault.
+
+**Check it** with *pan-24* and *pan-25* (even steps) and *sdr-no-badge* (no HDR badge), in the [test files](../wiki/16-test-files.md#check-your-settings-in-ten-steps). All the other ways to adapt the frames are [here](../wiki/02-frame-rate-and-motion.md#every-way-to-fit-24-pictures-into-a-tv).
 
 <details markdown="1">
 <summary>For experts: Apple TV as an example, QMS, and why VRR is not the answer</summary>
