@@ -10,3 +10,7 @@ CLAUDE.md
 
 # Python cache
 __pycache__/
+
+# Local knowledge graph (graphify), not published
+graphify-out/
+.graphifyignore
