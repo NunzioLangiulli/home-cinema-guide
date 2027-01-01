@@ -192,13 +192,13 @@ Fonte: la [guida TCL alle impostazioni di Google TV](https://support.tcl.com/en_
 | [HDMI avanzato](settings-explained.md#formato-hdmi-avanzato) | ❓ | HDMI Format | Enhanced Format, oppure Auto |
 | [Tone mapping HDR](settings-explained.md#tone-mapping-hdr) | ❓ | Dynamic Tone Mapping | Off; On se il film sembra troppo scuro |
 
-Fonte: [E-Manual Hisense per VIDAA U9](https://www.hisense.com.my/wp-content/uploads/2025/08/93041_9603VIDAA_U9_EUEMCO_E-Manual_eng_202502%E5%AE%8C%E6%95%B4%E6%9F%A5%E7%9C%8B%E7%89%88.pdf) (2025), in inglese. Copre un'intera gamma. Non abbiamo trovato un'edizione italiana. *(prova)*: [FlatpanelsHD sulla U8Q](https://www.flatpanelshd.com/review.php?subaction=showfull&id=1759478065), dove le misure con BT.1886 davano un'immagine troppo scura. Le TV Hisense americane hanno spesso Google TV al posto di VIDAA, con altri nomi.
+Fonte: [E-Manual Hisense per VIDAA U9](https://www.hisense.com.my/wp-content/uploads/2025/08/93041_9603VIDAA_U9_EUEMCO_E-Manual_eng_202502%E5%AE%8C%E6%95%B4%E6%9F%A5%E7%9C%8B%E7%89%88.pdf) (2025), in inglese. Copre un'intera gamma. Il [manuale per VIDAA U7.6](https://fullspecs.net/manuals/9133_hisense-75u6n-pro-3a995f86f992716636b9ee9f807f9f0b.pdf) (2024, una copia) dà gli stessi nomi alle voci di questa tabella. Non abbiamo trovato un'edizione italiana. *(prova)*: [FlatpanelsHD sulla U8Q](https://www.flatpanelshd.com/review.php?subaction=showfull&id=1759478065), dove le misure con BT.1886 davano un'immagine troppo scura. Le TV Hisense americane hanno spesso Google TV al posto di VIDAA, con altri nomi.
 
 ⚠️ *HDR Enhancer* non è il tone mapping: fa somigliare l'SDR all'HDR. Disattivalo.
 
 ### Altre marche
 
-Non abbiamo controllato i menu di altre marche. Le funzioni sono le stesse: cercale in base a quello che fanno, con l'aiuto di [Le impostazioni spiegate](settings-explained.md). Di solito il manuale descrive il menu dell'immagine in un capitolo intitolato *Immagine* o *Impostazioni*.
+Non abbiamo controllato i menu di altre marche. Per una TV Xiaomi c'è [una pagina](../tvs/xiaomi-tv-s-mini-led-2025.md), con quasi tutti i nomi ancora da confermare ❓. Le funzioni sono le stesse: cercale in base a quello che fanno, con l'aiuto di [Le impostazioni spiegate](settings-explained.md). Di solito il manuale descrive il menu dell'immagine in un capitolo intitolato *Immagine* o *Impostazioni*.
 
 ## Manuali ufficiali
 

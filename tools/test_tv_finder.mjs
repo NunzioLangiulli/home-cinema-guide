@@ -43,6 +43,16 @@ const EXACT = {
   "65U8Q TUK": "hisense-u8q-2025",
   "55E7QTUK": "hisense-e7q-2025",
   "65U7Q PRO": "hisense-u7q-pro-2025",
+  "OLED65G45LW.AEK": "lg-g4-2024",
+  "OLED55B56LA": "lg-b5-2025",
+  "QE55Q60DAUXXU": "samsung-q60d-2024",
+  "QE65Q7FAAUXZT": "samsung-q7f-2025",
+  "QE55Q7F2AUXXU": "samsung-q7f-2025",
+  "65U7NQTUK": "hisense-u7n-2024",
+  "65U8NQTUK": "hisense-u8n-2024",
+  "55A6QTUK": "hisense-a6q-2025",
+  "Xiaomi TV S Mini LED 65 2025": "xiaomi-tv-s-mini-led-2025",
+  "L75MA-SPLEU": "xiaomi-tv-s-mini-led-2025",
 };
 const CLOSE = {
   "65C855K": "tcl-c855-2024",
@@ -56,13 +66,20 @@ const CLOSE = {
   "65U7QTUK PRO": "hisense-u7q-pro-2025",
   "85U8Q": "hisense-u8q-2025",
   "LG C5": "lg-c5-2025",
+  "LG G4": "lg-g4-2024",
+  "QN55Q60DAFXZA": "samsung-q60d-2024",
+  "65U7N": "hisense-u7n-2024",
+  "Hisense U8N": "hisense-u8n-2024",
+  "Xiaomi S Mini LED 2025": "xiaomi-tv-s-mini-led-2025",
 };
 const NONE = [
   "K-65XR70M2",                          // BRAVIA 7 II
   "65U8QG", "55U8QF", "Hisense U8QG",    // American and older sets
   "55E7Q PRO", "55E7QTUK PRO", "Hisense 65E7Q PRO",
   "UN55TU8000FXZA", "UN55CU8000FXZA",    // older Samsungs whose number contains U8000F
-  "65C7K PRO", "QE55QN85F", "XR-50X90J", "43S325", "OLED55B56LA", "65U7Q", "C5",
+  "65C7K PRO", "QE55QN85F", "XR-50X90J", "43S325", "65U7Q", "C5",
+  "QE55Q7FAMTXXU", "QE55Q7FNATXXU",      // the Q7F of 2017 and 2018
+  "55A6QG", "Xiaomi TV S Pro Mini LED 55 2026", "OLED55B46LA",
 ];
 
 for (const index of ["assets/tvs.json", "it/assets/tvs.json"]) {

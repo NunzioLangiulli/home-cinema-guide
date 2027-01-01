@@ -38,7 +38,8 @@ def day(iso, lang):
     if lang == "en":
         return iso
     year, month, number = iso.split("-")
-    return f"{int(number)} {MONTHS[int(month) - 1]} {year}"
+    number = "1°" if number == "01" else int(number)
+    return f"{number} {MONTHS[int(month) - 1]} {year}"
 
 
 def load(root):

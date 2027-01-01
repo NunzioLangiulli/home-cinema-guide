@@ -192,13 +192,13 @@ Source: TCL's [Google TV settings guide](https://support.tcl.com/en_US/us-google
 | [Enhanced HDMI](settings-explained.md#enhanced-hdmi-format) | HDMI Format | ❓ | Enhanced Format, or Auto |
 | [HDR tone mapping](settings-explained.md#hdr-tone-mapping) | Dynamic Tone Mapping | ❓ | Off; On if the film looks too dark |
 
-Source: Hisense [E-Manual for VIDAA U9](https://www.hisense.com.my/wp-content/uploads/2025/08/93041_9603VIDAA_U9_EUEMCO_E-Manual_eng_202502%E5%AE%8C%E6%95%B4%E6%9F%A5%E7%9C%8B%E7%89%88.pdf) (2025), in English. It covers a whole range. We found no Italian edition. *(test)*: [FlatpanelsHD on the U8Q](https://www.flatpanelshd.com/review.php?subaction=showfull&id=1759478065), where BT.1886 measured too dark. American Hisense TVs often have Google TV instead of VIDAA, with other names.
+Source: Hisense [E-Manual for VIDAA U9](https://www.hisense.com.my/wp-content/uploads/2025/08/93041_9603VIDAA_U9_EUEMCO_E-Manual_eng_202502%E5%AE%8C%E6%95%B4%E6%9F%A5%E7%9C%8B%E7%89%88.pdf) (2025), in English. It covers a whole range. The [manual for VIDAA U7.6](https://fullspecs.net/manuals/9133_hisense-75u6n-pro-3a995f86f992716636b9ee9f807f9f0b.pdf) (2024, a copy) gives the same names for the items in this table. We found no Italian edition. *(test)*: [FlatpanelsHD on the U8Q](https://www.flatpanelshd.com/review.php?subaction=showfull&id=1759478065), where BT.1886 measured too dark. American Hisense TVs often have Google TV instead of VIDAA, with other names.
 
 ⚠️ *HDR Enhancer* is not tone mapping: it makes SDR look like HDR. Turn it off.
 
 ### Other brands
 
-We have not checked the menus of other brands. The functions are the same: look for them by what they do, with [Settings explained](settings-explained.md). The manual usually lists the picture menu in a chapter called *Picture* or *Settings*.
+We have not checked the menus of other brands. For one Xiaomi TV we have [a page](../tvs/xiaomi-tv-s-mini-led-2025.md), with most names still to confirm ❓. The functions are the same: look for them by what they do, with [Settings explained](settings-explained.md). The manual usually lists the picture menu in a chapter called *Picture* or *Settings*.
 
 ## Official manuals
 

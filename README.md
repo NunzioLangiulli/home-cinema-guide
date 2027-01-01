@@ -22,7 +22,7 @@ On GitHub? The [website version](https://nunziolangiulli.github.io/home-cinema-g
 
 **Set things up**
 
-- [Find your TV](tvs/README.md): checklists with the exact menu names, for TVs from Hisense, LG, Panasonic, Philips, Samsung, Sony and TCL
+- [Find your TV](tvs/README.md): checklists with the exact menu names, for TVs from Hisense, LG, Panasonic, Philips, Samsung, Sony, TCL and Xiaomi
 - [Quick start](QUICK-START.md): any TV, step by step, with a checklist to print
 - [Settings explained](settings/settings-explained.md): what each setting does and what to choose, in a dark and in a bright room
 - [Names by brand](settings/names-by-brand.md): what your brand calls each setting

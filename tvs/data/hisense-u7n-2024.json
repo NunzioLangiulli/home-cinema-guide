@@ -1,0 +1,764 @@
+{
+  "slug": "hisense-u7n-2024",
+  "brand": "Hisense",
+  "series": "U7N",
+  "year": 2024,
+  "models": [
+    "55U7NQ",
+    "65U7NQ",
+    "75U7NQ",
+    "85U7NQ",
+    "100U7NQ"
+  ],
+  "match": [
+    "HISENSEU7N",
+    "55U7N",
+    "65U7N",
+    "75U7N",
+    "85U7N",
+    "100U7N"
+  ],
+  "exclude": [
+    "U7NPRO",
+    "U7NQPRO"
+  ],
+  "checked": "2027-01-01",
+  "facts": [
+    {
+      "label": {
+        "en": "Screen",
+        "it": "Schermo"
+      },
+      "value": {
+        "en": "4K LCD with quantum dots, VA panel",
+        "it": "LCD 4K con quantum dot, pannello VA"
+      },
+      "source": "whathifi"
+    },
+    {
+      "label": {
+        "en": "Backlight",
+        "it": "Retroilluminazione"
+      },
+      "value": {
+        "en": "Mini LED, 384 zones on the 65-inch",
+        "it": "Mini LED, 384 zone sul 65 pollici"
+      },
+      "source": "whathifi"
+    },
+    {
+      "label": {
+        "en": "Refresh rate",
+        "it": "Frequenza"
+      },
+      "value": "144 Hz",
+      "source": "hisense65"
+    },
+    {
+      "label": "HDR",
+      "value": {
+        "en": "HDR10, HLG, HDR10+ and Dolby Vision",
+        "it": "HDR10, HLG, HDR10+ e Dolby Vision"
+      },
+      "source": "whathifi"
+    },
+    {
+      "label": {
+        "en": "HDR brightness",
+        "it": "Luminosità in HDR"
+      },
+      "value": {
+        "en": "Up to 1500 nits, declared by Hisense",
+        "it": "Fino a 1500 nit, dichiarati da Hisense"
+      },
+      "source": "hisense65"
+    },
+    {
+      "label": {
+        "en": "Sound",
+        "it": "Audio"
+      },
+      "value": {
+        "en": "2 × 10 W plus a 20 W woofer",
+        "it": "2 × 10 W più un woofer da 20 W"
+      },
+      "source": "hisense65"
+    },
+    {
+      "label": {
+        "en": "System",
+        "it": "Sistema"
+      },
+      "value": {
+        "en": "VIDAA in Europe",
+        "it": "VIDAA in Europa"
+      },
+      "source": "whathifi"
+    }
+  ],
+  "sources": {
+    "whathifi": {
+      "title": "What Hi-Fi?",
+      "url": "https://www.whathifi.com/reviews/hisense-u7n-65u7n"
+    },
+    "rtings": {
+      "title": "RTINGS",
+      "url": "https://www.rtings.com/tv/reviews/hisense/u7n-u7-u75n/settings"
+    },
+    "hisense65": {
+      "title": {
+        "en": "Hisense product page",
+        "it": "Pagina prodotto Hisense"
+      },
+      "url": "https://hisense.fr/produit/televiseurs/mini-led/TV-SET-65U7NQ-HSN/p/000000000020013161"
+    },
+    "hisense": {
+      "title": {
+        "en": "Hisense manual",
+        "it": "Manuale Hisense"
+      },
+      "url": "https://fullspecs.net/manuals/9133_hisense-75u6n-pro-3a995f86f992716636b9ee9f807f9f0b.pdf"
+    }
+  },
+  "notes": [
+    {
+      "en": "**Where the names come from.** They come from Hisense's English manual for VIDAA U7.6, the 2024 menus ([copy on fullspecs.net](https://fullspecs.net/manuals/9133_hisense-75u6n-pro-3a995f86f992716636b9ee9f807f9f0b.pdf)). That copy was published for another 2024 TV, the U6N Pro. What Hi-Fi? confirms that the U7N runs VIDAA, but we have not seen its menus. The TV has its own manual: **Settings › Support › E-Manual**.",
+      "it": "**Da dove vengono i nomi.** Vengono dal manuale inglese di Hisense per VIDAA U7.6, i menu del 2024 ([copia su fullspecs.net](https://fullspecs.net/manuals/9133_hisense-75u6n-pro-3a995f86f992716636b9ee9f807f9f0b.pdf)). Quella copia è stata pubblicata per un'altra TV del 2024, la U6N Pro. What Hi-Fi? conferma che la U7N ha VIDAA, ma non abbiamo visto i suoi menu. La TV ha il suo manuale: **Settings › Support › E-Manual**. Lì i nomi sono nella lingua dei tuoi menu."
+    },
+    {
+      "en": "**Use the same values everywhere.** *Apply Picture Settings*, at the top of Picture Mode Settings, copies them to all sources. *Reset Current Mode* brings the picture mode back to its factory values.",
+      "it": "**Usa gli stessi valori ovunque.** *Apply Picture Settings*, in cima a Picture Mode Settings, li copia su tutte le sorgenti. *Reset Current Mode* riporta la modalità immagine ai valori di fabbrica."
+    },
+    {
+      "en": "**American reviews use other names.** In the United States this TV runs Google TV, with modes such as *Theater Night*. The European one runs VIDAA. We use RTINGS, which tested the American version, only where the setting works the same way.",
+      "it": "**Le recensioni americane usano altri nomi.** Negli Stati Uniti questa TV ha Google TV, con modalità come *Theater Night*. Quella europea ha VIDAA. Usiamo RTINGS, che ha provato la versione americana, solo dove l'impostazione funziona allo stesso modo."
+    },
+    {
+      "en": "**Values are a starting point.** Two TVs of the same series differ a little. Check black level and sharpness with [test patterns](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).",
+      "it": "**I valori sono un punto di partenza.** Due TV della stessa serie sono un po' diverse. Controlla nero e nitidezza con le [immagini di prova](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness)."
+    }
+  ],
+  "sections": [
+    {
+      "content": "sdr",
+      "title": {
+        "en": "SDR: most films, series and TV",
+        "it": "SDR: la maggior parte di film, serie e TV"
+      },
+      "intro": {
+        "en": "Play something that is **not** HDR, press the settings button on the remote and open **Settings › Picture**. Set the picture mode first: the other values belong to the mode you are in.",
+        "it": "Fai partire qualcosa che **non** sia in HDR, premi il tasto delle impostazioni sul telecomando e apri **Settings › Picture** (Impostazioni › Immagine). Imposta per prima la modalità immagine: gli altri valori appartengono alla modalità in cui sei. I nomi sono in inglese: non abbiamo trovato il manuale Hisense con i nomi italiani di questi menu."
+      },
+      "screens": [
+        {
+          "path": [
+            "Picture"
+          ],
+          "settings": [
+            {
+              "name": "Picture Mode",
+              "dark": "FILMMAKER",
+              "bright": "FILMMAKER",
+              "why": "picture-mode",
+              "source": "whathifi",
+              "menu": {
+                "en": "official",
+                "it": "unconfirmed"
+              },
+              "note": {
+                "en": "What Hi-Fi? calls it a drastic improvement over Standard.",
+                "it": "Per What Hi-Fi? il miglioramento rispetto a Standard è netto."
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            "Picture",
+            "Picture Mode Settings"
+          ],
+          "settings": [
+            {
+              "name": "Backlight",
+              "dark": {
+                "en": "Lower it until white is comfortable",
+                "it": "Abbassala finché il bianco è comodo per gli occhi"
+              },
+              "bright": {
+                "en": "Raise it as the room needs",
+                "it": "Alzala quanto serve alla stanza"
+              },
+              "why": "panel-brightness",
+              "source": "rtings",
+              "menu": {
+                "en": "official",
+                "it": "unconfirmed"
+              },
+              "note": {
+                "en": "RTINGS measured about 100 nits, the level of a film studio, at 35 on the American version.",
+                "it": "Sulla versione americana RTINGS ha misurato circa 100 nit, il livello di uno studio di cinema, a 35."
+              }
+            },
+            {
+              "name": "Brightness",
+              "dark": {
+                "en": "Leave the Filmmaker value",
+                "it": "Lascia il valore di Filmmaker"
+              },
+              "bright": {
+                "en": "Leave the Filmmaker value",
+                "it": "Lascia il valore di Filmmaker"
+              },
+              "why": "brightness-black-point",
+              "source": "guide",
+              "menu": {
+                "en": "official",
+                "it": "unconfirmed"
+              },
+              "note": {
+                "en": "This is the black level, not the light of the screen. Check it with a [test pattern](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).",
+                "it": "È il livello del nero, non la luce dello schermo. Controllalo con un'[immagine di prova](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness)."
+              }
+            },
+            {
+              "name": "Contrast, Colour Saturation",
+              "dark": {
+                "en": "Leave the Filmmaker values",
+                "it": "Lascia i valori di Filmmaker"
+              },
+              "bright": {
+                "en": "Leave the Filmmaker values",
+                "it": "Lascia i valori di Filmmaker"
+              },
+              "why": "contrast",
+              "source": "guide",
+              "menu": {
+                "en": "official",
+                "it": "unconfirmed"
+              }
+            },
+            {
+              "name": "Sharpness",
+              "dark": "0",
+              "bright": "0",
+              "why": "sharpness",
+              "source": "rtings",
+              "menu": {
+                "en": "official",
+                "it": "unconfirmed"
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            "Picture",
+            "Picture Mode Settings",
+            "Advanced Settings",
+            "Brightness"
+          ],
+          "settings": [
+            {
+              "name": "Local Dimming",
+              "dark": "High",
+              "bright": "High",
+              "why": "local-dimming",
+              "source": "rtings",
+              "menu": {
+                "en": "official",
+                "it": "unconfirmed"
+              },
+              "note": {
+                "en": "Both RTINGS and What Hi-Fi? use High. Lower it if you see the light change around bright objects.",
+                "it": "RTINGS e What Hi-Fi? usano High. Abbassalo se vedi la luce cambiare intorno agli oggetti chiari."
+              }
+            },
+            {
+              "name": "Automatic Light Sensor",
+              "dark": "Off",
+              "bright": "Off",
+              "why": "energy-saving-and-light-sensor",
+              "source": "guide",
+              "menu": {
+                "en": "official",
+                "it": "unconfirmed"
+              },
+              "note": {
+                "en": "It is inside *Light Sensor settings*. It follows the light in the room. Keep *Automatic Colour Temperature* off too.",
+                "it": "È dentro *Light Sensor settings*. Segue la luce della stanza. Tieni spenta anche *Automatic Colour Temperature*."
+              }
+            },
+            {
+              "name": "Adaptive Contrast",
+              "dark": "Off",
+              "bright": "Off",
+              "why": "picture-enhancements",
+              "source": "rtings",
+              "menu": {
+                "en": "official",
+                "it": "unconfirmed"
+              },
+              "note": {
+                "en": "What Hi-Fi? preferred High in Filmmaker. It gives more punch, but changes the film.",
+                "it": "What Hi-Fi? preferiva High in Filmmaker. L'immagine è più incisiva, ma il film cambia."
+              }
+            },
+            {
+              "name": "HDMI Dynamic Range",
+              "dark": "Auto",
+              "bright": "Auto",
+              "why": "hdmi-black-level-range",
+              "source": "guide",
+              "menu": {
+                "en": "official",
+                "it": "unconfirmed"
+              }
+            },
+            {
+              "name": "Dark Detail",
+              "dark": "Off",
+              "bright": "Off",
+              "why": "brightness-black-point",
+              "source": "rtings",
+              "menu": {
+                "en": "official",
+                "it": "unconfirmed"
+              }
+            },
+            {
+              "name": "HDR Enhancer",
+              "dark": "Off",
+              "bright": "Off",
+              "why": "picture-enhancements",
+              "source": "rtings",
+              "menu": {
+                "en": "official",
+                "it": "unconfirmed"
+              },
+              "note": {
+                "en": "It makes SDR films look like HDR, which nobody approved.",
+                "it": "Fa sembrare HDR i film in SDR, ma nessuno li ha approvati così."
+              }
+            },
+            {
+              "name": "Gamma Adjustment",
+              "dark": {
+                "en": "BT.1886; 2.2 if shadows disappear",
+                "it": "BT.1886; 2.2 se le ombre spariscono"
+              },
+              "bright": "2.2",
+              "why": "gamma",
+              "source": "guide",
+              "menu": {
+                "en": "official",
+                "it": "unconfirmed"
+              },
+              "note": {
+                "en": "RTINGS used 2.2 on the American version.",
+                "it": "RTINGS ha usato 2.2 sulla versione americana."
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            "Picture",
+            "Picture Mode Settings",
+            "Advanced Settings",
+            "Colour"
+          ],
+          "settings": [
+            {
+              "name": "Colour Temperature",
+              "dark": {
+                "en": "Warm 1 or Warm 2: see the note",
+                "it": "Warm 1 o Warm 2: vedi la nota"
+              },
+              "bright": {
+                "en": "Warm 1 or Warm 2: see the note",
+                "it": "Warm 1 o Warm 2: vedi la nota"
+              },
+              "why": "color-temperature",
+              "source": "whathifi",
+              "menu": {
+                "en": "official",
+                "it": "unconfirmed"
+              },
+              "note": {
+                "en": "The tests disagree. RTINGS measured Warm 1 closest to the standard white on the American version. What Hi-Fi? saw gray blacks with Warm 1 on the British one and chose Warm 2. Try both with a dark scene.",
+                "it": "Le prove non concordano. Sulla versione americana RTINGS ha misurato Warm 1 come più vicino al bianco standard. Su quella britannica What Hi-Fi? vedeva neri grigi con Warm 1 e ha scelto Warm 2. Provali tutti e due con una scena scura."
+              }
+            },
+            {
+              "name": "Colour Gamut",
+              "dark": {
+                "en": "Leave the Filmmaker value",
+                "it": "Lascia il valore di Filmmaker"
+              },
+              "bright": {
+                "en": "Leave the Filmmaker value",
+                "it": "Lascia il valore di Filmmaker"
+              },
+              "why": "picture-enhancements",
+              "source": "guide",
+              "menu": {
+                "en": "official",
+                "it": "unconfirmed"
+              }
+            },
+            {
+              "name": "White Balance, Colour Tuner",
+              "dark": {
+                "en": "Leave as it is",
+                "it": "Lascia com'è"
+              },
+              "bright": {
+                "en": "Leave as it is",
+                "it": "Lascia com'è"
+              },
+              "why": "color-temperature",
+              "source": "guide",
+              "menu": {
+                "en": "official",
+                "it": "unconfirmed"
+              },
+              "note": {
+                "en": "Never copy another TV's numbers: every panel is different. Change them only if you measure the screen.",
+                "it": "Non copiare mai i numeri di un'altra TV: ogni pannello è diverso. Cambiali solo se misuri lo schermo."
+              }
+            },
+            {
+              "name": "Low Blue Light",
+              "dark": "Off",
+              "bright": "Off",
+              "why": "color-temperature",
+              "source": "guide",
+              "menu": {
+                "en": "official",
+                "it": "unconfirmed"
+              },
+              "note": {
+                "en": "It tints the whole picture towards yellow.",
+                "it": "Tinge di giallo tutta l'immagine."
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            "Picture",
+            "Picture Mode Settings",
+            "Advanced Settings",
+            "Clarity"
+          ],
+          "settings": [
+            {
+              "name": "Noise Reduction",
+              "dark": "Off",
+              "bright": "Off",
+              "why": "picture-enhancements",
+              "source": "rtings",
+              "menu": {
+                "en": "official",
+                "it": "unconfirmed"
+              },
+              "note": {
+                "en": "The lowest level can help with old or poor recordings.",
+                "it": "Il livello più basso può aiutare con registrazioni vecchie o rovinate."
+              }
+            },
+            {
+              "name": "Digital Noise Reduction",
+              "dark": "Off",
+              "bright": "Off",
+              "why": "picture-enhancements",
+              "source": "rtings",
+              "menu": {
+                "en": "official",
+                "it": "unconfirmed"
+              }
+            },
+            {
+              "name": "Gradient",
+              "dark": "Off",
+              "bright": "Off",
+              "why": "picture-enhancements",
+              "source": "guide",
+              "menu": {
+                "en": "official",
+                "it": "unconfirmed"
+              },
+              "note": {
+                "en": "Use the lowest level if you see steps in skies and fog.",
+                "it": "Usa il livello più basso se vedi gradini di colore nei cieli e nella nebbia."
+              }
+            },
+            {
+              "name": "Super Resolution",
+              "dark": "Off",
+              "bright": "Off",
+              "why": "picture-enhancements",
+              "source": "rtings",
+              "menu": {
+                "en": "official",
+                "it": "unconfirmed"
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            "Picture",
+            "Picture Mode Settings",
+            "Advanced Settings",
+            "Motion"
+          ],
+          "settings": [
+            {
+              "name": "Ultra Smooth Motion",
+              "dark": "Off",
+              "bright": "Off",
+              "why": "motion-interpolation",
+              "source": "guide",
+              "menu": {
+                "en": "official",
+                "it": "unconfirmed"
+              },
+              "note": {
+                "en": "What Hi-Fi? liked *Film*, a light smoothing. Films play evenly with Off too, according to RTINGS. Sport: raise it to taste.",
+                "it": "What Hi-Fi? preferiva *Film*, una fluidità leggera. Secondo RTINGS i film scorrono regolari anche con Off. Per lo sport alzala a piacere."
+              }
+            },
+            {
+              "name": "Clear Motion",
+              "dark": "Off",
+              "bright": "Off",
+              "why": "motion-interpolation",
+              "source": "guide",
+              "menu": {
+                "en": "official",
+                "it": "unconfirmed"
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            "Picture",
+            "Picture Mode Settings",
+            "Advanced Settings"
+          ],
+          "settings": [
+            {
+              "name": "Overscan",
+              "dark": "Off",
+              "bright": "Off",
+              "why": "overscan-and-aspect",
+              "source": "guide",
+              "menu": {
+                "en": "official",
+                "it": "unconfirmed"
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            "Picture",
+            "Intelligent Mode Settings"
+          ],
+          "settings": [
+            {
+              "name": "AI Picture Optimisation",
+              "dark": "Off",
+              "bright": "Off",
+              "why": "picture-enhancements",
+              "source": "guide",
+              "menu": {
+                "en": "official",
+                "it": "unconfirmed"
+              }
+            },
+            {
+              "name": "Content Type Auto Detection",
+              "dark": "Off",
+              "bright": "Off",
+              "why": "picture-mode",
+              "source": "guide",
+              "menu": {
+                "en": "official",
+                "it": "unconfirmed"
+              },
+              "note": {
+                "en": "Off keeps you in the mode you have just set. On lets the TV switch to Filmmaker by itself.",
+                "it": "Con Off resti nella modalità che hai appena regolato. Con On la TV passa da sola a Filmmaker."
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            "Picture"
+          ],
+          "settings": [
+            {
+              "name": "Aspect Ratio",
+              "dark": "Auto",
+              "bright": "Auto",
+              "why": "overscan-and-aspect",
+              "source": "guide",
+              "menu": {
+                "en": "official",
+                "it": "unconfirmed"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "content": "hdr",
+      "title": {
+        "en": "HDR: 4K films and series marked HDR",
+        "it": "HDR: film e serie in 4K con la scritta HDR"
+      },
+      "intro": {
+        "en": "Start an HDR film first: the TV keeps separate values for HDR and changes some of them by itself. What is not listed here stays as in the SDR list.",
+        "it": "Fai partire prima un film in HDR: la TV tiene valori separati per l'HDR e ne cambia alcuni da sola. Quello che non trovi qui resta come nella lista SDR."
+      },
+      "screens": [
+        {
+          "path": [
+            "Picture"
+          ],
+          "settings": [
+            {
+              "name": "Picture Mode (HDR10, HDR10+)",
+              "dark": "FILMMAKER",
+              "bright": "FILMMAKER",
+              "why": "picture-mode",
+              "source": "rtings",
+              "menu": {
+                "en": "official",
+                "it": "unconfirmed"
+              },
+              "note": {
+                "en": "The most accurate HDR mode, according to RTINGS.",
+                "it": "La modalità HDR più fedele, secondo RTINGS."
+              }
+            },
+            {
+              "name": "Picture Mode (Dolby Vision)",
+              "dark": "Dolby Vision Dark",
+              "bright": "Dolby Vision Dark",
+              "why": "picture-mode",
+              "source": "rtings",
+              "menu": "unconfirmed",
+              "note": {
+                "en": "The most accurate one in RTINGS' test of the American version.",
+                "it": "La più fedele nella prova di RTINGS sulla versione americana."
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            "Picture",
+            "Picture Mode Settings"
+          ],
+          "settings": [
+            {
+              "name": "Backlight, Brightness, Contrast",
+              "dark": {
+                "en": "Leave the HDR defaults",
+                "it": "Lascia i valori HDR di fabbrica"
+              },
+              "bright": {
+                "en": "Leave the HDR defaults",
+                "it": "Lascia i valori HDR di fabbrica"
+              },
+              "why": "hdr-tone-mapping",
+              "source": "rtings",
+              "menu": {
+                "en": "official",
+                "it": "unconfirmed"
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            "Picture",
+            "Picture Mode Settings",
+            "Advanced Settings",
+            "Brightness"
+          ],
+          "settings": [
+            {
+              "name": "Local Dimming",
+              "dark": "High",
+              "bright": "High",
+              "why": "local-dimming",
+              "source": "rtings",
+              "menu": {
+                "en": "official",
+                "it": "unconfirmed"
+              }
+            },
+            {
+              "name": "Dynamic Tone Mapping",
+              "dark": "Off",
+              "bright": {
+                "en": "On if the film looks too dark",
+                "it": "On se il film sembra troppo scuro"
+              },
+              "why": "hdr-tone-mapping",
+              "source": "guide",
+              "menu": {
+                "en": "official",
+                "it": "unconfirmed"
+              },
+              "note": {
+                "en": "It brightens the whole scene, not only the shadows.",
+                "it": "Schiarisce tutta la scena, non solo le ombre."
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            "Connection",
+            "HDMI & CEC"
+          ],
+          "intro": {
+            "en": "Only for a player, console or streaming box. This menu is in Settings, outside Picture.",
+            "it": "Serve solo per lettori, console o box per lo streaming. Questo menu è in Settings, fuori da Picture."
+          },
+          "settings": [
+            {
+              "name": "HDMI Format",
+              "dark": {
+                "en": "Enhanced Format, or Auto",
+                "it": "Enhanced Format, oppure Auto"
+              },
+              "bright": {
+                "en": "Enhanced Format, or Auto",
+                "it": "Enhanced Format, oppure Auto"
+              },
+              "why": "enhanced-hdmi-format",
+              "source": "hisense",
+              "menu": {
+                "en": "official",
+                "it": "unconfirmed"
+              },
+              "note": {
+                "en": "If an old device shows no picture, choose Standard Format.",
+                "it": "Se un vecchio apparecchio non mostra l'immagine, scegli Standard Format."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

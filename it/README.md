@@ -22,7 +22,7 @@ Stai leggendo su GitHub? La [versione sul sito](https://nunziolangiulli.github.i
 
 **Regolare**
 
-- [Trova la tua TV](tvs/README.md): liste di controllo con i nomi esatti dei menu, per TV Hisense, LG, Panasonic, Philips, Samsung, Sony e TCL
+- [Trova la tua TV](tvs/README.md): liste di controllo con i nomi esatti dei menu, per TV Hisense, LG, Panasonic, Philips, Samsung, Sony, TCL e Xiaomi
 - [Guida rapida](QUICK-START.md): qualsiasi TV, passo per passo, con una lista da stampare
 - [Le impostazioni spiegate](settings/settings-explained.md): che cosa fa ogni impostazione e che cosa scegliere, in una stanza buia e in una luminosa
 - [Nomi delle impostazioni per marca](settings/names-by-brand.md): come la tua marca chiama ogni impostazione

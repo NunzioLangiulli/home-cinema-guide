@@ -1,0 +1,411 @@
+{
+  "slug": "xiaomi-tv-s-mini-led-2025",
+  "brand": "Xiaomi",
+  "series": "TV S Mini LED",
+  "year": 2025,
+  "models": [
+    "TV S Mini LED 55 2025",
+    "TV S Mini LED 65 2025",
+    "TV S Mini LED 75 2025",
+    "L75MA-SPLEU"
+  ],
+  "match": [
+    "S Mini LED 2025",
+    "S Mini LED 55",
+    "S Mini LED 65",
+    "S Mini LED 75",
+    "L75MA-SPL"
+  ],
+  "exclude": [
+    "S Pro Mini LED",
+    "2026"
+  ],
+  "checked": "2027-01-01",
+  "facts": [
+    {
+      "label": {
+        "en": "Screen",
+        "it": "Schermo"
+      },
+      "value": {
+        "en": "4K LCD with quantum dots, VA panel",
+        "it": "LCD 4K con quantum dot, pannello VA"
+      },
+      "source": "choose"
+    },
+    {
+      "label": {
+        "en": "Backlight",
+        "it": "Retroilluminazione"
+      },
+      "value": {
+        "en": "Mini LED: 308, 392 and 512 zones at 55, 65 and 75 inches",
+        "it": "Mini LED: 308, 392 e 512 zone su 55, 65 e 75 pollici"
+      },
+      "source": "xiaomi"
+    },
+    {
+      "label": {
+        "en": "Refresh rate",
+        "it": "Frequenza"
+      },
+      "value": "144 Hz",
+      "source": "specs"
+    },
+    {
+      "label": "HDR",
+      "value": {
+        "en": "HDR10, HLG, HDR10+ and Dolby Vision IQ",
+        "it": "HDR10, HLG, HDR10+ e Dolby Vision IQ"
+      },
+      "source": "choose"
+    },
+    {
+      "label": {
+        "en": "HDR brightness",
+        "it": "Luminosità in HDR"
+      },
+      "value": {
+        "en": "1200 nits declared by Xiaomi. ChooseTV measured about 850 on a large sun and 140 on a small moon",
+        "it": "1200 nit dichiarati da Xiaomi. ChooseTV ha misurato circa 850 su un sole grande e 140 su una luna piccola"
+      },
+      "source": "choose"
+    },
+    {
+      "label": {
+        "en": "Sound",
+        "it": "Audio"
+      },
+      "value": "2 × 12.5 W",
+      "source": "specs"
+    },
+    {
+      "label": {
+        "en": "System",
+        "it": "Sistema"
+      },
+      "value": "Google TV",
+      "source": "specs"
+    }
+  ],
+  "sources": {
+    "choose": {
+      "title": "ChooseTV",
+      "url": "https://www.choose.tv/uk/tv/reviews/xiaomi/xiaomi-s-mini-2025_AEH"
+    },
+    "xiaomi": {
+      "title": {
+        "en": "Xiaomi product page",
+        "it": "Pagina prodotto Xiaomi"
+      },
+      "url": "https://www.mi.com/it/product/xiaomi-tv-s-mini-led-65-2025/"
+    },
+    "specs": {
+      "title": {
+        "en": "Xiaomi specifications",
+        "it": "Specifiche Xiaomi"
+      },
+      "url": "https://www.mi.com/it/product/xiaomi-tv-s-mini-led-65-2025/specs/"
+    }
+  },
+  "notes": [
+    {
+      "en": "**Most menu names are not confirmed.** ❓ We found no Xiaomi document that lists the picture menu. The names here are the usual ones, in the usual order, except for the few that a review mentions. ChooseTV also found some menu items badly translated. If yours differ, [tell us](../CONTRIBUTING.md#add-or-correct-a-tv).",
+      "it": "**La maggior parte dei nomi non è confermata.** ❓ Non abbiamo trovato un documento Xiaomi che elenchi il menu immagine. Qui trovi i nomi più comuni, nell'ordine più comune, tranne i pochi citati da una prova. ChooseTV ha anche trovato voci tradotte male. Se i tuoi sono diversi, [scrivici](../CONTRIBUTING.md#add-or-correct-a-tv)."
+    },
+    {
+      "en": "**Which TV is this?** Xiaomi gives the number L75MA-SPLEU for the [75-inch](https://www.mi.com/global/support/faq/details/KA-446384/). We could not confirm the numbers of the 55 and 65. The *TV S Pro Mini LED 2026* is a different TV.",
+      "it": "**Quale TV è?** Per il [75 pollici](https://www.mi.com/global/support/faq/details/KA-446384/) Xiaomi indica la sigla L75MA-SPLEU. Non abbiamo potuto confermare quelle del 55 e del 65. La *TV S Pro Mini LED 2026* è un'altra TV."
+    },
+    {
+      "en": "**Filmmaker is less accurate here.** ChooseTV measured SDR films too red and too bright in this mode, and HDR better. A [phone calibration](../wiki/08-calibration.md) can help more than on other TVs. ChooseTV also sells a calibration service, so it has an interest.",
+      "it": "**Qui Filmmaker è meno fedele.** In questa modalità ChooseTV ha misurato film SDR troppo rossi e troppo chiari; l'HDR è migliore. Una [calibrazione con il telefono](../wiki/08-calibration.md) può aiutare più che su altre TV. ChooseTV vende anche un servizio di calibrazione, quindi ha un interesse."
+    },
+    {
+      "en": "**You may see the light change in dark scenes.** ChooseTV found the local dimming easy to notice at night, and small bright details dim. A dim, neutral light behind the TV makes it less visible ([why](../wiki/03-color.md#the-reference-viewing-environment)).",
+      "it": "**Nelle scene scure potresti vedere la luce cambiare.** ChooseTV ha notato facilmente il local dimming di sera, e i piccoli dettagli chiari poco luminosi. Una luce neutra e debole dietro la TV lo rende meno visibile ([perché](../wiki/03-color.md#the-reference-viewing-environment))."
+    }
+  ],
+  "sections": [
+    {
+      "content": "sdr",
+      "title": {
+        "en": "SDR: most films, series and TV",
+        "it": "SDR: la maggior parte di film, serie e TV"
+      },
+      "intro": {
+        "en": "Play something that is **not** HDR, press the settings button on the remote and open **Settings › Picture**. Set the picture mode first: the other values belong to the mode you are in.",
+        "it": "Fai partire qualcosa che **non** sia in HDR, premi il tasto delle impostazioni sul telecomando e apri **Settings › Picture** (Impostazioni › Immagine). Imposta per prima la modalità immagine: gli altri valori appartengono alla modalità in cui sei. I nomi sono in inglese: non abbiamo trovato un documento Xiaomi con i nomi italiani."
+      },
+      "screens": [
+        {
+          "path": [
+            "Picture"
+          ],
+          "settings": [
+            {
+              "name": "Picture Mode",
+              "dark": "Filmmaker",
+              "bright": "Filmmaker",
+              "why": "picture-mode",
+              "source": "choose",
+              "menu": "tested",
+              "note": {
+                "en": "The mode ChooseTV tested. It aims at the standard, even if this TV does not reach it.",
+                "it": "La modalità provata da ChooseTV. Punta allo standard, anche se questa TV non ci arriva."
+              }
+            },
+            {
+              "name": "Backlight",
+              "dark": {
+                "en": "Lower it until white is comfortable",
+                "it": "Abbassala finché il bianco è comodo per gli occhi"
+              },
+              "bright": {
+                "en": "Raise it as the room needs",
+                "it": "Alzala quanto serve alla stanza"
+              },
+              "why": "panel-brightness",
+              "source": "guide",
+              "menu": "unconfirmed",
+              "note": {
+                "en": "The light of the screen. It may be called Brightness.",
+                "it": "È la luce dello schermo. Può chiamarsi Brightness."
+              }
+            },
+            {
+              "name": "Brightness or Black Level",
+              "dark": {
+                "en": "Leave the Filmmaker value",
+                "it": "Lascia il valore di Filmmaker"
+              },
+              "bright": {
+                "en": "Leave the Filmmaker value",
+                "it": "Lascia il valore di Filmmaker"
+              },
+              "why": "brightness-black-point",
+              "source": "guide",
+              "menu": "unconfirmed",
+              "note": {
+                "en": "This is the black level. Check it with a [test pattern](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).",
+                "it": "È il livello del nero. Controllalo con un'[immagine di prova](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness)."
+              }
+            },
+            {
+              "name": "Contrast, Saturation",
+              "dark": {
+                "en": "Leave the Filmmaker values",
+                "it": "Lascia i valori di Filmmaker"
+              },
+              "bright": {
+                "en": "Leave the Filmmaker values",
+                "it": "Lascia i valori di Filmmaker"
+              },
+              "why": "contrast",
+              "source": "guide",
+              "menu": "unconfirmed"
+            },
+            {
+              "name": "Sharpness",
+              "dark": "0",
+              "bright": "0",
+              "why": "sharpness",
+              "source": "guide",
+              "menu": "unconfirmed",
+              "note": {
+                "en": "If 0 looks blurred, go back to the Filmmaker value.",
+                "it": "Se a 0 l'immagine è sfocata, torna al valore di Filmmaker."
+              }
+            },
+            {
+              "name": "Gamma",
+              "dark": {
+                "en": "2.4 or BT.1886; 2.2 if shadows disappear",
+                "it": "2.4 o BT.1886; 2.2 se le ombre spariscono"
+              },
+              "bright": "2.2",
+              "why": "gamma",
+              "source": "guide",
+              "menu": "unconfirmed",
+              "note": {
+                "en": "ChooseTV measured a picture that is too bright in Filmmaker: a higher number makes it darker.",
+                "it": "ChooseTV ha misurato un'immagine troppo chiara in Filmmaker: un numero più alto la scurisce."
+              }
+            },
+            {
+              "name": "Color Temperature",
+              "dark": {
+                "en": "Warm, the warmest",
+                "it": "Warm, la più calda"
+              },
+              "bright": {
+                "en": "Warm, the warmest",
+                "it": "Warm, la più calda"
+              },
+              "why": "color-temperature",
+              "source": "guide",
+              "menu": "unconfirmed",
+              "note": {
+                "en": "If skin looks too red, try one step less warm.",
+                "it": "Se la pelle sembra troppo rossa, prova un livello meno caldo."
+              }
+            },
+            {
+              "name": "White Balance",
+              "dark": {
+                "en": "Leave as it is",
+                "it": "Lascia com'è"
+              },
+              "bright": {
+                "en": "Leave as it is",
+                "it": "Lascia com'è"
+              },
+              "why": "color-temperature",
+              "source": "guide",
+              "menu": "unconfirmed",
+              "note": {
+                "en": "Never copy another TV's numbers. Change them only if you measure the screen.",
+                "it": "Non copiare mai i numeri di un'altra TV. Cambiali solo se misuri lo schermo."
+              }
+            },
+            {
+              "name": "Local Dimming",
+              "dark": {
+                "en": "Start from the Filmmaker value; lower it if you see the light change",
+                "it": "Parti dal valore di Filmmaker; abbassalo se vedi la luce cambiare"
+              },
+              "bright": {
+                "en": "High",
+                "it": "High"
+              },
+              "why": "local-dimming",
+              "source": "guide",
+              "menu": "unconfirmed"
+            },
+            {
+              "name": "Dynamic Contrast",
+              "dark": "Off",
+              "bright": "Off",
+              "why": "picture-enhancements",
+              "source": "guide",
+              "menu": "unconfirmed"
+            },
+            {
+              "name": "Noise Reduction",
+              "dark": "Off",
+              "bright": "Off",
+              "why": "picture-enhancements",
+              "source": "guide",
+              "menu": "unconfirmed"
+            },
+            {
+              "name": "Colour Contour Removal",
+              "dark": "Off",
+              "bright": "Off",
+              "why": "picture-enhancements",
+              "source": "guide",
+              "menu": "tested",
+              "note": {
+                "en": "ChooseTV found Low useful with poor sources, such as YouTube and TV channels.",
+                "it": "ChooseTV ha trovato utile Low con fonti scadenti, come YouTube e i canali TV."
+              }
+            },
+            {
+              "name": "Motion Smoothing",
+              "dark": "Off",
+              "bright": "Off",
+              "why": "motion-interpolation",
+              "source": "guide",
+              "menu": "tested",
+              "note": {
+                "en": "Sport: turn it on and raise it to taste.",
+                "it": "Per lo sport accendila e regolala a piacere."
+              }
+            },
+            {
+              "name": "Light Sensor",
+              "dark": "Off",
+              "bright": "Off",
+              "why": "energy-saving-and-light-sensor",
+              "source": "guide",
+              "menu": "unconfirmed",
+              "note": {
+                "en": "It follows the light in the room.",
+                "it": "Segue la luce della stanza."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "content": "hdr",
+      "title": {
+        "en": "HDR: 4K films and series marked HDR",
+        "it": "HDR: film e serie in 4K con la scritta HDR"
+      },
+      "intro": {
+        "en": "Start an HDR film first: the TV keeps separate values for HDR and changes some of them by itself. What is not listed here stays as in the SDR list.",
+        "it": "Fai partire prima un film in HDR: la TV tiene valori separati per l'HDR e ne cambia alcuni da sola. Quello che non trovi qui resta come nella lista SDR."
+      },
+      "screens": [
+        {
+          "path": [
+            "Picture"
+          ],
+          "settings": [
+            {
+              "name": "Picture Mode",
+              "dark": "Filmmaker",
+              "bright": "Filmmaker",
+              "why": "picture-mode",
+              "source": "choose",
+              "menu": "tested"
+            },
+            {
+              "name": "Backlight, Contrast",
+              "dark": {
+                "en": "Leave the HDR defaults",
+                "it": "Lascia i valori HDR di fabbrica"
+              },
+              "bright": {
+                "en": "Leave the HDR defaults",
+                "it": "Lascia i valori HDR di fabbrica"
+              },
+              "why": "hdr-tone-mapping",
+              "source": "guide",
+              "menu": "unconfirmed"
+            },
+            {
+              "name": "Dynamic Tone Mapping",
+              "dark": {
+                "en": "Off; On if the film looks too dark",
+                "it": "Off; On se il film sembra troppo scuro"
+              },
+              "bright": "On",
+              "why": "hdr-tone-mapping",
+              "source": "guide",
+              "menu": "tested",
+              "note": {
+                "en": "ChooseTV recommends On for this TV. On is brighter, but the TV changes the film scene by scene.",
+                "it": "ChooseTV consiglia On per questa TV. Con On è più luminoso, ma la TV cambia il film scena per scena."
+              }
+            },
+            {
+              "name": "Dolby Vision IQ",
+              "dark": "Off",
+              "bright": "Off",
+              "why": "energy-saving-and-light-sensor",
+              "source": "choose",
+              "menu": "tested",
+              "note": {
+                "en": "It should adapt Dolby Vision to the light in the room. ChooseTV advises turning it off on this TV.",
+                "it": "Dovrebbe adattare il Dolby Vision alla luce della stanza. Su questa TV ChooseTV consiglia di spegnerlo."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

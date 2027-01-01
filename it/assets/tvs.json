@@ -1,6 +1,27 @@
 [
  {
   "brand": "Hisense",
+  "name": "A6Q (2025)",
+  "models": [
+   "43A6Q",
+   "50A6Q",
+   "55A6Q",
+   "65A6Q",
+   "75A6Q",
+   "85A6Q"
+  ],
+  "match": [
+   "HISENSEA6Q"
+  ],
+  "exclude": [
+   "A6QPRO",
+   "A6QG",
+   "A6QF"
+  ],
+  "url": "tvs/hisense-a6q-2025/"
+ },
+ {
+  "brand": "Hisense",
   "name": "E7Q (2025)",
   "models": [
    "43E7Q",
@@ -50,6 +71,75 @@
    "U8QF"
   ],
   "url": "tvs/hisense-u8q-2025/"
+ },
+ {
+  "brand": "Hisense",
+  "name": "U7N (2024)",
+  "models": [
+   "55U7NQ",
+   "65U7NQ",
+   "75U7NQ",
+   "85U7NQ",
+   "100U7NQ"
+  ],
+  "match": [
+   "HISENSEU7N",
+   "55U7N",
+   "65U7N",
+   "75U7N",
+   "85U7N",
+   "100U7N"
+  ],
+  "exclude": [
+   "U7NPRO",
+   "U7NQPRO"
+  ],
+  "url": "tvs/hisense-u7n-2024/"
+ },
+ {
+  "brand": "Hisense",
+  "name": "U8N (2024)",
+  "models": [
+   "55U8NQ",
+   "65U8NQ",
+   "75U8NQ",
+   "85U8NQ",
+   "100U8NQ"
+  ],
+  "match": [
+   "HISENSEU8N",
+   "55U8N",
+   "65U8N",
+   "75U8N",
+   "85U8N",
+   "100U8N"
+  ],
+  "exclude": [
+   "U8NPRO",
+   "U8NQPRO"
+  ],
+  "url": "tvs/hisense-u8n-2024/"
+ },
+ {
+  "brand": "LG",
+  "name": "OLED B5 (2025)",
+  "models": [
+   "OLED48B56LA",
+   "OLED55B56LA",
+   "OLED65B56LA",
+   "OLED77B56LA",
+   "OLED83B56LA"
+  ],
+  "match": [
+   "OLED48B5",
+   "OLED55B5",
+   "OLED65B5",
+   "OLED77B5",
+   "OLED83B5",
+   "OLEDB5",
+   "LGB5"
+  ],
+  "url": "tvs/lg-b5-2025/"
  },
  {
   "brand": "LG",
@@ -149,6 +239,27 @@
    "LGC4"
   ],
   "url": "tvs/lg-c4-2024/"
+ },
+ {
+  "brand": "LG",
+  "name": "OLED G4 (2024)",
+  "models": [
+   "OLED55G45LW",
+   "OLED65G45LW",
+   "OLED77G45LW",
+   "OLED83G45LW",
+   "OLED97G45LW"
+  ],
+  "match": [
+   "OLED55G4",
+   "OLED65G4",
+   "OLED77G4",
+   "OLED83G4",
+   "OLED97G4",
+   "OLEDG4",
+   "LGG4"
+  ],
+  "url": "tvs/lg-g4-2024/"
  },
  {
   "brand": "LG",
@@ -303,6 +414,26 @@
  },
  {
   "brand": "Samsung",
+  "name": "QLED Q7F (2025)",
+  "models": [
+   "QE43Q7FAAU",
+   "QE50Q7FAAU",
+   "QE55Q7FAAU",
+   "QE65Q7FAAU",
+   "QE75Q7FAAU",
+   "QE85Q7FAAU",
+   "QE50Q7F2A",
+   "QE55Q7F2A",
+   "QE65Q7F2A"
+  ],
+  "match": [
+   "Q7FAA",
+   "Q7F2A"
+  ],
+  "url": "tvs/samsung-q7f-2025/"
+ },
+ {
+  "brand": "Samsung",
   "name": "Crystal UHD DU8000 (2024)",
   "models": [
    "UE43DU8000",
@@ -368,6 +499,22 @@
    "S95D"
   ],
   "url": "tvs/samsung-s95d-2024/"
+ },
+ {
+  "brand": "Samsung",
+  "name": "QLED Q60D (2024)",
+  "models": [
+   "QE43Q60D",
+   "QE50Q60D",
+   "QE55Q60D",
+   "QE65Q60D",
+   "QE75Q60D",
+   "QE85Q60D"
+  ],
+  "match": [
+   "Q60D"
+  ],
+  "url": "tvs/samsung-q60d-2024/"
  },
  {
   "brand": "Sony",
@@ -549,5 +696,27 @@
    "C855"
   ],
   "url": "tvs/tcl-c855-2024/"
+ },
+ {
+  "brand": "Xiaomi",
+  "name": "TV S Mini LED (2025)",
+  "models": [
+   "TV S Mini LED 55 2025",
+   "TV S Mini LED 65 2025",
+   "TV S Mini LED 75 2025",
+   "L75MA-SPLEU"
+  ],
+  "match": [
+   "S Mini LED 2025",
+   "S Mini LED 55",
+   "S Mini LED 65",
+   "S Mini LED 75",
+   "L75MA-SPL"
+  ],
+  "exclude": [
+   "S Pro Mini LED",
+   "2026"
+  ],
+  "url": "tvs/xiaomi-tv-s-mini-led-2025/"
  }
 ]
