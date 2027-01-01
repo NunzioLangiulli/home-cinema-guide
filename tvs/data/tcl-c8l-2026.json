@@ -1,0 +1,130 @@
+{
+  "slug": "tcl-c8l-2026",
+  "brand": "TCL",
+  "series": "C8L",
+  "year": 2026,
+  "models": ["55C8L", "65C8L", "75C8L", "85C8L", "98C8L"],
+  "match": ["TCLC8L"],
+  "checked": "2026-12-30",
+  "facts": [
+    {"label": {"en": "Screen", "it": "Schermo"}, "value": {"en": "4K LCD with quantum dots, wide-angle VA-type panel (WHVA 2.0)", "it": "LCD 4K con quantum dot, pannello di tipo VA ad ampio angolo (WHVA 2.0)"}, "source": "fp_review"},
+    {"label": {"en": "Backlight", "it": "Retroilluminazione"}, "value": {"en": "MiniLED, 2040 dimming zones on the 65-inch, more on larger sizes", "it": "MiniLED, 2040 zone sul 65 pollici, di più sui formati più grandi"}, "source": "fp_review"},
+    {"label": {"en": "Refresh rate", "it": "Frequenza"}, "value": "144 Hz", "source": "tcl_product"},
+    {"label": "HDR", "value": {"en": "HDR10, HLG, HDR10+ and Dolby Vision IQ", "it": "HDR10, HLG, HDR10+ e Dolby Vision IQ"}, "source": "fp_review"},
+    {"label": {"en": "HDR brightness", "it": "Luminosità in HDR"}, "value": {"en": "3764 nits measured on 10 % of the screen, 674 on the full screen (Filmmaker Mode)", "it": "3764 nit misurati sul 10 % dello schermo, 674 a schermo pieno (Filmmaker Mode)"}, "source": "fp_review"},
+    {"label": {"en": "System", "it": "Sistema"}, "value": "Google TV", "source": "fp_review"}
+  ],
+  "sources": {
+    "fp_review": {"title": {"en": "FlatpanelsHD review", "it": "Recensione di FlatpanelsHD"}, "url": "https://www.flatpanelshd.com/review.php?subaction=showfull&id=1788246667"},
+    "fp_settings": {"title": {"en": "FlatpanelsHD settings", "it": "Impostazioni di FlatpanelsHD"}, "url": "https://www.flatpanelshd.com/guide.php?subaction=showfull&id=1439471411"},
+    "avpasion": {"title": "AVPasión", "url": "https://www.avpasion.com/guia-configurar-imagen-televisor-tcl-c8l-c7l-c6k/"},
+    "tcl_product": {"title": {"en": "TCL product page", "it": "Pagina prodotto TCL"}, "url": "https://www.tcl.com/it/it/tvs/65c8l"}
+  },
+  "sections": [
+    {
+      "content": "sdr",
+      "title": {"en": "SDR: most films, series and TV", "it": "SDR: la maggior parte di film, serie e TV"},
+      "intro": {"en": "Play something that is **not** HDR, press the settings button (the gear) on the remote and choose **Picture**. Set the picture mode first: the other values belong to the mode you are in.", "it": "Fai partire qualcosa che **non** sia in HDR, premi il tasto delle impostazioni (l'ingranaggio) sul telecomando e scegli **Immagine**. Imposta per prima la modalità immagine: gli altri valori appartengono alla modalità in cui sei. Quasi tutti i nomi sono in inglese: non abbiamo trovato un documento TCL con i nomi italiani di questi menu."},
+      "screens": [
+        {
+          "path": [{"en": "Picture", "it": "Immagine"}],
+          "settings": [
+            {"name": "Picture Mode", "dark": "FILMMAKER MODE", "bright": "FILMMAKER MODE", "why": "picture-mode", "source": "fp_review", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "FlatpanelsHD measured decent accuracy out of the box, with natural skin tones. Avoid Standard and Vivid.", "it": "FlatpanelsHD ha misurato una buona fedeltà già di fabbrica, con pelle naturale. Evita Standard e Vivid."}}
+          ]
+        },
+        {
+          "path": [{"en": "Picture", "it": "Immagine"}, "Brightness Settings"],
+          "settings": [
+            {"name": "Brightness", "dark": {"en": "About 50, then to your comfort", "it": "Circa 50, poi a tuo piacere"}, "bright": {"en": "Raise it as the room needs", "it": "Alzala quanto serve alla stanza"}, "why": "panel-brightness", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "On the TV FlatpanelsHD measured, these settings gave about 120 nits.", "it": "Sulla TV misurata da FlatpanelsHD queste impostazioni davano circa 120 nit."}},
+            {"name": "Contrast", "dark": "100", "bright": "100", "why": "contrast", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Black Level", "dark": "50", "bright": "50", "why": "brightness-black-point", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "This is the black level, not the light of the screen.", "it": "È il livello del nero, non la luce dello schermo."}},
+            {"name": "Gamma", "dark": "BT.1886", "bright": "2.2", "why": "gamma", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "BT.1886 is FlatpanelsHD's choice for a dark room; 2.2 is this guide's rule for a lit one.", "it": "BT.1886 è la scelta di FlatpanelsHD per la stanza buia; 2.2 è la regola di questa guida per quella illuminata."}},
+            {"name": "Automatic HDR Conversion", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "It makes SDR films look like HDR, which nobody approved.", "it": "Fa sembrare HDR i film in SDR, ma nessuno li ha approvati così."}},
+            {"name": "Dynamic Contrast", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Black Stretch", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Local Dimming", "dark": "Medium", "bright": "Medium", "why": "local-dimming", "source": "fp_settings", "menu": "unconfirmed", "note": {"en": "AVPasión uses High. Try it, and go back if halos bother you.", "it": "AVPasión usa High. Provalo, e torna indietro se gli aloni ti danno fastidio."}},
+            {"name": "Peak Luminance", "dark": "Off", "bright": "Off", "why": "local-dimming", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "Reviewers also call it Peak Brightness.", "it": "Nelle recensioni si chiama anche Peak Brightness."}},
+            {"name": "Local Contrast", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Dynamic Brightness", "dark": "Off", "bright": "Off", "why": "energy-saving-and-light-sensor", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}}
+          ]
+        },
+        {
+          "path": [{"en": "Picture", "it": "Immagine"}, "Color Settings"],
+          "intro": {"en": "With the menus in British English the TV may write *Colour*.", "it": "Se i menu sono in inglese britannico, la TV può scrivere *Colour*."},
+          "settings": [
+            {"name": "Color Saturation", "dark": "50", "bright": "50", "why": "picture-enhancements", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Tint", "dark": "50", "bright": "50", "why": "picture-enhancements", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Dynamic Color", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Adaptive Color Temperature", "dark": "Off", "bright": "Off", "why": "color-temperature", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Color Temperature", "dark": "Warm 5", "bright": "Warm 5", "why": "color-temperature", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "White Balance", "dark": {"en": "Leave as it is", "it": "Lascia com'è"}, "bright": {"en": "Leave as it is", "it": "Lascia com'è"}, "why": "color-temperature", "source": "guide", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "Never copy another TV's numbers: every panel is different. Change them only if you measure the screen.", "it": "Non copiare mai i numeri di un'altra TV: ogni pannello è diverso. Cambiali solo se misuri lo schermo."}},
+            {"name": "Color Space", "dark": "Auto", "bright": "Auto", "why": "picture-enhancements", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "Native exaggerates every color, skin above all.", "it": "Native esagera tutti i colori, la pelle per prima."}}
+          ]
+        },
+        {
+          "path": [{"en": "Picture", "it": "Immagine"}, "Clarity Settings"],
+          "settings": [
+            {"name": "Sharpness", "dark": "0", "bright": "0", "why": "sharpness", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Digital Noise Reduction", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Noise Reduction", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "The lowest level can help with old or poor recordings.", "it": "Il livello più basso può aiutare con registrazioni vecchie o rovinate."}},
+            {"name": "Gradation Clear", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "Use the lowest level if you see steps in skies and fog.", "it": "Usa il livello più basso se vedi gradini di colore nei cieli e nella nebbia."}},
+            {"name": "Super Resolution", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}}
+          ]
+        },
+        {
+          "path": [{"en": "Picture", "it": "Immagine"}, "Motion Settings"],
+          "settings": [
+            {"name": "Motion Clarity", "dark": "Off", "bright": "Off", "why": "motion-interpolation", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "If bright camera pans look jerky, try *Natural Cinema*, which FlatpanelsHD lists as the alternative.", "it": "Se le panoramiche luminose vanno a scatti prova *Natural Cinema*, che FlatpanelsHD indica come alternativa."}},
+            {"name": "LED Motion Clear", "dark": "Off", "bright": "Off", "why": "motion-interpolation", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "It flashes the backlight to make motion sharper, and makes the picture darker.", "it": "Fa lampeggiare la retroilluminazione per rendere più nitido il movimento, e scurisce l'immagine."}}
+          ]
+        },
+        {
+          "path": [{"en": "Picture", "it": "Immagine"}, {"en": "Eye Health Protection", "it": "Protezione della salute degli occhi"}],
+          "settings": [
+            {"name": "Adaptive Brightness", "dark": "Off", "bright": "Off", "why": "energy-saving-and-light-sensor", "source": "avpasion", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "It follows the light in the room. Turn it on only if you prefer automatic brightness to accuracy.", "it": "Segue la luce della stanza. Accendila solo se preferisci la luminosità automatica alla fedeltà."}},
+            {"name": {"en": "Blue Light Filter", "it": "Filtro per la Luce Blu"}, "dark": "Off", "bright": "Off", "why": "color-temperature", "source": "avpasion", "menu": "official", "note": {"en": "It tints the whole picture towards yellow.", "it": "Tinge di giallo tutta l'immagine."}}
+          ]
+        },
+        {
+          "path": [{"en": "Picture", "it": "Immagine"}, "Screen Settings"],
+          "settings": [
+            {"name": "Aspect Ratio", "dark": "16:9", "bright": "16:9", "why": "overscan-and-aspect", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Overscan", "dark": "Off", "bright": "Off", "why": "overscan-and-aspect", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}}
+          ]
+        }
+      ]
+    },
+    {
+      "content": "hdr",
+      "title": {"en": "HDR: 4K films and series marked HDR", "it": "HDR: film e serie in 4K con la scritta HDR"},
+      "intro": {"en": "Start an HDR film first: the TV keeps separate values for HDR and changes some of them by itself. What is not listed here stays as in the SDR list.", "it": "Fai partire prima un film in HDR: la TV tiene valori separati per l'HDR e ne cambia alcuni da sola. Quello che non trovi qui resta come nella lista SDR."},
+      "screens": [
+        {
+          "path": [{"en": "Picture", "it": "Immagine"}],
+          "settings": [
+            {"name": "Picture Mode (HDR10, HDR10+)", "dark": "FILMMAKER MODE", "bright": "FILMMAKER MODE", "why": "picture-mode", "source": "fp_review", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Picture Mode (Dolby Vision)", "dark": {"en": "The Filmmaker or Dark mode", "it": "La modalità Filmmaker o Dark"}, "bright": {"en": "The Filmmaker or Dark mode", "it": "La modalità Filmmaker o Dark"}, "why": "picture-mode", "source": "avpasion", "menu": {"en": "official", "it": "unconfirmed"}}
+          ]
+        },
+        {
+          "path": [{"en": "Picture", "it": "Immagine"}, "Brightness Settings"],
+          "settings": [
+            {"name": "Brightness", "dark": "100", "bright": "100", "why": "hdr-tone-mapping", "source": "avpasion", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Contrast", "dark": "100", "bright": "100", "why": "hdr-tone-mapping", "source": "avpasion", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Gamma", "dark": "2.2", "bright": "2.2", "why": "hdr-tone-mapping", "source": "avpasion", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Dynamic Tone Mapping", "dark": "Off", "bright": {"en": "Off; the lowest level if the film is too dark", "it": "Off; il livello più basso se il film è troppo scuro"}, "why": "hdr-tone-mapping", "source": "fp_review", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "FlatpanelsHD found that the higher levels make the picture too bright.", "it": "Secondo FlatpanelsHD i livelli alti rendono l'immagine troppo chiara."}},
+            {"name": "Local Dimming", "dark": "High", "bright": "High", "why": "local-dimming", "source": "avpasion", "menu": "unconfirmed", "note": {"en": "If halos around subtitles bother you, go down one level.", "it": "Se ti danno fastidio gli aloni intorno ai sottotitoli, scendi di un livello."}},
+            {"name": "Peak Luminance", "dark": "High", "bright": "High", "why": "local-dimming", "source": "avpasion", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "AVPasión uses the highest level, which it calls High/Boost.", "it": "AVPasión usa il livello più alto, che chiama High/Boost."}}
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {"en": "**Where the names come from.** The menu names come from [TCL's guide to its Google TV menus](https://support.tcl.com/en_US/us-googletv-setup-configuration/tcl-google-tv-settings-and-user-manual-guide), based on the 2026 X11L. FlatpanelsHD lists the same names on a C8L it tested, with small differences. The TV has its own manual too: open the **User Guide** app.", "it": "**Da dove vengono i nomi.** I nomi dei menu vengono dalla [guida di TCL ai menu dei suoi Google TV](https://support.tcl.com/en_US/us-googletv-setup-configuration/tcl-google-tv-settings-and-user-manual-guide), basata sulla X11L del 2026. FlatpanelsHD riporta gli stessi nomi su una C8L provata, con piccole differenze. Anche la TV ha un suo manuale: apri l'app **User Guide** (Guida per l'utente)."},
+    {"en": "**Use the same values everywhere.** *Apply All Picture Settings* copies them to every input; *Restore Defaults* brings the current picture mode back to its factory values.", "it": "**Usa gli stessi valori ovunque.** *Apply All Picture Settings* li copia su tutti gli ingressi; *Restore Defaults* riporta la modalità immagine in uso ai valori di fabbrica."},
+    {"en": "**LG also made a C8.** If your model starts with OLED, this is not your TV.", "it": "**Anche LG ha fatto una C8.** Se il tuo modello inizia con OLED, questa non è la tua TV."},
+    {"en": "**The American version is called QM8L.** FlatpanelsHD treats the two as the same TV.", "it": "**La versione americana si chiama QM8L.** FlatpanelsHD le considera la stessa TV."},
+    {"en": "**Values are a starting point.** Two TVs of the same series differ a little. Check black level and sharpness with [test patterns](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).", "it": "**I valori sono un punto di partenza.** Due TV della stessa serie sono un po' diverse. Controlla nero e nitidezza con le [immagini di prova](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness)."}
+  ]
+}

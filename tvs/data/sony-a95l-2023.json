@@ -1,0 +1,1111 @@
+{
+  "slug": "sony-a95l-2023",
+  "brand": "Sony",
+  "series": "A95L",
+  "year": 2023,
+  "models": [
+    "XR-55A95L",
+    "XR-65A95L",
+    "XR-77A95L"
+  ],
+  "match": [
+    "A95L"
+  ],
+  "checked": "2026-12-30",
+  "facts": [
+    {
+      "label": {
+        "en": "Screen",
+        "it": "Schermo"
+      },
+      "value": {
+        "en": "4K QD-OLED, glossy: perfect blacks",
+        "it": "QD-OLED 4K, lucido: neri perfetti"
+      },
+      "source": "rtings_review"
+    },
+    {
+      "label": {
+        "en": "Refresh rate",
+        "it": "Frequenza"
+      },
+      "value": {
+        "en": "120 Hz (American model)",
+        "it": "120 Hz (modello americano)"
+      },
+      "source": "rtings_review"
+    },
+    {
+      "label": "HDR",
+      "value": {
+        "en": "HDR10 and Dolby Vision",
+        "it": "HDR10 e Dolby Vision"
+      },
+      "source": "rtings_review"
+    },
+    {
+      "label": {
+        "en": "Tested version",
+        "it": "Versione provata"
+      },
+      "value": {
+        "en": "65-inch American model",
+        "it": "Modello americano da 65 pollici"
+      },
+      "source": "rtings"
+    },
+    {
+      "label": {
+        "en": "Menu names",
+        "it": "Nomi dei menu"
+      },
+      "value": {
+        "en": "Sony Help Guide for the BRAVIA 9, 8, 8 II, 7, 5 and A95L",
+        "it": "Guida Sony per BRAVIA 9, 8, 8 II, 7, 5 e A95L"
+      },
+      "source": "guide_sony"
+    }
+  ],
+  "sources": {
+    "rtings": {
+      "title": "RTINGS",
+      "url": "https://www.rtings.com/tv/reviews/sony/a95l-oled/settings"
+    },
+    "rtings_review": {
+      "title": {
+        "en": "RTINGS review",
+        "it": "Prova di RTINGS"
+      },
+      "url": "https://www.rtings.com/tv/reviews/sony/a95l-oled"
+    },
+    "guide_sony": {
+      "title": {
+        "en": "Sony Help Guide",
+        "it": "Guida Sony"
+      },
+      "url": "https://helpguide.sony.net/tv/maep1/v1/en/print.html"
+    }
+  },
+  "sections": [
+    {
+      "content": "sdr",
+      "title": {
+        "en": "SDR: most films, series and TV",
+        "it": "SDR: la maggior parte di film, serie e TV"
+      },
+      "intro": {
+        "en": "Play something that is **not** HDR, press the **Quick Settings** button on the remote and choose **Settings**. Set the picture mode first: the other values belong to the mode you are in.",
+        "it": "Avvia qualcosa che **non** sia HDR, premi il pulsante **Impostazioni rapide** del telecomando e scegli **Impostazioni**. Imposta prima la modalità immagine: gli altri valori appartengono alla modalità in cui ti trovi."
+      },
+      "screens": [
+        {
+          "path": [
+            {
+              "en": "Display & Sound",
+              "it": "Visualizzazione e suono"
+            },
+            {
+              "en": "Picture & Sound",
+              "it": "Immagine e Suono"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "Content type",
+                "it": "Tipo di contenuto"
+              },
+              "dark": {
+                "en": "Video/Images",
+                "it": "Video/Immagini"
+              },
+              "bright": {
+                "en": "Video/Images",
+                "it": "Video/Immagini"
+              },
+              "why": "picture-mode",
+              "source": "guide",
+              "menu": "official",
+              "note": {
+                "en": "Game and PC are for consoles and computers.",
+                "it": "Gioco e PC servono per console e computer."
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display & Sound",
+              "it": "Visualizzazione e suono"
+            },
+            {
+              "en": "Picture & Sound",
+              "it": "Immagine e Suono"
+            },
+            {
+              "en": "Picture",
+              "it": "Immagine"
+            },
+            {
+              "en": "Basic",
+              "it": "Base"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "Picture mode",
+                "it": "Modalità Immagine"
+              },
+              "dark": {
+                "en": "Professional",
+                "it": "Professional"
+              },
+              "bright": {
+                "en": "Professional",
+                "it": "Professional"
+              },
+              "why": "picture-mode",
+              "source": "rtings",
+              "menu": "official",
+              "note": {
+                "en": "The most accurate mode RTINGS found. In the menu the name can be followed by (SDR).",
+                "it": "La modalità più fedele secondo RTINGS. Non abbiamo trovato il nome italiano di Professional: nel menu potrebbe essere tradotto."
+              }
+            },
+            {
+              "name": {
+                "en": "Netflix, Prime Video… calibrated mode",
+                "it": "Modalità calibrata per Netflix, Prime Video…"
+              },
+              "dark": {
+                "en": "On",
+                "it": "Sì"
+              },
+              "bright": {
+                "en": "On",
+                "it": "Sì"
+              },
+              "why": "picture-mode",
+              "source": "guide",
+              "menu": "official",
+              "note": {
+                "en": "One switch for each app that has it. In that app the TV then uses a picture close to what the makers intended.",
+                "it": "Un interruttore per ogni app che la prevede. In quell'app la TV usa un'immagine vicina a quella voluta dagli autori."
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display & Sound",
+              "it": "Visualizzazione e suono"
+            },
+            {
+              "en": "Picture & Sound",
+              "it": "Immagine e Suono"
+            },
+            {
+              "en": "Picture",
+              "it": "Immagine"
+            },
+            {
+              "en": "Brightness",
+              "it": "Luminosità"
+            }
+          ],
+          "intro": {
+            "en": "Sony's guide names this group but not every item in it. RTINGS found these items on this TV, in English.",
+            "it": "La guida di Sony nomina questo gruppo ma non tutte le sue voci. RTINGS le ha trovate su questa TV, in inglese; i nomi italiani con ❓ vengono da guide Sony per altre TV Google."
+          },
+          "settings": [
+            {
+              "name": {
+                "en": "Brightness",
+                "it": "Luminosità"
+              },
+              "dark": {
+                "en": "Lower it until white is comfortable",
+                "it": "Abbassala finché il bianco è comodo da guardare"
+              },
+              "bright": {
+                "en": "Raise it as the room needs",
+                "it": "Alzala quanto serve alla stanza"
+              },
+              "why": "panel-brightness",
+              "source": "rtings",
+              "menu": "official",
+              "note": {
+                "en": "The light of the screen. The only control to change with the light in the room.",
+                "it": "È la luce dello schermo. L'unico controllo da cambiare con la luce della stanza."
+              }
+            },
+            {
+              "name": {
+                "en": "Contrast",
+                "it": "Contrasto"
+              },
+              "dark": "90",
+              "bright": "90",
+              "why": "contrast",
+              "source": "rtings",
+              "menu": {
+                "en": "tested",
+                "it": "unconfirmed"
+              }
+            },
+            {
+              "name": "Gamma",
+              "dark": "-2",
+              "bright": "0",
+              "why": "gamma",
+              "source": "guide",
+              "menu": {
+                "en": "tested",
+                "it": "unconfirmed"
+              },
+              "note": {
+                "en": "RTINGS used 0. On the BRAVIA 5 and 8 II it suggests -2 for a dark room, and we assume the scale is the same here.",
+                "it": "RTINGS ha usato 0. Su BRAVIA 5 e 8 II consiglia -2 per una stanza buia, e pensiamo che qui la scala sia la stessa."
+              }
+            },
+            {
+              "name": {
+                "en": "Black level",
+                "it": "Intensità del nero"
+              },
+              "dark": "50",
+              "bright": "50",
+              "why": "brightness-black-point",
+              "source": "rtings",
+              "menu": {
+                "en": "tested",
+                "it": "unconfirmed"
+              }
+            },
+            {
+              "name": {
+                "en": "Black adjust",
+                "it": "Regolazione del nero"
+              },
+              "dark": {
+                "en": "Off",
+                "it": "No"
+              },
+              "bright": {
+                "en": "Off",
+                "it": "No"
+              },
+              "why": "picture-enhancements",
+              "source": "rtings",
+              "menu": {
+                "en": "tested",
+                "it": "unconfirmed"
+              }
+            },
+            {
+              "name": {
+                "en": "Adv. contrast enhancer",
+                "it": "Super contrasto"
+              },
+              "dark": {
+                "en": "Off",
+                "it": "No"
+              },
+              "bright": {
+                "en": "Off",
+                "it": "No"
+              },
+              "why": "picture-enhancements",
+              "source": "rtings",
+              "menu": {
+                "en": "tested",
+                "it": "unconfirmed"
+              }
+            },
+            {
+              "name": {
+                "en": "Peak luminance",
+                "it": "Luminanza di picco"
+              },
+              "dark": {
+                "en": "High",
+                "it": "Alto"
+              },
+              "bright": {
+                "en": "High",
+                "it": "Alto"
+              },
+              "why": "panel-brightness",
+              "source": "rtings",
+              "menu": {
+                "en": "tested",
+                "it": "unconfirmed"
+              },
+              "note": {
+                "en": "High suits most people, according to RTINGS. It was off while they calibrated.",
+                "it": "Per RTINGS Alto va bene per quasi tutti. Durante la calibrazione era disattivata."
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display & Sound",
+              "it": "Visualizzazione e suono"
+            },
+            {
+              "en": "Picture & Sound",
+              "it": "Immagine e Suono"
+            },
+            {
+              "en": "Picture",
+              "it": "Immagine"
+            },
+            {
+              "en": "Colour",
+              "it": "Colore"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "Colour temperature",
+                "it": "Temp. Colore"
+              },
+              "dark": {
+                "en": "Expert 1",
+                "it": "Esperto 1 (Expert 1)"
+              },
+              "bright": {
+                "en": "Expert 1",
+                "it": "Esperto 1 (Expert 1)"
+              },
+              "why": "color-temperature",
+              "source": "rtings",
+              "menu": {
+                "en": "tested",
+                "it": "unconfirmed"
+              }
+            },
+            {
+              "name": {
+                "en": "Live Colour",
+                "it": "Colore Brillante"
+              },
+              "dark": {
+                "en": "Off",
+                "it": "No"
+              },
+              "bright": {
+                "en": "Off",
+                "it": "No"
+              },
+              "why": "picture-enhancements",
+              "source": "guide",
+              "menu": "unconfirmed"
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display & Sound",
+              "it": "Visualizzazione e suono"
+            },
+            {
+              "en": "Picture & Sound",
+              "it": "Immagine e Suono"
+            },
+            {
+              "en": "Picture",
+              "it": "Immagine"
+            },
+            {
+              "en": "Advanced colour adjustment",
+              "it": "Regolazione avanzata del colore"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "Adv. colour temperature",
+                "it": "Controlli temperatura colore"
+              },
+              "dark": {
+                "en": "Leave the default",
+                "it": "Lascia il valore di fabbrica"
+              },
+              "bright": {
+                "en": "Leave the default",
+                "it": "Lascia il valore di fabbrica"
+              },
+              "why": "color-temperature",
+              "source": "guide",
+              "menu": "official",
+              "note": {
+                "en": "Change it only if you measure the screen. Never copy another TV's numbers.",
+                "it": "Cambiali solo se misuri lo schermo. Non copiare mai i numeri di un'altra TV."
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display & Sound",
+              "it": "Visualizzazione e suono"
+            },
+            {
+              "en": "Picture & Sound",
+              "it": "Immagine e Suono"
+            },
+            {
+              "en": "Picture",
+              "it": "Immagine"
+            },
+            {
+              "en": "Clarity",
+              "it": "Limpido"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "Sharpness",
+                "it": "Nitidezza"
+              },
+              "dark": "60",
+              "bright": "60",
+              "why": "sharpness",
+              "source": "rtings",
+              "menu": {
+                "en": "tested",
+                "it": "unconfirmed"
+              }
+            },
+            {
+              "name": "Reality Creation",
+              "dark": {
+                "en": "Off",
+                "it": "No"
+              },
+              "bright": {
+                "en": "Off",
+                "it": "No"
+              },
+              "why": "picture-enhancements",
+              "source": "guide",
+              "menu": {
+                "en": "tested",
+                "it": "unconfirmed"
+              },
+              "note": {
+                "en": "RTINGS set it to Auto on this TV, because it helps low-resolution video. With good 4K sources it is not needed.",
+                "it": "Su questa TV RTINGS ha scelto Auto, perché aiuta i video a bassa risoluzione. Con buone fonti in 4K non serve."
+              }
+            },
+            {
+              "name": {
+                "en": "Random noise reduction",
+                "it": "Riduzione del rumore saltuario"
+              },
+              "dark": {
+                "en": "Off",
+                "it": "No"
+              },
+              "bright": {
+                "en": "Off",
+                "it": "No"
+              },
+              "why": "picture-enhancements",
+              "source": "rtings",
+              "menu": {
+                "en": "tested",
+                "it": "unconfirmed"
+              }
+            },
+            {
+              "name": {
+                "en": "Digital noise reduction",
+                "it": "Riduzione del rumore digitale"
+              },
+              "dark": {
+                "en": "Off",
+                "it": "No"
+              },
+              "bright": {
+                "en": "Off",
+                "it": "No"
+              },
+              "why": "picture-enhancements",
+              "source": "rtings",
+              "menu": {
+                "en": "tested",
+                "it": "unconfirmed"
+              }
+            },
+            {
+              "name": "Smooth gradation",
+              "dark": {
+                "en": "Off",
+                "it": "No"
+              },
+              "bright": {
+                "en": "Off",
+                "it": "No"
+              },
+              "why": "picture-enhancements",
+              "source": "rtings",
+              "menu": {
+                "en": "tested",
+                "it": "unconfirmed"
+              },
+              "note": {
+                "en": "Low if you see steps in skies and fog.",
+                "it": "Prova il livello più basso se vedi gradini nei cieli e nella nebbia."
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display & Sound",
+              "it": "Visualizzazione e suono"
+            },
+            {
+              "en": "Picture & Sound",
+              "it": "Immagine e Suono"
+            },
+            {
+              "en": "Picture",
+              "it": "Immagine"
+            },
+            {
+              "en": "Motion",
+              "it": "Movimento"
+            }
+          ],
+          "settings": [
+            {
+              "name": "Motionflow",
+              "dark": {
+                "en": "Custom, with all sliders at minimum",
+                "it": "Personale, con tutti i cursori al minimo"
+              },
+              "bright": {
+                "en": "Custom, with all sliders at minimum",
+                "it": "Personale, con tutti i cursori al minimo"
+              },
+              "why": "motion-interpolation",
+              "source": "rtings",
+              "menu": "official",
+              "note": {
+                "en": "The sliders are *Smoothness (Film)*, *Smoothness (Camera)* and *Clearness*. If slow pans look jerky, raise *Smoothness (Film)* to 1: a light smoothing, close to 30 frames per second.",
+                "it": "I cursori sono *Fluidità (Film)*, *Fluidità (Fotocamera)* e *Nitidezza*. Se le panoramiche lente vanno a scatti, porta *Fluidità (Film)* a 1: è un effetto leggero, vicino a 30 fotogrammi al secondo."
+              }
+            },
+            {
+              "name": {
+                "en": "Film mode",
+                "it": "Modalità Film"
+              },
+              "dark": {
+                "en": "High",
+                "it": "Alto"
+              },
+              "bright": {
+                "en": "High",
+                "it": "Alto"
+              },
+              "why": "match-frame-rate-and-dynamic-range",
+              "source": "rtings",
+              "menu": "official",
+              "note": {
+                "en": "RTINGS calls it CineMotion, its American name. With the sliders at minimum, it shows 24-frame films evenly from the TV's apps and from 60 Hz boxes.",
+                "it": "RTINGS la chiama CineMotion, il nome americano. Con i cursori al minimo mostra regolari i film a 24 fotogrammi dalle app della TV e dai decoder a 60 Hz."
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display & Sound",
+              "it": "Visualizzazione e suono"
+            },
+            {
+              "en": "Picture & Sound",
+              "it": "Immagine e Suono"
+            },
+            {
+              "en": "Picture",
+              "it": "Immagine"
+            },
+            {
+              "en": "Video signal",
+              "it": "Segnale video"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "Colour space",
+                "it": "Estensione colore"
+              },
+              "dark": "Auto",
+              "bright": "Auto",
+              "why": "picture-enhancements",
+              "source": "guide",
+              "menu": "official"
+            },
+            {
+              "name": {
+                "en": "HDMI video range",
+                "it": "Gamma video HDMI"
+              },
+              "dark": "Auto",
+              "bright": "Auto",
+              "why": "hdmi-black-level-range",
+              "source": "guide",
+              "menu": "unconfirmed"
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display & Sound",
+              "it": "Visualizzazione e suono"
+            },
+            "Ambient Optimisation Pro",
+            {
+              "en": "Auto adjust according to sensors",
+              "it": "Regolazione automatica in base ai sensori"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "Auto adjust according to ambient light",
+                "it": "Regolazione automatica in base alla luce ambientale"
+              },
+              "dark": {
+                "en": "Off",
+                "it": "No"
+              },
+              "bright": {
+                "en": "Off",
+                "it": "No"
+              },
+              "why": "energy-saving-and-light-sensor",
+              "source": "rtings",
+              "menu": "official",
+              "note": {
+                "en": "With it on, the picture changes with the light of the room.",
+                "it": "Se è attiva, l'immagine cambia con la luce della stanza."
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Quick Settings",
+              "it": "Impostazioni rapide"
+            },
+            {
+              "en": "Eco Dashboard",
+              "it": "Dashboard eco"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "Power saving",
+                "it": "Risparmio Energia"
+              },
+              "dark": {
+                "en": "Off",
+                "it": "No"
+              },
+              "bright": {
+                "en": "Off",
+                "it": "No"
+              },
+              "why": "energy-saving-and-light-sensor",
+              "source": "rtings",
+              "menu": "official"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "content": "hdr",
+      "title": {
+        "en": "HDR: 4K films and series marked HDR",
+        "it": "HDR: film e serie in 4K con la scritta HDR"
+      },
+      "intro": {
+        "en": "Start an HDR film first. The TV then changes some values by itself: Brightness, for example, goes to the maximum.",
+        "it": "Avvia prima un film HDR. La TV cambia da sola alcuni valori: Luminosità, per esempio, va al massimo."
+      },
+      "screens": [
+        {
+          "path": [
+            {
+              "en": "Display & Sound",
+              "it": "Visualizzazione e suono"
+            },
+            {
+              "en": "Picture & Sound",
+              "it": "Immagine e Suono"
+            },
+            {
+              "en": "Picture",
+              "it": "Immagine"
+            },
+            {
+              "en": "Basic",
+              "it": "Base"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "Picture mode",
+                "it": "Modalità Immagine"
+              },
+              "dark": {
+                "en": "Professional",
+                "it": "Professional"
+              },
+              "bright": {
+                "en": "Professional",
+                "it": "Professional"
+              },
+              "why": "picture-mode",
+              "source": "rtings",
+              "menu": "official",
+              "note": {
+                "en": "For HDR10. With Dolby Vision choose *Dolby Vision Dark*, the most accurate, or *Dolby Vision Bright* in a bright room.",
+                "it": "Per l'HDR10. Con il Dolby Vision scegli *Dolby Vision Dark*, la più fedele, oppure *Dolby Vision Bright* in una stanza luminosa."
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display & Sound",
+              "it": "Visualizzazione e suono"
+            },
+            {
+              "en": "Picture & Sound",
+              "it": "Immagine e Suono"
+            },
+            {
+              "en": "Picture",
+              "it": "Immagine"
+            },
+            {
+              "en": "Brightness",
+              "it": "Luminosità"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "Brightness",
+                "it": "Luminosità"
+              },
+              "dark": {
+                "en": "Maximum",
+                "it": "Massimo"
+              },
+              "bright": {
+                "en": "Maximum",
+                "it": "Massimo"
+              },
+              "why": "panel-brightness",
+              "source": "rtings",
+              "menu": "official"
+            },
+            {
+              "name": {
+                "en": "Contrast",
+                "it": "Contrasto"
+              },
+              "dark": "90",
+              "bright": "90",
+              "why": "contrast",
+              "source": "rtings",
+              "menu": {
+                "en": "tested",
+                "it": "unconfirmed"
+              }
+            },
+            {
+              "name": "Gamma",
+              "dark": "0",
+              "bright": "0",
+              "why": "hdr-tone-mapping",
+              "source": "rtings",
+              "menu": {
+                "en": "tested",
+                "it": "unconfirmed"
+              }
+            },
+            {
+              "name": {
+                "en": "Peak luminance",
+                "it": "Luminanza di picco"
+              },
+              "dark": {
+                "en": "High",
+                "it": "Alto"
+              },
+              "bright": {
+                "en": "High",
+                "it": "Alto"
+              },
+              "why": "panel-brightness",
+              "source": "rtings",
+              "menu": {
+                "en": "tested",
+                "it": "unconfirmed"
+              }
+            },
+            {
+              "name": "HDR tone mapping",
+              "dark": {
+                "en": "Gradation preferred",
+                "it": "Gradation preferred (favorisce le sfumature)"
+              },
+              "bright": {
+                "en": "Brightness preferred if the film looks too dark",
+                "it": "Brightness preferred (favorisce la luminosità) se il film sembra troppo scuro"
+              },
+              "why": "hdr-tone-mapping",
+              "source": "rtings",
+              "menu": {
+                "en": "tested",
+                "it": "unconfirmed"
+              },
+              "note": {
+                "en": "Gradation keeps the detail in bright areas. Brightness gives a brighter picture, but a less faithful one.",
+                "it": "Gradazione conserva i dettagli nelle zone chiare. Luminosità dà un'immagine più luminosa, ma meno fedele."
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display & Sound",
+              "it": "Visualizzazione e suono"
+            },
+            {
+              "en": "Picture & Sound",
+              "it": "Immagine e Suono"
+            },
+            {
+              "en": "Picture",
+              "it": "Immagine"
+            },
+            {
+              "en": "Colour",
+              "it": "Colore"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "Colour temperature",
+                "it": "Temp. Colore"
+              },
+              "dark": {
+                "en": "Expert 2",
+                "it": "Esperto 2 (Expert 2)"
+              },
+              "bright": {
+                "en": "Expert 2",
+                "it": "Esperto 2 (Expert 2)"
+              },
+              "why": "color-temperature",
+              "source": "rtings",
+              "menu": {
+                "en": "tested",
+                "it": "unconfirmed"
+              },
+              "note": {
+                "en": "RTINGS used Expert 2 in HDR and Expert 1 in SDR.",
+                "it": "RTINGS ha usato Esperto 2 in HDR ed Esperto 1 in SDR."
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display & Sound",
+              "it": "Visualizzazione e suono"
+            },
+            {
+              "en": "Picture & Sound",
+              "it": "Immagine e Suono"
+            },
+            {
+              "en": "Picture",
+              "it": "Immagine"
+            },
+            {
+              "en": "Motion",
+              "it": "Movimento"
+            }
+          ],
+          "settings": [
+            {
+              "name": "Motionflow",
+              "dark": {
+                "en": "Custom, with all sliders at minimum",
+                "it": "Personale, con tutti i cursori al minimo"
+              },
+              "bright": {
+                "en": "Custom, with all sliders at minimum",
+                "it": "Personale, con tutti i cursori al minimo"
+              },
+              "why": "motion-interpolation",
+              "source": "guide",
+              "menu": "official"
+            },
+            {
+              "name": {
+                "en": "Film mode",
+                "it": "Modalità Film"
+              },
+              "dark": {
+                "en": "High",
+                "it": "Alto"
+              },
+              "bright": {
+                "en": "High",
+                "it": "Alto"
+              },
+              "why": "match-frame-rate-and-dynamic-range",
+              "source": "rtings",
+              "menu": "official",
+              "note": {
+                "en": "RTINGS calls it CineMotion, its American name. With the sliders at minimum, it shows 24-frame films evenly from the TV's apps and from 60 Hz boxes.",
+                "it": "RTINGS la chiama CineMotion, il nome americano. Con i cursori al minimo mostra regolari i film a 24 fotogrammi dalle app della TV e dai decoder a 60 Hz."
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display & Sound",
+              "it": "Visualizzazione e suono"
+            },
+            {
+              "en": "Picture & Sound",
+              "it": "Immagine e Suono"
+            },
+            {
+              "en": "Picture",
+              "it": "Immagine"
+            },
+            {
+              "en": "Video signal",
+              "it": "Segnale video"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "HDR mode",
+                "it": "Modalità HDR"
+              },
+              "dark": "Auto",
+              "bright": "Auto",
+              "why": "match-frame-rate-and-dynamic-range",
+              "source": "rtings",
+              "menu": "official"
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Channels & Inputs",
+              "it": "Canali & Ingressi"
+            },
+            {
+              "en": "External inputs",
+              "it": "Ingressi esterni"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "HDMI signal format/VRR",
+                "it": "Formato segnale HDMI/VRR"
+              },
+              "dark": {
+                "en": "Enhanced format for the port of your player",
+                "it": "Formato avanzato per la porta del lettore"
+              },
+              "bright": {
+                "en": "Enhanced format for the port of your player",
+                "it": "Formato avanzato per la porta del lettore"
+              },
+              "why": "enhanced-hdmi-format",
+              "source": "rtings",
+              "menu": "official",
+              "note": {
+                "en": "Standard format is for old devices. Enhanced format (Advanced), where the port has it, is for consoles and PCs at 100 or 120 Hz. If a device shows no picture, go back to Standard.",
+                "it": "Formato standard serve per i dispositivi vecchi. Formato avanzato (superiore), se la porta ce l'ha, serve per console e PC a 100 o 120 Hz. Se un dispositivo non dà immagine, torna a Standard."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "en": "**Where the names come from.** The [Sony guide](https://helpguide.sony.net/tv/maep1/v1/en/print.html) for this TV gives the paths and the main names; the single items come from RTINGS and from Sony's guides for other Google TVs. In the menu some names are followed by (SDR) or (HDR).",
+      "it": "**Da dove vengono i nomi.** La [guida Sony](https://helpguide.sony.net/tv/maep1/v1/it/print.html) di questa TV dà i percorsi e i nomi principali; le singole voci vengono dalle guide Sony per altre TV Google. Nel menu alcuni nomi sono seguiti da (SDR) o (HDR)."
+    },
+    {
+      "en": "**American values, European names.** The values come from the American version of this TV, tested by RTINGS. We assume they suit the European one too; check black level and sharpness with [test patterns](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).",
+      "it": "**Valori americani, nomi europei.** I valori vengono dalla versione americana di questa TV, provata da RTINGS. Pensiamo che valgano anche per quella europea; controlla livello del nero e nitidezza con le [immagini di prova](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness)."
+    },
+    {
+      "en": "**Films at 24 frames per second** play evenly from a player that sends 24p. From the TV's apps and 60 Hz boxes they need the Motion settings above, according to RTINGS' tests.",
+      "it": "**I film a 24 fotogrammi al secondo** scorrono regolari da un lettore che invia 24p. Dalle app della TV e dai decoder a 60 Hz servono le impostazioni di Movimento qui sopra, secondo le prove di RTINGS."
+    },
+    {
+      "en": "**HDMI ports.** Only ports 3 and 4 accept 4K at 120 Hz. Port 3 is also the one for a soundbar (eARC).",
+      "it": "**Porte HDMI.** Solo le porte 3 e 4 accettano il 4K a 120 Hz. La 3 è anche quella per la soundbar (eARC)."
+    },
+    {
+      "en": "**Leave the panel protection on.** *Pixel shift*, in Expert panel settings, protects the OLED screen and does not change colors.",
+      "it": "**Lascia attiva la protezione del pannello.** *Spostamento pixel*, in Impostazioni avanzate pannello, protegge lo schermo OLED e non cambia i colori."
+    },
+    {
+      "en": "**Edges of the picture cut off?** Press MENU on the remote during the film and check *Wide mode* and *Display area*.",
+      "it": "**Bordi dell'immagine tagliati?** Premi MENU sul telecomando durante il film e controlla *Formato Immagine* e *Area Schermo*."
+    },
+    {
+      "en": "**Dialogue hard to hear?** Try *Dialogue enhancer* in the sound settings, or a soundbar ([more](../wiki/06-audio.md#why-dialogue-is-hard-to-understand)).",
+      "it": "**Dialoghi difficili da capire?** Prova *Ottimizzatore dialogo* nelle impostazioni del suono, oppure una soundbar ([di più](../wiki/06-audio.md#why-dialogue-is-hard-to-understand))."
+    }
+  ]
+}

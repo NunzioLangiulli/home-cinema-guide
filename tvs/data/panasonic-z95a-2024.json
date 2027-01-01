@@ -1,0 +1,1018 @@
+{
+  "slug": "panasonic-z95a-2024",
+  "brand": "Panasonic",
+  "series": "Z95A",
+  "year": 2024,
+  "models": [
+    "TV-55Z95AEG",
+    "TV-65Z95AEG",
+    "TV-55Z95AEK",
+    "TV-65Z95AEK"
+  ],
+  "match": [
+    "Z95A"
+  ],
+  "checked": "2026-12-30",
+  "facts": [
+    {
+      "label": {
+        "en": "Screen",
+        "it": "Schermo"
+      },
+      "value": {
+        "en": "4K OLED (WOLED) with micro lenses that make it brighter",
+        "it": "OLED 4K (WOLED) con microlenti che lo rendono più luminoso"
+      },
+      "source": "rtings_review"
+    },
+    {
+      "label": {
+        "en": "Refresh rate",
+        "it": "Frequenza"
+      },
+      "value": {
+        "en": "Up to 144 Hz",
+        "it": "Fino a 144 Hz"
+      },
+      "source": "rtings_review"
+    },
+    {
+      "label": "HDR",
+      "value": {
+        "en": "Dolby Vision, HDR10+ and HDR10",
+        "it": "Dolby Vision, HDR10+ e HDR10"
+      },
+      "source": "rtings"
+    },
+    {
+      "label": {
+        "en": "Sound",
+        "it": "Audio"
+      },
+      "value": {
+        "en": "5.1 channels, built into the TV like a soundbar",
+        "it": "5.1 canali, integrati nella TV come una soundbar"
+      },
+      "source": "rtings_review"
+    },
+    {
+      "label": {
+        "en": "Tested version",
+        "it": "Versione provata"
+      },
+      "value": {
+        "en": "American version, 65-inch, tested by RTINGS",
+        "it": "Versione americana da 65 pollici, provata da RTINGS"
+      },
+      "source": "rtings_review"
+    },
+    {
+      "label": {
+        "en": "English menu names",
+        "it": "Nomi dei menu in inglese"
+      },
+      "value": {
+        "en": "From Panasonic's American eHELP: European menus may write Colour instead of Color",
+        "it": "Dall'eHELP americano di Panasonic: i menu europei potrebbero scrivere Colour invece di Color"
+      },
+      "source": "manual"
+    },
+    {
+      "label": {
+        "en": "Italian menu names",
+        "it": "Nomi dei menu in italiano"
+      },
+      "value": {
+        "en": "From Panasonic's Italian eHELP for its 2024 Fire TV models (copy on Trovaprezzi)",
+        "it": "Dall'eHELP italiano di Panasonic per i modelli Fire TV del 2024 (copia su Trovaprezzi)"
+      },
+      "source": "manual_it"
+    },
+    {
+      "label": {
+        "en": "European models",
+        "it": "Modelli europei"
+      },
+      "value": {
+        "en": "From Panasonic's European booklet (copy on Trovaprezzi)",
+        "it": "Dal libretto europeo di Panasonic (copia su Trovaprezzi)"
+      },
+      "source": "booklet"
+    }
+  ],
+  "sources": {
+    "rtings": {
+      "title": "RTINGS",
+      "url": "https://www.rtings.com/tv/reviews/panasonic/z95a-oled/settings"
+    },
+    "rtings_review": {
+      "title": {
+        "en": "RTINGS review",
+        "it": "prova di RTINGS"
+      },
+      "url": "https://www.rtings.com/tv/reviews/panasonic/z95a-oled"
+    },
+    "manual": {
+      "title": "Panasonic eHELP",
+      "url": "https://help.na.panasonic.com/wp-content/uploads/2024/08/eHELP_US_EN-Z95_Z85_W95-series.pdf"
+    },
+    "manual_it": {
+      "title": {
+        "en": "Panasonic eHELP in Italian",
+        "it": "eHELP Panasonic in italiano"
+      },
+      "url": "https://www.trovaprezzi.it/manuali/panasonic_z93a_77_77z93aeg.pdf"
+    },
+    "booklet": {
+      "title": {
+        "en": "Panasonic operating instructions",
+        "it": "istruzioni per l'uso Panasonic"
+      },
+      "url": "https://www.trovaprezzi.it/manuali/panasonic_z95a_55_tv_55z95aeg.pdf"
+    }
+  },
+  "sections": [
+    {
+      "content": "sdr",
+      "title": {
+        "en": "SDR: most films, series and TV",
+        "it": "SDR: la maggior parte di film, serie e TV"
+      },
+      "intro": {
+        "en": "Play something that is **not** HDR and open **Display & Sounds › Picture Settings** from the settings icon on the home screen. Panasonic's European booklet calls the first menu *Display & Audio* and the second *Picture*. Set the picture mode first: the other values belong to the mode you are in.",
+        "it": "Avvia qualcosa che **non** sia HDR e apri **Suoni e schermo › Impostazioni immagine** dall'icona delle impostazioni nella schermata iniziale. Il libretto di questa TV chiama il primo menu *Display e audio* e il secondo *Immagine*. Scegli prima la modalità immagine: gli altri valori appartengono alla modalità in cui ti trovi."
+      },
+      "screens": [
+        {
+          "path": [
+            {
+              "en": "Display & Sounds",
+              "it": "Suoni e schermo"
+            },
+            {
+              "en": "Picture Settings",
+              "it": "Impostazioni immagine"
+            }
+          ],
+          "intro": {
+            "en": "The two Professional modes work as two memories: one for the evening, one for the day. You set them once.",
+            "it": "Le due modalità Professionale funzionano come due memorie: una per la sera, una per il giorno. Le imposti una volta sola."
+          },
+          "settings": [
+            {
+              "name": {
+                "en": "Picture Mode",
+                "it": "Modalità immagine"
+              },
+              "dark": {
+                "en": "Professional1",
+                "it": "Professionale1"
+              },
+              "bright": {
+                "en": "Professional2",
+                "it": "Professionale2"
+              },
+              "why": "picture-mode",
+              "source": "rtings",
+              "menu": "official",
+              "note": {
+                "en": "RTINGS found Professional 1 the most accurate; it did not measure Professional 2. Panasonic describes FILMMAKER MODE as precise too, but it reacts to the light in the room.",
+                "it": "Per RTINGS Professionale1 è la più fedele; Professionale2 non è stata misurata. Panasonic descrive come precisa anche FILMMAKER MODE, che però reagisce alla luce della stanza."
+              }
+            },
+            {
+              "name": {
+                "en": "Ambient Sensor › Auto Brightness",
+                "it": "Sensore ambientale › Luminosità automatica"
+              },
+              "dark": "Off",
+              "bright": "Off",
+              "why": "energy-saving-and-light-sensor",
+              "source": "guide",
+              "menu": "official"
+            },
+            {
+              "name": {
+                "en": "Ambient Sensor › Auto White Balance",
+                "it": "Sensore ambientale › Bilanciamento del bianco automatico"
+              },
+              "dark": "Off",
+              "bright": "Off",
+              "why": "energy-saving-and-light-sensor",
+              "source": "guide",
+              "menu": "official"
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display & Sounds",
+              "it": "Suoni e schermo"
+            },
+            {
+              "en": "Picture Settings",
+              "it": "Impostazioni immagine"
+            },
+            {
+              "en": "Brightness",
+              "it": "Luminosità"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "Luminance Level",
+                "it": "Livello di illuminazione"
+              },
+              "dark": {
+                "en": "Below 51: lower it until white is comfortable",
+                "it": "Sotto 51: abbassalo finché il bianco è comodo da guardare"
+              },
+              "bright": {
+                "en": "51 or more, as the room needs",
+                "it": "51 o più, quanto serve alla stanza"
+              },
+              "why": "panel-brightness",
+              "source": "rtings",
+              "menu": "official",
+              "note": {
+                "en": "RTINGS measured about 200 nits at 51. A film studio works at about 100.",
+                "it": "RTINGS ha misurato circa 200 nit a 51. Uno studio di cinema lavora a circa 100."
+              }
+            },
+            {
+              "name": {
+                "en": "Contrast",
+                "it": "Contrasto"
+              },
+              "dark": "90",
+              "bright": "90",
+              "why": "contrast",
+              "source": "rtings",
+              "menu": "official"
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display & Sounds",
+              "it": "Suoni e schermo"
+            },
+            {
+              "en": "Picture Settings",
+              "it": "Impostazioni immagine"
+            },
+            {
+              "en": "Brightness",
+              "it": "Luminosità"
+            },
+            {
+              "en": "Advanced Settings",
+              "it": "Impostazioni avanzate"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "Peak Luminance",
+                "it": "Picco di luminanza"
+              },
+              "dark": {
+                "en": "Leave the mode's own value",
+                "it": "Lascia il valore della modalità"
+              },
+              "bright": {
+                "en": "High",
+                "it": "Il livello più alto"
+              },
+              "why": "panel-brightness",
+              "source": "rtings",
+              "menu": "official"
+            },
+            {
+              "name": "Gamma",
+              "dark": "2.4",
+              "bright": "2.2",
+              "why": "gamma",
+              "source": "guide",
+              "menu": "official",
+              "note": {
+                "en": "RTINGS used 2.2, for a room with some light. The manual does not list the options.",
+                "it": "RTINGS ha usato 2.2, per una stanza con un po' di luce. Il manuale non elenca le opzioni."
+              }
+            },
+            {
+              "name": "Adaptive Gamma Control",
+              "dark": {
+                "en": "Off or 0",
+                "it": "Off o 0"
+              },
+              "bright": {
+                "en": "Off or 0",
+                "it": "Off o 0"
+              },
+              "why": "picture-enhancements",
+              "source": "guide",
+              "menu": "official",
+              "note": {
+                "en": "It makes the picture brighter by changing the gamma you have just chosen.",
+                "it": "Rende l'immagine più chiara cambiando il gamma che hai appena scelto."
+              }
+            },
+            {
+              "name": {
+                "en": "Black Level",
+                "it": "Livello del nero"
+              },
+              "dark": {
+                "en": "Leave the mode's own value",
+                "it": "Lascia il valore della modalità"
+              },
+              "bright": {
+                "en": "Leave the mode's own value",
+                "it": "Lascia il valore della modalità"
+              },
+              "why": "brightness-black-point",
+              "source": "guide",
+              "menu": "official",
+              "note": {
+                "en": "Change it only with a [test pattern](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).",
+                "it": "Cambialo solo con un'[immagine di prova](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness)."
+              }
+            },
+            {
+              "name": {
+                "en": "Black Expander",
+                "it": "Espansore del nero"
+              },
+              "dark": {
+                "en": "Off or 0",
+                "it": "Off o 0"
+              },
+              "bright": {
+                "en": "Off or 0",
+                "it": "Off o 0"
+              },
+              "why": "picture-enhancements",
+              "source": "guide",
+              "menu": "official"
+            },
+            {
+              "name": {
+                "en": "Dark Visibility",
+                "it": "Visibilità aree scure"
+              },
+              "dark": {
+                "en": "Leave the mode's own value",
+                "it": "Lascia il valore della modalità"
+              },
+              "bright": {
+                "en": "Raise it a little if dark scenes are hard to see",
+                "it": "Alzala un po' se le scene scure si vedono male"
+              },
+              "why": "brightness-black-point",
+              "source": "guide",
+              "menu": "official"
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display & Sounds",
+              "it": "Suoni e schermo"
+            },
+            {
+              "en": "Picture Settings",
+              "it": "Impostazioni immagine"
+            },
+            {
+              "en": "Color",
+              "it": "Colore"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "Color",
+                "it": "Colore"
+              },
+              "dark": "50",
+              "bright": "50",
+              "why": "picture-enhancements",
+              "source": "rtings",
+              "menu": "official"
+            },
+            {
+              "name": {
+                "en": "Tint",
+                "it": "Tinta"
+              },
+              "dark": "0",
+              "bright": "0",
+              "why": "picture-enhancements",
+              "source": "rtings",
+              "menu": "official"
+            },
+            {
+              "name": {
+                "en": "Color Temperature",
+                "it": "Temperatura colore"
+              },
+              "dark": {
+                "en": "Warm 2",
+                "it": "Caldo 2"
+              },
+              "bright": {
+                "en": "Warm 2",
+                "it": "Caldo 2"
+              },
+              "why": "color-temperature",
+              "source": "rtings",
+              "menu": "official",
+              "note": {
+                "en": "The manual does not list the options.",
+                "it": "Il manuale non elenca le opzioni: sulla TV potresti leggere Warm 2."
+              }
+            },
+            {
+              "name": {
+                "en": "Color Remaster",
+                "it": "Rimasterizzazione colore"
+              },
+              "dark": "Off",
+              "bright": "Off",
+              "why": "picture-enhancements",
+              "source": "rtings",
+              "menu": "official",
+              "note": {
+                "en": "It makes colors more vivid than the film.",
+                "it": "Rende i colori più vivaci di quelli del film."
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display & Sounds",
+              "it": "Suoni e schermo"
+            },
+            {
+              "en": "Picture Settings",
+              "it": "Impostazioni immagine"
+            },
+            {
+              "en": "Clarity",
+              "it": "Nitidezza"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "Sharpness",
+                "it": "Nitidezza"
+              },
+              "dark": "0",
+              "bright": "0",
+              "why": "sharpness",
+              "source": "rtings",
+              "menu": "official",
+              "note": {
+                "en": "For video below 4K RTINGS went up to 30 without adding outlines.",
+                "it": "Con i video sotto il 4K RTINGS è arrivata a 30 senza aggiungere contorni."
+              }
+            },
+            {
+              "name": "Random Noise Reduction",
+              "dark": "Off",
+              "bright": "Off",
+              "why": "picture-enhancements",
+              "source": "rtings",
+              "menu": "official",
+              "note": {
+                "en": "The lowest level can help with old or poor recordings.",
+                "it": "Il livello più basso può aiutare con registrazioni vecchie o rovinate."
+              }
+            },
+            {
+              "name": "Block Noise Reduction",
+              "dark": "Off",
+              "bright": "Off",
+              "why": "picture-enhancements",
+              "source": "rtings",
+              "menu": "official"
+            },
+            {
+              "name": {
+                "en": "Gradation Smoothing",
+                "it": "Correzione gradazione"
+              },
+              "dark": "Off",
+              "bright": "Off",
+              "why": "picture-enhancements",
+              "source": "rtings",
+              "menu": "official",
+              "note": {
+                "en": "Try Min if you see steps in skies and fog.",
+                "it": "Prova Min se vedi dei gradini nel cielo e nella nebbia."
+              }
+            },
+            {
+              "name": {
+                "en": "Resolution Remaster",
+                "it": "Ottimizzatore risoluzione"
+              },
+              "dark": "Off",
+              "bright": "Off",
+              "why": "picture-enhancements",
+              "source": "rtings",
+              "menu": "official"
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display & Sounds",
+              "it": "Suoni e schermo"
+            },
+            {
+              "en": "Picture Settings",
+              "it": "Impostazioni immagine"
+            },
+            {
+              "en": "Motion",
+              "it": "Movimento"
+            }
+          ],
+          "settings": [
+            {
+              "name": "Intelligent Frame Creation",
+              "dark": "Off",
+              "bright": "Off",
+              "why": "motion-interpolation",
+              "source": "guide",
+              "menu": "official",
+              "note": {
+                "en": "If the slight jerkiness of films bothers you, choose Custom and raise Film Smooth a little: it does invent frames. For sport use what you like.",
+                "it": "Se ti disturbano i leggeri scatti dei film, scegli Personalizzato e alza un po' Fluidità Film: inventa però dei fotogrammi. Per lo sport usa quello che preferisci."
+              }
+            },
+            {
+              "name": {
+                "en": "Accurate IFC",
+                "it": "IFC accurata"
+              },
+              "dark": "On",
+              "bright": "On",
+              "why": "match-frame-rate-and-dynamic-range",
+              "source": "rtings",
+              "menu": "official",
+              "note": {
+                "en": "Films at 24 frames are already shown evenly without it. RTINGS found it is needed for signals at 60 Hz, such as some decoders.",
+                "it": "I film a 24 fotogrammi hanno già un ritmo regolare anche senza. RTINGS ha visto che serve con i segnali a 60 Hz, per esempio di alcuni decoder."
+              }
+            },
+            {
+              "name": "Clear Motion",
+              "dark": "Off",
+              "bright": "Off",
+              "why": "picture-enhancements",
+              "source": "guide",
+              "menu": "official"
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display & Sounds",
+              "it": "Suoni e schermo"
+            },
+            {
+              "en": "Picture Settings",
+              "it": "Impostazioni immagine"
+            },
+            {
+              "en": "Color Management Settings",
+              "it": "Gestione colore"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "Color Gamut",
+                "it": "Gamma di colori"
+              },
+              "dark": "Auto",
+              "bright": "Auto",
+              "why": "picture-enhancements",
+              "source": "guide",
+              "menu": "official",
+              "note": {
+                "en": "Native makes every color more vivid than the film.",
+                "it": "Con Native tutti i colori diventano più vivaci di quelli del film."
+              }
+            },
+            {
+              "name": {
+                "en": "White Balance Adjustment",
+                "it": "Bilanciamento del bianco"
+              },
+              "dark": {
+                "en": "Leave as it is",
+                "it": "Non toccare"
+              },
+              "bright": {
+                "en": "Leave as it is",
+                "it": "Non toccare"
+              },
+              "why": "color-temperature",
+              "source": "guide",
+              "menu": "official",
+              "note": {
+                "en": "Change it only if you measure the screen, for example with a phone app. Never copy another TV's numbers: every panel is different.",
+                "it": "Cambialo solo se misuri lo schermo, per esempio con un'app per il telefono. Non copiare mai i numeri di un'altra TV: ogni pannello è diverso."
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display & Sounds",
+              "it": "Suoni e schermo"
+            },
+            {
+              "en": "Screen Settings",
+              "it": "Impostazioni schermo"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "16:9 Overscan",
+                "it": "Overscan 16:9"
+              },
+              "dark": "Off",
+              "bright": "Off",
+              "why": "overscan-and-aspect",
+              "source": "guide",
+              "menu": "official",
+              "note": {
+                "en": "Shows the whole picture, without cutting the edges.",
+                "it": "Mostra tutta l'immagine, senza tagliare i bordi."
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Preferences",
+              "it": "Preferenze"
+            },
+            {
+              "en": "Power saving mode",
+              "it": "Modalità risparmio energetico"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "Power saving",
+                "it": "Risparmio energia"
+              },
+              "dark": "Off",
+              "bright": "Off",
+              "why": "energy-saving-and-light-sensor",
+              "source": "manual_it",
+              "menu": {
+                "en": "unconfirmed",
+                "it": "official"
+              },
+              "note": {
+                "en": "It lowers the brightness of the picture. We have read this item only in the Italian manual, so the English names are our translation.",
+                "it": "Abbassa la luminosità dell'immagine."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "content": "hdr",
+      "title": {
+        "en": "HDR: 4K films and series marked HDR",
+        "it": "HDR: film e serie in 4K con la scritta HDR"
+      },
+      "intro": {
+        "en": "Start an HDR film first: the TV keeps separate values for HDR and changes some of them by itself.",
+        "it": "Avvia prima un film HDR: la TV tiene valori separati per l'HDR e ne cambia alcuni da sola."
+      },
+      "screens": [
+        {
+          "path": [
+            {
+              "en": "Display & Sounds",
+              "it": "Suoni e schermo"
+            },
+            {
+              "en": "Picture Settings",
+              "it": "Impostazioni immagine"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "Picture Mode",
+                "it": "Modalità immagine"
+              },
+              "dark": {
+                "en": "Professional1",
+                "it": "Professionale1"
+              },
+              "bright": {
+                "en": "Professional1",
+                "it": "Professionale1"
+              },
+              "why": "picture-mode",
+              "source": "rtings",
+              "menu": "official",
+              "note": {
+                "en": "With Dolby Vision the modes are different: choose Dolby Vision Dark in the dark and Dolby Vision IQ, which follows the light in the room, by day.",
+                "it": "Con il Dolby Vision le modalità sono altre: scegli Dolby Vision Scuro al buio e Dolby Vision IQ, che segue la luce della stanza, di giorno."
+              }
+            },
+            {
+              "name": {
+                "en": "Ambient Sensor",
+                "it": "Sensore ambientale"
+              },
+              "dark": "Off",
+              "bright": "Off",
+              "why": "energy-saving-and-light-sensor",
+              "source": "guide",
+              "menu": "official"
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display & Sounds",
+              "it": "Suoni e schermo"
+            },
+            {
+              "en": "Picture Settings",
+              "it": "Impostazioni immagine"
+            },
+            {
+              "en": "Brightness",
+              "it": "Luminosità"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "Luminance Level",
+                "it": "Livello di illuminazione"
+              },
+              "dark": {
+                "en": "Leave the mode's own value",
+                "it": "Lascia il valore della modalità"
+              },
+              "bright": {
+                "en": "Leave the mode's own value",
+                "it": "Lascia il valore della modalità"
+              },
+              "why": "hdr-tone-mapping",
+              "source": "rtings",
+              "menu": "official",
+              "note": {
+                "en": "In HDR the film decides how bright each scene is. Don't lower it.",
+                "it": "In HDR è il film a decidere quanto è luminosa ogni scena. Non abbassarlo."
+              }
+            },
+            {
+              "name": {
+                "en": "Contrast",
+                "it": "Contrasto"
+              },
+              "dark": {
+                "en": "Leave the mode's own value",
+                "it": "Lascia il valore della modalità"
+              },
+              "bright": {
+                "en": "Leave the mode's own value",
+                "it": "Lascia il valore della modalità"
+              },
+              "why": "hdr-tone-mapping",
+              "source": "rtings",
+              "menu": "official"
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display & Sounds",
+              "it": "Suoni e schermo"
+            },
+            {
+              "en": "Picture Settings",
+              "it": "Impostazioni immagine"
+            },
+            {
+              "en": "Brightness",
+              "it": "Luminosità"
+            },
+            {
+              "en": "Advanced Settings",
+              "it": "Impostazioni avanzate"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "Peak Luminance",
+                "it": "Picco di luminanza"
+              },
+              "dark": {
+                "en": "Leave the mode's own value",
+                "it": "Lascia il valore della modalità"
+              },
+              "bright": {
+                "en": "Leave the mode's own value",
+                "it": "Lascia il valore della modalità"
+              },
+              "why": "hdr-tone-mapping",
+              "source": "rtings",
+              "menu": "official"
+            },
+            {
+              "name": {
+                "en": "HDR Settings › EOTF Type",
+                "it": "Impostazioni HDR › Tipo EOTF"
+              },
+              "dark": "Auto",
+              "bright": "Auto",
+              "why": "hdr-tone-mapping",
+              "source": "manual",
+              "menu": "official"
+            },
+            {
+              "name": {
+                "en": "HDR Settings › HDR Tonemap",
+                "it": "Impostazioni HDR › Mappatura toni HDR"
+              },
+              "dark": {
+                "en": "Leave the mode's own value",
+                "it": "Lascia il valore della modalità"
+              },
+              "bright": {
+                "en": "Dynamic if the film looks too dark",
+                "it": "Dinamico se il film sembra troppo scuro"
+              },
+              "why": "hdr-tone-mapping",
+              "source": "guide",
+              "menu": "official",
+              "note": {
+                "en": "Dynamic follows the picture scene by scene: often brighter, but it changes the film.",
+                "it": "Dinamico segue l'immagine scena per scena: spesso è più luminoso, ma modifica il film."
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display & Sounds",
+              "it": "Suoni e schermo"
+            },
+            {
+              "en": "Picture Settings",
+              "it": "Impostazioni immagine"
+            },
+            {
+              "en": "Color",
+              "it": "Colore"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "Color Temperature",
+                "it": "Temperatura colore"
+              },
+              "dark": {
+                "en": "Warm 2",
+                "it": "Caldo 2"
+              },
+              "bright": {
+                "en": "Warm 2",
+                "it": "Caldo 2"
+              },
+              "why": "color-temperature",
+              "source": "rtings",
+              "menu": "official"
+            },
+            {
+              "name": {
+                "en": "Color Remaster",
+                "it": "Rimasterizzazione colore"
+              },
+              "dark": "Off",
+              "bright": "Off",
+              "why": "picture-enhancements",
+              "source": "rtings",
+              "menu": "official"
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display & Sounds",
+              "it": "Suoni e schermo"
+            },
+            {
+              "en": "Picture Settings",
+              "it": "Impostazioni immagine"
+            },
+            {
+              "en": "Motion",
+              "it": "Movimento"
+            }
+          ],
+          "settings": [
+            {
+              "name": "Intelligent Frame Creation",
+              "dark": "Off",
+              "bright": "Off",
+              "why": "motion-interpolation",
+              "source": "guide",
+              "menu": "official"
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display & Sounds",
+              "it": "Suoni e schermo"
+            },
+            {
+              "en": "Picture Settings",
+              "it": "Impostazioni immagine"
+            },
+            {
+              "en": "HDMI Settings",
+              "it": "Impostazioni HDMI"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "HDMI Auto Setting",
+                "it": "Impostazione auto HDMI"
+              },
+              "dark": {
+                "en": "Mode2 for the port of your player",
+                "it": "Modalità2 per la porta del lettore"
+              },
+              "bright": {
+                "en": "Mode2 for the port of your player",
+                "it": "Modalità2 per la porta del lettore"
+              },
+              "why": "enhanced-hdmi-format",
+              "source": "manual",
+              "menu": "official",
+              "note": {
+                "en": "Mode3 is for consoles and PCs at 120 Hz or more. If an old device shows no picture, choose Mode1 for that port.",
+                "it": "Modalità3 serve a console e PC a 120 Hz o più. Se un vecchio apparecchio non mostra l'immagine, scegli Modalità1 per quella porta."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "en": "**Use the same values everywhere.** *All Inputs Picture Settings Sync*, in Option Settings, copies them to every input.",
+      "it": "**Usa gli stessi valori ovunque.** In Opzioni cerca la voce che sincronizza le impostazioni immagine di tutti gli ingressi: nel menu inglese si chiama *All Inputs Picture Settings Sync*. Il nome italiano non è confermato. ❓"
+    },
+    {
+      "en": "**American values, European TV.** RTINGS tested the American version. We assume the values suit the European one too. Check black level and sharpness with [test patterns](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).",
+      "it": "**Valori americani, TV europea.** RTINGS ha provato la versione americana. Pensiamo che i valori valgano anche per quella europea. Controlla livello del nero e nitidezza con le [immagini di prova](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness)."
+    },
+    {
+      "en": "**Dialogue hard to hear?** Try *Dialogue enhancement* in the sound settings ([more](../wiki/06-audio.md#why-dialogue-is-hard-to-understand)).",
+      "it": "**Dialoghi difficili da capire?** Prova *Enfasi dei dialoghi* nelle impostazioni audio ([approfondisci](../wiki/06-audio.md#why-dialogue-is-hard-to-understand))."
+    }
+  ]
+}

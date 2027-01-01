@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="hc-chart" viewBox="0 0 480 484" width="480" height="484" role="img" aria-label="The TV sends a fingerprint, not the picture. How content recognition (ACR) works, simplified">
+<style>
+.hc-chart{--c-bg:#ffffff;--c-ink:#17233a;--c-mute:#56627a;--c-grid:#dde3ec;--c-1:#2075d6;--c-2:#f47230;--c-3:#00b894;font-family:Inter,system-ui,"Segoe UI",Roboto,sans-serif}
+@media screen and (prefers-color-scheme:dark){.hc-chart{--c-bg:#10131b;--c-ink:#eceef5;--c-mute:#a3abbd;--c-grid:#2a3040;--c-1:#2675d8;--c-2:#e76624;--c-3:#00a888}}
+.hc-chart .bg{fill:var(--c-bg)}
+.hc-chart text{fill:var(--c-mute);font-size:12.5px}
+.hc-chart .title{fill:var(--c-ink);font-size:15px;font-weight:600}
+.hc-chart .ink{fill:var(--c-ink);font-weight:600}
+.hc-chart .clear{paint-order:stroke;stroke:var(--c-bg);stroke-width:4px;stroke-linejoin:round}
+.hc-chart .on1{fill:#ffffff;font-weight:600}
+.hc-chart .on2{fill:#1a1005;font-weight:600}
+.hc-chart .grid{stroke:var(--c-grid);stroke-width:1;fill:none}
+.hc-chart .line{stroke-width:2;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.hc-chart .hit{fill:transparent}
+.hc-chart .s1{stroke:var(--c-1)}.hc-chart .s2{stroke:var(--c-2)}.hc-chart .s3{stroke:var(--c-3)}
+.hc-chart .f1{fill:var(--c-1)}.hc-chart .f2{fill:var(--c-2)}.hc-chart .f3{fill:var(--c-3)}
+.hc-chart .outline{stroke:var(--c-mute);stroke-width:1.5;fill:none}
+.hc-chart .ink-dot{fill:var(--c-ink)}
+.hc-chart .soft1{fill:var(--c-1);opacity:.18}.hc-chart .soft2{fill:var(--c-2);opacity:.18}.hc-chart .soft3{fill:var(--c-3);opacity:.18}
+.hc-chart .panel{fill:var(--c-grid)}.hc-chart .black{fill:#000000}.hc-chart .white{fill:#ffffff}
+.hc-chart .dash{stroke-dasharray:5 4}
+.hc-chart .dot{stroke:var(--c-bg);stroke-width:2}
+</style>
+<rect class="bg" width="480" height="484" rx="12"/>
+<text x="18.0" y="28.0" class="title" text-anchor="start">The TV sends a fingerprint, not the picture</text><text x="18.0" y="47.0" text-anchor="start">How content recognition (ACR) works, simplified</text>
+<rect class="outline" x="18.0" y="64.0" width="444.0" height="164.0" rx="12"/>
+<text x="34.0" y="87.0" text-anchor="start">IN YOUR HOME</text>
+<rect class="panel" x="34.0" y="100.0" width="176.0" height="62.0" rx="8"/>
+<text x="122.0" y="126.0" class="ink" text-anchor="middle">Picture or sound</text>
+<text x="122.0" y="146.0" text-anchor="middle">antenna, HDMI, some apps</text>
+<path class="outline" d="M214.0 131.0L264.0 131.0"/><path class="outline" d="M258.0 125.0L264.0 131.0L258.0 137.0"/>
+<rect class="f1" x="270.0" y="100.0" width="176.0" height="62.0" rx="8"/>
+<text x="358.0" y="126.0" class="on1" text-anchor="middle">Fingerprint</text>
+<text x="358.0" y="146.0" class="on1" text-anchor="middle">made inside the TV</text>
+<text x="34.0" y="191.0" class="ink" text-anchor="start">Stays here:</text>
+<text x="34.0" y="210.0" text-anchor="start">the picture and the sound</text>
+<path class="line s1" d="M358.0 166.0L358.0 350.0"/><path class="line s1" d="M352.0 344.0L358.0 350.0L364.0 344.0"/>
+<rect class="soft1" x="18.0" y="249.0" width="322.0" height="48.0" rx="8"/>
+<text x="30.0" y="269.0" class="ink" text-anchor="start">Goes out: fingerprint, ID of the TV, time,</text>
+<text x="30.0" y="288.0" class="ink" text-anchor="start">input in use, your internet address</text>
+<rect class="outline" x="18.0" y="318.0" width="444.0" height="150.0" rx="12"/>
+<text x="34.0" y="341.0" text-anchor="start">ON THE COMPANY&#x27;S SERVERS</text>
+<rect class="panel" x="270.0" y="354.0" width="176.0" height="62.0" rx="8"/>
+<text x="358.0" y="380.0" class="ink" text-anchor="middle">Match</text>
+<text x="358.0" y="400.0" text-anchor="middle">with a library of titles</text>
+<path class="outline" d="M266.0 385.0L216.0 385.0"/><path class="outline" d="M222.0 379.0L216.0 385.0L222.0 391.0"/>
+<rect class="panel" x="34.0" y="354.0" width="176.0" height="62.0" rx="8"/>
+<text x="122.0" y="380.0" class="ink" text-anchor="middle">Viewing history</text>
+<text x="122.0" y="400.0" text-anchor="middle">title, channel, ad, time</text>
+<text x="34.0" y="445.0" text-anchor="start">Used for: ads aimed at your household, audience figures</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="hc-chart" viewBox="0 0 480 364" width="480" height="364" role="img" aria-label="Put the center of the screen at eye height. 65&quot; TV seen from the side, seat at 2.7 m, to scale">
+<style>
+.hc-chart{--c-bg:#ffffff;--c-ink:#17233a;--c-mute:#56627a;--c-grid:#dde3ec;--c-1:#2075d6;--c-2:#f47230;--c-3:#00b894;font-family:Inter,system-ui,"Segoe UI",Roboto,sans-serif}
+@media screen and (prefers-color-scheme:dark){.hc-chart{--c-bg:#10131b;--c-ink:#eceef5;--c-mute:#a3abbd;--c-grid:#2a3040;--c-1:#2675d8;--c-2:#e76624;--c-3:#00a888}}
+.hc-chart .bg{fill:var(--c-bg)}
+.hc-chart text{fill:var(--c-mute);font-size:12.5px}
+.hc-chart .title{fill:var(--c-ink);font-size:15px;font-weight:600}
+.hc-chart .ink{fill:var(--c-ink);font-weight:600}
+.hc-chart .clear{paint-order:stroke;stroke:var(--c-bg);stroke-width:4px;stroke-linejoin:round}
+.hc-chart .on1{fill:#ffffff;font-weight:600}
+.hc-chart .on2{fill:#1a1005;font-weight:600}
+.hc-chart .grid{stroke:var(--c-grid);stroke-width:1;fill:none}
+.hc-chart .line{stroke-width:2;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.hc-chart .hit{fill:transparent}
+.hc-chart .s1{stroke:var(--c-1)}.hc-chart .s2{stroke:var(--c-2)}.hc-chart .s3{stroke:var(--c-3)}
+.hc-chart .f1{fill:var(--c-1)}.hc-chart .f2{fill:var(--c-2)}.hc-chart .f3{fill:var(--c-3)}
+.hc-chart .outline{stroke:var(--c-mute);stroke-width:1.5;fill:none}
+.hc-chart .ink-dot{fill:var(--c-ink)}
+.hc-chart .soft1{fill:var(--c-1);opacity:.18}.hc-chart .soft2{fill:var(--c-2);opacity:.18}.hc-chart .soft3{fill:var(--c-3);opacity:.18}
+.hc-chart .panel{fill:var(--c-grid)}.hc-chart .black{fill:#000000}.hc-chart .white{fill:#ffffff}
+.hc-chart .dash{stroke-dasharray:5 4}
+.hc-chart .dot{stroke:var(--c-bg);stroke-width:2}
+.hc-chart .hvh-high{fill:var(--c-2)}.hc-chart .hvh-body{fill:none;stroke:var(--c-mute);stroke-width:13;stroke-linecap:round;stroke-linejoin:round}.hc-chart .hvh-head{fill:var(--c-mute)}</style>
+<rect class="bg" width="480" height="364" rx="12"/>
+<text x="18.0" y="28.0" class="title" text-anchor="start">Put the center of the screen at eye height</text><text x="18.0" y="47.0" text-anchor="start">65&quot; TV seen from the side, seat at 2.7 m, to scale</text>
+<rect class="panel" x="58.0" y="76.0" width="8.0" height="250.0" rx="0"/>
+<rect class="panel" x="58.0" y="326.0" width="414.0" height="6.0" rx="0"/>
+<path class="soft3" d="M344.0 211.0L74.0 138.7L74.0 283.3Z"/>
+<path class="line s3" d="M344.0 211.0L74.0 211.0"/>
+<path class="line s2 dash" d="M344.0 211.0L74.0 136.0"/>
+<g><title>Center 1.9 m from the floor: 16° above the eyes</title><rect class="hvh-high" x="66" y="95.5" width="7" height="80.9" rx="1.5"/></g>
+<g><title>65&quot; TV with its center at eye height, 1.15 m</title><rect class="f3" x="75.0" y="170.5" width="7.0" height="80.9" rx="1.5"/></g>
+<rect class="panel" x="66.0" y="276.0" width="38.0" height="50.0" rx="3"/>
+<rect class="panel" x="310.0" y="284.0" width="92.0" height="42.0" rx="6"/>
+<rect class="panel" x="376.0" y="238.0" width="26.0" height="88.0" rx="8"/>
+<path class="hvh-body" d="M360.0 228.0L366.0 276.0L316.0 276.0L314.0 323.0"/>
+<circle class="hvh-head" cx="355.0" cy="211.0" r="12"/>
+<g><title>Eyes 1.15 m from the floor</title><circle class="hit" cx="344.0" cy="211.0" r="14"/><circle class="dot f3" cx="344.0" cy="211.0" r="5"/></g>
+<text x="90.0" y="110.0" class="ink" text-anchor="start">Above a fireplace: 16° up</text>
+<text x="92.0" y="202.0" class="ink" text-anchor="start">Center at eye height</text>
+<text x="92.0" y="236.0" class="ink" text-anchor="start">Within 15° up or down</text>
+<text x="372.0" y="207.0" class="ink" text-anchor="start">Eyes at 1.15 m</text>
+<path class="outline" d="M146.0 346.0L146.0 350.0L246.0 350.0L246.0 346.0"/><text x="254.0" y="351.0" text-anchor="start">1 m</text>
+</svg>

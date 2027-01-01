@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="hc-chart" viewBox="0 0 480 374" width="480" height="374" role="img" aria-label="Half of the HDR signal is for the first 100 nits. PQ curve: each signal value is a fixed amount of light">
+<style>
+.hc-chart{--c-bg:#ffffff;--c-ink:#17233a;--c-mute:#56627a;--c-grid:#dde3ec;--c-1:#2075d6;--c-2:#f47230;--c-3:#00b894;font-family:Inter,system-ui,"Segoe UI",Roboto,sans-serif}
+@media screen and (prefers-color-scheme:dark){.hc-chart{--c-bg:#10131b;--c-ink:#eceef5;--c-mute:#a3abbd;--c-grid:#2a3040;--c-1:#2675d8;--c-2:#e76624;--c-3:#00a888}}
+.hc-chart .bg{fill:var(--c-bg)}
+.hc-chart text{fill:var(--c-mute);font-size:12.5px}
+.hc-chart .title{fill:var(--c-ink);font-size:15px;font-weight:600}
+.hc-chart .ink{fill:var(--c-ink);font-weight:600}
+.hc-chart .clear{paint-order:stroke;stroke:var(--c-bg);stroke-width:4px;stroke-linejoin:round}
+.hc-chart .on1{fill:#ffffff;font-weight:600}
+.hc-chart .on2{fill:#1a1005;font-weight:600}
+.hc-chart .grid{stroke:var(--c-grid);stroke-width:1;fill:none}
+.hc-chart .line{stroke-width:2;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.hc-chart .hit{fill:transparent}
+.hc-chart .s1{stroke:var(--c-1)}.hc-chart .s2{stroke:var(--c-2)}.hc-chart .s3{stroke:var(--c-3)}
+.hc-chart .f1{fill:var(--c-1)}.hc-chart .f2{fill:var(--c-2)}.hc-chart .f3{fill:var(--c-3)}
+.hc-chart .outline{stroke:var(--c-mute);stroke-width:1.5;fill:none}
+.hc-chart .ink-dot{fill:var(--c-ink)}
+.hc-chart .soft1{fill:var(--c-1);opacity:.18}.hc-chart .soft2{fill:var(--c-2);opacity:.18}.hc-chart .soft3{fill:var(--c-3);opacity:.18}
+.hc-chart .panel{fill:var(--c-grid)}.hc-chart .black{fill:#000000}.hc-chart .white{fill:#ffffff}
+.hc-chart .dash{stroke-dasharray:5 4}
+.hc-chart .dot{stroke:var(--c-bg);stroke-width:2}
+</style>
+<rect class="bg" width="480" height="374" rx="12"/>
+<text x="18.0" y="28.0" class="title" text-anchor="start">Half of the HDR signal is for the first 100 nits</text><text x="18.0" y="47.0" text-anchor="start">PQ curve: each signal value is a fixed amount of light</text>
+<path class="grid" d="M62.0 326.0L450.0 326.0"/>
+<text x="54.0" y="330.0" text-anchor="end">0.1</text>
+<path class="grid" d="M62.0 278.0L450.0 278.0"/>
+<text x="54.0" y="282.0" text-anchor="end">1</text>
+<path class="grid" d="M62.0 230.0L450.0 230.0"/>
+<text x="54.0" y="234.0" text-anchor="end">10</text>
+<path class="grid" d="M62.0 182.0L450.0 182.0"/>
+<text x="54.0" y="186.0" text-anchor="end">100</text>
+<path class="grid" d="M62.0 134.0L450.0 134.0"/>
+<text x="54.0" y="138.0" text-anchor="end">1,000</text>
+<path class="grid" d="M62.0 86.0L450.0 86.0"/>
+<text x="54.0" y="90.0" text-anchor="end">10,000</text>
+<text x="62.0" y="344.0" text-anchor="middle">0 %</text>
+<text x="159.0" y="344.0" text-anchor="middle">25 %</text>
+<text x="256.0" y="344.0" text-anchor="middle">50 %</text>
+<text x="353.0" y="344.0" text-anchor="middle">75 %</text>
+<text x="450.0" y="344.0" text-anchor="middle">100 %</text>
+<path class="line s1" d="M86.2 326.0L89.2 320.1L92.3 314.7L95.3 309.7L98.3 305.1L101.3 300.7L104.4 296.6L107.4 292.7L110.4 288.9L113.5 285.4L116.5 282.0L119.5 278.7L122.6 275.5L125.6 272.5L128.6 269.5L131.7 266.6L134.7 263.8L137.7 261.1L140.8 258.5L143.8 255.9L146.8 253.4L149.9 250.9L152.9 248.5L155.9 246.2L158.9 243.9L162.0 241.6L165.0 239.4L168.0 237.2L171.1 235.0L174.1 232.9L177.1 230.8L180.2 228.7L183.2 226.7L186.2 224.7L189.3 222.7L192.3 220.7L195.3 218.8L198.4 216.9L201.4 215.0L204.4 213.1L207.5 211.3L210.5 209.5L213.5 207.6L216.6 205.8L219.6 204.1L222.6 202.3L225.6 200.5L228.7 198.8L231.7 197.1L234.7 195.4L237.8 193.7L240.8 192.0L243.8 190.3L246.9 188.6L249.9 187.0L252.9 185.3L256.0 183.7L259.0 182.1L262.0 180.5L265.1 178.8L268.1 177.2L271.1 175.6L274.2 174.1L277.2 172.5L280.2 170.9L283.3 169.3L286.3 167.8L289.3 166.2L292.3 164.7L295.4 163.1L298.4 161.6L301.4 160.0L304.5 158.5L307.5 157.0L310.5 155.4L313.6 153.9L316.6 152.4L319.6 150.9L322.7 149.4L325.7 147.9L328.7 146.4L331.8 144.8L334.8 143.3L337.8 141.8L340.9 140.3L343.9 138.8L346.9 137.3L350.0 135.9L353.0 134.4L356.0 132.9L359.0 131.4L362.1 129.9L365.1 128.4L368.1 126.9L371.2 125.4L374.2 123.9L377.2 122.4L380.3 120.9L383.3 119.4L386.3 117.9L389.4 116.4L392.4 114.9L395.4 113.4L398.5 111.9L401.5 110.4L404.5 108.9L407.6 107.4L410.6 105.9L413.6 104.4L416.7 102.9L419.7 101.4L422.7 99.8L425.7 98.3L428.8 96.8L431.8 95.3L434.8 93.7L437.9 92.2L440.9 90.6L443.9 89.1L447.0 87.6L450.0 86.0"/>
+<g><title>100 nits = 51 % of the signal</title><circle class="hit" cx="259.1" cy="182.0" r="14"/><circle class="dot f1" cx="259.1" cy="182.0" r="5"/></g>
+<text x="270.1" y="197.0" class="ink" text-anchor="start">100 nits: SDR white</text>
+<g><title>203 nits = 58 % of the signal</title><circle class="hit" cx="287.3" cy="167.2" r="14"/><circle class="dot f1" cx="287.3" cy="167.2" r="5"/></g>
+<text x="276.3" y="159.2" class="ink" text-anchor="end">203: white paper in HDR</text>
+<g><title>1,000 nits = 75 % of the signal</title><circle class="hit" cx="353.7" cy="134.0" r="14"/><circle class="dot f1" cx="353.7" cy="134.0" r="5"/></g>
+<text x="342.7" y="126.0" class="ink" text-anchor="end">1,000: common film peak</text>
+<g><title>4,000 nits = 90 % of the signal</title><circle class="hit" cx="412.2" cy="105.1" r="14"/><circle class="dot f1" cx="412.2" cy="105.1" r="5"/></g>
+<text x="401.2" y="97.1" class="ink" text-anchor="end">4,000: brighter masters</text>
+<text x="18.0" y="70.0" text-anchor="start">nits, each line is 10 times the one below</text>
+<text x="450.0" y="362.0" text-anchor="end">PQ signal</text>
+</svg>

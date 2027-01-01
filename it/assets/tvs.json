@@ -1,0 +1,553 @@
+[
+ {
+  "brand": "Hisense",
+  "name": "E7Q (2025)",
+  "models": [
+   "43E7Q",
+   "55E7Q",
+   "65E7Q",
+   "75E7Q"
+  ],
+  "match": [
+   "HISENSEE7Q",
+   "50E7Q",
+   "85E7Q"
+  ],
+  "exclude": [
+   "E7Q PRO",
+   "E7QTUK PRO"
+  ],
+  "url": "tvs/hisense-e7q-2025/"
+ },
+ {
+  "brand": "Hisense",
+  "name": "U7Q Pro (2025)",
+  "models": [
+   "55U7Q PRO",
+   "65U7Q PRO"
+  ],
+  "match": [
+   "U7QPRO",
+   "U7QTUKPRO"
+  ],
+  "url": "tvs/hisense-u7q-pro-2025/"
+ },
+ {
+  "brand": "Hisense",
+  "name": "U8Q (2025)",
+  "models": [
+   "55U8Q",
+   "65U8Q",
+   "75U8Q"
+  ],
+  "match": [
+   "HISENSEU8Q",
+   "85U8Q",
+   "100U8Q"
+  ],
+  "exclude": [
+   "U8QG",
+   "U8QF"
+  ],
+  "url": "tvs/hisense-u8q-2025/"
+ },
+ {
+  "brand": "LG",
+  "name": "OLED C5 (2025)",
+  "models": [
+   "OLED42C54LA",
+   "OLED48C54LA",
+   "OLED55C54LA",
+   "OLED65C54LA",
+   "OLED77C54LA",
+   "OLED83C54LA",
+   "OLED48C55LA",
+   "OLED55C55LA",
+   "OLED65C55LA",
+   "OLED55C5ELB",
+   "OLED65C5ELB",
+   "OLED48C56LB",
+   "OLED55C56LB",
+   "OLED65C56LB"
+  ],
+  "match": [
+   "OLED42C5",
+   "OLED48C5",
+   "OLED55C5",
+   "OLED65C5",
+   "OLED77C5",
+   "OLED83C5",
+   "OLEDC5",
+   "LGC5"
+  ],
+  "url": "tvs/lg-c5-2025/"
+ },
+ {
+  "brand": "LG",
+  "name": "OLED G5 (2025)",
+  "models": [
+   "OLED55G54LW",
+   "OLED65G54LW",
+   "OLED77G54LW",
+   "OLED83G54LW",
+   "OLED97G54LW",
+   "OLED55G55LW",
+   "OLED48G56LS",
+   "OLED55G56LS",
+   "OLED65G56LS"
+  ],
+  "match": [
+   "OLED48G5",
+   "OLED55G5",
+   "OLED65G5",
+   "OLED77G5",
+   "OLED83G5",
+   "OLED97G5",
+   "OLEDG5",
+   "LGG5"
+  ],
+  "url": "tvs/lg-g5-2025/"
+ },
+ {
+  "brand": "LG",
+  "name": "UA75 (2025)",
+  "models": [
+   "43UA75006LA",
+   "50UA75006LA",
+   "55UA75006LA",
+   "65UA75006LA",
+   "75UA75006LA",
+   "86UA75006LA"
+  ],
+  "match": [
+   "UA7500",
+   "LGUA75"
+  ],
+  "url": "tvs/lg-ua75-2025/"
+ },
+ {
+  "brand": "LG",
+  "name": "OLED C4 (2024)",
+  "models": [
+   "OLED42C44LA",
+   "OLED48C44LA",
+   "OLED55C44LA",
+   "OLED65C44LA",
+   "OLED77C44LA",
+   "OLED83C44LA",
+   "OLED55C45LA",
+   "OLED55C46LA"
+  ],
+  "match": [
+   "OLED42C4",
+   "OLED48C4",
+   "OLED55C4",
+   "OLED65C4",
+   "OLED77C4",
+   "OLED83C4",
+   "OLEDC4",
+   "LGC4"
+  ],
+  "url": "tvs/lg-c4-2024/"
+ },
+ {
+  "brand": "LG",
+  "name": "QNED85T (2024)",
+  "models": [
+   "55QNED85T6C",
+   "65QNED85T6C",
+   "75QNED85T6C"
+  ],
+  "match": [
+   "QNED85T"
+  ],
+  "url": "tvs/lg-qned85t-2024/"
+ },
+ {
+  "brand": "LG",
+  "name": "UN73 (2020)",
+  "models": [
+   "43UN73006LC"
+  ],
+  "match": [
+   "UN73"
+  ],
+  "url": "tvs/lg-un73-2020/"
+ },
+ {
+  "brand": "Panasonic",
+  "name": "Z95B (2025)",
+  "models": [
+   "TV-55Z95BEG",
+   "TV-65Z95BEG",
+   "TV-77Z95BEG",
+   "TV-55Z95BEK",
+   "TV-65Z95BEK",
+   "TV-77Z95BEK"
+  ],
+  "match": [
+   "Z95B"
+  ],
+  "url": "tvs/panasonic-z95b-2025/"
+ },
+ {
+  "brand": "Panasonic",
+  "name": "Z95A (2024)",
+  "models": [
+   "TV-55Z95AEG",
+   "TV-65Z95AEG",
+   "TV-55Z95AEK",
+   "TV-65Z95AEK"
+  ],
+  "match": [
+   "Z95A"
+  ],
+  "url": "tvs/panasonic-z95a-2024/"
+ },
+ {
+  "brand": "Philips",
+  "name": "OLED810 / OLED820 (2025)",
+  "models": [
+   "42OLED810",
+   "48OLED810",
+   "55OLED810",
+   "65OLED810",
+   "77OLED810",
+   "42OLED820",
+   "48OLED820",
+   "55OLED820",
+   "65OLED820",
+   "77OLED820"
+  ],
+  "match": [
+   "OLED810",
+   "OLED820"
+  ],
+  "url": "tvs/philips-oled810-oled820-2025/"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Crystal UHD U8000F (2025)",
+  "models": [
+   "UE43U8000F",
+   "UE50U8000F",
+   "UE55U8000F",
+   "UE65U8000F",
+   "UE75U8000F",
+   "UE85U8000F"
+  ],
+  "match": [
+   "U8000F"
+  ],
+  "exclude": [
+   "HU8000",
+   "JU8000",
+   "KU8000",
+   "MU8000",
+   "NU8000",
+   "RU8000",
+   "TU8000",
+   "AU8000",
+   "BU8000",
+   "CU8000",
+   "DU8000"
+  ],
+  "url": "tvs/samsung-u8000f-2025/"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Neo QLED QN90F (2025)",
+  "models": [
+   "QE43QN90F",
+   "QE50QN90F",
+   "QE55QN90F",
+   "QE65QN90F",
+   "QE75QN90F",
+   "QE85QN90F",
+   "QE98QN90F"
+  ],
+  "match": [
+   "QN90F"
+  ],
+  "url": "tvs/samsung-qn90f-2025/"
+ },
+ {
+  "brand": "Samsung",
+  "name": "OLED S90F (2025)",
+  "models": [
+   "QE42S90F",
+   "QE48S90F",
+   "QE55S90F",
+   "QE65S90F",
+   "QE77S90F",
+   "QE83S90F"
+  ],
+  "match": [
+   "S90F"
+  ],
+  "url": "tvs/samsung-s90f-2025/"
+ },
+ {
+  "brand": "Samsung",
+  "name": "OLED S95F (2025)",
+  "models": [
+   "QE55S95F",
+   "QE65S95F",
+   "QE77S95F",
+   "QE83S95F"
+  ],
+  "match": [
+   "S95F"
+  ],
+  "url": "tvs/samsung-s95f-2025/"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Crystal UHD DU8000 (2024)",
+  "models": [
+   "UE43DU8000",
+   "UE50DU8000",
+   "UE55DU8000",
+   "UE65DU8000",
+   "UE75DU8000",
+   "UE85DU8000",
+   "UE43DU8070",
+   "UE50DU8070",
+   "UE55DU8070",
+   "UE65DU8070",
+   "UE75DU8070",
+   "UE85DU8070"
+  ],
+  "match": [
+   "DU8000",
+   "DU8070"
+  ],
+  "url": "tvs/samsung-du8000-2024/"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Neo QLED QN90D (2024)",
+  "models": [
+   "QE43QN90D",
+   "QE50QN90D",
+   "QE55QN90D",
+   "QE65QN90D",
+   "QE75QN90D",
+   "QE85QN90D",
+   "QE98QN90D"
+  ],
+  "match": [
+   "QN90D"
+  ],
+  "url": "tvs/samsung-qn90d-2024/"
+ },
+ {
+  "brand": "Samsung",
+  "name": "OLED S90D (2024)",
+  "models": [
+   "QE48S90D",
+   "QE55S90D",
+   "QE65S90D",
+   "QE77S90D",
+   "QE83S90D"
+  ],
+  "match": [
+   "S90D"
+  ],
+  "url": "tvs/samsung-s90d-2024/"
+ },
+ {
+  "brand": "Samsung",
+  "name": "OLED S95D (2024)",
+  "models": [
+   "QE55S95D",
+   "QE65S95D",
+   "QE77S95D"
+  ],
+  "match": [
+   "S95D"
+  ],
+  "url": "tvs/samsung-s95d-2024/"
+ },
+ {
+  "brand": "Sony",
+  "name": "BRAVIA 3 II (2026)",
+  "models": [
+   "K-55XR35M2",
+   "K-65XR35M2",
+   "K-75XR35M2",
+   "K-85XR35M2",
+   "K-100XR35M2",
+   "K-55XR32M2",
+   "K-65XR32M2",
+   "K-55XR39M2",
+   "K-65XR39M2",
+   "K-65XR38M2",
+   "K-75XR38M2"
+  ],
+  "match": [
+   "XR30M2",
+   "XR32M2",
+   "XR35M2",
+   "XR38M2",
+   "XR39M2"
+  ],
+  "url": "tvs/sony-bravia-3-ii-2026/"
+ },
+ {
+  "brand": "Sony",
+  "name": "BRAVIA 5 (2025)",
+  "models": [
+   "K-55XR5",
+   "K-65XR5",
+   "K-75XR5",
+   "K-98XR5"
+  ],
+  "match": [
+   "55XR5",
+   "65XR5",
+   "75XR5",
+   "85XR5",
+   "98XR5"
+  ],
+  "url": "tvs/sony-bravia-5-2025/"
+ },
+ {
+  "brand": "Sony",
+  "name": "BRAVIA 8 II (2025)",
+  "models": [
+   "K-55XR8M2",
+   "K-65XR8M2",
+   "K-55XR80M2",
+   "K-65XR80M2"
+  ],
+  "match": [
+   "XR8M2",
+   "XR80M2"
+  ],
+  "url": "tvs/sony-bravia-8-ii-2025/"
+ },
+ {
+  "brand": "Sony",
+  "name": "BRAVIA 3 (2024)",
+  "models": [
+   "K-50S3",
+   "K-55S3"
+  ],
+  "match": [
+   "K43S3",
+   "K50S3",
+   "K55S3",
+   "K65S3",
+   "K75S3",
+   "K85S3"
+  ],
+  "url": "tvs/sony-bravia-3-2024/"
+ },
+ {
+  "brand": "Sony",
+  "name": "BRAVIA 7 (2024)",
+  "models": [
+   "K-55XR70",
+   "K-65XR70",
+   "K-75XR70",
+   "K-85XR70"
+  ],
+  "match": [
+   "XR70"
+  ],
+  "exclude": [
+   "XR70M2"
+  ],
+  "url": "tvs/sony-bravia-7-2024/"
+ },
+ {
+  "brand": "Sony",
+  "name": "BRAVIA 8 (2024)",
+  "models": [
+   "K-55XR80",
+   "K-65XR80",
+   "K-77XR80"
+  ],
+  "match": [
+   "XR80"
+  ],
+  "exclude": [
+   "XR80M2"
+  ],
+  "url": "tvs/sony-bravia-8-2024/"
+ },
+ {
+  "brand": "Sony",
+  "name": "A95L (2023)",
+  "models": [
+   "XR-55A95L",
+   "XR-65A95L",
+   "XR-77A95L"
+  ],
+  "match": [
+   "A95L"
+  ],
+  "url": "tvs/sony-a95l-2023/"
+ },
+ {
+  "brand": "TCL",
+  "name": "C8L (2026)",
+  "models": [
+   "55C8L",
+   "65C8L",
+   "75C8L",
+   "85C8L",
+   "98C8L"
+  ],
+  "match": [
+   "TCLC8L"
+  ],
+  "url": "tvs/tcl-c8l-2026/"
+ },
+ {
+  "brand": "TCL",
+  "name": "C7K (2025)",
+  "models": [
+   "50C7K",
+   "55C7K",
+   "65C7K",
+   "75C7K",
+   "85C7K",
+   "98C7K",
+   "115C7K"
+  ],
+  "match": [
+   "TCLC7K"
+  ],
+  "url": "tvs/tcl-c7k-2025/"
+ },
+ {
+  "brand": "TCL",
+  "name": "C8K (2025)",
+  "models": [
+   "65C8K",
+   "75C8K",
+   "85C8K",
+   "98C8K"
+  ],
+  "match": [
+   "TCLC8K"
+  ],
+  "url": "tvs/tcl-c8k-2025/"
+ },
+ {
+  "brand": "TCL",
+  "name": "C855 (2024)",
+  "models": [
+   "65C855",
+   "75C855",
+   "85C855",
+   "98C855"
+  ],
+  "match": [
+   "C855"
+  ],
+  "url": "tvs/tcl-c855-2024/"
+ }
+]

@@ -21,6 +21,7 @@ jobs:
           # phfx.com is a known-dead link kept on purpose (cited by a video, marked as 404 in the text).
           # in70mm.com times out from GitHub runners but works from a normal connection (checked 2026-12-08);
           # it is still checked locally by _internal/extlinks.py.
+          # ftc.gov and legislation.gov.uk answer 404 and 503 to every script, home page included (checked 2027-01-01).
           args: >-
             --no-progress
             --accept 200,202,206,403,429
@@ -29,5 +30,7 @@ jobs:
             --exclude "nunziolangiulli.github.io"
             --exclude "phfx\.com"
             --exclude "in70mm\.com"
+            --exclude "ftc\.gov"
+            --exclude "legislation\.gov\.uk"
             "./**/*.md"
           fail: true

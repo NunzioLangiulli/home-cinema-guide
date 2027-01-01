@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="hc-chart" viewBox="0 0 480 386" width="480" height="386" role="img" aria-label="Solo una TV offline non manda nulla. Che cosa raggiunge la TV in ogni caso, semplificato">
+<style>
+.hc-chart{--c-bg:#ffffff;--c-ink:#17233a;--c-mute:#56627a;--c-grid:#dde3ec;--c-1:#2075d6;--c-2:#f47230;--c-3:#00b894;font-family:Inter,system-ui,"Segoe UI",Roboto,sans-serif}
+@media screen and (prefers-color-scheme:dark){.hc-chart{--c-bg:#10131b;--c-ink:#eceef5;--c-mute:#a3abbd;--c-grid:#2a3040;--c-1:#2675d8;--c-2:#e76624;--c-3:#00a888}}
+.hc-chart .bg{fill:var(--c-bg)}
+.hc-chart text{fill:var(--c-mute);font-size:12.5px}
+.hc-chart .title{fill:var(--c-ink);font-size:15px;font-weight:600}
+.hc-chart .ink{fill:var(--c-ink);font-weight:600}
+.hc-chart .clear{paint-order:stroke;stroke:var(--c-bg);stroke-width:4px;stroke-linejoin:round}
+.hc-chart .on1{fill:#ffffff;font-weight:600}
+.hc-chart .on2{fill:#1a1005;font-weight:600}
+.hc-chart .grid{stroke:var(--c-grid);stroke-width:1;fill:none}
+.hc-chart .line{stroke-width:2;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.hc-chart .hit{fill:transparent}
+.hc-chart .s1{stroke:var(--c-1)}.hc-chart .s2{stroke:var(--c-2)}.hc-chart .s3{stroke:var(--c-3)}
+.hc-chart .f1{fill:var(--c-1)}.hc-chart .f2{fill:var(--c-2)}.hc-chart .f3{fill:var(--c-3)}
+.hc-chart .outline{stroke:var(--c-mute);stroke-width:1.5;fill:none}
+.hc-chart .ink-dot{fill:var(--c-ink)}
+.hc-chart .soft1{fill:var(--c-1);opacity:.18}.hc-chart .soft2{fill:var(--c-2);opacity:.18}.hc-chart .soft3{fill:var(--c-3);opacity:.18}
+.hc-chart .panel{fill:var(--c-grid)}.hc-chart .black{fill:#000000}.hc-chart .white{fill:#ffffff}
+.hc-chart .dash{stroke-dasharray:5 4}
+.hc-chart .dot{stroke:var(--c-bg);stroke-width:2}
+</style>
+<rect class="bg" width="480" height="386" rx="12"/>
+<text x="18.0" y="28.0" class="title" text-anchor="start">Solo una TV offline non manda nulla</text><text x="18.0" y="47.0" text-anchor="start">Che cosa raggiunge la TV in ogni caso, semplificato</text>
+<text x="88.0" y="80.0" class="ink" text-anchor="middle">Rete principale</text>
+<rect class="panel" x="18.0" y="94.0" width="140.0" height="36.0" rx="8"/>
+<text x="88.0" y="117.0" text-anchor="middle">Internet</text>
+<rect class="panel" x="18.0" y="282.0" width="140.0" height="44.0" rx="8"/>
+<text x="88.0" y="301.0" text-anchor="middle">Telefoni, computer,</text>
+<text x="88.0" y="318.0" text-anchor="middle">dischi di rete</text>
+<rect class="f1" x="18.0" y="186.0" width="140.0" height="40.0" rx="8"/>
+<text x="88.0" y="211.0" class="on1" text-anchor="middle">TV</text>
+<path class="line s1" d="M88.0 134.0L88.0 182.0"/><path class="line s1" d="M82.0 140.0L88.0 134.0L94.0 140.0"/><path class="line s1" d="M82.0 176.0L88.0 182.0L94.0 176.0"/>
+<path class="line s1" d="M88.0 230.0L88.0 278.0"/><path class="line s1" d="M82.0 236.0L88.0 230.0L94.0 236.0"/><path class="line s1" d="M82.0 272.0L88.0 278.0L94.0 272.0"/>
+<text x="88.0" y="350.0" text-anchor="middle">La TV può vedere</text>
+<text x="88.0" y="368.0" text-anchor="middle">gli altri dispositivi</text>
+<text x="240.0" y="80.0" class="ink" text-anchor="middle">Rete ospiti</text>
+<rect class="panel" x="170.0" y="94.0" width="140.0" height="36.0" rx="8"/>
+<text x="240.0" y="117.0" text-anchor="middle">Internet</text>
+<rect class="panel" x="170.0" y="282.0" width="140.0" height="44.0" rx="8"/>
+<text x="240.0" y="301.0" text-anchor="middle">Telefoni, computer,</text>
+<text x="240.0" y="318.0" text-anchor="middle">dischi di rete</text>
+<rect class="f1" x="170.0" y="186.0" width="140.0" height="40.0" rx="8"/>
+<text x="240.0" y="211.0" class="on1" text-anchor="middle">TV</text>
+<path class="line s1" d="M240.0 134.0L240.0 182.0"/><path class="line s1" d="M234.0 140.0L240.0 134.0L246.0 140.0"/><path class="line s1" d="M234.0 176.0L240.0 182.0L246.0 176.0"/>
+<path class="outline dash" d="M240.0 230.0L240.0 278.0"/><path class="line s2" d="M232.0 246.0L248.0 262.0"/><path class="line s2" d="M232.0 262.0L248.0 246.0"/>
+<text x="240.0" y="350.0" text-anchor="middle">Il tracciamento resta,</text>
+<text x="240.0" y="368.0" text-anchor="middle">dispositivi nascosti</text>
+<text x="392.0" y="80.0" class="ink" text-anchor="middle">Offline + box</text>
+<rect class="panel" x="322.0" y="94.0" width="140.0" height="36.0" rx="8"/>
+<text x="392.0" y="117.0" text-anchor="middle">Internet</text>
+<rect class="panel" x="322.0" y="282.0" width="140.0" height="44.0" rx="8"/>
+<text x="392.0" y="301.0" text-anchor="middle">Telefoni, computer,</text>
+<text x="392.0" y="318.0" text-anchor="middle">dischi di rete</text>
+<rect class="f1" x="322.0" y="186.0" width="62.0" height="40.0" rx="8"/>
+<text x="353.0" y="211.0" class="on1" text-anchor="middle">TV</text>
+<rect class="panel" x="400.0" y="186.0" width="62.0" height="40.0" rx="8"/>
+<text x="431.0" y="211.0" class="ink" text-anchor="middle">Box</text>
+<path class="outline" d="M384.0 206.0L400.0 206.0"/>
+<path class="outline dash" d="M353.0 134.0L353.0 182.0"/><path class="line s2" d="M345.0 150.0L361.0 166.0"/><path class="line s2" d="M345.0 166.0L361.0 150.0"/>
+<path class="outline dash" d="M353.0 230.0L353.0 278.0"/><path class="line s2" d="M345.0 246.0L361.0 262.0"/><path class="line s2" d="M345.0 262.0L361.0 246.0"/>
+<path class="line s1" d="M431.0 134.0L431.0 182.0"/><path class="line s1" d="M425.0 140.0L431.0 134.0L437.0 140.0"/><path class="line s1" d="M425.0 176.0L431.0 182.0L437.0 176.0"/>
+<path class="line s1" d="M431.0 230.0L431.0 278.0"/><path class="line s1" d="M425.0 236.0L431.0 230.0L437.0 236.0"/><path class="line s1" d="M425.0 272.0L431.0 278.0L437.0 272.0"/>
+<text x="392.0" y="350.0" text-anchor="middle">La TV non manda nulla.</text>
+<text x="392.0" y="368.0" text-anchor="middle">Il box può farlo</text>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="hc-chart" viewBox="0 0 480 458" width="480" height="458" role="img" aria-label="The right setting hides only the bars below black. Calculated: the control 3 % too low, right, and 3 % too high">
+<style>
+.hc-chart{--c-bg:#ffffff;--c-ink:#17233a;--c-mute:#56627a;--c-grid:#dde3ec;--c-1:#2075d6;--c-2:#f47230;--c-3:#00b894;font-family:Inter,system-ui,"Segoe UI",Roboto,sans-serif}
+@media screen and (prefers-color-scheme:dark){.hc-chart{--c-bg:#10131b;--c-ink:#eceef5;--c-mute:#a3abbd;--c-grid:#2a3040;--c-1:#2675d8;--c-2:#e76624;--c-3:#00a888}}
+.hc-chart .bg{fill:var(--c-bg)}
+.hc-chart text{fill:var(--c-mute);font-size:12.5px}
+.hc-chart .title{fill:var(--c-ink);font-size:15px;font-weight:600}
+.hc-chart .ink{fill:var(--c-ink);font-weight:600}
+.hc-chart .clear{paint-order:stroke;stroke:var(--c-bg);stroke-width:4px;stroke-linejoin:round}
+.hc-chart .on1{fill:#ffffff;font-weight:600}
+.hc-chart .on2{fill:#1a1005;font-weight:600}
+.hc-chart .grid{stroke:var(--c-grid);stroke-width:1;fill:none}
+.hc-chart .line{stroke-width:2;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.hc-chart .hit{fill:transparent}
+.hc-chart .s1{stroke:var(--c-1)}.hc-chart .s2{stroke:var(--c-2)}.hc-chart .s3{stroke:var(--c-3)}
+.hc-chart .f1{fill:var(--c-1)}.hc-chart .f2{fill:var(--c-2)}.hc-chart .f3{fill:var(--c-3)}
+.hc-chart .outline{stroke:var(--c-mute);stroke-width:1.5;fill:none}
+.hc-chart .ink-dot{fill:var(--c-ink)}
+.hc-chart .soft1{fill:var(--c-1);opacity:.18}.hc-chart .soft2{fill:var(--c-2);opacity:.18}.hc-chart .soft3{fill:var(--c-3);opacity:.18}
+.hc-chart .panel{fill:var(--c-grid)}.hc-chart .black{fill:#000000}.hc-chart .white{fill:#ffffff}
+.hc-chart .dash{stroke-dasharray:5 4}
+.hc-chart .dot{stroke:var(--c-bg);stroke-width:2}
+.hc-chart .calibration-label{fill:#b4bac6}</style>
+<rect class="bg" width="480" height="458" rx="12"/>
+<text x="18.0" y="28.0" class="title" text-anchor="start">The right setting hides only the bars below black</text><text x="18.0" y="47.0" text-anchor="start">Calculated: the control 3 % too low, right, and 3 % too high</text>
+<text x="18.0" y="75.0" class="ink" text-anchor="start">Brightness too low: the bars up to 3 % are lost</text>
+<rect x="18" y="84" width="444" height="88" rx="6" fill="#000000"/>
+<g><title>-2 % signal: not visible</title><rect x="33.0" y="95" width="51" height="48" fill="#000000"/></g>
+<text x="58.5" y="161.0" class="calibration-label" text-anchor="middle">−2 %</text>
+<g><title>-1 % signal: not visible</title><rect x="93.5" y="95" width="51" height="48" fill="#000000"/></g>
+<text x="119.0" y="161.0" class="calibration-label" text-anchor="middle">−1 %</text>
+<g><title>1 % signal: not visible</title><rect x="154.0" y="95" width="51" height="48" fill="#000000"/></g>
+<text x="179.5" y="161.0" class="calibration-label" text-anchor="middle">1 %</text>
+<g><title>2 % signal: not visible</title><rect x="214.5" y="95" width="51" height="48" fill="#000000"/></g>
+<text x="240.0" y="161.0" class="calibration-label" text-anchor="middle">2 %</text>
+<g><title>3 % signal: not visible</title><rect x="275.0" y="95" width="51" height="48" fill="#000000"/></g>
+<text x="300.5" y="161.0" class="calibration-label" text-anchor="middle">3 %</text>
+<g><title>4 % signal: visible</title><rect x="335.5" y="95" width="51" height="48" fill="#121212"/></g>
+<text x="361.0" y="161.0" class="calibration-label" text-anchor="middle">4 %</text>
+<g><title>5 % signal: visible</title><rect x="396.0" y="95" width="51" height="48" fill="#242424"/></g>
+<text x="421.5" y="161.0" class="calibration-label" text-anchor="middle">5 %</text>
+<text x="18.0" y="197.0" class="ink" text-anchor="start">Right: every bar from 1 % up is there</text>
+<rect x="18" y="206" width="444" height="88" rx="6" fill="#000000"/>
+<g><title>-2 % signal: not visible</title><rect x="33.0" y="217" width="51" height="48" fill="#000000"/></g>
+<text x="58.5" y="283.0" class="calibration-label" text-anchor="middle">−2 %</text>
+<g><title>-1 % signal: not visible</title><rect x="93.5" y="217" width="51" height="48" fill="#000000"/></g>
+<text x="119.0" y="283.0" class="calibration-label" text-anchor="middle">−1 %</text>
+<g><title>1 % signal: visible</title><rect x="154.0" y="217" width="51" height="48" fill="#121212"/></g>
+<text x="179.5" y="283.0" class="calibration-label" text-anchor="middle">1 %</text>
+<g><title>2 % signal: visible</title><rect x="214.5" y="217" width="51" height="48" fill="#242424"/></g>
+<text x="240.0" y="283.0" class="calibration-label" text-anchor="middle">2 %</text>
+<g><title>3 % signal: visible</title><rect x="275.0" y="217" width="51" height="48" fill="#363636"/></g>
+<text x="300.5" y="283.0" class="calibration-label" text-anchor="middle">3 %</text>
+<g><title>4 % signal: visible</title><rect x="335.5" y="217" width="51" height="48" fill="#474747"/></g>
+<text x="361.0" y="283.0" class="calibration-label" text-anchor="middle">4 %</text>
+<g><title>5 % signal: visible</title><rect x="396.0" y="217" width="51" height="48" fill="#595959"/></g>
+<text x="421.5" y="283.0" class="calibration-label" text-anchor="middle">5 %</text>
+<text x="18.0" y="319.0" class="ink" text-anchor="start">Too high: black turns gray, the bars below it appear</text>
+<rect x="18" y="328" width="444" height="88" rx="6" fill="#363636"/>
+<g><title>-2 % signal: visible</title><rect x="33.0" y="339" width="51" height="48" fill="#121212"/></g>
+<text x="58.5" y="405.0" class="calibration-label" text-anchor="middle">−2 %</text>
+<g><title>-1 % signal: visible</title><rect x="93.5" y="339" width="51" height="48" fill="#242424"/></g>
+<text x="119.0" y="405.0" class="calibration-label" text-anchor="middle">−1 %</text>
+<g><title>1 % signal: visible</title><rect x="154.0" y="339" width="51" height="48" fill="#474747"/></g>
+<text x="179.5" y="405.0" class="calibration-label" text-anchor="middle">1 %</text>
+<g><title>2 % signal: visible</title><rect x="214.5" y="339" width="51" height="48" fill="#595959"/></g>
+<text x="240.0" y="405.0" class="calibration-label" text-anchor="middle">2 %</text>
+<g><title>3 % signal: visible</title><rect x="275.0" y="339" width="51" height="48" fill="#6b6b6b"/></g>
+<text x="300.5" y="405.0" class="calibration-label" text-anchor="middle">3 %</text>
+<g><title>4 % signal: visible</title><rect x="335.5" y="339" width="51" height="48" fill="#7d7d7d"/></g>
+<text x="361.0" y="405.0" class="calibration-label" text-anchor="middle">4 %</text>
+<g><title>5 % signal: visible</title><rect x="396.0" y="339" width="51" height="48" fill="#8f8f8f"/></g>
+<text x="421.5" y="405.0" class="calibration-label" text-anchor="middle">5 %</text>
+<text x="18.0" y="442.0" text-anchor="start">Drawn much brighter than on a TV, so that the steps can be seen here.</text>
+</svg>

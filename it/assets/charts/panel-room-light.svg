@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="hc-chart" viewBox="0 0 480 418" width="480" height="418" role="img" aria-label="La luce in stanza toglie contrasto, soprattutto ai QD-OLED. Calcolato dai livelli del nero misurati da RTINGS, bianco a 200 nit">
+<style>
+.hc-chart{--c-bg:#ffffff;--c-ink:#17233a;--c-mute:#56627a;--c-grid:#dde3ec;--c-1:#2075d6;--c-2:#f47230;--c-3:#00b894;font-family:Inter,system-ui,"Segoe UI",Roboto,sans-serif}
+@media screen and (prefers-color-scheme:dark){.hc-chart{--c-bg:#10131b;--c-ink:#eceef5;--c-mute:#a3abbd;--c-grid:#2a3040;--c-1:#2675d8;--c-2:#e76624;--c-3:#00a888}}
+.hc-chart .bg{fill:var(--c-bg)}
+.hc-chart text{fill:var(--c-mute);font-size:12.5px}
+.hc-chart .title{fill:var(--c-ink);font-size:15px;font-weight:600}
+.hc-chart .ink{fill:var(--c-ink);font-weight:600}
+.hc-chart .clear{paint-order:stroke;stroke:var(--c-bg);stroke-width:4px;stroke-linejoin:round}
+.hc-chart .on1{fill:#ffffff;font-weight:600}
+.hc-chart .on2{fill:#1a1005;font-weight:600}
+.hc-chart .grid{stroke:var(--c-grid);stroke-width:1;fill:none}
+.hc-chart .line{stroke-width:2;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.hc-chart .hit{fill:transparent}
+.hc-chart .s1{stroke:var(--c-1)}.hc-chart .s2{stroke:var(--c-2)}.hc-chart .s3{stroke:var(--c-3)}
+.hc-chart .f1{fill:var(--c-1)}.hc-chart .f2{fill:var(--c-2)}.hc-chart .f3{fill:var(--c-3)}
+.hc-chart .outline{stroke:var(--c-mute);stroke-width:1.5;fill:none}
+.hc-chart .ink-dot{fill:var(--c-ink)}
+.hc-chart .soft1{fill:var(--c-1);opacity:.18}.hc-chart .soft2{fill:var(--c-2);opacity:.18}.hc-chart .soft3{fill:var(--c-3);opacity:.18}
+.hc-chart .panel{fill:var(--c-grid)}.hc-chart .black{fill:#000000}.hc-chart .white{fill:#ffffff}
+.hc-chart .dash{stroke-dasharray:5 4}
+.hc-chart .dot{stroke:var(--c-bg);stroke-width:2}
+</style>
+<rect class="bg" width="480" height="418" rx="12"/>
+<text x="18.0" y="28.0" class="title" text-anchor="start">La luce in stanza toglie contrasto, soprattutto ai QD-OLED</text><text x="18.0" y="47.0" text-anchor="start">Calcolato dai livelli del nero misurati da RTINGS, bianco a 200 nit</text>
+<text x="18.0" y="74.0" text-anchor="start">Contrasto, ogni riga vale 10 volte quella sotto</text>
+<path class="grid" d="M78.0 342.0L450.0 342.0"/>
+<text x="70.0" y="346.0" text-anchor="end">10</text>
+<path class="grid" d="M78.0 292.0L450.0 292.0"/>
+<text x="70.0" y="296.0" text-anchor="end">100</text>
+<path class="grid" d="M78.0 242.0L450.0 242.0"/>
+<text x="70.0" y="246.0" text-anchor="end">1.000</text>
+<path class="grid" d="M78.0 192.0L450.0 192.0"/>
+<text x="70.0" y="196.0" text-anchor="end">10.000</text>
+<path class="grid" d="M78.0 142.0L450.0 142.0"/>
+<text x="70.0" y="146.0" text-anchor="end">100.000</text>
+<path class="grid" d="M78.0 92.0L450.0 92.0"/>
+<text x="70.0" y="96.0" text-anchor="end">1.000.000</text>
+<text x="78.0" y="360.0" text-anchor="middle">1</text>
+<text x="202.0" y="360.0" text-anchor="middle">10</text>
+<text x="326.0" y="360.0" text-anchor="middle">100</text>
+<text x="450.0" y="360.0" text-anchor="middle">1.000</text>
+<text x="450.0" y="378.0" text-anchor="end">Luce che arriva sullo schermo, in lux</text>
+<text x="18.0" y="402.0" text-anchor="start">LCD: contrasto misurato (4.894:1), riflessi ipotizzati uguali al G5.</text>
+<path class="line s3" d="M78.0 207.7L81.1 207.7L84.2 207.7L87.3 207.7L90.4 207.7L93.5 207.8L96.6 207.8L99.7 207.8L102.8 207.8L105.9 207.8L109.0 207.8L112.1 207.9L115.2 207.9L118.3 207.9L121.4 207.9L124.5 208.0L127.6 208.0L130.7 208.0L133.8 208.0L136.9 208.1L140.0 208.1L143.1 208.1L146.2 208.2L149.3 208.2L152.4 208.2L155.5 208.3L158.6 208.3L161.7 208.4L164.8 208.4L167.9 208.5L171.0 208.5L174.1 208.6L177.2 208.7L180.3 208.7L183.4 208.8L186.5 208.9L189.6 208.9L192.7 209.0L195.8 209.1L198.9 209.2L202.0 209.3L205.1 209.4L208.2 209.5L211.3 209.6L214.4 209.7L217.5 209.9L220.6 210.0L223.7 210.1L226.8 210.3L229.9 210.4L233.0 210.6L236.1 210.8L239.2 210.9L242.3 211.1L245.4 211.3L248.5 211.5L251.6 211.7L254.7 212.0L257.8 212.2L260.9 212.5L264.0 212.7L267.1 213.0L270.2 213.3L273.3 213.6L276.4 213.9L279.5 214.2L282.6 214.5L285.7 214.9L288.8 215.3L291.9 215.7L295.0 216.1L298.1 216.5L301.2 216.9L304.3 217.3L307.4 217.8L310.5 218.3L313.6 218.8L316.7 219.3L319.8 219.8L322.9 220.4L326.0 220.9L329.1 221.5L332.2 222.1L335.3 222.8L338.4 223.4L341.5 224.1L344.6 224.7L347.7 225.4L350.8 226.1L353.9 226.9L357.0 227.6L360.1 228.4L363.2 229.1L366.3 229.9L369.4 230.8L372.5 231.6L375.6 232.4L378.7 233.3L381.8 234.2L384.9 235.1L388.0 236.0L391.1 236.9L394.2 237.8L397.3 238.8L400.4 239.7L403.5 240.7L406.6 241.7L409.7 242.7L412.8 243.7L415.9 244.7L419.0 245.7L422.1 246.8L425.2 247.8L428.3 248.9L431.4 249.9L434.5 251.0L437.6 252.1L440.7 253.2L443.8 254.3L446.9 255.4L450.0 256.5"/>
+<g><title>LCD, senza local dimming, 10 lux: circa 4.510:1</title><circle class="hit" cx="202.0" cy="209.3" r="14"/><circle class="dot f3" cx="202.0" cy="209.3" r="5"/></g>
+<g><title>LCD, senza local dimming, 100 lux: circa 2.640:1</title><circle class="hit" cx="326.0" cy="220.9" r="14"/><circle class="dot f3" cx="326.0" cy="220.9" r="5"/></g>
+<g><title>LCD, senza local dimming, 1.000 lux: circa 510:1</title><circle class="hit" cx="450.0" cy="256.6" r="14"/><circle class="dot f3" cx="450.0" cy="256.6" r="5"/></g>
+<path class="line s2" d="M78.0 146.3L81.1 147.6L84.2 148.8L87.3 150.1L90.4 151.3L93.5 152.6L96.6 153.8L99.7 155.1L102.8 156.3L105.9 157.6L109.0 158.8L112.1 160.1L115.2 161.3L118.3 162.6L121.4 163.8L124.5 165.1L127.6 166.3L130.7 167.6L133.8 168.8L136.9 170.1L140.0 171.3L143.1 172.6L146.2 173.8L149.3 175.1L152.4 176.3L155.5 177.6L158.6 178.8L161.7 180.1L164.8 181.3L167.9 182.6L171.0 183.8L174.1 185.1L177.2 186.3L180.3 187.6L183.4 188.8L186.5 190.1L189.6 191.3L192.7 192.6L195.8 193.8L198.9 195.1L202.0 196.3L205.1 197.6L208.2 198.8L211.3 200.1L214.4 201.3L217.5 202.6L220.6 203.8L223.7 205.1L226.8 206.3L229.9 207.6L233.0 208.8L236.1 210.1L239.2 211.3L242.3 212.6L245.4 213.8L248.5 215.1L251.6 216.3L254.7 217.6L257.8 218.8L260.9 220.1L264.0 221.3L267.1 222.6L270.2 223.8L273.3 225.1L276.4 226.3L279.5 227.6L282.6 228.8L285.7 230.1L288.8 231.3L291.9 232.6L295.0 233.8L298.1 235.1L301.2 236.3L304.3 237.6L307.4 238.8L310.5 240.0L313.6 241.3L316.7 242.5L319.8 243.8L322.9 245.0L326.0 246.3L329.1 247.5L332.2 248.8L335.3 250.0L338.4 251.3L341.5 252.5L344.6 253.8L347.7 255.0L350.8 256.3L353.9 257.5L357.0 258.8L360.1 260.0L363.2 261.3L366.3 262.5L369.4 263.8L372.5 265.0L375.6 266.3L378.7 267.5L381.8 268.7L384.9 270.0L388.0 271.2L391.1 272.5L394.2 273.7L397.3 275.0L400.4 276.2L403.5 277.5L406.6 278.7L409.7 279.9L412.8 281.2L415.9 282.4L419.0 283.7L422.1 284.9L425.2 286.2L428.3 287.4L431.4 288.6L434.5 289.9L437.6 291.1L440.7 292.3L443.8 293.6L446.9 294.8L450.0 296.1"/>
+<g><title>QD-OLED (Samsung S95F), 10 lux: circa 8.200:1</title><circle class="hit" cx="202.0" cy="196.3" r="14"/><circle class="dot f2" cx="202.0" cy="196.3" r="5"/></g>
+<g><title>QD-OLED (Samsung S95F), 100 lux: circa 820:1</title><circle class="hit" cx="326.0" cy="246.3" r="14"/><circle class="dot f2" cx="326.0" cy="246.3" r="5"/></g>
+<g><title>QD-OLED (Samsung S95F), 1.000 lux: circa 83:1</title><circle class="hit" cx="450.0" cy="296.0" r="14"/><circle class="dot f2" cx="450.0" cy="296.0" r="5"/></g>
+<path class="line s1" d="M78.0 104.2L81.1 105.4L84.2 106.7L87.3 107.9L90.4 109.2L93.5 110.4L96.6 111.7L99.7 112.9L102.8 114.2L105.9 115.4L109.0 116.7L112.1 117.9L115.2 119.2L118.3 120.4L121.4 121.7L124.5 122.9L127.6 124.2L130.7 125.4L133.8 126.7L136.9 127.9L140.0 129.2L143.1 130.4L146.2 131.7L149.3 132.9L152.4 134.2L155.5 135.4L158.6 136.7L161.7 137.9L164.8 139.2L167.9 140.4L171.0 141.7L174.1 142.9L177.2 144.2L180.3 145.4L183.4 146.7L186.5 147.9L189.6 149.2L192.7 150.4L195.8 151.7L198.9 152.9L202.0 154.2L205.1 155.4L208.2 156.7L211.3 157.9L214.4 159.2L217.5 160.4L220.6 161.7L223.7 162.9L226.8 164.2L229.9 165.4L233.0 166.7L236.1 167.9L239.2 169.2L242.3 170.4L245.4 171.7L248.5 172.9L251.6 174.2L254.7 175.4L257.8 176.7L260.9 177.9L264.0 179.2L267.1 180.4L270.2 181.7L273.3 182.9L276.4 184.2L279.5 185.4L282.6 186.7L285.7 187.9L288.8 189.1L291.9 190.4L295.0 191.6L298.1 192.9L301.2 194.1L304.3 195.4L307.4 196.6L310.5 197.9L313.6 199.1L316.7 200.4L319.8 201.6L322.9 202.9L326.0 204.1L329.1 205.4L332.2 206.6L335.3 207.9L338.4 209.1L341.5 210.4L344.6 211.6L347.7 212.9L350.8 214.1L353.9 215.4L357.0 216.6L360.1 217.9L363.2 219.1L366.3 220.4L369.4 221.6L372.5 222.9L375.6 224.1L378.7 225.4L381.8 226.6L384.9 227.9L388.0 229.1L391.1 230.4L394.2 231.6L397.3 232.9L400.4 234.1L403.5 235.4L406.6 236.6L409.7 237.9L412.8 239.1L415.9 240.4L419.0 241.6L422.1 242.9L425.2 244.1L428.3 245.4L431.4 246.6L434.5 247.9L437.6 249.1L440.7 250.4L443.8 251.6L446.9 252.9L450.0 254.1"/>
+<g><title>WOLED (LG G5), 10 lux: circa 57.140:1</title><circle class="hit" cx="202.0" cy="154.2" r="14"/><circle class="dot f1" cx="202.0" cy="154.2" r="5"/></g>
+<g><title>WOLED (LG G5), 100 lux: circa 5.720:1</title><circle class="hit" cx="326.0" cy="204.1" r="14"/><circle class="dot f1" cx="326.0" cy="204.1" r="5"/></g>
+<g><title>WOLED (LG G5), 1.000 lux: circa 570:1</title><circle class="hit" cx="450.0" cy="254.2" r="14"/><circle class="dot f1" cx="450.0" cy="254.2" r="5"/></g>
+<text x="162.7" y="128.3" class="ink clear" text-anchor="start">WOLED (LG G5)</text>
+<text x="290.5" y="263.2" class="ink clear" text-anchor="end">QD-OLED (Samsung S95F)</text>
+<text x="82.0" y="225.7" class="ink clear" text-anchor="start">LCD, senza local dimming</text>
+</svg>

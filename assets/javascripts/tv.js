@@ -3,6 +3,23 @@
 (function () {
   "use strict";
   var BASE = new URL("../../", document.currentScript.src);
+  var TEXT = {
+    en: {
+      example: "for example 43UN73006LC", choose: "Choose from the list",
+      none: "We don't have this TV yet. ", quick: "Use the quick start", with: " with the ", names: "menu names for your brand",
+      setup: "Set up your ", close: ["Not an exact match: we have checked ", ", from the same series. Some names may differ."],
+      model: "Model number", list: "TVs with their own page", done: "Done", tick: " done", of: " of ", count: " done",
+      room: "Your room", dark: "Dark", bright: "Bright", watching: "You are watching", print: "Print"
+    },
+    it: {
+      example: "per esempio 43UN73006LC", choose: "Scegli dalla lista",
+      none: "Questa TV non c'è ancora. ", quick: "Usa la guida rapida", with: " con i ", names: "nomi dei menu della tua marca",
+      setup: "Regola la tua ", close: ["Non è lo stesso modello: abbiamo controllato ", ", della stessa serie. Qualche nome può cambiare."],
+      model: "Modello", list: "TV con una pagina propria", done: "Fatto", tick: " fatto", of: " di ", count: " fatti",
+      room: "La stanza", dark: "Buia", bright: "Luminosa", watching: "Stai guardando", print: "Stampa"
+    }
+  };
+  var t9n = TEXT[document.documentElement.lang] || TEXT.en;
 
   function el(tag, props, children) {
     var node = Object.assign(document.createElement(tag), props || {});
@@ -19,22 +36,38 @@
   function plain(text) { return text.toUpperCase().replace(/[^A-Z0-9]/g, ""); }
 
   /* ---------- Picker ---------- */
+  /* What may follow a listed model number and still be the same TV: a shop or country code of 2-6 letters
+     (QE55S95F ATXXU, OLED55C54LA .AEU) or Philips' two digits (55OLED820/12). One letter alone is often
+     another TV (65U8Q and 65U8QG), and so are the words below. */
+  var SHOP_CODE = /^([A-Z]{2,6}|[0-9]{2})?$/;
+  var OTHER_TV = /PRO|PLUS|MAX|ULTRA/;
+
+  /* The TV for a typed model number, or null. A listed model wins over a similar one ("match" in the data
+     files) and a longer text over a shorter one, among all TVs. "exclude" lists look-alikes of a TV. */
   function findModel(tvs, typed) {
-    var q = plain(typed);
+    var q = plain(typed), best = null;
     if (q.length < 4) return null;
-    var exact = tvs.find(function (t) {
-      return t.models.some(function (m) { return q.indexOf(plain(m)) === 0; });
+    function offer(tv, exact, length) {
+      if (!best || exact > best.exact || (exact === best.exact && length > best.length)) best = { tv: tv, exact: exact, length: length };
+    }
+    tvs.forEach(function (t) {
+      if ((t.exclude || []).some(function (x) { return q.indexOf(plain(x)) >= 0; })) return;
+      t.models.forEach(function (m) {
+        var model = plain(m), brand = plain(t.brand);
+        var start = q.indexOf(brand) === 0 ? brand.length : 0;          // "LG OLED55C54LA" works too
+        var rest = q.slice(start + model.length);
+        if (q.indexOf(model, start) === start && SHOP_CODE.test(rest) && !OTHER_TV.test(rest)) offer(t, true, model.length);
+      });
+      t.match.forEach(function (m) {
+        if (q.indexOf(plain(m)) >= 0) offer(t, false, plain(m).length);
+      });
     });
-    if (exact) return { tv: exact, exact: true };
-    var close = tvs.find(function (t) {
-      return t.match.some(function (m) { return q.indexOf(plain(m)) >= 0; });
-    });
-    return close ? { tv: close, exact: false } : null;
+    return best;
   }
 
   function picker(box, tvs) {
-    var input = el("input", { type: "search", id: "tv-model", placeholder: "for example 43UN73006LC", autocomplete: "off", spellcheck: false });
-    var select = el("select", { id: "tv-list" }, [el("option", { value: "", textContent: "Choose from the list" })]);
+    var input = el("input", { type: "search", id: "tv-model", placeholder: t9n.example, autocomplete: "off", spellcheck: false });
+    var select = el("select", { id: "tv-list" }, [el("option", { value: "", textContent: t9n.choose })]);
     tvs.forEach(function (t) { select.append(el("option", { value: t.url, textContent: t.brand + " " + t.name })); });
     var answer = el("p", { className: "tv-answer" });
     answer.setAttribute("role", "status");
@@ -44,20 +77,20 @@
       if (plain(input.value).length < 4) return;
       var hit = findModel(tvs, input.value);
       if (!hit) {
-        answer.append("We don't have this TV yet. ",
-          el("a", { href: new URL("QUICK-START/", BASE), textContent: "Use the quick start" }), " with the ",
-          el("a", { href: new URL("settings/names-by-brand/", BASE), textContent: "menu names for your brand" }), ".");
+        answer.append(t9n.none,
+          el("a", { href: new URL("QUICK-START/", BASE), textContent: t9n.quick }), t9n.with,
+          el("a", { href: new URL("settings/names-by-brand/", BASE), textContent: t9n.names }), ".");
         return;
       }
       answer.append(
-        el("a", { className: "md-button md-button--primary", href: new URL(hit.tv.url, BASE), textContent: "Set up your " + hit.tv.brand + " " + hit.tv.name }),
-        hit.exact ? "" : el("span", { textContent: "Not an exact match: we have checked " + hit.tv.models.join(", ") + ", from the same series. Some names may differ." }));
+        el("a", { className: "md-button md-button--primary", href: new URL(hit.tv.url, BASE), textContent: t9n.setup + hit.tv.brand + " " + hit.tv.name }),
+        hit.exact ? "" : el("span", { textContent: t9n.close[0] + hit.tv.models.join(", ") + t9n.close[1] }));
     });
     select.addEventListener("change", function () { if (select.value) location.href = new URL(select.value, BASE); });
 
     box.replaceChildren(
-      el("div", { className: "tv-field" }, [el("label", { htmlFor: "tv-model", textContent: "Model number" }), input]),
-      el("div", { className: "tv-field" }, [el("label", { htmlFor: "tv-list", textContent: "TVs with their own page" }), select]),
+      el("div", { className: "tv-field" }, [el("label", { htmlFor: "tv-model", textContent: t9n.model }), input]),
+      el("div", { className: "tv-field" }, [el("label", { htmlFor: "tv-list", textContent: t9n.list }), select]),
       answer);
     box.classList.add("tv-panel");
   }
@@ -93,11 +126,11 @@
         table.querySelectorAll("tr").forEach(function (row, r) {
           row.cells[1].classList.add("tv-dark");
           row.cells[2].classList.add("tv-bright");
-          if (!r) { row.prepend(el("th", { className: "tv-tick", textContent: "Done" })); return; }
+          if (!r) { row.prepend(el("th", { className: "tv-tick", textContent: t9n.done })); return; }
           var name = row.cells[0].querySelector("strong").textContent;
           var id = section.dataset.content + "/" + t + "/" + name;
           var tick = el("input", { type: "checkbox", checked: !!state.done[id] });
-          tick.setAttribute("aria-label", name + " done");
+          tick.setAttribute("aria-label", name + t9n.tick);
           tick.addEventListener("change", function () {
             if (tick.checked) state.done[id] = 1; else delete state.done[id];
             update();
@@ -112,14 +145,14 @@
       sections.forEach(function (s) { s.hidden = s.dataset.content !== state.content; });
       root.querySelectorAll(".tv-tick input").forEach(function (i) { i.closest("tr").classList.toggle("tv-done", i.checked); });
       var shown = root.querySelectorAll(".tv-section:not([hidden]) .tv-tick input");
-      progress.textContent = Array.from(shown).filter(function (i) { return i.checked; }).length + " of " + shown.length + " done";
+      progress.textContent = Array.from(shown).filter(function (i) { return i.checked; }).length + t9n.of + shown.length + t9n.count;
       store(key, state);
     }
 
     box.replaceChildren(
-      choice("Your room", [["dark", "Dark"], ["bright", "Bright"]], state.room, function (v) { state.room = v; update(); }),
-      choice("You are watching", [["sdr", "SDR"], ["hdr", "HDR"]], state.content, function (v) { state.content = v; update(); }),
-      el("button", { type: "button", className: "tv-print", textContent: "Print", onclick: function () { window.print(); } }),
+      choice(t9n.room, [["dark", t9n.dark], ["bright", t9n.bright]], state.room, function (v) { state.room = v; update(); }),
+      choice(t9n.watching, [["sdr", "SDR"], ["hdr", "HDR"]], state.content, function (v) { state.content = v; update(); }),
+      el("button", { type: "button", className: "tv-print", textContent: t9n.print, onclick: function () { window.print(); } }),
       progress);
     box.classList.add("tv-panel");
     update();

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="hc-chart" viewBox="0 0 480 432" width="480" height="432" role="img" aria-label="Front speakers by the TV, surrounds beside and behind you. Seen from above. Tinted: the allowed angles, seen from your seat">
+<style>
+.hc-chart{--c-bg:#ffffff;--c-ink:#17233a;--c-mute:#56627a;--c-grid:#dde3ec;--c-1:#2075d6;--c-2:#f47230;--c-3:#00b894;font-family:Inter,system-ui,"Segoe UI",Roboto,sans-serif}
+@media screen and (prefers-color-scheme:dark){.hc-chart{--c-bg:#10131b;--c-ink:#eceef5;--c-mute:#a3abbd;--c-grid:#2a3040;--c-1:#2675d8;--c-2:#e76624;--c-3:#00a888}}
+.hc-chart .bg{fill:var(--c-bg)}
+.hc-chart text{fill:var(--c-mute);font-size:12.5px}
+.hc-chart .title{fill:var(--c-ink);font-size:15px;font-weight:600}
+.hc-chart .ink{fill:var(--c-ink);font-weight:600}
+.hc-chart .clear{paint-order:stroke;stroke:var(--c-bg);stroke-width:4px;stroke-linejoin:round}
+.hc-chart .on1{fill:#ffffff;font-weight:600}
+.hc-chart .on2{fill:#1a1005;font-weight:600}
+.hc-chart .grid{stroke:var(--c-grid);stroke-width:1;fill:none}
+.hc-chart .line{stroke-width:2;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.hc-chart .hit{fill:transparent}
+.hc-chart .s1{stroke:var(--c-1)}.hc-chart .s2{stroke:var(--c-2)}.hc-chart .s3{stroke:var(--c-3)}
+.hc-chart .f1{fill:var(--c-1)}.hc-chart .f2{fill:var(--c-2)}.hc-chart .f3{fill:var(--c-3)}
+.hc-chart .outline{stroke:var(--c-mute);stroke-width:1.5;fill:none}
+.hc-chart .ink-dot{fill:var(--c-ink)}
+.hc-chart .soft1{fill:var(--c-1);opacity:.18}.hc-chart .soft2{fill:var(--c-2);opacity:.18}.hc-chart .soft3{fill:var(--c-3);opacity:.18}
+.hc-chart .panel{fill:var(--c-grid)}.hc-chart .black{fill:#000000}.hc-chart .white{fill:#ffffff}
+.hc-chart .dash{stroke-dasharray:5 4}
+.hc-chart .dot{stroke:var(--c-bg);stroke-width:2}
+</style>
+<rect class="bg" width="480" height="432" rx="12"/>
+<text x="18.0" y="28.0" class="title" text-anchor="start">Front speakers by the TV, surrounds beside and behind you</text><text x="18.0" y="47.0" text-anchor="start">Seen from above. Tinted: the allowed angles, seen from your seat</text>
+<circle class="grid" cx="120" cy="178" r="92"/>
+<text x="120.0" y="294.0" class="ink" text-anchor="middle">5.1</text>
+<path class="outline" stroke-width="3" d="M82 66h76"/>
+<text x="165.0" y="70.0" text-anchor="start">TV</text>
+<path class="soft1" d="M120.0 178.0L85.5 92.7L84.5 93.1L83.6 93.5L82.6 94.0L81.6 94.4L80.6 94.8L79.7 95.3L78.7 95.8L77.8 96.3L76.8 96.8L75.9 97.3L74.9 97.8L74.0 98.3Z"/>
+<path class="soft1" d="M120.0 178.0L154.5 92.7L155.5 93.1L156.4 93.5L157.4 94.0L158.4 94.4L159.4 94.8L160.3 95.3L161.3 95.8L162.2 96.3L163.2 96.8L164.1 97.3L165.1 97.8L166.0 98.3Z"/>
+<path class="soft2" d="M120.0 178.0L29.4 194.0L29.9 196.6L30.5 199.2L31.1 201.8L31.9 204.4L32.7 206.9L33.5 209.5L34.5 212.0L35.5 214.4L36.6 216.9L37.8 219.3L39.0 221.7L40.3 224.0Z"/>
+<path class="soft2" d="M120.0 178.0L210.6 194.0L210.1 196.6L209.5 199.2L208.9 201.8L208.1 204.4L207.3 206.9L206.5 209.5L205.5 212.0L204.5 214.4L203.4 216.9L202.2 219.3L201.0 221.7L199.7 224.0Z"/>
+<g><title>Center, 0°: almost all the dialogue</title><rect class="f1" x="108.0" y="76.0" width="24" height="20" rx="4"/><text x="120.0" y="90.5" class="on1" text-anchor="middle">C</text></g>
+<g><title>Front left and right, 22–30° from the center</title><rect class="f1" x="62.0" y="88.3" width="24" height="20" rx="4"/><text x="74.0" y="102.8" class="on1" text-anchor="middle">L</text></g>
+<g><title>Front left and right, 22–30° from the center</title><rect class="f1" x="154.0" y="88.3" width="24" height="20" rx="4"/><text x="166.0" y="102.8" class="on1" text-anchor="middle">R</text></g>
+<g><title>Surrounds, 100–120°</title><rect class="f2" x="19.5" y="199.5" width="28" height="20" rx="4"/><text x="33.5" y="214.0" class="on2" text-anchor="middle">Ls</text></g>
+<g><title>Surrounds, 100–120°</title><rect class="f2" x="192.5" y="199.5" width="28" height="20" rx="4"/><text x="206.5" y="214.0" class="on2" text-anchor="middle">Rs</text></g>
+<circle class="ink-dot" cx="120" cy="178" r="7"/>
+<text x="120.0" y="201.0" class="ink" text-anchor="middle">You</text>
+<circle class="grid" cx="360" cy="178" r="92"/>
+<text x="360.0" y="294.0" class="ink" text-anchor="middle">7.1.4</text>
+<path class="outline" stroke-width="3" d="M322 66h76"/>
+<text x="405.0" y="70.0" text-anchor="start">TV</text>
+<path class="soft1" d="M360.0 178.0L325.5 92.7L324.5 93.1L323.6 93.5L322.6 94.0L321.6 94.4L320.6 94.8L319.7 95.3L318.7 95.8L317.8 96.3L316.8 96.8L315.9 97.3L314.9 97.8L314.0 98.3Z"/>
+<path class="soft1" d="M360.0 178.0L394.5 92.7L395.5 93.1L396.4 93.5L397.4 94.0L398.4 94.4L399.4 94.8L400.3 95.3L401.3 95.8L402.2 96.3L403.2 96.8L404.1 97.3L405.1 97.8L406.0 98.3Z"/>
+<path class="soft2" d="M360.0 178.0L268.0 178.0L268.0 180.7L268.2 183.3L268.4 186.0L268.6 188.7L269.0 191.3L269.4 194.0L269.9 196.6L270.5 199.2L271.1 201.8L271.9 204.4L272.7 206.9L273.5 209.5Z"/>
+<path class="soft2" d="M360.0 178.0L452.0 178.0L452.0 180.7L451.8 183.3L451.6 186.0L451.4 188.7L451.0 191.3L450.6 194.0L450.1 196.6L449.5 199.2L448.9 201.8L448.1 204.4L447.3 206.9L446.5 209.5Z"/>
+<path class="soft2" d="M360.0 178.0L294.9 243.1L296.4 244.5L297.8 245.8L299.3 247.2L300.9 248.5L302.4 249.7L304.0 251.0L305.6 252.2L307.2 253.4L308.9 254.5L310.6 255.6L312.3 256.7L314.0 257.7Z"/>
+<path class="soft2" d="M360.0 178.0L425.1 243.1L423.6 244.5L422.2 245.8L420.7 247.2L419.1 248.5L417.6 249.7L416.0 251.0L414.4 252.2L412.8 253.4L411.1 254.5L409.4 255.6L407.7 256.7L406.0 257.7Z"/>
+<g><title>Center, 0°: almost all the dialogue</title><rect class="f1" x="348.0" y="76.0" width="24" height="20" rx="4"/><text x="360.0" y="90.5" class="on1" text-anchor="middle">C</text></g>
+<g><title>Front left and right, 22–30° from the center</title><rect class="f1" x="302.0" y="88.3" width="24" height="20" rx="4"/><text x="314.0" y="102.8" class="on1" text-anchor="middle">L</text></g>
+<g><title>Front left and right, 22–30° from the center</title><rect class="f1" x="394.0" y="88.3" width="24" height="20" rx="4"/><text x="406.0" y="102.8" class="on1" text-anchor="middle">R</text></g>
+<g><title>Side surrounds, 90–110°</title><rect class="f2" x="255.4" y="184.0" width="28" height="20" rx="4"/><text x="269.4" y="198.5" class="on2" text-anchor="middle">Ls</text></g>
+<g><title>Side surrounds, 90–110°</title><rect class="f2" x="436.6" y="184.0" width="28" height="20" rx="4"/><text x="450.6" y="198.5" class="on2" text-anchor="middle">Rs</text></g>
+<g><title>Rear surrounds, 135–150°</title><rect class="f2" x="290.0" y="241.0" width="28" height="20" rx="4"/><text x="304.0" y="255.5" class="on2" text-anchor="middle">Lb</text></g>
+<g><title>Rear surrounds, 135–150°</title><rect class="f2" x="402.0" y="241.0" width="28" height="20" rx="4"/><text x="416.0" y="255.5" class="on2" text-anchor="middle">Rb</text></g>
+<g><title>Height speakers on the ceiling, in line with L and R</title><rect class="f3" x="302.0" y="128.1" width="24" height="20" rx="4"/></g>
+<g><title>Height speakers on the ceiling, in line with L and R</title><rect class="f3" x="394.0" y="128.1" width="24" height="20" rx="4"/></g>
+<g><title>Height speakers on the ceiling, in line with L and R</title><rect class="f3" x="302.0" y="207.9" width="24" height="20" rx="4"/></g>
+<g><title>Height speakers on the ceiling, in line with L and R</title><rect class="f3" x="394.0" y="207.9" width="24" height="20" rx="4"/></g>
+<circle class="ink-dot" cx="360" cy="178" r="7"/>
+<text x="360.0" y="201.0" class="ink" text-anchor="middle">You</text>
+<rect class="f1" x="18" y="317" width="14" height="14" rx="3"/>
+<text x="40.0" y="328.0" text-anchor="start">L, C, R: left, center, right. C at 0°, L and R at 22–30°</text>
+<rect class="f2" x="18" y="339" width="14" height="14" rx="3"/>
+<text x="40.0" y="350.0" text-anchor="start">Ls, Rs: surrounds, at 100–120° in 5.1 and 90–110° in 7.1.4</text>
+<rect class="f2" x="18" y="361" width="14" height="14" rx="3"/>
+<text x="40.0" y="372.0" text-anchor="start">Lb, Rb: back surrounds, at 135–150°</text>
+<rect class="f3" x="18" y="383" width="14" height="14" rx="3"/>
+<text x="40.0" y="394.0" text-anchor="start">On the ceiling: height speakers, in line with L and R</text>
+<text x="18.0" y="416.0" text-anchor="start">The “.1” is the subwoofer, not drawn here.</text>
+</svg>

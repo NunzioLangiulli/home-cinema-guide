@@ -1,72 +1,96 @@
 # Frame rate and motion
 
-> Sources: standards, independent measurements and explainer videos from several channels, each listed with an assessment in the [bibliography](../sources/bibliography.md). Corrections are marked with labels.
+> Why films move differently from sport, what makes them jerky, and which settings help. Every source is assessed in the [bibliography](../sources/bibliography.md); the labels are explained in the [README](../README.md#how-to-read-the-reliability-labels).
 
-## In short
+## What to do
 
-- Cinema shoots at **24 frames per second**; TV was born at **50/60 Hz** because it was tied to the mains frequency. The two worlds were never compatible.
-- Converting 24 → 60 forces frames to be shown for different durations (**3:2 pulldown**), causing uneven jerkiness (**judder**).
-- Modern **120 Hz** TVs can show each frame 5 times (**5:5**), removing pulldown judder. What remains is the **stutter** inherent to 24p, more visible on OLEDs.
-- **Interpolation** removes the jerkiness by inventing frames: that is the "soap opera effect".
+| What you watch | Setting |
+|---|---|
+| Films and series | [Motion smoothing](../settings/settings-explained.md#motion-interpolation) **off**. On your [box or player](../settings/players.md#what-to-do), turn on "match frame rate". On the TV, keep the item that shows films evenly on (*Real Cinema* on LG, *Film mode* or *CineMotion* on Sony) |
+| Films that still look too jerky, often on an OLED | The lowest step of motion smoothing, often called *de-judder*. It invents a few pictures, so it is your choice. A dimmer picture in a dark room also helps |
+| Sport and live events | Smoothing to taste, saved in a separate picture mode |
+| Video games | Game mode, with VRR (variable refresh rate) on |
 
-## Why 24 fps
+## Films are 24, TV is 50 or 60
 
-🎬 In the silent era speed was not fixed (often 16–20 fps, hand-cranked). With synchronized sound (late 1920s) a constant speed was needed, and **24 fps** became the standard ([video 12:24](https://youtu.be/CFol4HFxVec?t=744), [video 16:39](https://youtu.be/CFol4HFxVec?t=999)).
-✅ At 24 fps, one minute of 35 mm (4-perf, 16 frames per foot) is exactly **90 feet** ([video 17:14](https://youtu.be/CFol4HFxVec?t=1034)).
-⚠️ "Persistence of vision" is, as the video admits, a simplification. Apparent motion is explained today by the *beta movement* / *phi phenomenon* and by the flicker fusion threshold ([video 11:17](https://youtu.be/CFol4HFxVec?t=677)).
-🎬 Film projectors show each frame 2 or 3 times (two- or three-bladed shutter) to raise flicker to 48/72 Hz: this is the "trick" the video mentions ([video 12:24](https://youtu.be/CFol4HFxVec?t=744)).
+Cinema shows **24 pictures per second**. ✅ The number dates back to 1927, a compromise between sound and the cost of film ([RTINGS](https://www.rtings.com/tv/learn/research/motion-cadence)). TV grew up on the frequency of the power grid: 60 per second in North America, 50 in Europe. You can't divide 60 or 50 evenly by 24, and that is where the trouble starts.
 
-## Why TV is 50/60 Hz
+**Hz** (hertz) means "times per second": a 60 Hz TV refreshes its picture 60 times per second.
 
-🎬 Early TV sets locked their field rate to the mains frequency (60 Hz in North America, 50 Hz in Europe) to avoid hum bars ([video 20:58](https://youtu.be/CFol4HFxVec?t=1258)). Hence 30/60 and 25/50.
-🎬 With NTSC color (1953) the rate became **59.94 Hz / 29.97 fps** ([video 22:07](https://youtu.be/CFol4HFxVec?t=1327)). The color system had to be **compatible** with existing black-and-white sets: color was added as a subcarrier on top of the black-and-white (luminance) signal. The FCC approved it on 17 December 1953, the first nationwide color broadcast followed on 1 January 1954, but most US broadcasts were in color only from 1965 and color sets outsold black-and-white ones only in 1972 ([Technology Connections, *Compatible Color*](https://youtu.be/InrDRGTPqnE?t=629); background in [*How Analog Color TV Works*](https://youtu.be/dX649lnKAU0)).
-🎬 In Europe, films on TV were **sped up by 4 %** (24 → 25 fps): higher voices and shorter films (*Home Alone*: ~103 → ~99 minutes, [video 11:21](https://youtu.be/Ki1QMLMkt0A?t=681)). Pitch was sometimes corrected during transfer ([video 23:41](https://youtu.be/CFol4HFxVec?t=1421)).
-🎬 Shows such as *Friends* and *Seinfeld* were shot on 35 mm film at 24 fps ([video 24:49](https://youtu.be/CFol4HFxVec?t=1489)), which is why HD remasters exist.
+![Chart of how long six film frames stay on screen. At 60 Hz they alternate between 50 and 33 milliseconds; at 120 Hz and 48 Hz each lasts 42; at 50 Hz with the film sped up each lasts 40](../assets/charts/cadence.svg)
 
-## 3:2 pulldown
-
-✅ 60 / 24 = 2.5: you cannot show each frame for a whole number of refresh cycles. Frames alternate between 3 and 2 repetitions (A A A B B C C C D D…). One frame lasts 50 ms, the next 33 ms, so pans **judder** ([video 05:25](https://youtu.be/CFol4HFxVec?t=325)). Cinematographers limit pan speed partly for this reason (the video cites a pan-speed calculator at [phfx.com](https://phfx.com/tools/panSpeedCalc/), no longer reachable in November 2026).
+✅ At 60 Hz each frame should be shown 2.5 times, which is impossible, so frames are shown 3 and 2 times in turn (**3:2 pulldown**). One stays for 50 ms, the next for 33. A slow camera pan then moves in uneven steps. At 120 Hz every frame is shown 5 times and the steps are even again.
 
 ## Judder, stutter and what you can do
 
-RTINGS distinguishes ✅ ([RTINGS](https://www.rtings.com/tv/learn/research/motion-cadence)):
+✅ RTINGS separates two effects that are often confused ([RTINGS](https://www.rtings.com/tv/learn/research/motion-cadence)):
 
-- **Judder**: uneven cadence caused by 3:2 pulldown. It *can be fixed* by sending 24p to a TV that shows it at a whole multiple (120 Hz → 5:5, or 48/72 Hz).
-- **Stutter**: each frame is held still for 1/24 s, and panels with very fast response times (OLED) jump to the next one "abruptly", without the slight smear of slower LCDs. It is **inherent to 24p** and can only be masked.
+| | Judder | Stutter |
+|---|---|---|
+| What you see | Uneven steps | Even steps, but each one visible |
+| Cause | Frames shown for different times (3:2) | Only 24 pictures per second, on a screen that changes picture very fast |
+| Can you fix it? | **Yes**: send the film at 24 pictures per second ("24p") to a TV that shows it evenly | **No**, only hide it with smoothing |
+| Where it is worst | Streaming boxes fixed at 60 Hz | [OLED TVs](09-tv-panels.md#motion-sharp-or-smooth), bright pictures |
 
-**Brightness makes both more visible.** ✅ In a 2019 study, perceived judder at low frame rates grew with the brightness of the picture: by its model, 24 fps on a dim cinema screen is as juddery as about 31 fps on a picture four times brighter ([Chapiro, Atkins and Daly, *ACM Transactions on Graphics*](https://doi.org/10.1145/3338696); small groups of viewers, authors from Dolby). So a film that was smooth at the cinema can look jerkier on a bright TV, and lowering the panel light in a dark room should help.
+You do not always need a 120 Hz TV: many 60 Hz sets can drop to 48 Hz for films. ✅ In one RTINGS test group, 17 TVs out of 70 could not remove judder.
 
-What to do, in order:
+**European series at 25 fps** are a harder case. ✅ RTINGS found that no TV it tested could remove the judder completely when a 25 fps series arrives in a 60 Hz signal. [Frame-rate matching](../settings/players.md#why-the-player-matters) on the player avoids it by sending 50 Hz.
 
-1. **Source at 24p** (match frame rate): [settings](../settings/settings-explained.md#match-frame-rate-and-dynamic-range).
-2. A **120 Hz** TV or one with an even-24p mode (e.g. LG *Real Cinema*).
-3. If stutter bothers you: **de-judder at minimum**, knowing it is interpolation.
+**Brightness makes both more visible.** ✅ In a 2019 study, a film at 24 fps (frames per second) on a dim cinema screen looked as jerky as about 31 fps on one four times brighter ([Chapiro, Atkins and Daly](https://doi.org/10.1145/3338696); small groups of viewers, authors from Dolby). So a film that was smooth at the cinema can look jerkier on a bright TV.
 
-⚠️ An explainer video points to **VRR** with a dedicated HDMI cable as the fix ([video 34:33](https://youtu.be/CFol4HFxVec?t=2073)). VRR was designed for games, whose frame rate changes continuously; for films the right feature is frame-rate matching at the source. One nuance: HDMI 2.1a *Quick Media Switching* (QMS-VRR) reuses the VRR mechanism so the source can switch to 24p **without the black screen**, if both source and TV support it. It makes the switch seamless; it does not replace frame-rate matching ([settings](../settings/settings-explained.md#match-frame-rate-and-dynamic-range)).
-⚠️ An explainer video recommends de-judder ([video 11:54](https://youtu.be/Ki1QMLMkt0A?t=714)) and later says to stay away from motion smoothing ([video 33:32](https://youtu.be/Ki1QMLMkt0A?t=2012)). Both are the same technology at different strengths; a low de-judder level is a reasonable compromise on OLEDs if you treat it as a conscious deviation.
+<details markdown="1">
+<summary>For experts: VRR, QMS and a contradiction</summary>
+
+- ⚠️ One video presents **VRR** (variable refresh rate) as the fix for films ([video 34:33](https://youtu.be/CFol4HFxVec?t=2073)). VRR was made for games, whose frame rate changes all the time. For films you need frame-rate matching.
+- A related feature, **QMS** (HDMI 2.1a), uses the VRR mechanism to switch to 24p **without the black screen**, if both the player and the TV support it.
+- ⚠️ Another video recommends de-judder ([video 11:54](https://youtu.be/Ki1QMLMkt0A?t=714)) and later tells you to avoid motion smoothing ([video 33:32](https://youtu.be/Ki1QMLMkt0A?t=2012)). They are the same technology at different strengths.
+- Cinematographers limit the speed of pans partly because of these effects. A video cites a pan-speed calculator at [phfx.com](https://phfx.com/tools/panSpeedCalc/), no longer reachable in November 2026.
+
+</details>
 
 ## Interpolation and the soap opera effect
 
-🎬 The TV computes in-between frames by estimating motion ([video 07:39](https://youtu.be/CFol4HFxVec?t=459)). The name comes from soap operas, shot on video at 50/60 fields per second and so with smoother, "live" motion.
-💬 The aesthetic judgement (Rian Johnson's "liquid diarrhea"; the Cruise/McQuarrie campaign) is the directors' opinion, but it is also **the criterion behind Filmmaker Mode**.
-🎬 The *Spider-Verse* case: Miles Morales is animated "on twos" (12 poses per second) in the first part of the film to show his inexperience ([video 14:29](https://youtu.be/CFol4HFxVec?t=869)). Interpolation erases that narrative choice. The same applies to stop motion.
+Motion smoothing guesses pictures that were never filmed and puts them between the real ones. Movement becomes fluid, and films start to look like live TV. The name comes from soap operas, which were shot on video at 50 or 60 pictures per second 🎬 ([video 07:39](https://youtu.be/CFol4HFxVec?t=459)).
+
+💬 Many directors dislike it: "liquid diarrhea" for Rian Johnson, and a public campaign by Tom Cruise and Christopher McQuarrie. Their view is the reason Filmmaker Mode turns it off.
+
+It can also erase a choice. 🎬 In *Spider-Man: Into the Spider-Verse*, Miles is animated at 12 poses per second at first, to show that he is still clumsy ([video 14:29](https://youtu.be/CFol4HFxVec?t=869)). Smoothing fills in the gaps.
+
+**New in 2026:** [Dolby Vision 2 and HDR10+ Advanced](04-hdr.md#the-new-formats-dolby-vision-2-and-hdr10-advanced) let the film itself say how much smoothing to use.
 
 ## Shutter angle: why motion blur is part of the "look"
 
-✅ With a **180°** rotating shutter at 24 fps, each frame is exposed for **1/48 s**: cinema's natural motion blur ([video 27:02](https://youtu.be/CFol4HFxVec?t=1622)).
-🎬 *Saving Private Ryan*: Janusz Kamiński used narrow shutters (45°, about **1/192 s**) for the landing, giving "frozen", nervous images ([video 28:41](https://youtu.be/CFol4HFxVec?t=1721)). The same effect appears in *Gladiator* and *Children of Men*.
-⚠️ The video says "we don't have rolling shutters in our digital cameras" ([video 28:41](https://youtu.be/CFol4HFxVec?t=1721)); probably a slip of the tongue. Most digital cameras **do** have an electronic rolling shutter; the *shutter angle* is set as an exposure time.
+Each film frame is normally exposed for half of its time: a **180° shutter**, ✅ 1/48 of a second at 24 fps ([video 27:02](https://youtu.be/CFol4HFxVec?t=1622)). Moving things blur slightly, and that blur helps 24 pictures look like motion.
 
-## The HFR experiment
+🎬 Shorter exposures look sharp and nervous. *Saving Private Ryan* used a 45° shutter, about 1/192 s, for the landing ([video 28:41](https://youtu.be/CFol4HFxVec?t=1721)); *Gladiator* and *Children of Men* did something similar.
 
-🎬 *The Hobbit* (2012) was shot and released also at **48 fps** (HFR), partly to reduce 3D problems. Reception was negative because of the "video" look ([video 18:17](https://youtu.be/CFol4HFxVec?t=1097)). Later attempts (e.g. Ang Lee at 120 fps, *Avatar: The Way of Water* with variable HFR) have not changed the standard.
-💬 The video asks a fair question: if the director *wants* HFR, respecting intent means watching it that way.
+## Why TV is 50/60 Hz
 
-## In practice
+<details markdown="1">
+<summary>The history, for the curious</summary>
 
-| Content | Setting |
-|---|---|
-| Films, series shot at 24 fps | Interpolation OFF; source at 24p; TV at 120 Hz / even 24p |
-| OLED with bothersome stutter | De-judder at minimum (conscious deviation) |
-| Sports, live events at 50/60 fps | Interpolation to taste (separate memory) |
-| Video games | Game mode; VRR **yes** (this is where it belongs) |
+- 🎬 Early TVs locked their picture rate to the power grid to avoid visible bars ([video 20:58](https://youtu.be/CFol4HFxVec?t=1258)).
+- 🎬 With color (1953) the American rate became **59.94 Hz**, so that old black-and-white sets kept working ([video 22:07](https://youtu.be/CFol4HFxVec?t=1327)). The FCC approved the system on 17 December 1953. Most US programs were in color only from 1965, and color sets outsold the others only in 1972 ([Technology Connections](https://youtu.be/InrDRGTPqnE?t=629), with more in [*How Analog Color TV Works*](https://youtu.be/dX649lnKAU0)).
+- 🎬 In Europe films on TV were **sped up by 4 %**, from 24 to 25 fps: *Home Alone* went from about 103 to 99 minutes ([video 11:21](https://youtu.be/Ki1QMLMkt0A?t=681)). Voices became higher unless the pitch was corrected ([video 23:41](https://youtu.be/CFol4HFxVec?t=1421)).
+- 🎬 *Friends* and *Seinfeld* were shot on film at 24 fps ([video 24:49](https://youtu.be/CFol4HFxVec?t=1489)). That is why HD versions exist.
+
+</details>
+
+## Why 24 fps
+
+<details markdown="1">
+<summary>The history, for the curious</summary>
+
+- 🎬 Silent films had no fixed speed, often 16 to 20 fps by hand. Sound needed a constant one ([video 12:24](https://youtu.be/CFol4HFxVec?t=744), [video 16:39](https://youtu.be/CFol4HFxVec?t=999)).
+- ✅ At 24 fps, one minute of 35 mm film is exactly **90 feet** (16 frames per foot) ([video 17:14](https://youtu.be/CFol4HFxVec?t=1034)).
+- 🎬 Projectors show each frame two or three times, so that the light flickers 48 or 72 times per second and the eye does not notice ([video 12:24](https://youtu.be/CFol4HFxVec?t=744)).
+- ⚠️ "Persistence of vision" is a simplification, as the video admits. Today apparent motion is explained by how the brain links separate pictures (*beta movement*, *phi phenomenon*) ([video 11:17](https://youtu.be/CFol4HFxVec?t=677)).
+- ⚠️ "We don't have rolling shutters in our digital cameras" ([video 28:41](https://youtu.be/CFol4HFxVec?t=1721)) is probably a slip: most digital cameras do have one.
+
+</details>
+
+## Films at higher frame rates
+
+✅ *The Hobbit* (2012) was one of the first big films released at a high frame rate, 48 fps, and reactions were mixed: some said it lost the look of cinema ([RTINGS](https://www.rtings.com/tv/learn/research/motion-cadence), [video 18:17](https://youtu.be/CFol4HFxVec?t=1097)). Ang Lee's films at 120 fps and parts of *Avatar: The Way of Water* have not changed the standard.
+
+💬 If a director *chose* a high frame rate, watching it that way is what respects the film.

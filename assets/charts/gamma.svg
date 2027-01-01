@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="hc-chart" viewBox="0 0 480 354" width="480" height="354" role="img" aria-label="Gamma 2.2 shows dark tones brighter than 2.4. Darkest 30 % of the signal, on a screen set to 100 nits">
+<style>
+.hc-chart{--c-bg:#ffffff;--c-ink:#17233a;--c-mute:#56627a;--c-grid:#dde3ec;--c-1:#2075d6;--c-2:#f47230;--c-3:#00b894;font-family:Inter,system-ui,"Segoe UI",Roboto,sans-serif}
+@media screen and (prefers-color-scheme:dark){.hc-chart{--c-bg:#10131b;--c-ink:#eceef5;--c-mute:#a3abbd;--c-grid:#2a3040;--c-1:#2675d8;--c-2:#e76624;--c-3:#00a888}}
+.hc-chart .bg{fill:var(--c-bg)}
+.hc-chart text{fill:var(--c-mute);font-size:12.5px}
+.hc-chart .title{fill:var(--c-ink);font-size:15px;font-weight:600}
+.hc-chart .ink{fill:var(--c-ink);font-weight:600}
+.hc-chart .clear{paint-order:stroke;stroke:var(--c-bg);stroke-width:4px;stroke-linejoin:round}
+.hc-chart .on1{fill:#ffffff;font-weight:600}
+.hc-chart .on2{fill:#1a1005;font-weight:600}
+.hc-chart .grid{stroke:var(--c-grid);stroke-width:1;fill:none}
+.hc-chart .line{stroke-width:2;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.hc-chart .hit{fill:transparent}
+.hc-chart .s1{stroke:var(--c-1)}.hc-chart .s2{stroke:var(--c-2)}.hc-chart .s3{stroke:var(--c-3)}
+.hc-chart .f1{fill:var(--c-1)}.hc-chart .f2{fill:var(--c-2)}.hc-chart .f3{fill:var(--c-3)}
+.hc-chart .outline{stroke:var(--c-mute);stroke-width:1.5;fill:none}
+.hc-chart .ink-dot{fill:var(--c-ink)}
+.hc-chart .soft1{fill:var(--c-1);opacity:.18}.hc-chart .soft2{fill:var(--c-2);opacity:.18}.hc-chart .soft3{fill:var(--c-3);opacity:.18}
+.hc-chart .panel{fill:var(--c-grid)}.hc-chart .black{fill:#000000}.hc-chart .white{fill:#ffffff}
+.hc-chart .dash{stroke-dasharray:5 4}
+.hc-chart .dot{stroke:var(--c-bg);stroke-width:2}
+</style>
+<rect class="bg" width="480" height="354" rx="12"/>
+<text x="18.0" y="28.0" class="title" text-anchor="start">Gamma 2.2 shows dark tones brighter than 2.4</text><text x="18.0" y="47.0" text-anchor="start">Darkest 30 % of the signal, on a screen set to 100 nits</text>
+<path class="grid" d="M44.0 306.0L384.0 306.0"/>
+<text x="36.0" y="310.0" text-anchor="end">0</text>
+<path class="grid" d="M44.0 251.0L384.0 251.0"/>
+<text x="36.0" y="255.0" text-anchor="end">2</text>
+<path class="grid" d="M44.0 196.0L384.0 196.0"/>
+<text x="36.0" y="200.0" text-anchor="end">4</text>
+<path class="grid" d="M44.0 141.0L384.0 141.0"/>
+<text x="36.0" y="145.0" text-anchor="end">6</text>
+<path class="grid" d="M44.0 86.0L384.0 86.0"/>
+<text x="36.0" y="90.0" text-anchor="end">8</text>
+<text x="44.0" y="324.0" text-anchor="middle">0 %</text>
+<text x="157.3" y="324.0" text-anchor="middle">10 %</text>
+<text x="270.7" y="324.0" text-anchor="middle">20 %</text>
+<text x="384.0" y="324.0" text-anchor="middle">30 %</text>
+<path class="line s2" d="M44.0 306.0L49.7 306.0L55.3 305.9L61.0 305.7L66.7 305.5L72.3 305.2L78.0 304.8L83.7 304.3L89.3 303.7L95.0 303.0L100.7 302.2L106.3 301.3L112.0 300.4L117.7 299.3L123.3 298.1L129.0 296.8L134.7 295.4L140.3 293.9L146.0 292.2L151.7 290.5L157.3 288.6L163.0 286.7L168.7 284.6L174.3 282.4L180.0 280.1L185.7 277.7L191.3 275.1L197.0 272.4L202.7 269.6L208.3 266.7L214.0 263.7L219.7 260.5L225.3 257.2L231.0 253.8L236.7 250.2L242.3 246.6L248.0 242.8L253.7 238.8L259.3 234.8L265.0 230.6L270.7 226.3L276.3 221.8L282.0 217.2L287.7 212.5L293.3 207.7L299.0 202.7L304.7 197.6L310.3 192.3L316.0 186.9L321.7 181.4L327.3 175.7L333.0 169.9L338.7 164.0L344.3 157.9L350.0 151.7L355.7 145.4L361.3 138.9L367.0 132.2L372.7 125.4L378.3 118.5L384.0 111.5"/>
+<g><title>Gamma 2.2, 10 % signal: 0.63 nits</title><circle class="hit" cx="157.3" cy="288.6" r="14"/><circle class="dot f2" cx="157.3" cy="288.6" r="5"/></g>
+<g><title>Gamma 2.2, 20 % signal: 2.90 nits</title><circle class="hit" cx="270.7" cy="226.3" r="14"/><circle class="dot f2" cx="270.7" cy="226.3" r="5"/></g>
+<g><title>Gamma 2.2, 30 % signal: 7.07 nits</title><circle class="hit" cx="384.0" cy="111.5" r="14"/><circle class="dot f2" cx="384.0" cy="111.5" r="5"/></g>
+<text x="260.7" y="221.3" class="ink clear" text-anchor="end">2.9</text>
+<text x="395.0" y="115.5" class="ink" text-anchor="start">Gamma 2.2</text>
+<path class="line s1" d="M44.0 306.0L49.7 306.0L55.3 306.0L61.0 305.9L66.7 305.8L72.3 305.6L78.0 305.4L83.7 305.1L89.3 304.8L95.0 304.4L100.7 303.9L106.3 303.4L112.0 302.8L117.7 302.1L123.3 301.3L129.0 300.5L134.7 299.6L140.3 298.6L146.0 297.5L151.7 296.3L157.3 295.1L163.0 293.7L168.7 292.2L174.3 290.7L180.0 289.0L185.7 287.3L191.3 285.5L197.0 283.5L202.7 281.5L208.3 279.3L214.0 277.0L219.7 274.7L225.3 272.2L231.0 269.6L236.7 266.9L242.3 264.1L248.0 261.1L253.7 258.1L259.3 254.9L265.0 251.6L270.7 248.2L276.3 244.7L282.0 241.0L287.7 237.3L293.3 233.4L299.0 229.3L304.7 225.2L310.3 220.9L316.0 216.5L321.7 212.0L327.3 207.3L333.0 202.5L338.7 197.5L344.3 192.5L350.0 187.3L355.7 181.9L361.3 176.4L367.0 170.8L372.7 165.0L378.3 159.1L384.0 153.1"/>
+<g><title>Gamma 2.4, 10 % signal: 0.40 nits</title><circle class="hit" cx="157.3" cy="295.1" r="14"/><circle class="dot f1" cx="157.3" cy="295.1" r="5"/></g>
+<g><title>Gamma 2.4, 20 % signal: 2.10 nits</title><circle class="hit" cx="270.7" cy="248.2" r="14"/><circle class="dot f1" cx="270.7" cy="248.2" r="5"/></g>
+<g><title>Gamma 2.4, 30 % signal: 5.56 nits</title><circle class="hit" cx="384.0" cy="153.1" r="14"/><circle class="dot f1" cx="384.0" cy="153.1" r="5"/></g>
+<text x="279.7" y="262.2" class="ink clear" text-anchor="start">2.1</text>
+<text x="395.0" y="157.1" class="ink" text-anchor="start">Gamma 2.4</text>
+<text x="18.0" y="70.0" text-anchor="start">nits</text>
+<text x="384.0" y="342.0" text-anchor="end">Signal (100 % is white)</text>
+</svg>

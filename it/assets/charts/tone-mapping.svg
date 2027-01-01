@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="hc-chart" viewBox="0 0 480 410" width="480" height="410" role="img" aria-label="La curva salva i volti e il dettaglio nelle alte luci. Calcolato per un film da 4.000 nit su una TV da 800 nit, non misurato">
+<style>
+.hc-chart{--c-bg:#ffffff;--c-ink:#17233a;--c-mute:#56627a;--c-grid:#dde3ec;--c-1:#2075d6;--c-2:#f47230;--c-3:#00b894;font-family:Inter,system-ui,"Segoe UI",Roboto,sans-serif}
+@media screen and (prefers-color-scheme:dark){.hc-chart{--c-bg:#10131b;--c-ink:#eceef5;--c-mute:#a3abbd;--c-grid:#2a3040;--c-1:#2675d8;--c-2:#e76624;--c-3:#00a888}}
+.hc-chart .bg{fill:var(--c-bg)}
+.hc-chart text{fill:var(--c-mute);font-size:12.5px}
+.hc-chart .title{fill:var(--c-ink);font-size:15px;font-weight:600}
+.hc-chart .ink{fill:var(--c-ink);font-weight:600}
+.hc-chart .clear{paint-order:stroke;stroke:var(--c-bg);stroke-width:4px;stroke-linejoin:round}
+.hc-chart .on1{fill:#ffffff;font-weight:600}
+.hc-chart .on2{fill:#1a1005;font-weight:600}
+.hc-chart .grid{stroke:var(--c-grid);stroke-width:1;fill:none}
+.hc-chart .line{stroke-width:2;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.hc-chart .hit{fill:transparent}
+.hc-chart .s1{stroke:var(--c-1)}.hc-chart .s2{stroke:var(--c-2)}.hc-chart .s3{stroke:var(--c-3)}
+.hc-chart .f1{fill:var(--c-1)}.hc-chart .f2{fill:var(--c-2)}.hc-chart .f3{fill:var(--c-3)}
+.hc-chart .outline{stroke:var(--c-mute);stroke-width:1.5;fill:none}
+.hc-chart .ink-dot{fill:var(--c-ink)}
+.hc-chart .soft1{fill:var(--c-1);opacity:.18}.hc-chart .soft2{fill:var(--c-2);opacity:.18}.hc-chart .soft3{fill:var(--c-3);opacity:.18}
+.hc-chart .panel{fill:var(--c-grid)}.hc-chart .black{fill:#000000}.hc-chart .white{fill:#ffffff}
+.hc-chart .dash{stroke-dasharray:5 4}
+.hc-chart .dot{stroke:var(--c-bg);stroke-width:2}
+</style>
+<rect class="bg" width="480" height="410" rx="12"/>
+<text x="18.0" y="28.0" class="title" text-anchor="start">La curva salva i volti e il dettaglio nelle alte luci</text><text x="18.0" y="47.0" text-anchor="start">Calcolato per un film da 4.000 nit su una TV da 800 nit, non misurato</text>
+<path class="line s2" d="M18 68h20"/><text x="45.0" y="72.5" class="clear" text-anchor="start">Taglio: esatto, poi tutto il resto è bianco piatto</text><path class="line s3" d="M18 88h20"/><text x="45.0" y="92.5" class="clear" text-anchor="start">Scala: tutto il dettaglio, ma tutto il film è più scuro</text><path class="line s1" d="M18 108h20"/><text x="45.0" y="112.5" class="clear" text-anchor="start">Curva: esatta all&#x27;inizio, poi comprime le alte luci</text>
+<path class="grid" d="M58.0 362.0L450.0 362.0"/>
+<text x="50.0" y="366.0" text-anchor="end">10</text>
+<path class="grid" d="M58.0 257.0L450.0 257.0"/>
+<text x="50.0" y="261.0" text-anchor="end">100</text>
+<path class="grid" d="M58.0 152.0L450.0 152.0"/>
+<text x="50.0" y="156.0" text-anchor="end">1.000</text>
+<text x="58.0" y="380.0" text-anchor="middle">10</text>
+<text x="208.6" y="380.0" text-anchor="middle">100</text>
+<text x="359.3" y="380.0" text-anchor="middle">1.000</text>
+<text x="450.0" y="380.0" text-anchor="middle">4.000</text>
+<path class="line s2" d="M58.0 362.0L60.5 360.3L62.9 358.6L65.3 356.9L67.8 355.2L70.2 353.5L72.7 351.8L75.2 350.0L77.6 348.3L80.1 346.6L82.5 344.9L85.0 343.2L87.4 341.5L89.8 339.8L92.3 338.1L94.8 336.4L97.2 334.7L99.7 333.0L102.1 331.3L104.6 329.6L107.0 327.8L109.5 326.1L111.9 324.4L114.3 322.7L116.8 321.0L119.3 319.3L121.7 317.6L124.2 315.9L126.6 314.2L129.1 312.5L131.5 310.8L133.9 309.1L136.4 307.4L138.9 305.6L141.3 303.9L143.8 302.2L146.2 300.5L148.7 298.8L151.1 297.1L153.6 295.4L156.0 293.7L158.4 292.0L160.9 290.3L163.3 288.6L165.8 286.9L168.3 285.2L170.7 283.5L173.2 281.7L175.6 280.0L178.1 278.3L180.5 276.6L182.9 274.9L185.4 273.2L187.8 271.5L190.3 269.8L192.8 268.1L195.2 266.4L197.7 264.7L200.1 263.0L202.6 261.3L205.0 259.5L207.5 257.8L209.9 256.1L212.3 254.4L214.8 252.7L217.2 251.0L219.7 249.3L222.2 247.6L224.6 245.9L227.1 244.2L229.5 242.5L232.0 240.8L234.4 239.1L236.8 237.3L239.3 235.6L241.8 233.9L244.2 232.2L246.7 230.5L249.1 228.8L251.6 227.1L254.0 225.4L256.4 223.7L258.9 222.0L261.4 220.3L263.8 218.6L266.2 216.9L268.7 215.1L271.1 213.4L273.6 211.7L276.1 210.0L278.5 208.3L280.9 206.6L283.4 204.9L285.9 203.2L288.3 201.5L290.8 199.8L293.2 198.1L295.6 196.4L298.1 194.7L300.6 192.9L303.0 191.2L305.4 189.5L307.9 187.8L310.4 186.1L312.8 184.4L315.2 182.7L317.7 181.0L320.1 179.3L322.6 177.6L325.1 175.9L327.5 174.2L329.9 172.5L332.4 170.7L334.9 169.0L337.3 167.3L339.8 165.6L342.2 163.9L344.6 162.2L347.1 162.2L349.6 162.2L352.0 162.2L354.4 162.2L356.9 162.2L359.4 162.2L361.8 162.2L364.2 162.2L366.7 162.2L369.1 162.2L371.6 162.2L374.1 162.2L376.5 162.2L378.9 162.2L381.4 162.2L383.9 162.2L386.3 162.2L388.8 162.2L391.2 162.2L393.6 162.2L396.1 162.2L398.6 162.2L401.0 162.2L403.5 162.2L405.9 162.2L408.4 162.2L410.8 162.2L413.3 162.2L415.7 162.2L418.1 162.2L420.6 162.2L423.1 162.2L425.5 162.2L428.0 162.2L430.4 162.2L432.9 162.2L435.3 162.2L437.8 162.2L440.2 162.2L442.7 162.2L445.1 162.2L447.6 162.2L450.0 162.2"/>
+<g><title>Taglio: 100 nit nel film diventano 100 sulla TV</title><circle class="hit" cx="208.6" cy="257.0" r="14"/><circle class="dot f2" cx="208.6" cy="257.0" r="5"/></g>
+<g><title>Taglio: 800 nit nel film diventano 800 sulla TV</title><circle class="hit" cx="344.7" cy="162.2" r="14"/><circle class="dot f2" cx="344.7" cy="162.2" r="5"/></g>
+<path class="line s3" d="M163.3 362.0L165.8 360.3L168.3 358.5L170.7 356.8L173.2 355.1L175.6 353.4L178.1 351.7L180.5 350.0L182.9 348.3L185.4 346.6L187.8 344.9L190.3 343.2L192.8 341.5L195.2 339.8L197.7 338.1L200.1 336.4L202.6 334.6L205.0 332.9L207.5 331.2L209.9 329.5L212.3 327.8L214.8 326.1L217.2 324.4L219.7 322.7L222.2 321.0L224.6 319.3L227.1 317.6L229.5 315.9L232.0 314.2L234.4 312.4L236.8 310.7L239.3 309.0L241.8 307.3L244.2 305.6L246.7 303.9L249.1 302.2L251.6 300.5L254.0 298.8L256.4 297.1L258.9 295.4L261.4 293.7L263.8 292.0L266.2 290.2L268.7 288.5L271.1 286.8L273.6 285.1L276.1 283.4L278.5 281.7L280.9 280.0L283.4 278.3L285.9 276.6L288.3 274.9L290.8 273.2L293.2 271.5L295.6 269.8L298.1 268.0L300.6 266.3L303.0 264.6L305.4 262.9L307.9 261.2L310.4 259.5L312.8 257.8L315.2 256.1L317.7 254.4L320.1 252.7L322.6 251.0L325.1 249.3L327.5 247.6L329.9 245.8L332.4 244.1L334.9 242.4L337.3 240.7L339.8 239.0L342.2 237.3L344.6 235.6L347.1 233.9L349.6 232.2L352.0 230.5L354.4 228.8L356.9 227.1L359.4 225.4L361.8 223.6L364.2 221.9L366.7 220.2L369.1 218.5L371.6 216.8L374.1 215.1L376.5 213.4L378.9 211.7L381.4 210.0L383.9 208.3L386.3 206.6L388.8 204.9L391.2 203.2L393.6 201.5L396.1 199.7L398.6 198.0L401.0 196.3L403.5 194.6L405.9 192.9L408.4 191.2L410.8 189.5L413.3 187.8L415.7 186.1L418.1 184.4L420.6 182.7L423.1 181.0L425.5 179.3L428.0 177.5L430.4 175.8L432.9 174.1L435.3 172.4L437.8 170.7L440.2 169.0L442.7 167.3L445.1 165.6L447.6 163.9L450.0 162.2"/>
+<g><title>Scala: 100 nit nel film diventano 20 sulla TV</title><circle class="hit" cx="208.6" cy="330.4" r="14"/><circle class="dot f3" cx="208.6" cy="330.4" r="5"/></g>
+<g><title>Scala: 800 nit nel film diventano 160 sulla TV</title><circle class="hit" cx="344.7" cy="235.6" r="14"/><circle class="dot f3" cx="344.7" cy="235.6" r="5"/></g>
+<path class="line s1" d="M60.5 360.3L62.9 358.6L65.3 356.9L67.8 355.2L70.2 353.5L72.7 351.8L75.2 350.0L77.6 348.3L80.1 346.6L82.5 344.9L85.0 343.2L87.4 341.5L89.8 339.8L92.3 338.1L94.8 336.4L97.2 334.7L99.7 333.0L102.1 331.3L104.6 329.6L107.0 327.8L109.5 326.1L111.9 324.4L114.3 322.7L116.8 321.0L119.3 319.3L121.7 317.6L124.2 315.9L126.6 314.2L129.1 312.5L131.5 310.8L133.9 309.1L136.4 307.4L138.9 305.6L141.3 303.9L143.8 302.2L146.2 300.5L148.7 298.8L151.1 297.1L153.6 295.4L156.0 293.7L158.4 292.0L160.9 290.3L163.3 288.6L165.8 286.9L168.3 285.2L170.7 283.5L173.2 281.7L175.6 280.0L178.1 278.3L180.5 276.6L182.9 274.9L185.4 273.2L187.8 271.5L190.3 269.8L192.8 268.1L195.2 266.4L197.7 264.7L200.1 263.0L202.6 261.3L205.0 259.5L207.5 257.8L209.9 256.1L212.3 254.4L214.8 252.7L217.2 251.0L219.7 249.3L222.2 247.6L224.6 245.9L227.1 244.2L229.5 242.5L232.0 240.8L234.4 239.1L236.8 237.3L239.3 235.6L241.8 233.9L244.2 232.2L246.7 230.5L249.1 228.8L251.6 227.1L254.0 225.4L256.4 223.7L258.9 222.0L261.4 220.3L263.8 218.6L266.2 216.9L268.7 215.1L271.1 213.4L273.6 211.7L276.1 210.0L278.5 208.3L280.9 206.6L283.4 204.9L285.9 203.2L288.3 201.5L290.8 199.8L293.2 198.1L295.6 196.4L298.1 194.8L300.6 193.3L303.0 191.8L305.4 190.3L307.9 188.9L310.4 187.6L312.8 186.3L315.2 185.0L317.7 183.8L320.1 182.6L322.6 181.5L325.1 180.4L327.5 179.3L329.9 178.3L332.4 177.3L334.9 176.4L337.3 175.5L339.8 174.7L342.2 173.9L344.6 173.1L347.1 172.3L349.6 171.6L352.0 170.9L354.4 170.3L356.9 169.7L359.4 169.1L361.8 168.6L364.2 168.0L366.7 167.6L369.1 167.1L371.6 166.7L374.1 166.2L376.5 165.9L378.9 165.5L381.4 165.2L383.9 164.9L386.3 164.6L388.8 164.3L391.2 164.1L393.6 163.8L396.1 163.6L398.6 163.4L401.0 163.3L403.5 163.1L405.9 163.0L408.4 162.8L410.8 162.7L413.3 162.6L415.7 162.5L418.1 162.5L420.6 162.4L423.1 162.4L425.5 162.3L428.0 162.3L430.4 162.2L432.9 162.2L435.3 162.2L437.8 162.2L440.2 162.2L442.7 162.2L445.1 162.2L447.6 162.2L450.0 162.2"/>
+<g><title>Curva: 100 nit nel film diventano 100 sulla TV</title><circle class="hit" cx="208.6" cy="257.0" r="14"/><circle class="dot f1" cx="208.6" cy="257.0" r="5"/></g>
+<g><title>Curva: 800 nit nel film diventano 630 sulla TV</title><circle class="hit" cx="344.7" cy="173.1" r="14"/><circle class="dot f1" cx="344.7" cy="173.1" r="5"/></g>
+<text x="197.6" y="250.0" class="ink clear" text-anchor="end">Un volto: 100</text>
+<text x="219.6" y="343.4" class="ink clear" text-anchor="start">20</text>
+<text x="332.7" y="162.2" class="ink clear" text-anchor="end">Una lampada: 800</text>
+<text x="353.7" y="191.1" class="ink clear" text-anchor="start">630</text>
+<text x="355.7" y="248.6" class="ink clear" text-anchor="start">160</text>
+<text x="18.0" y="136.0" text-anchor="start">nit sulla TV, ogni riga vale 10 volte quella sotto</text>
+<text x="450.0" y="398.0" text-anchor="end">nit nel film</text>
+</svg>

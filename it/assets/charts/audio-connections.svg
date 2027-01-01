@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="hc-chart" viewBox="0 0 480 427" width="480" height="427" role="img" aria-label="Surround senza perdita: serve eARC o HDMI diretto. Bitrate massimo in uso per ogni formato, in scala">
+<style>
+.hc-chart{--c-bg:#ffffff;--c-ink:#17233a;--c-mute:#56627a;--c-grid:#dde3ec;--c-1:#2075d6;--c-2:#f47230;--c-3:#00b894;font-family:Inter,system-ui,"Segoe UI",Roboto,sans-serif}
+@media screen and (prefers-color-scheme:dark){.hc-chart{--c-bg:#10131b;--c-ink:#eceef5;--c-mute:#a3abbd;--c-grid:#2a3040;--c-1:#2675d8;--c-2:#e76624;--c-3:#00a888}}
+.hc-chart .bg{fill:var(--c-bg)}
+.hc-chart text{fill:var(--c-mute);font-size:12.5px}
+.hc-chart .title{fill:var(--c-ink);font-size:15px;font-weight:600}
+.hc-chart .ink{fill:var(--c-ink);font-weight:600}
+.hc-chart .clear{paint-order:stroke;stroke:var(--c-bg);stroke-width:4px;stroke-linejoin:round}
+.hc-chart .on1{fill:#ffffff;font-weight:600}
+.hc-chart .on2{fill:#1a1005;font-weight:600}
+.hc-chart .grid{stroke:var(--c-grid);stroke-width:1;fill:none}
+.hc-chart .line{stroke-width:2;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.hc-chart .hit{fill:transparent}
+.hc-chart .s1{stroke:var(--c-1)}.hc-chart .s2{stroke:var(--c-2)}.hc-chart .s3{stroke:var(--c-3)}
+.hc-chart .f1{fill:var(--c-1)}.hc-chart .f2{fill:var(--c-2)}.hc-chart .f3{fill:var(--c-3)}
+.hc-chart .outline{stroke:var(--c-mute);stroke-width:1.5;fill:none}
+.hc-chart .ink-dot{fill:var(--c-ink)}
+.hc-chart .soft1{fill:var(--c-1);opacity:.18}.hc-chart .soft2{fill:var(--c-2);opacity:.18}.hc-chart .soft3{fill:var(--c-3);opacity:.18}
+.hc-chart .panel{fill:var(--c-grid)}.hc-chart .black{fill:#000000}.hc-chart .white{fill:#ffffff}
+.hc-chart .dash{stroke-dasharray:5 4}
+.hc-chart .dot{stroke:var(--c-bg);stroke-width:2}
+</style>
+<rect class="bg" width="480" height="427" rx="12"/>
+<text x="18.0" y="28.0" class="title" text-anchor="start">Surround senza perdita: serve eARC o HDMI diretto</text><text x="18.0" y="47.0" text-anchor="start">Bitrate massimo in uso per ogni formato, in scala</text>
+<text x="18.0" y="80.0" class="ink" text-anchor="start">Cavo ottico, ARC ed eARC</text>
+<g><title>Dolby Digital 5.1: 0,64 Mbps</title><text x="18.0" y="101.0" text-anchor="start">Dolby Digital 5.1</text><rect class="f1" x="18" y="107" width="6.1" height="11" rx="3"/><text x="32.1" y="117.0" text-anchor="start">0,64 Mbps</text></g>
+<g><title>DTS 5.1: 1,5 Mbps</title><text x="18.0" y="139.0" text-anchor="start">DTS 5.1</text><rect class="f1" x="18" y="145" width="14.2" height="11" rx="3"/><text x="40.2" y="155.0" text-anchor="start">1,5 Mbps</text></g>
+<g><title>PCM stereo, 48 kHz 16 bit: 1,5 Mbps</title><text x="18.0" y="177.0" text-anchor="start">PCM stereo, 48 kHz 16 bit</text><rect class="f1" x="18" y="183" width="14.6" height="11" rx="3"/><text x="40.6" y="193.0" text-anchor="start">1,5 Mbps</text></g>
+<text x="18.0" y="227.0" class="ink" text-anchor="start">ARC ed eARC, non il cavo ottico</text>
+<g><title>Atmos in streaming (Dolby Digital Plus): 0,77 Mbps</title><text x="18.0" y="248.0" text-anchor="start">Atmos in streaming (Dolby Digital Plus)</text><rect class="f2" x="18" y="254" width="7.3" height="11" rx="3"/><text x="33.3" y="264.0" text-anchor="start">0,77 Mbps</text></g>
+<text x="18.0" y="298.0" class="ink" text-anchor="start">Solo eARC, o HDMI diretto al sintoamplificatore</text>
+<g><title>PCM 7.1, 48 kHz 24 bit: 9,2 Mbps</title><text x="18.0" y="319.0" text-anchor="start">PCM 7.1, 48 kHz 24 bit</text><rect class="f3" x="18" y="325" width="87.5" height="11" rx="3"/><text x="113.5" y="335.0" text-anchor="start">9,2 Mbps</text></g>
+<g><title>Dolby TrueHD, con o senza Atmos: 18 Mbps</title><text x="18.0" y="357.0" text-anchor="start">Dolby TrueHD, con o senza Atmos</text><rect class="f3" x="18" y="363" width="170.9" height="11" rx="3"/><text x="196.9" y="373.0" text-anchor="start">18 Mbps</text></g>
+<g><title>PCM 7.1, 192 kHz 24 bit: 36,9 Mbps</title><text x="18.0" y="395.0" text-anchor="start">PCM 7.1, 192 kHz 24 bit</text><rect class="f3" x="18" y="401" width="350.0" height="11" rx="3"/><text x="376.0" y="411.0" text-anchor="start">36,9 Mbps</text></g>
+</svg>

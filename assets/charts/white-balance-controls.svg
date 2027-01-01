@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="hc-chart" viewBox="0 0 480 344" width="480" height="344" role="img" aria-label="Offset moves the dark tones, gain moves them all. Calculated: offset raised by 1 % of the signal, gain by 2 %, gamma 2.4">
+<style>
+.hc-chart{--c-bg:#ffffff;--c-ink:#17233a;--c-mute:#56627a;--c-grid:#dde3ec;--c-1:#2075d6;--c-2:#f47230;--c-3:#00b894;font-family:Inter,system-ui,"Segoe UI",Roboto,sans-serif}
+@media screen and (prefers-color-scheme:dark){.hc-chart{--c-bg:#10131b;--c-ink:#eceef5;--c-mute:#a3abbd;--c-grid:#2a3040;--c-1:#2675d8;--c-2:#e76624;--c-3:#00a888}}
+.hc-chart .bg{fill:var(--c-bg)}
+.hc-chart text{fill:var(--c-mute);font-size:12.5px}
+.hc-chart .title{fill:var(--c-ink);font-size:15px;font-weight:600}
+.hc-chart .ink{fill:var(--c-ink);font-weight:600}
+.hc-chart .clear{paint-order:stroke;stroke:var(--c-bg);stroke-width:4px;stroke-linejoin:round}
+.hc-chart .on1{fill:#ffffff;font-weight:600}
+.hc-chart .on2{fill:#1a1005;font-weight:600}
+.hc-chart .grid{stroke:var(--c-grid);stroke-width:1;fill:none}
+.hc-chart .line{stroke-width:2;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.hc-chart .hit{fill:transparent}
+.hc-chart .s1{stroke:var(--c-1)}.hc-chart .s2{stroke:var(--c-2)}.hc-chart .s3{stroke:var(--c-3)}
+.hc-chart .f1{fill:var(--c-1)}.hc-chart .f2{fill:var(--c-2)}.hc-chart .f3{fill:var(--c-3)}
+.hc-chart .outline{stroke:var(--c-mute);stroke-width:1.5;fill:none}
+.hc-chart .ink-dot{fill:var(--c-ink)}
+.hc-chart .soft1{fill:var(--c-1);opacity:.18}.hc-chart .soft2{fill:var(--c-2);opacity:.18}.hc-chart .soft3{fill:var(--c-3);opacity:.18}
+.hc-chart .panel{fill:var(--c-grid)}.hc-chart .black{fill:#000000}.hc-chart .white{fill:#ffffff}
+.hc-chart .dash{stroke-dasharray:5 4}
+.hc-chart .dot{stroke:var(--c-bg);stroke-width:2}
+</style>
+<rect class="bg" width="480" height="344" rx="12"/>
+<text x="18.0" y="28.0" class="title" text-anchor="start">Offset moves the dark tones, gain moves them all</text><text x="18.0" y="47.0" text-anchor="start">Calculated: offset raised by 1 % of the signal, gain by 2 %, gamma 2.4</text>
+<path class="grid" d="M52.0 296.0L450.0 296.0"/>
+<text x="44.0" y="300.0" text-anchor="end">0</text>
+<path class="grid" d="M52.0 226.0L450.0 226.0"/>
+<text x="44.0" y="230.0" text-anchor="end">+10 %</text>
+<path class="grid" d="M52.0 156.0L450.0 156.0"/>
+<text x="44.0" y="160.0" text-anchor="end">+20 %</text>
+<path class="grid" d="M52.0 86.0L450.0 86.0"/>
+<text x="44.0" y="90.0" text-anchor="end">+30 %</text>
+<text x="52.0" y="314.0" text-anchor="middle">10</text>
+<text x="96.2" y="314.0" text-anchor="middle">20</text>
+<text x="140.4" y="314.0" text-anchor="middle">30</text>
+<text x="184.7" y="314.0" text-anchor="middle">40</text>
+<text x="228.9" y="314.0" text-anchor="middle">50</text>
+<text x="273.1" y="314.0" text-anchor="middle">60</text>
+<text x="317.3" y="314.0" text-anchor="middle">70</text>
+<text x="361.6" y="314.0" text-anchor="middle">80</text>
+<text x="405.8" y="314.0" text-anchor="middle">90</text>
+<text x="450.0" y="314.0" text-anchor="middle">100</text>
+<path class="line s1" d="M52.0 261.9L56.4 261.9L60.8 261.9L65.3 261.9L69.7 261.9L74.1 261.9L78.5 261.9L83.0 261.9L87.4 261.9L91.8 261.9L96.2 261.9L100.6 261.9L105.1 261.9L109.5 261.9L113.9 261.9L118.3 261.9L122.8 261.9L127.2 261.9L131.6 261.9L136.0 261.9L140.4 261.9L144.9 261.9L149.3 261.9L153.7 261.9L158.1 261.9L162.6 261.9L167.0 261.9L171.4 261.9L175.8 261.9L180.2 261.9L184.7 261.9L189.1 261.9L193.5 261.9L197.9 261.9L202.4 261.9L206.8 261.9L211.2 261.9L215.6 261.9L220.0 261.9L224.5 261.9L228.9 261.9L233.3 261.9L237.7 261.9L242.2 261.9L246.6 261.9L251.0 261.9L255.4 261.9L259.8 261.9L264.3 261.9L268.7 261.9L273.1 261.9L277.5 261.9L282.0 261.9L286.4 261.9L290.8 261.9L295.2 261.9L299.6 261.9L304.1 261.9L308.5 261.9L312.9 261.9L317.3 261.9L321.8 261.9L326.2 261.9L330.6 261.9L335.0 261.9L339.4 261.9L343.9 261.9L348.3 261.9L352.7 261.9L357.1 261.9L361.6 261.9L366.0 261.9L370.4 261.9L374.8 261.9L379.2 261.9L383.7 261.9L388.1 261.9L392.5 261.9L396.9 261.9L401.4 261.9L405.8 261.9L410.2 261.9L414.6 261.9L419.0 261.9L423.5 261.9L427.9 261.9L432.3 261.9L436.7 261.9L441.2 261.9L445.6 261.9L450.0 261.9"/>
+<g><title>Gain, at 10 % signal: +4.9 % light</title><circle class="hit" cx="52.0" cy="261.9" r="14"/><circle class="dot f1" cx="52.0" cy="261.9" r="5"/></g>
+<g><title>Gain, at 30 % signal: +4.9 % light</title><circle class="hit" cx="140.4" cy="261.9" r="14"/><circle class="dot f1" cx="140.4" cy="261.9" r="5"/></g>
+<g><title>Gain, at 100 % signal: +4.9 % light</title><circle class="hit" cx="450.0" cy="261.9" r="14"/><circle class="dot f1" cx="450.0" cy="261.9" r="5"/></g>
+<path class="line s2" d="M52.0 116.1L56.4 133.4L60.8 147.7L65.3 159.7L69.7 169.9L74.1 178.7L78.5 186.4L83.0 193.1L87.4 199.0L91.8 204.3L96.2 209.0L100.6 213.3L105.1 217.2L109.5 220.7L113.9 223.9L118.3 226.9L122.8 229.6L127.2 232.2L131.6 234.5L136.0 236.7L140.4 238.7L144.9 240.6L149.3 242.3L153.7 244.0L158.1 245.6L162.6 247.0L167.0 248.4L171.4 249.7L175.8 251.0L180.2 252.1L184.7 253.3L189.1 254.3L193.5 255.3L197.9 256.3L202.4 257.2L206.8 258.1L211.2 258.9L215.6 259.7L220.0 260.5L224.5 261.2L228.9 261.9L233.3 262.6L237.7 263.3L242.2 263.9L246.6 264.5L251.0 265.1L255.4 265.6L259.8 266.2L264.3 266.7L268.7 267.2L273.1 267.7L277.5 268.1L282.0 268.6L286.4 269.0L290.8 269.5L295.2 269.9L299.6 270.3L304.1 270.7L308.5 271.0L312.9 271.4L317.3 271.8L321.8 272.1L326.2 272.4L330.6 272.8L335.0 273.1L339.4 273.4L343.9 273.7L348.3 274.0L352.7 274.3L357.1 274.5L361.6 274.8L366.0 275.1L370.4 275.3L374.8 275.6L379.2 275.8L383.7 276.1L388.1 276.3L392.5 276.5L396.9 276.8L401.4 277.0L405.8 277.2L410.2 277.4L414.6 277.6L419.0 277.8L423.5 278.0L427.9 278.2L432.3 278.4L436.7 278.6L441.2 278.7L445.6 278.9L450.0 279.1"/>
+<g><title>Offset, at 10 % signal: +25.7 % light</title><circle class="hit" cx="52.0" cy="116.1" r="14"/><circle class="dot f2" cx="52.0" cy="116.1" r="5"/></g>
+<g><title>Offset, at 30 % signal: +8.2 % light</title><circle class="hit" cx="140.4" cy="238.7" r="14"/><circle class="dot f2" cx="140.4" cy="238.7" r="5"/></g>
+<g><title>Offset, at 100 % signal: +2.4 % light</title><circle class="hit" cx="450.0" cy="279.1" r="14"/><circle class="dot f2" cx="450.0" cy="279.1" r="5"/></g>
+<text x="90.5" y="182.4" class="ink" text-anchor="start">Offset: strong in the shadows, weak near white</text>
+<text x="450.0" y="251.2" class="ink" text-anchor="end">Gain: the same share for every tone</text>
+<text x="450.0" y="332.0" text-anchor="end">Signal in % (100 is white)</text>
+<text x="18.0" y="70.0" text-anchor="start">extra light</text>
+</svg>

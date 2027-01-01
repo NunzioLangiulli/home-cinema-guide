@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="hc-chart" viewBox="0 0 480 462" width="480" height="462" role="img" aria-label="A typical 4K disc carries 3 to 6 times a stream&#x27;s data. Picture data per second, average over the film">
+<style>
+.hc-chart{--c-bg:#ffffff;--c-ink:#17233a;--c-mute:#56627a;--c-grid:#dde3ec;--c-1:#2075d6;--c-2:#f47230;--c-3:#00b894;font-family:Inter,system-ui,"Segoe UI",Roboto,sans-serif}
+@media screen and (prefers-color-scheme:dark){.hc-chart{--c-bg:#10131b;--c-ink:#eceef5;--c-mute:#a3abbd;--c-grid:#2a3040;--c-1:#2675d8;--c-2:#e76624;--c-3:#00a888}}
+.hc-chart .bg{fill:var(--c-bg)}
+.hc-chart text{fill:var(--c-mute);font-size:12.5px}
+.hc-chart .title{fill:var(--c-ink);font-size:15px;font-weight:600}
+.hc-chart .ink{fill:var(--c-ink);font-weight:600}
+.hc-chart .clear{paint-order:stroke;stroke:var(--c-bg);stroke-width:4px;stroke-linejoin:round}
+.hc-chart .on1{fill:#ffffff;font-weight:600}
+.hc-chart .on2{fill:#1a1005;font-weight:600}
+.hc-chart .grid{stroke:var(--c-grid);stroke-width:1;fill:none}
+.hc-chart .line{stroke-width:2;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.hc-chart .hit{fill:transparent}
+.hc-chart .s1{stroke:var(--c-1)}.hc-chart .s2{stroke:var(--c-2)}.hc-chart .s3{stroke:var(--c-3)}
+.hc-chart .f1{fill:var(--c-1)}.hc-chart .f2{fill:var(--c-2)}.hc-chart .f3{fill:var(--c-3)}
+.hc-chart .outline{stroke:var(--c-mute);stroke-width:1.5;fill:none}
+.hc-chart .ink-dot{fill:var(--c-ink)}
+.hc-chart .soft1{fill:var(--c-1);opacity:.18}.hc-chart .soft2{fill:var(--c-2);opacity:.18}.hc-chart .soft3{fill:var(--c-3);opacity:.18}
+.hc-chart .panel{fill:var(--c-grid)}.hc-chart .black{fill:#000000}.hc-chart .white{fill:#ffffff}
+.hc-chart .dash{stroke-dasharray:5 4}
+.hc-chart .dot{stroke:var(--c-bg);stroke-width:2}
+</style>
+<rect class="bg" width="480" height="462" rx="12"/>
+<text x="18.0" y="28.0" class="title" text-anchor="start">A typical 4K disc carries 3 to 6 times a stream&#x27;s data</text><text x="18.0" y="47.0" text-anchor="start">Picture data per second, average over the film</text>
+<path class="grid" d="M136.0 68.0L136.0 344.0"/>
+<text x="136.0" y="361.0" text-anchor="middle">0</text>
+<path class="grid" d="M199.2 68.0L199.2 344.0"/>
+<text x="199.2" y="361.0" text-anchor="middle">20</text>
+<path class="grid" d="M262.4 68.0L262.4 344.0"/>
+<text x="262.4" y="361.0" text-anchor="middle">40</text>
+<path class="grid" d="M325.6 68.0L325.6 344.0"/>
+<text x="325.6" y="361.0" text-anchor="middle">60</text>
+<path class="grid" d="M388.8 68.0L388.8 344.0"/>
+<text x="388.8" y="361.0" text-anchor="middle">80</text>
+<path class="grid" d="M452.0 68.0L452.0 344.0"/>
+<text x="452.0" y="361.0" text-anchor="middle">100</text>
+<text x="124.0" y="86.5" class="ink" text-anchor="end">Paramount+</text>
+<rect class="f1" x="136.00" y="75.00" width="37.92" height="14.00"><title>Paramount+: median 12 Mbps</title></rect>
+<text x="180.9" y="86.5" class="clear" text-anchor="start">12</text>
+<text x="124.0" y="113.5" class="ink" text-anchor="end">Disney+</text>
+<rect class="f1" x="136.00" y="102.00" width="47.40" height="14.00"><title>Disney+: median 15 Mbps</title></rect>
+<text x="190.4" y="113.5" class="clear" text-anchor="start">15</text>
+<text x="124.0" y="140.5" class="ink" text-anchor="end">Netflix</text>
+<rect class="f1" x="136.00" y="129.00" width="50.56" height="14.00"><title>Netflix: median 16 Mbps</title></rect>
+<text x="193.6" y="140.5" class="clear" text-anchor="start">16</text>
+<text x="124.0" y="167.5" class="ink" text-anchor="end">Prime Video</text>
+<rect class="f1" x="136.00" y="156.00" width="60.04" height="14.00"><title>Prime Video: median 19 Mbps</title></rect>
+<text x="203.0" y="167.5" class="clear" text-anchor="start">19</text>
+<text x="124.0" y="194.5" class="ink" text-anchor="end">HBO Max</text>
+<rect class="f1" x="136.00" y="183.00" width="66.36" height="14.00"><title>HBO Max: median 21 Mbps</title></rect>
+<text x="209.4" y="194.5" class="clear" text-anchor="start">21</text>
+<text x="124.0" y="221.5" class="ink" text-anchor="end">Apple TV+</text>
+<rect class="f1" x="136.00" y="210.00" width="82.16" height="14.00"><title>Apple TV+: median 26 Mbps</title></rect>
+<text x="225.2" y="221.5" class="clear" text-anchor="start">26</text>
+<text x="124.0" y="248.5" class="ink" text-anchor="end">Blu-ray (HD)</text>
+<rect class="f2" x="188.72" y="236.00" width="2.00" height="16.00"><title>17 Mbps</title></rect>
+<rect class="f2" x="202.21" y="236.00" width="2.00" height="16.00"><title>21 Mbps</title></rect>
+<rect class="f2" x="218.71" y="236.00" width="2.00" height="16.00"><title>26 Mbps</title></rect>
+<rect class="f2" x="242.06" y="236.00" width="2.00" height="16.00"><title>34 Mbps</title></rect>
+<rect class="f2" x="242.19" y="236.00" width="2.00" height="16.00"><title>34 Mbps</title></rect>
+<rect class="f2" x="246.74" y="236.00" width="2.00" height="16.00"><title>35 Mbps</title></rect>
+<rect class="f2" x="247.56" y="236.00" width="2.00" height="16.00"><title>36 Mbps</title></rect>
+<rect class="f2" x="247.72" y="236.00" width="2.00" height="16.00"><title>36 Mbps</title></rect>
+<rect class="f2" x="247.78" y="236.00" width="2.00" height="16.00"><title>36 Mbps</title></rect>
+<rect class="f2" x="250.02" y="236.00" width="2.00" height="16.00"><title>36 Mbps</title></rect>
+<rect class="f2" x="257.61" y="236.00" width="2.00" height="16.00"><title>39 Mbps</title></rect>
+<text x="267.6" y="248.5" class="clear" text-anchor="start">median 35</text>
+<text x="124.0" y="275.5" class="ink" text-anchor="end">Sony Pure Stream</text>
+<rect class="outline" x="230.8" y="265" width="158.0" height="12" rx="6"/>
+<text x="124.0" y="302.5" class="ink" text-anchor="end">Kaleidescape</text>
+<circle class="outline" cx="388.8" cy="298" r="6"/>
+<text x="124.0" y="329.5" class="ink" text-anchor="end">4K Blu-ray</text>
+<rect class="f2" x="280.80" y="317.00" width="2.00" height="16.00"><title>46 Mbps</title></rect>
+<rect class="f2" x="302.89" y="317.00" width="2.00" height="16.00"><title>53 Mbps</title></rect>
+<rect class="f2" x="322.07" y="317.00" width="2.00" height="16.00"><title>59 Mbps</title></rect>
+<rect class="f2" x="336.48" y="317.00" width="2.00" height="16.00"><title>64 Mbps</title></rect>
+<rect class="f2" x="365.43" y="317.00" width="2.00" height="16.00"><title>73 Mbps</title></rect>
+<rect class="f2" x="381.45" y="317.00" width="2.00" height="16.00"><title>78 Mbps</title></rect>
+<rect class="f2" x="381.51" y="317.00" width="2.00" height="16.00"><title>78 Mbps</title></rect>
+<rect class="f2" x="387.61" y="317.00" width="2.00" height="16.00"><title>80 Mbps</title></rect>
+<rect class="f2" x="399.49" y="317.00" width="2.00" height="16.00"><title>84 Mbps</title></rect>
+<rect class="f2" x="415.77" y="317.00" width="2.00" height="16.00"><title>89 Mbps</title></rect>
+<rect class="f2" x="418.26" y="317.00" width="2.00" height="16.00"><title>90 Mbps</title></rect>
+<rect class="f2" x="422.12" y="317.00" width="2.00" height="16.00"><title>91 Mbps</title></rect>
+<rect class="f2" x="426.10" y="317.00" width="2.00" height="16.00"><title>92 Mbps</title></rect>
+<text x="272.8" y="329.5" class="clear" text-anchor="end">median 78</text>
+<text x="452.0" y="380.0" text-anchor="end">Mbps</text>
+<rect class="f1" x="18" y="394" width="20" height="12"/>
+<text x="47.0" y="404.0" text-anchor="start">4K stream, median measured by 4KFilmDb</text>
+<rect class="f2" x="27" y="415" width="2" height="14"/>
+<text x="47.0" y="425.0" text-anchor="start">One disc, figure listed by DVDBeaver</text>
+<rect class="outline" x="18" y="436" width="20" height="11" rx="5.5"/>
+<text x="47.0" y="446.0" text-anchor="start">What the company says</text>
+</svg>

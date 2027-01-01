@@ -1,0 +1,1090 @@
+{
+  "slug": "philips-oled810-oled820-2025",
+  "brand": "Philips",
+  "series": "OLED810 / OLED820",
+  "year": 2025,
+  "models": [
+    "42OLED810",
+    "48OLED810",
+    "55OLED810",
+    "65OLED810",
+    "77OLED810",
+    "42OLED820",
+    "48OLED820",
+    "55OLED820",
+    "65OLED820",
+    "77OLED820"
+  ],
+  "match": [
+    "OLED810",
+    "OLED820"
+  ],
+  "checked": "2026-12-30",
+  "facts": [
+    {
+      "label": {
+        "en": "Screen",
+        "it": "Schermo"
+      },
+      "value": {
+        "en": "4K OLED: each pixel turns off by itself, so black is really black",
+        "it": "OLED 4K: ogni pixel si spegne da solo, quindi il nero è davvero nero"
+      },
+      "source": "philips_specs"
+    },
+    {
+      "label": {
+        "en": "Refresh rate",
+        "it": "Frequenza"
+      },
+      "value": {
+        "en": "120 Hz, up to 144 Hz with games",
+        "it": "120 Hz, fino a 144 Hz con i giochi"
+      },
+      "source": "philips_specs"
+    },
+    {
+      "label": "HDR",
+      "value": {
+        "en": "Dolby Vision, HDR10, HDR10+ and HLG",
+        "it": "Dolby Vision, HDR10, HDR10+ e HLG"
+      },
+      "source": "philips_specs"
+    },
+    {
+      "label": {
+        "en": "Sound, OLED820",
+        "it": "Audio, OLED820"
+      },
+      "value": {
+        "en": "4.1 channels, 70 W (55-inch)",
+        "it": "4.1 canali, 70 W (55 pollici)"
+      },
+      "source": "philips_specs"
+    },
+    {
+      "label": {
+        "en": "Sound, OLED810",
+        "it": "Audio, OLED810"
+      },
+      "value": {
+        "en": "2.1 channels, 70 W (55-inch)",
+        "it": "2.1 canali, 70 W (55 pollici)"
+      },
+      "source": "philips_specs810"
+    },
+    {
+      "label": {
+        "en": "Accuracy",
+        "it": "Fedeltà"
+      },
+      "value": {
+        "en": "Very good in Filmmaker Mode: average color error about 2 or less in SDR (77-inch OLED810)",
+        "it": "Molto buona in Filmmaker Mode: errore medio di colore di circa 2 o meno in SDR (OLED810 da 77 pollici)"
+      },
+      "source": "expert"
+    },
+    {
+      "label": {
+        "en": "English menu names",
+        "it": "Nomi dei menu in inglese"
+      },
+      "value": {
+        "en": "From Philips's user manual in English; the OLED810 manual has the same picture menus",
+        "it": "Dal manuale utente Philips in inglese; quello della OLED810 ha gli stessi menu immagine"
+      },
+      "source": "manual"
+    },
+    {
+      "label": {
+        "en": "Italian menu names",
+        "it": "Nomi dei menu in italiano"
+      },
+      "value": {
+        "en": "From Philips's user manual in Italian",
+        "it": "Dal manuale utente Philips in italiano"
+      },
+      "source": "manual_it"
+    }
+  ],
+  "sources": {
+    "expert": {
+      "title": "Expert Reviews, OLED810",
+      "url": "https://www.expertreviews.co.uk/technology/tvs-home-cinema/philips-oled810-review"
+    },
+    "whathifi": {
+      "title": "What Hi-Fi?, OLED910",
+      "url": "https://www.whathifi.com/tv-home-cinema/philips-oled910"
+    },
+    "manual": {
+      "title": {
+        "en": "Philips user manual",
+        "it": "manuale utente Philips"
+      },
+      "url": "https://tpvpxm.saas.contentserv.com/admin/rest/xcstream/stream/assets/HealthTech/TPV-TV/Consumer%20TV/OLED/800%20Series/2025_GTV_9972_U_EU_v8_250604_ENG_20250611_134406.pdf"
+    },
+    "manual_it": {
+      "title": {
+        "en": "Philips user manual in Italian",
+        "it": "manuale utente Philips in italiano"
+      },
+      "url": "https://tpvpxm.saas.contentserv.com/admin/rest/xcstream/stream/assets/HealthTech/TPV-TV/Consumer%20TV/OLED/800%20Series/2025_GTV_9972_U_EU_v8_250604_ITA_20250611_134406.pdf"
+    },
+    "philips_specs810": {
+      "title": {
+        "en": "Philips specification sheet, OLED810",
+        "it": "scheda tecnica Philips, OLED810"
+      },
+      "url": "https://tpvpxm.saas.contentserv.com/admin/rest/xcstream/stream/assets/HealthTech/TPV-TV/PXM%20Leaflet/2026-11/55OLED810-12_en_GB.pdf"
+    },
+    "philips_specs": {
+      "title": {
+        "en": "Philips specification sheet",
+        "it": "scheda tecnica Philips"
+      },
+      "url": "https://tpvpxm.saas.contentserv.com/admin/rest/xcstream/stream/assets/HealthTech/TPV-TV/PXM%20Leaflet/2026-12/55OLED820-12_en_GB.pdf"
+    },
+    "filmmaker": {
+      "title": "Filmmaker Mode FAQ",
+      "url": "https://filmmakermode.com/faq/"
+    }
+  },
+  "sections": [
+    {
+      "content": "sdr",
+      "title": {
+        "en": "SDR: most films, series and TV",
+        "it": "SDR: la maggior parte di film, serie e TV"
+      },
+      "intro": {
+        "en": "Play something that is **not** HDR and open **Settings › Display and sound › Picture**. Set the picture style first: it changes most of the other values by itself.",
+        "it": "Avvia qualcosa che **non** sia HDR e apri **Impostazioni › Schermo e suono › Immagine**. Scegli prima lo stile immagine: cambia da solo quasi tutti gli altri valori."
+      },
+      "screens": [
+        {
+          "path": [
+            {
+              "en": "Display and sound",
+              "it": "Schermo e suono"
+            },
+            {
+              "en": "Picture",
+              "it": "Immagine"
+            }
+          ],
+          "intro": {
+            "en": "In Filmmaker Mode most of these values are already right. Go through the list once to check them: the options that follow the light in the room are the ones to look for.",
+            "it": "In Filmmaker Mode quasi tutti questi valori sono già giusti. Scorri la lista una volta per controllarli: le voci da cercare sono quelle che seguono la luce della stanza."
+          },
+          "settings": [
+            {
+              "name": {
+                "en": "AI Picture style",
+                "it": "Stile immagine AI"
+              },
+              "dark": "Filmmaker Mode",
+              "bright": "Filmmaker Mode",
+              "why": "picture-mode",
+              "source": "expert",
+              "menu": "official",
+              "note": {
+                "en": "Expert Reviews measured it as very accurate and already bright: about 324 nits in SDR. That should be enough for most rooms by day.",
+                "it": "Expert Reviews l'ha misurata molto fedele e già luminosa: circa 324 nit in SDR. Di giorno dovrebbe bastare per quasi tutte le stanze."
+              }
+            },
+            {
+              "name": {
+                "en": "Light level optimisation",
+                "it": "Ottimizzazione livello di illuminazione"
+              },
+              "dark": "Off",
+              "bright": {
+                "en": "Off; try On if the picture is too dark by day",
+                "it": "Off; prova On se di giorno l'immagine è troppo scura"
+              },
+              "why": "energy-saving-and-light-sensor",
+              "source": "whathifi",
+              "menu": "official",
+              "note": {
+                "en": "The TV changes the picture with the light in the room. What Hi-Fi found this and the next one switched on by default even in Filmmaker Mode, on the OLED910.",
+                "it": "La TV cambia l'immagine con la luce della stanza. Sulla OLED910 What Hi-Fi ha trovato questa voce e la successiva già attive, anche in Filmmaker Mode."
+              }
+            },
+            {
+              "name": {
+                "en": "Dark detail optimisation",
+                "it": "Ottimizzazione dei dettagli scuri"
+              },
+              "dark": "Off",
+              "bright": {
+                "en": "Off; try On if the picture is too dark by day",
+                "it": "Off; prova On se di giorno l'immagine è troppo scura"
+              },
+              "why": "energy-saving-and-light-sensor",
+              "source": "whathifi",
+              "menu": "official"
+            },
+            {
+              "name": {
+                "en": "Colour temperature optimisation",
+                "it": "Ottimizzazione temperatura del colore"
+              },
+              "dark": "Off",
+              "bright": "Off",
+              "why": "color-temperature",
+              "source": "whathifi",
+              "menu": "official",
+              "note": {
+                "en": "It moves white away from the neutral reference, following your lamps.",
+                "it": "Sposta il bianco dal riferimento neutro, seguendo le tue lampade."
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display and sound",
+              "it": "Schermo e suono"
+            },
+            {
+              "en": "Picture",
+              "it": "Immagine"
+            },
+            {
+              "en": "Contrast",
+              "it": "Contrasto"
+            },
+            {
+              "en": "Brightness",
+              "it": "Luminosità"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "OLED contrast",
+                "it": "Contrasto OLED"
+              },
+              "dark": {
+                "en": "Lower it until white is comfortable",
+                "it": "Abbassalo finché il bianco è comodo da guardare"
+              },
+              "bright": {
+                "en": "Raise it as the room needs",
+                "it": "Alzalo quanto serve alla stanza"
+              },
+              "why": "panel-brightness",
+              "source": "guide",
+              "menu": "official",
+              "note": {
+                "en": "Despite the name, this is the main light control to change with the room. Filmmaker Mode starts well above the 100 nits of a film studio.",
+                "it": "Nonostante il nome, è la regolazione della luce da cambiare con la stanza. Filmmaker Mode parte ben sopra i 100 nit di uno studio di cinema."
+              }
+            },
+            {
+              "name": {
+                "en": "Peak light",
+                "it": "Luminosità massima"
+              },
+              "dark": {
+                "en": "Leave the mode's own value",
+                "it": "Lascia il valore della modalità"
+              },
+              "bright": {
+                "en": "Leave the mode's own value",
+                "it": "Lascia il valore della modalità"
+              },
+              "why": "panel-brightness",
+              "source": "guide",
+              "menu": "official"
+            },
+            {
+              "name": {
+                "en": "Ambient light level optimisation",
+                "it": "Ottimizzazione livello di luce ambiente"
+              },
+              "dark": "Off",
+              "bright": "Off",
+              "why": "energy-saving-and-light-sensor",
+              "source": "guide",
+              "menu": "official"
+            },
+            {
+              "name": {
+                "en": "Video level",
+                "it": "Livello video"
+              },
+              "dark": {
+                "en": "Leave the mode's own value",
+                "it": "Lascia il valore della modalità"
+              },
+              "bright": {
+                "en": "Leave the mode's own value",
+                "it": "Lascia il valore della modalità"
+              },
+              "why": "contrast",
+              "source": "guide",
+              "menu": "official"
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display and sound",
+              "it": "Schermo e suono"
+            },
+            {
+              "en": "Picture",
+              "it": "Immagine"
+            },
+            {
+              "en": "Contrast",
+              "it": "Contrasto"
+            },
+            {
+              "en": "Dark details",
+              "it": "Dettagli scuri"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "Ambient dark detail optimisation",
+                "it": "Ottimizzazione dettagli ambiente scuri"
+              },
+              "dark": "Off",
+              "bright": "Off",
+              "why": "energy-saving-and-light-sensor",
+              "source": "guide",
+              "menu": "official",
+              "note": {
+                "en": "If it is on, you may not be able to change Gamma.",
+                "it": "Se è attiva, potresti non riuscire a cambiare Gamma."
+              }
+            },
+            {
+              "name": "Gamma",
+              "dark": {
+                "en": "Leave the mode's own value",
+                "it": "Lascia il valore della modalità"
+              },
+              "bright": {
+                "en": "One step brighter if dark scenes are hard to see",
+                "it": "Un passo più chiaro se le scene scure si vedono male"
+              },
+              "why": "gamma",
+              "source": "guide",
+              "menu": "official",
+              "note": {
+                "en": "The manual does not say which step means 2.2 or 2.4. The value of Filmmaker Mode is the best starting point.",
+                "it": "Il manuale non dice quale passo corrisponda a 2.2 o 2.4. Il valore di Filmmaker Mode è il miglior punto di partenza."
+              }
+            },
+            {
+              "name": {
+                "en": "Black level",
+                "it": "Livello del nero"
+              },
+              "dark": "50",
+              "bright": "50",
+              "why": "brightness-black-point",
+              "source": "manual",
+              "menu": "official",
+              "note": {
+                "en": "Philips gives 50 as the reference value. Change it only with a [test pattern](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).",
+                "it": "50 è il valore di riferimento indicato da Philips. Cambialo solo con un'[immagine di prova](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness)."
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display and sound",
+              "it": "Schermo e suono"
+            },
+            {
+              "en": "Picture",
+              "it": "Immagine"
+            },
+            {
+              "en": "Contrast",
+              "it": "Contrasto"
+            },
+            {
+              "en": "Contrast enhancement",
+              "it": "Miglioramento del contrasto"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "Contrast optimiser",
+                "it": "Ottimizzatore di contrasto"
+              },
+              "dark": "Off",
+              "bright": "Off",
+              "why": "picture-enhancements",
+              "source": "guide",
+              "menu": "official",
+              "note": {
+                "en": "Philips says it makes normal films look like HDR. The film was not made that way.",
+                "it": "Secondo Philips fa sembrare HDR i film normali. Ma il film non è stato fatto così."
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display and sound",
+              "it": "Schermo e suono"
+            },
+            {
+              "en": "Picture",
+              "it": "Immagine"
+            },
+            {
+              "en": "Colour",
+              "it": "Colore"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "Saturation",
+                "it": "Saturazione"
+              },
+              "dark": {
+                "en": "Leave the mode's own value",
+                "it": "Lascia il valore della modalità"
+              },
+              "bright": {
+                "en": "Leave the mode's own value",
+                "it": "Lascia il valore della modalità"
+              },
+              "why": "picture-enhancements",
+              "source": "guide",
+              "menu": "official"
+            },
+            {
+              "name": {
+                "en": "Gamut optimiser",
+                "it": "Ottimizzatore della gamma"
+              },
+              "dark": "Off",
+              "bright": "Off",
+              "why": "picture-enhancements",
+              "source": "guide",
+              "menu": "official",
+              "note": {
+                "en": "The other options make colors more vivid than the film.",
+                "it": "Le altre opzioni rendono i colori più vivaci di quelli del film."
+              }
+            },
+            {
+              "name": {
+                "en": "Colour control",
+                "it": "Controllo colore"
+              },
+              "dark": {
+                "en": "Leave as it is",
+                "it": "Non toccare"
+              },
+              "bright": {
+                "en": "Leave as it is",
+                "it": "Non toccare"
+              },
+              "why": "color-temperature",
+              "source": "guide",
+              "menu": "official",
+              "note": {
+                "en": "Change it only if you measure the screen, for example with a phone app. Never copy another TV's numbers: every panel is different.",
+                "it": "Cambialo solo se misuri lo schermo, per esempio con un'app per il telefono. Non copiare mai i numeri di un'altra TV: ogni pannello è diverso."
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display and sound",
+              "it": "Schermo e suono"
+            },
+            {
+              "en": "Picture",
+              "it": "Immagine"
+            },
+            {
+              "en": "Colour",
+              "it": "Colore"
+            },
+            {
+              "en": "Colour temperature",
+              "it": "Temperatura del colore"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "Ambient colour temperature optimisation",
+                "it": "Ottimizzazione temperatura del colore dell'ambiente"
+              },
+              "dark": "Off",
+              "bright": "Off",
+              "why": "color-temperature",
+              "source": "guide",
+              "menu": "official"
+            },
+            {
+              "name": {
+                "en": "Whitepoint",
+                "it": "Punto bianco"
+              },
+              "dark": {
+                "en": "Warm",
+                "it": "Caldo"
+              },
+              "bright": {
+                "en": "Warm",
+                "it": "Caldo"
+              },
+              "why": "color-temperature",
+              "source": "guide",
+              "menu": "official",
+              "note": {
+                "en": "If Filmmaker Mode shows another value, keep that one: it is the mode Expert Reviews measured.",
+                "it": "Se in Filmmaker Mode trovi un altro valore, lascia quello: è la modalità misurata da Expert Reviews."
+              }
+            },
+            {
+              "name": {
+                "en": "2 / 20 whitepoint alignment",
+                "it": "Allineamento punto bianco 2 / 20"
+              },
+              "dark": {
+                "en": "Leave as it is",
+                "it": "Non toccare"
+              },
+              "bright": {
+                "en": "Leave as it is",
+                "it": "Non toccare"
+              },
+              "why": "color-temperature",
+              "source": "guide",
+              "menu": "official",
+              "note": {
+                "en": "Change it only if you measure the screen, for example with a phone app. Never copy another TV's numbers: every panel is different.",
+                "it": "Cambialo solo se misuri lo schermo, per esempio con un'app per il telefono. Non copiare mai i numeri di un'altra TV: ogni pannello è diverso."
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display and sound",
+              "it": "Schermo e suono"
+            },
+            {
+              "en": "Picture",
+              "it": "Immagine"
+            },
+            {
+              "en": "Sharpness",
+              "it": "Nitidezza"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "Enhancement",
+                "it": "Ottimizzazione"
+              },
+              "dark": "0",
+              "bright": "0",
+              "why": "sharpness",
+              "source": "guide",
+              "menu": "official",
+              "note": {
+                "en": "We found no measurement of the neutral value on this TV ❓. If 0 looks blurred, raise it until a [test pattern](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness) is clean, without outlines.",
+                "it": "Non abbiamo trovato una misura del valore neutro su questa TV ❓. Se a 0 l'immagine sembra sfocata, alzalo finché un'[immagine di prova](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness) è pulita, senza contorni aggiunti."
+              }
+            },
+            {
+              "name": {
+                "en": "Texture enhancement",
+                "it": "Ottimizzazione della grafica"
+              },
+              "dark": "Off",
+              "bright": "Off",
+              "why": "picture-enhancements",
+              "source": "guide",
+              "menu": "official"
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display and sound",
+              "it": "Schermo e suono"
+            },
+            {
+              "en": "Picture",
+              "it": "Immagine"
+            },
+            {
+              "en": "Picture noise",
+              "it": "Rumore dell'immagine"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "Noise reduction",
+                "it": "Riduzione rumore"
+              },
+              "dark": "Off",
+              "bright": "Off",
+              "why": "picture-enhancements",
+              "source": "expert",
+              "menu": "official",
+              "note": {
+                "en": "Expert Reviews turns it off for 4K. Minimum can help with old or poor recordings.",
+                "it": "Expert Reviews la spegne per il 4K. Il livello più basso può aiutare con registrazioni vecchie o rovinate."
+              }
+            },
+            {
+              "name": {
+                "en": "Artefact Reduction",
+                "it": "Riduzione artefatti"
+              },
+              "dark": "Off",
+              "bright": "Off",
+              "why": "picture-enhancements",
+              "source": "filmmaker",
+              "menu": "official"
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display and sound",
+              "it": "Schermo e suono"
+            },
+            {
+              "en": "Picture",
+              "it": "Immagine"
+            },
+            {
+              "en": "Motion",
+              "it": "Movimento"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "Motion styles",
+                "it": "Stili movimento"
+              },
+              "dark": "Off",
+              "bright": "Off",
+              "why": "motion-interpolation",
+              "source": "guide",
+              "menu": "official",
+              "note": {
+                "en": "If the slight jerkiness of films bothers you, try Pure Cinema or Movie. On the OLED910, What Hi-Fi found Movie already chosen in Filmmaker Mode and liked it. Both do invent frames.",
+                "it": "Se ti disturbano i leggeri scatti dei film, prova Cinema o Film. Sulla OLED910 What Hi-Fi ha trovato Film già scelto in Filmmaker Mode e l'ha apprezzato. Tutti e due però inventano dei fotogrammi."
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display and sound",
+              "it": "Schermo e suono"
+            },
+            {
+              "en": "Screen",
+              "it": "Schermo"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "Picture format",
+                "it": "Formato immagine"
+              },
+              "dark": {
+                "en": "Original",
+                "it": "Originale"
+              },
+              "bright": {
+                "en": "Original",
+                "it": "Originale"
+              },
+              "why": "overscan-and-aspect",
+              "source": "guide",
+              "menu": "official",
+              "note": {
+                "en": "Shows the picture as it arrives, black bars included.",
+                "it": "Mostra l'immagine come arriva, bande nere comprese."
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Eco settings",
+              "it": "Impostazioni Eco"
+            }
+          ],
+          "intro": {
+            "en": "Press the MENU button to open it.",
+            "it": "Si apre con il tasto MENU."
+          },
+          "settings": [
+            {
+              "name": {
+                "en": "Energy saving",
+                "it": "Risparmio energetico"
+              },
+              "dark": {
+                "en": "Don't apply it",
+                "it": "Non applicarlo"
+              },
+              "bright": {
+                "en": "Don't apply it",
+                "it": "Non applicarlo"
+              },
+              "why": "energy-saving-and-light-sensor",
+              "source": "manual",
+              "menu": "official",
+              "note": {
+                "en": "Philips says it can bring some picture settings back to their original values. If you applied it before, repeat this list from the top.",
+                "it": "Philips avverte che può riportare ai valori originali alcune impostazioni dell'immagine. Se l'hai già applicato, ripeti la lista dall'inizio."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "content": "hdr",
+      "title": {
+        "en": "HDR: 4K films and series marked HDR",
+        "it": "HDR: film e serie in 4K con la scritta HDR"
+      },
+      "intro": {
+        "en": "Start an HDR film first: the TV has separate picture styles for HDR. Expert Reviews' OLED810 started HDR in an energy saving style, so this check matters.",
+        "it": "Avvia prima un film HDR: la TV ha stili immagine separati per l'HDR. La OLED810 di Expert Reviews partiva da uno stile a risparmio energetico, quindi questo controllo conta."
+      },
+      "screens": [
+        {
+          "path": [
+            {
+              "en": "Display and sound",
+              "it": "Schermo e suono"
+            },
+            {
+              "en": "Picture",
+              "it": "Immagine"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "AI Picture style",
+                "it": "Stile immagine AI"
+              },
+              "dark": "HDR Filmmaker Mode",
+              "bright": {
+                "en": "HDR Filmmaker Mode, or HDR Home Cinema if it looks too dark",
+                "it": "HDR Filmmaker Mode, oppure HDR Home Cinema se sembra troppo scura"
+              },
+              "why": "picture-mode",
+              "source": "expert",
+              "menu": "official",
+              "note": {
+                "en": "Expert Reviews found HDR ECO as the factory choice on the OLED810: change it. With Dolby Vision choose Dolby Vision Filmmaker.",
+                "it": "Expert Reviews ha trovato HDR ECO come scelta di fabbrica sulla OLED810: cambiala. Con il Dolby Vision scegli Dolby Vision Filmmaker."
+              }
+            },
+            {
+              "name": {
+                "en": "Light level optimisation",
+                "it": "Ottimizzazione livello di illuminazione"
+              },
+              "dark": "Off",
+              "bright": {
+                "en": "Off; try On if the picture is too dark by day",
+                "it": "Off; prova On se di giorno l'immagine è troppo scura"
+              },
+              "why": "energy-saving-and-light-sensor",
+              "source": "whathifi",
+              "menu": "official"
+            },
+            {
+              "name": {
+                "en": "Dark detail optimisation",
+                "it": "Ottimizzazione dei dettagli scuri"
+              },
+              "dark": "Off",
+              "bright": {
+                "en": "Off; try On if the picture is too dark by day",
+                "it": "Off; prova On se di giorno l'immagine è troppo scura"
+              },
+              "why": "energy-saving-and-light-sensor",
+              "source": "whathifi",
+              "menu": "official"
+            },
+            {
+              "name": {
+                "en": "Colour temperature optimisation",
+                "it": "Ottimizzazione temperatura del colore"
+              },
+              "dark": "Off",
+              "bright": "Off",
+              "why": "color-temperature",
+              "source": "whathifi",
+              "menu": "official"
+            },
+            {
+              "name": {
+                "en": "HDR optimisation",
+                "it": "Ottimizzazione HDR"
+              },
+              "dark": "Off",
+              "bright": {
+                "en": "Off; try On if the picture is too dark by day",
+                "it": "Off; prova On se di giorno l'immagine è troppo scura"
+              },
+              "why": "hdr-tone-mapping",
+              "source": "whathifi",
+              "menu": "official"
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display and sound",
+              "it": "Schermo e suono"
+            },
+            {
+              "en": "Picture",
+              "it": "Immagine"
+            },
+            {
+              "en": "Contrast",
+              "it": "Contrasto"
+            },
+            {
+              "en": "Brightness",
+              "it": "Luminosità"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "OLED contrast",
+                "it": "Contrasto OLED"
+              },
+              "dark": {
+                "en": "Leave the mode's own value",
+                "it": "Lascia il valore della modalità"
+              },
+              "bright": {
+                "en": "Leave the mode's own value",
+                "it": "Lascia il valore della modalità"
+              },
+              "why": "hdr-tone-mapping",
+              "source": "guide",
+              "menu": "official",
+              "note": {
+                "en": "In HDR the film decides how bright each scene is. Don't lower it.",
+                "it": "In HDR è il film a decidere quanto è luminosa ogni scena. Non abbassarlo."
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display and sound",
+              "it": "Schermo e suono"
+            },
+            {
+              "en": "Picture",
+              "it": "Immagine"
+            },
+            {
+              "en": "Contrast",
+              "it": "Contrasto"
+            },
+            {
+              "en": "HDR control",
+              "it": "Comando HDR"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "Ambient HDR optimisation",
+                "it": "Ottimizzazione ambiente HDR"
+              },
+              "dark": "Off",
+              "bright": "Off",
+              "why": "hdr-tone-mapping",
+              "source": "guide",
+              "menu": "official",
+              "note": {
+                "en": "The HDR10 effect can be changed only when this is off.",
+                "it": "Effetto HDR10 si può cambiare solo se questa voce è su Off."
+              }
+            },
+            {
+              "name": {
+                "en": "HDR tone mapping",
+                "it": "Mappatura dei toni HDR"
+              },
+              "dark": {
+                "en": "AI Adaptive",
+                "it": "AI adattiva"
+              },
+              "bright": {
+                "en": "AI Adaptive",
+                "it": "AI adattiva"
+              },
+              "why": "hdr-tone-mapping",
+              "source": "whathifi",
+              "menu": "official",
+              "note": {
+                "en": "The value found in HDR Filmmaker Mode. What Hi-Fi calls its effect subtle and leaves it on.",
+                "it": "È il valore trovato in HDR Filmmaker Mode. Per What Hi-Fi l'effetto è leggero e si può lasciare."
+              }
+            },
+            {
+              "name": {
+                "en": "HDR10 effect",
+                "it": "Effetto HDR10"
+              },
+              "dark": {
+                "en": "More details",
+                "it": "Ulteriori dettagli"
+              },
+              "bright": {
+                "en": "More details, or Balanced if it looks too dark",
+                "it": "Ulteriori dettagli, oppure Bilanciato se sembra troppo scuro"
+              },
+              "why": "hdr-tone-mapping",
+              "source": "whathifi",
+              "menu": "official",
+              "note": {
+                "en": "Brighter options lose detail in the brightest areas.",
+                "it": "Le opzioni più luminose perdono dettagli nelle zone più chiare."
+              }
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Display and sound",
+              "it": "Schermo e suono"
+            },
+            {
+              "en": "Picture",
+              "it": "Immagine"
+            },
+            {
+              "en": "Motion",
+              "it": "Movimento"
+            }
+          ],
+          "settings": [
+            {
+              "name": {
+                "en": "Motion styles",
+                "it": "Stili movimento"
+              },
+              "dark": "Off",
+              "bright": "Off",
+              "why": "motion-interpolation",
+              "source": "guide",
+              "menu": "official"
+            }
+          ]
+        },
+        {
+          "path": [
+            {
+              "en": "Channels and inputs",
+              "it": "Canali e Ingressi"
+            },
+            {
+              "en": "External Inputs",
+              "it": "Ingressi esterni"
+            },
+            {
+              "en": "HDMI (port)",
+              "it": "HDMI (porta)"
+            }
+          ],
+          "intro": {
+            "en": "Switch to the HDMI device first, then open Settings.",
+            "it": "Passa prima all'apparecchio HDMI, poi apri Impostazioni."
+          },
+          "settings": [
+            {
+              "name": "HDMI Ultra HD",
+              "dark": {
+                "en": "Optimal",
+                "it": "Ottimale"
+              },
+              "bright": {
+                "en": "Optimal",
+                "it": "Ottimale"
+              },
+              "why": "enhanced-hdmi-format",
+              "source": "manual",
+              "menu": "official",
+              "note": {
+                "en": "Needed for the best signal from an external device. If an old device shows no picture, choose Standard for that port.",
+                "it": "Serve per il segnale migliore da un apparecchio esterno. Se un vecchio apparecchio non mostra l'immagine, scegli Standard per quella porta."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "en": "**Where the values come from.** Expert Reviews measured a 77-inch OLED810. What Hi-Fi tested the more expensive OLED910, where these settings have the same names. We found no measurements of the OLED820.",
+      "it": "**Da dove vengono i valori.** Expert Reviews ha misurato una OLED810 da 77 pollici. What Hi-Fi ha provato la OLED910, più costosa, dove queste impostazioni hanno gli stessi nomi. Non abbiamo trovato misure della OLED820."
+    },
+    {
+      "en": "**The style can change by itself.** *Auto Film Picture style* switches style when the TV recognizes a film. Leave it off if you want the style you chose.",
+      "it": "**Lo stile che cambia da solo.** *Stile immagine film automatico* può cambiare stile quando la TV riconosce un film. Lascialo spento se vuoi tenere lo stile che hai scelto."
+    },
+    {
+      "en": "**Start again.** *Restore picture style*, in the Picture menu, brings the style back to its factory values.",
+      "it": "**Ricominciare da capo.** *Ripristinare stile immagine*, nel menu Immagine, riporta lo stile ai valori di fabbrica."
+    },
+    {
+      "en": "**Ambilight** is not part of the film. In a dark room use a dim, fixed, neutral white instead of colors that follow the picture ([why](../wiki/03-color.md#the-reference-viewing-environment)).",
+      "it": "**Ambilight** non fa parte del film. Al buio usa un bianco neutro, debole e fisso, invece dei colori che seguono l'immagine ([perché](../wiki/03-color.md#the-reference-viewing-environment))."
+    },
+    {
+      "en": "**Dialogue hard to hear?** Try *Clear dialogue* in **Display and sound › Sound › Personal settings**, or a soundbar ([more](../wiki/06-audio.md#why-dialogue-is-hard-to-understand)).",
+      "it": "**Dialoghi difficili da capire?** Prova *Clear dialogue* in **Schermo e suono › Suono › Impostazioni personali**, oppure una soundbar ([approfondisci](../wiki/06-audio.md#why-dialogue-is-hard-to-understand))."
+    }
+  ]
+}

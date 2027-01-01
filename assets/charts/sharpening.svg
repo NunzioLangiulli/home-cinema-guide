@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="hc-chart" viewBox="0 0 480 414" width="480" height="414" role="img" aria-label="Too much sharpness adds lines the film does not have. An edge between dark and light gray, calculated with a common filter">
+<style>
+.hc-chart{--c-bg:#ffffff;--c-ink:#17233a;--c-mute:#56627a;--c-grid:#dde3ec;--c-1:#2075d6;--c-2:#f47230;--c-3:#00b894;font-family:Inter,system-ui,"Segoe UI",Roboto,sans-serif}
+@media screen and (prefers-color-scheme:dark){.hc-chart{--c-bg:#10131b;--c-ink:#eceef5;--c-mute:#a3abbd;--c-grid:#2a3040;--c-1:#2675d8;--c-2:#e76624;--c-3:#00a888}}
+.hc-chart .bg{fill:var(--c-bg)}
+.hc-chart text{fill:var(--c-mute);font-size:12.5px}
+.hc-chart .title{fill:var(--c-ink);font-size:15px;font-weight:600}
+.hc-chart .ink{fill:var(--c-ink);font-weight:600}
+.hc-chart .clear{paint-order:stroke;stroke:var(--c-bg);stroke-width:4px;stroke-linejoin:round}
+.hc-chart .on1{fill:#ffffff;font-weight:600}
+.hc-chart .on2{fill:#1a1005;font-weight:600}
+.hc-chart .grid{stroke:var(--c-grid);stroke-width:1;fill:none}
+.hc-chart .line{stroke-width:2;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.hc-chart .hit{fill:transparent}
+.hc-chart .s1{stroke:var(--c-1)}.hc-chart .s2{stroke:var(--c-2)}.hc-chart .s3{stroke:var(--c-3)}
+.hc-chart .f1{fill:var(--c-1)}.hc-chart .f2{fill:var(--c-2)}.hc-chart .f3{fill:var(--c-3)}
+.hc-chart .outline{stroke:var(--c-mute);stroke-width:1.5;fill:none}
+.hc-chart .ink-dot{fill:var(--c-ink)}
+.hc-chart .soft1{fill:var(--c-1);opacity:.18}.hc-chart .soft2{fill:var(--c-2);opacity:.18}.hc-chart .soft3{fill:var(--c-3);opacity:.18}
+.hc-chart .panel{fill:var(--c-grid)}.hc-chart .black{fill:#000000}.hc-chart .white{fill:#ffffff}
+.hc-chart .dash{stroke-dasharray:5 4}
+.hc-chart .dot{stroke:var(--c-bg);stroke-width:2}
+</style>
+<rect class="bg" width="480" height="414" rx="12"/>
+<text x="18.0" y="28.0" class="title" text-anchor="start">Too much sharpness adds lines the film does not have</text><text x="18.0" y="47.0" text-anchor="start">An edge between dark and light gray, calculated with a common filter</text>
+<rect x="58.0" y="66" width="196.0" height="40" fill="#404040" shape-rendering="crispEdges"/>
+<rect x="254.0" y="66" width="196.0" height="40" fill="#bfbfbf" shape-rendering="crispEdges"/>
+<text x="68.0" y="91.0" class="on1" text-anchor="start">Neutral</text>
+<rect x="58.0" y="118" width="147.0" height="40" fill="#404040" shape-rendering="crispEdges"/>
+<rect x="205.0" y="118" width="16.3" height="40" fill="#3e3e3e" shape-rendering="crispEdges"/>
+<rect x="221.3" y="118" width="16.3" height="40" fill="#333333" shape-rendering="crispEdges"/>
+<rect x="237.7" y="118" width="16.3" height="40" fill="#151515" shape-rendering="crispEdges"/>
+<rect x="254.0" y="118" width="16.3" height="40" fill="#eaeaea" shape-rendering="crispEdges"/>
+<rect x="270.3" y="118" width="16.3" height="40" fill="#cccccc" shape-rendering="crispEdges"/>
+<rect x="286.7" y="118" width="16.3" height="40" fill="#c1c1c1" shape-rendering="crispEdges"/>
+<rect x="303.0" y="118" width="147.0" height="40" fill="#bfbfbf" shape-rendering="crispEdges"/>
+<text x="68.0" y="143.0" class="on1" text-anchor="start">Too sharp</text>
+<path class="grid" d="M58.0 378.0L450.0 378.0"/>
+<text x="50.0" y="382.0" text-anchor="end">0 %</text>
+<path class="grid" d="M58.0 330.5L450.0 330.5"/>
+<text x="50.0" y="334.5" text-anchor="end">25 %</text>
+<path class="grid" d="M58.0 283.0L450.0 283.0"/>
+<text x="50.0" y="287.0" text-anchor="end">50 %</text>
+<path class="grid" d="M58.0 235.5L450.0 235.5"/>
+<text x="50.0" y="239.5" text-anchor="end">75 %</text>
+<path class="grid" d="M58.0 188.0L450.0 188.0"/>
+<text x="50.0" y="192.0" text-anchor="end">100 %</text>
+<path class="line s2" d="M58.0 330.5L74.3 330.5L74.3 330.5L90.7 330.5L90.7 330.5L107.0 330.5L107.0 330.5L123.3 330.5L123.3 330.5L139.7 330.5L139.7 330.5L156.0 330.5L156.0 330.5L172.3 330.5L172.3 330.5L188.7 330.5L188.7 330.6L205.0 330.6L205.0 332.0L221.3 332.0L221.3 339.9L237.7 339.9L237.7 362.2L254.0 362.2L254.0 203.8L270.3 203.8L270.3 226.1L286.7 226.1L286.7 234.0L303.0 234.0L303.0 235.4L319.3 235.4L319.3 235.5L335.7 235.5L335.7 235.5L352.0 235.5L352.0 235.5L368.3 235.5L368.3 235.5L384.7 235.5L384.7 235.5L401.0 235.5L401.0 235.5L417.3 235.5L417.3 235.5L433.7 235.5L433.7 235.5L450.0 235.5"/>
+<path class="line s1" d="M58.0 330.5L74.3 330.5L74.3 330.5L90.7 330.5L90.7 330.5L107.0 330.5L107.0 330.5L123.3 330.5L123.3 330.5L139.7 330.5L139.7 330.5L156.0 330.5L156.0 330.5L172.3 330.5L172.3 330.5L188.7 330.5L188.7 330.5L205.0 330.5L205.0 330.5L221.3 330.5L221.3 330.5L237.7 330.5L237.7 330.5L254.0 330.5L254.0 235.5L270.3 235.5L270.3 235.5L286.7 235.5L286.7 235.5L303.0 235.5L303.0 235.5L319.3 235.5L319.3 235.5L335.7 235.5L335.7 235.5L352.0 235.5L352.0 235.5L368.3 235.5L368.3 235.5L384.7 235.5L384.7 235.5L401.0 235.5L401.0 235.5L417.3 235.5L417.3 235.5L433.7 235.5L433.7 235.5L450.0 235.5"/>
+<g><title>Darkest pixel: 8 % instead of 25 %</title><circle class="hit" cx="245.8" cy="362.2" r="14"/><circle class="dot f2" cx="245.8" cy="362.2" r="5"/></g>
+<text x="231.8" y="367.2" class="ink" text-anchor="end">dark halo, 8 %</text>
+<g><title>Brightest pixel: 92 % instead of 75 %</title><circle class="hit" cx="262.2" cy="203.8" r="14"/><circle class="dot f2" cx="262.2" cy="203.8" r="5"/></g>
+<text x="276.2" y="208.8" class="ink" text-anchor="start">light halo, 92 %</text>
+<text x="450.0" y="260.2" class="ink" text-anchor="end">the film&#x27;s edge: 25 % to 75 %</text>
+<text x="18.0" y="174.0" text-anchor="start">signal</text>
+<text x="450.0" y="398.0" text-anchor="end">24 pixels across the edge</text>
+</svg>

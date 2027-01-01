@@ -7,119 +7,133 @@
   "match": ["UN73"],
   "checked": "2026-12-30",
   "facts": [
-    {"label": "Screen", "value": "4K LCD, IPS panel: low contrast, blacks look grey in a dark room", "source": "rtings_review"},
-    {"label": "Backlight", "value": "Direct, no local dimming", "source": "rtings_review"},
-    {"label": "Refresh rate", "value": "50 Hz (European model)", "source": "lg_product"},
-    {"label": "HDR", "value": "HDR10 and HLG; Dolby Vision is not in LG's specifications", "source": "lg_product"},
-    {"label": "HDR quality", "value": "Low peak brightness and no wide color gamut: good SDR settings matter more on this TV", "source": "rtings_review"},
-    {"label": "Sound", "value": "2 channels, 20 W, speakers facing down", "source": "lg_product"}
+    {"label": {"en": "Screen", "it": "Schermo"}, "value": {"en": "4K LCD, IPS panel: low contrast, blacks look gray in a dark room", "it": "LCD 4K, pannello IPS: contrasto basso, al buio i neri sembrano grigi"}, "source": "rtings_review"},
+    {"label": {"en": "Backlight", "it": "Retroilluminazione"}, "value": {"en": "Direct, no local dimming", "it": "Diretta, senza local dimming"}, "source": "rtings_review"},
+    {"label": {"en": "Refresh rate", "it": "Frequenza"}, "value": {"en": "50 Hz (European model)", "it": "50 Hz (modello europeo)"}, "source": "lg_product"},
+    {"label": "HDR", "value": {"en": "HDR10 and HLG; Dolby Vision is not in LG's specifications", "it": "HDR10 e HLG; il Dolby Vision non è nelle specifiche LG"}, "source": "lg_product"},
+    {"label": {"en": "HDR quality", "it": "Qualità dell'HDR"}, "value": {"en": "Low peak brightness and no wide color gamut: good SDR settings matter more on this TV", "it": "Poca luminosità di picco e niente gamma di colori estesa: su questa TV contano di più delle buone impostazioni SDR"}, "source": "rtings_review"},
+    {"label": {"en": "Sound", "it": "Audio"}, "value": {"en": "2 channels, 20 W, speakers facing down", "it": "2 canali, 20 W, altoparlanti rivolti in basso"}, "source": "lg_product"},
+    {"label": {"en": "Italian menu names", "it": "Nomi dei menu in italiano"}, "value": {"en": "From LG's guide in Italian for webOS 5", "it": "Dalla guida LG in italiano per webOS 5"}, "source": "lg_manual_it"}
   ],
   "sources": {
     "rtings": {"title": "RTINGS", "url": "https://www.rtings.com/tv/reviews/lg/un7300/settings"},
-    "rtings_review": {"title": "RTINGS review", "url": "https://www.rtings.com/tv/reviews/lg/un7300"},
-    "lg_product": {"title": "LG product page", "url": "https://www.lg.com/uk/tvs-soundbars/4k-uhd-tvs/43un73006lc"},
-    "lg_help": {"title": "LG picture help", "url": "https://www.lg.com/ca_en/support/product-support/troubleshoot/help-library/cs-CT52001643-1436490923929/"},
-    "filmmaker": {"title": "Filmmaker Mode FAQ", "url": "https://filmmakermode.com/faq/"}
+    "rtings_review": {"title": {"en": "RTINGS review", "it": "prova di RTINGS"}, "url": "https://www.rtings.com/tv/reviews/lg/un7300"},
+    "lg_product": {"title": {"en": "LG product page", "it": "pagina del prodotto LG"}, "url": "https://www.lg.com/uk/tvs-soundbars/4k-uhd-tvs/43un73006lc"},
+    "lg_help": {"title": {"en": "LG picture help", "it": "aiuto LG sull'immagine"}, "url": "https://www.lg.com/ca_en/support/product-support/troubleshoot/help-library/cs-CT52001643-1436490923929/"},
+    "lg_manual": {"title": {"en": "LG user guide", "it": "guida utente LG"}, "url": "https://www.lg.com/uk/support/product/lg-43UN73006LC"},
+    "filmmaker": {"title": "Filmmaker Mode FAQ", "url": "https://filmmakermode.com/faq/"},
+    "lg_manual_it": {"title": {"en": "LG user guide, Italian support page", "it": "guida utente LG, pagina di assistenza italiana"}, "url": "https://www.lg.com/it/supporto/supporto-prodotto/cs-43UN73006LC/"}
   },
   "sections": [
     {
       "content": "sdr",
-      "title": "SDR: most films, series and TV",
-      "intro": "Play something that is **not** HDR, press the settings button on the remote and open **All Settings › Picture**. Set the picture mode first: the other values belong to the mode you are in, and some options change name with it.",
+      "title": {"en": "SDR: most films, series and TV", "it": "SDR: la maggior parte di film, serie e TV"},
+      "intro": {"en": "Play something that is **not** HDR, press the settings button on the remote and open **All Settings › Picture**. Set the picture mode first: the other values belong to the mode you are in, and some options change name with it.", "it": "Avvia qualcosa che **non** sia HDR, premi il tasto delle impostazioni sul telecomando e apri **Tutte le impostazioni › Immagine**. Scegli prima la modalità immagine: gli altri valori appartengono alla modalità in cui ti trovi, e alcune opzioni cambiano nome con lei."},
       "screens": [
         {
-          "path": ["Picture", "Picture Mode Settings"],
+          "path": [{"en": "Picture", "it": "Immagine"}, {"en": "Picture Mode Settings", "it": "Impostazioni Modalità immagine"}],
           "settings": [
-            {"name": "Picture Mode", "dark": "(ISF) Expert (Dark Room)", "bright": "(ISF) Expert (Bright Room)", "why": "picture-mode", "source": "rtings", "menu": "official", "note": "The most accurate mode RTINGS found on this series. Filmmaker Mode is also there; we found no measurement comparing the two."},
-            {"name": "Backlight", "dark": "Lower it until white is comfortable", "bright": "Raise it as the room needs", "why": "panel-brightness", "source": "rtings", "menu": "seen", "note": "The only brightness control to change with the light in the room."},
-            {"name": "Contrast", "dark": "80", "bright": "80", "why": "contrast", "source": "rtings", "menu": "seen"},
-            {"name": "Brightness", "dark": "50", "bright": "50", "why": "brightness-black-point", "source": "rtings", "menu": "seen", "note": "This is the black level, not the light of the screen."},
-            {"name": "Sharpness", "dark": "10", "bright": "10", "why": "sharpness", "source": "rtings", "menu": "seen"},
-            {"name": "Colour", "dark": "50", "bright": "50", "why": "picture-enhancements", "source": "rtings", "menu": "seen"},
-            {"name": "Tint", "dark": "0", "bright": "0", "why": "picture-enhancements", "source": "rtings", "menu": "seen"}
+            {"name": {"en": "Picture Mode", "it": "Modalità immagine"}, "dark": {"en": "(ISF) Expert (Dark Room)", "it": "(ISF) Esperto (Stanza buia)"}, "bright": {"en": "(ISF) Expert (Bright Room)", "it": "(ISF) Esperto (Stanza luminosa)"}, "why": "picture-mode", "source": "rtings", "menu": "official", "note": {"en": "The most accurate mode RTINGS found on this series. Filmmaker Mode is also there; we found no measurement comparing the two.", "it": "È la modalità più fedele che RTINGS ha trovato su questa serie. C'è anche FILMMAKER MODE, ma non abbiamo trovato misure che confrontino le due."}},
+            {"name": {"en": "Backlight", "it": "Retroilluminazione"}, "dark": {"en": "Lower it until white is comfortable", "it": "Abbassala finché il bianco è comodo da guardare"}, "bright": {"en": "Raise it as the room needs", "it": "Alzala quanto serve alla stanza"}, "why": "panel-brightness", "source": "rtings", "menu": {"en": "seen", "it": "official"}, "note": {"en": "The only brightness control to change with the light in the room.", "it": "È l'unica regolazione della luminosità da cambiare con la luce della stanza."}},
+            {"name": {"en": "Contrast", "it": "Contrasto"}, "dark": "80", "bright": "80", "why": "contrast", "source": "rtings", "menu": {"en": "seen", "it": "official"}},
+            {"name": {"en": "Brightness", "it": "Luminosità"}, "dark": "50", "bright": "50", "why": "brightness-black-point", "source": "rtings", "menu": {"en": "seen", "it": "official"}, "note": {"en": "This is the black level, not the light of the screen.", "it": "Regola il livello del nero, non la luce dello schermo."}},
+            {"name": {"en": "Sharpness", "it": "Nitidezza"}, "dark": "10", "bright": "10", "why": "sharpness", "source": "rtings", "menu": {"en": "seen", "it": "official"}},
+            {"name": {"en": "Colour", "it": "Colore"}, "dark": "50", "bright": "50", "why": "picture-enhancements", "source": "rtings", "menu": {"en": "seen", "it": "official"}},
+            {"name": {"en": "Tint", "it": "Tinta"}, "dark": "0", "bright": "0", "why": "picture-enhancements", "source": "rtings", "menu": {"en": "seen", "it": "official"}}
           ]
         },
         {
-          "path": ["Picture", "Picture Mode Settings", "Advanced Controls"],
-          "intro": "LG also calls this screen *Expert Control*, depending on the mode.",
+          "path": [{"en": "Picture", "it": "Immagine"}, {"en": "Picture Mode Settings", "it": "Impostazioni Modalità immagine"}, {"en": "Advanced Controls", "it": "Controlli avanzati"}],
+          "intro": {"en": "LG also calls this screen *Expert Control*, depending on the mode.", "it": "In inglese LG chiama questa schermata anche *Expert Control*, secondo la modalità."},
           "settings": [
-            {"name": "Dynamic Contrast", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "rtings", "menu": "seen"},
-            {"name": "Dynamic Colour", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "guide", "menu": "seen"},
-            {"name": "Colour Gamut", "dark": "Auto", "bright": "Auto", "why": "picture-enhancements", "source": "rtings", "menu": "seen"},
-            {"name": "Super Resolution", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "rtings", "menu": "seen"},
-            {"name": "Gamma", "dark": "2.4 or BT.1886 if offered, otherwise 2.2", "bright": "2.2", "why": "gamma", "source": "guide", "menu": "seen", "note": "RTINGS used 2.2. In Standard mode the options have names such as High1 instead of numbers."}
+            {"name": {"en": "Dynamic Contrast", "it": "Contrasto dinamico"}, "dark": {"en": "Off", "it": "Disattiva"}, "bright": {"en": "Off", "it": "Disattiva"}, "why": "picture-enhancements", "source": "rtings", "menu": {"en": "seen", "it": "official"}},
+            {"name": {"en": "Dynamic Colour", "it": "Colore dinamico"}, "dark": {"en": "Off", "it": "Disattiva"}, "bright": {"en": "Off", "it": "Disattiva"}, "why": "picture-enhancements", "source": "guide", "menu": {"en": "seen", "it": "official"}},
+            {"name": {"en": "Colour Gamut", "it": "Gamma colore"}, "dark": "Auto", "bright": "Auto", "why": "picture-enhancements", "source": "rtings", "menu": {"en": "seen", "it": "official"}},
+            {"name": {"en": "Super Resolution", "it": "Ottima risoluzione"}, "dark": {"en": "Off", "it": "Disattiva"}, "bright": {"en": "Off", "it": "Disattiva"}, "why": "picture-enhancements", "source": "rtings", "menu": {"en": "seen", "it": "official"}},
+            {"name": "Gamma", "dark": "BT.1886", "bright": "2.2", "why": "gamma", "source": "lg_manual", "menu": "official", "note": {"en": "The Expert and Cinema modes offer 1.9, 2.2, 2.4 and BT.1886. BT.1886 keeps more shadow detail than 2.4 on a TV whose blacks glow. In Standard mode the names are different, such as High1. RTINGS used 2.2.", "it": "Le modalità Esperto e Cinema offrono 1.9, 2.2, 2.4 e BT.1886. Su una TV con i neri un po' grigi, BT.1886 conserva più dettagli nelle ombre di 2.4. In modalità Standard i nomi sono diversi, per esempio Medio. RTINGS ha usato 2.2."}}
           ]
         },
         {
-          "path": ["Picture", "Picture Mode Settings", "Advanced Controls", "White Balance"],
-          "intro": "In the Expert modes the color temperature is here. In Standard mode it is a slider in Picture Mode Settings instead.",
+          "path": [{"en": "Picture", "it": "Immagine"}, {"en": "Picture Mode Settings", "it": "Impostazioni Modalità immagine"}, {"en": "Advanced Controls", "it": "Controlli avanzati"}, {"en": "White Balance", "it": "Bilanciamento del bianco"}],
+          "intro": {"en": "In the Expert modes the color temperature is here. In Standard mode it is a slider in Picture Mode Settings instead.", "it": "Nelle modalità Esperto la temperatura colore è qui. In modalità Standard è invece un cursore in Impostazioni Modalità immagine."},
           "settings": [
-            {"name": "Colour Temperature", "dark": "Warm 2", "bright": "Warm 2", "why": "color-temperature", "source": "rtings", "menu": "seen", "note": "The menu writes it Warm2."},
-            {"name": "Red, Green, Blue", "dark": "Leave at 0", "bright": "Leave at 0", "why": "color-temperature", "source": "guide", "menu": "seen", "note": "Change them only if you measure the screen, for example with a phone app. Never copy another TV's numbers: every panel is different."}
+            {"name": {"en": "Colour Temperature", "it": "Temp. col."}, "dark": {"en": "Warm 2", "it": "Caldo 2"}, "bright": {"en": "Warm 2", "it": "Caldo 2"}, "why": "color-temperature", "source": "rtings", "menu": {"en": "seen", "it": "official"}, "note": {"en": "The menu writes it Warm2.", "it": "Nel menu è scritto Caldo2."}},
+            {"name": {"en": "Red, Green, Blue", "it": "Rosso, Verde, Blu"}, "dark": {"en": "Leave at 0", "it": "Lascia a 0"}, "bright": {"en": "Leave at 0", "it": "Lascia a 0"}, "why": "color-temperature", "source": "guide", "menu": {"en": "seen", "it": "official"}, "note": {"en": "Change them only if you measure the screen, for example with a phone app. Never copy another TV's numbers: every panel is different.", "it": "Cambiali solo se misuri lo schermo, per esempio con un'app per il telefono. Non copiare mai i numeri di un'altra TV: ogni pannello è diverso."}}
           ]
         },
         {
-          "path": ["Picture", "Picture Mode Settings", "Advanced Controls", "Colour Management System"],
+          "path": [{"en": "Picture", "it": "Immagine"}, {"en": "Picture Mode Settings", "it": "Impostazioni Modalità immagine"}, {"en": "Advanced Controls", "it": "Controlli avanzati"}, {"en": "Colour Management System", "it": "Sistema di gestione colori"}],
           "settings": [
-            {"name": "Saturation, Tint, Luminance", "dark": "Leave at 0", "bright": "Leave at 0", "why": "color-temperature", "source": "guide", "menu": "seen", "note": "One set for each color. Like the white balance, only for people who measure the screen."}
+            {"name": {"en": "Saturation, Tint, Luminance", "it": "Saturazione, Tinta, Luminanza"}, "dark": {"en": "Leave at 0", "it": "Lascia a 0"}, "bright": {"en": "Leave at 0", "it": "Lascia a 0"}, "why": "color-temperature", "source": "guide", "menu": {"en": "seen", "it": "official"}, "note": {"en": "One set for each color. Like the white balance, only for people who measure the screen.", "it": "Ce n'è una serie per ogni colore. Come il bilanciamento del bianco, servono solo a chi misura lo schermo."}}
           ]
         },
         {
-          "path": ["Picture", "Picture Mode Settings", "Picture Options"],
+          "path": [{"en": "Picture", "it": "Immagine"}, {"en": "Picture Mode Settings", "it": "Impostazioni Modalità immagine"}, {"en": "Picture Options", "it": "Opzioni immagini"}],
           "settings": [
-            {"name": "Noise Reduction", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "filmmaker", "menu": "seen", "note": "Low can help with old or poor recordings."},
-            {"name": "MPEG Noise Reduction", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "filmmaker", "menu": "seen"},
-            {"name": "Smooth Gradation", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "guide", "menu": "seen", "note": "Low if you see steps in skies and fog."},
-            {"name": "Black Level", "dark": "Auto", "bright": "Auto", "why": "hdmi-black-level-range", "source": "guide", "menu": "seen"},
-            {"name": "Real Cinema", "dark": "On", "bright": "On", "why": "match-frame-rate-and-dynamic-range", "source": "rtings", "menu": "seen", "note": "Shows 24-frame films evenly, without inventing frames."},
-            {"name": "Motion Eye Care", "dark": "Off", "bright": "Off", "why": "energy-saving-and-light-sensor", "source": "guide", "menu": "seen", "note": "It changes the brightness by itself, following the picture."},
-            {"name": "TruMotion", "dark": "Off", "bright": "Off", "why": "motion-interpolation", "source": "rtings", "menu": "seen", "note": "Sport: try User and raise De-Judder to taste."}
+            {"name": {"en": "Noise Reduction", "it": "Riduzione rumore"}, "dark": {"en": "Off", "it": "Disattiva"}, "bright": {"en": "Off", "it": "Disattiva"}, "why": "picture-enhancements", "source": "filmmaker", "menu": {"en": "seen", "it": "official"}, "note": {"en": "Low can help with old or poor recordings.", "it": "Basso può aiutare con registrazioni vecchie o rovinate."}},
+            {"name": {"en": "MPEG Noise Reduction", "it": "Riduzione rumore MPEG"}, "dark": {"en": "Off", "it": "Disattiva"}, "bright": {"en": "Off", "it": "Disattiva"}, "why": "picture-enhancements", "source": "filmmaker", "menu": {"en": "seen", "it": "official"}},
+            {"name": {"en": "Smooth Gradation", "it": "Gradazione cromatica"}, "dark": {"en": "Off", "it": "Disattiva"}, "bright": {"en": "Off", "it": "Disattiva"}, "why": "picture-enhancements", "source": "guide", "menu": {"en": "seen", "it": "official"}, "note": {"en": "Low if you see steps in skies and fog.", "it": "Prova Basso se vedi dei gradini nel cielo e nella nebbia."}},
+            {"name": {"en": "Black Level", "it": "Livello nero"}, "dark": "Auto", "bright": "Auto", "why": "hdmi-black-level-range", "source": "guide", "menu": {"en": "seen", "it": "official"}},
+            {"name": {"en": "Real Cinema", "it": "Cinema reale"}, "dark": {"en": "On", "it": "Attiva"}, "bright": {"en": "On", "it": "Attiva"}, "why": "match-frame-rate-and-dynamic-range", "source": "rtings", "menu": {"en": "seen", "it": "official"}, "note": {"en": "Shows 24-frame films evenly, without inventing frames.", "it": "Mostra i film a 24 fotogrammi con un ritmo regolare, senza inventare fotogrammi."}},
+            {"name": "Motion Eye Care", "dark": {"en": "Off", "it": "Disattiva"}, "bright": {"en": "Off", "it": "Disattiva"}, "why": "energy-saving-and-light-sensor", "source": "guide", "menu": {"en": "seen", "it": "official"}, "note": {"en": "It changes the brightness by itself, following the picture.", "it": "Cambia la luminosità da sola, seguendo l'immagine."}},
+            {"name": "TruMotion", "dark": {"en": "Off", "it": "Disattiva"}, "bright": {"en": "Off", "it": "Disattiva"}, "why": "motion-interpolation", "source": "rtings", "menu": {"en": "seen", "it": "official"}, "note": {"en": "Sport: try User and raise De-Judder to taste.", "it": "Per lo sport prova Utente e alza De-Judder a piacere."}}
           ]
         },
         {
-          "path": ["Picture", "Additional Settings"],
+          "path": [{"en": "Picture", "it": "Immagine"}, {"en": "Additional Settings", "it": "Impostazioni Aggiuntive"}],
           "settings": [
-            {"name": "Eye Comfort Mode", "dark": "Off", "bright": "Off", "why": "color-temperature", "source": "rtings", "menu": "seen", "note": "It tints the whole picture towards yellow."},
-            {"name": "FILMMAKER MODE Auto Change", "dark": "Off", "bright": "Off", "why": "picture-mode", "source": "guide", "menu": "seen", "note": "Leave it off to stay in the Expert mode you have just set."}
+            {"name": {"en": "Eye Comfort Mode", "it": "Modalità Eye Comfort"}, "dark": {"en": "Off", "it": "Disattiva"}, "bright": {"en": "Off", "it": "Disattiva"}, "why": "color-temperature", "source": "rtings", "menu": {"en": "seen", "it": "official"}, "note": {"en": "It tints the whole picture towards yellow.", "it": "Tinge di giallo tutta l'immagine."}},
+            {"name": {"en": "FILMMAKER MODE Auto Change", "it": "Modifica Automatica FILMMAKER MODE"}, "dark": {"en": "Off", "it": "Disattiva"}, "bright": {"en": "Off", "it": "Disattiva"}, "why": "picture-mode", "source": "guide", "menu": {"en": "seen", "it": "official"}, "note": {"en": "Leave it off to stay in the Expert mode you have just set.", "it": "Lasciala disattivata per restare nella modalità Esperto che hai appena regolato."}}
           ]
         },
         {
-          "path": ["Energy Saving"],
-          "intro": "We have seen this menu on the TV, but not the path that leads to it: look in the Picture menu.",
+          "path": [{"en": "Picture", "it": "Immagine"}],
+          "intro": {"en": "Check this last: LG says that changing the picture mode can also change Energy Saving and Motion Eye Care.", "it": "Controllalo alla fine: LG avverte che cambiare la modalità immagine può cambiare anche Risparmio energetico e Motion Eye Care."},
           "settings": [
-            {"name": "Energy Saving", "dark": "Off", "bright": "Off", "why": "energy-saving-and-light-sensor", "source": "rtings", "menu": "seen", "note": "The other options are Auto, Minimum, Medium, Maximum and Screen Off."}
+            {"name": {"en": "Energy Saving", "it": "Risparmio energetico"}, "dark": {"en": "Off", "it": "Disattiva"}, "bright": {"en": "Off", "it": "Disattiva"}, "why": "energy-saving-and-light-sensor", "source": "rtings", "menu": {"en": "seen", "it": "official"}, "note": {"en": "With Auto or Maximum you may not be able to change Backlight.", "it": "Con Auto o Massimo potresti non riuscire a regolare Retroilluminazione."}}
           ]
         }
       ]
     },
     {
       "content": "hdr",
-      "title": "HDR: 4K films and series marked HDR",
-      "intro": "Start an HDR film first: the TV keeps separate values for HDR and changes them by itself, for example Backlight goes to 100. We have not seen these HDR menus on a real TV yet.",
+      "title": {"en": "HDR: 4K films and series marked HDR", "it": "HDR: film e serie in 4K con la scritta HDR"},
+      "intro": {"en": "Start an HDR film first: the TV keeps separate values for HDR and changes them by itself, for example Backlight goes to 100. The names below come from LG's user guide; we have not seen them on a real TV yet.", "it": "Avvia prima un film HDR: la TV tiene valori separati per l'HDR e li cambia da sola, per esempio porta Retroilluminazione a 100. I nomi qui sotto vengono dalla guida utente LG: non li abbiamo ancora visti su una TV vera."},
       "screens": [
         {
-          "path": ["Picture", "Picture Mode Settings"],
+          "path": [{"en": "Picture", "it": "Immagine"}, {"en": "Picture Mode Settings", "it": "Impostazioni Modalità immagine"}],
           "settings": [
-            {"name": "Picture Mode", "dark": "Filmmaker or Cinema", "bright": "Filmmaker or Cinema", "why": "picture-mode", "source": "guide", "menu": "unconfirmed", "note": "If HDR is too dark for you, RTINGS suggests Vivid: much brighter, but less faithful."},
-            {"name": "Backlight, Contrast and the other values", "dark": "Leave the HDR defaults", "bright": "Leave the HDR defaults", "why": "hdr-tone-mapping", "source": "rtings", "menu": "unconfirmed"},
-            {"name": "TruMotion", "dark": "Off", "bright": "Off", "why": "motion-interpolation", "source": "guide", "menu": "unconfirmed"},
-            {"name": "Real Cinema", "dark": "On", "bright": "On", "why": "match-frame-rate-and-dynamic-range", "source": "rtings", "menu": "unconfirmed"}
+            {"name": {"en": "Picture Mode", "it": "Modalità immagine"}, "dark": {"en": "FILMMAKER MODE or Cinema", "it": "FILMMAKER MODE o Cinema"}, "bright": {"en": "Cinema Home", "it": "Home cinema"}, "why": "picture-mode", "source": "lg_manual", "menu": "official", "note": {"en": "The Expert modes do not exist in HDR. LG describes Cinema Home as brighter than Cinema. If HDR is still too dark, RTINGS suggests Vivid: much brighter, but less faithful.", "it": "In HDR le modalità Esperto non ci sono. LG descrive Home cinema come più luminosa di Cinema. Se l'HDR è ancora troppo scuro, RTINGS consiglia la modalità Vivid, che la guida italiana chiama Nitidezza: molto più luminosa, ma meno fedele."}},
+            {"name": {"en": "Backlight, Contrast and the other values", "it": "Retroilluminazione, Contrasto e gli altri valori"}, "dark": {"en": "Leave the HDR defaults", "it": "Lascia i valori HDR di fabbrica"}, "bright": {"en": "Leave the HDR defaults", "it": "Lascia i valori HDR di fabbrica"}, "why": "hdr-tone-mapping", "source": "rtings", "menu": "official"}
           ]
         },
         {
-          "path": ["Picture", "Additional Settings"],
+          "path": [{"en": "Picture", "it": "Immagine"}, {"en": "Picture Mode Settings", "it": "Impostazioni Modalità immagine"}, {"en": "Advanced Controls", "it": "Controlli avanzati"}],
           "settings": [
-            {"name": "HDMI Ultra HD Deep Colour", "dark": "On for the HDMI port of your player or console", "bright": "On for the HDMI port of your player or console", "why": "enhanced-hdmi-format", "source": "rtings", "menu": "seen", "note": "Needed for HDR from an external device. If an old device shows no picture, turn it off for that port."}
+            {"name": {"en": "Dynamic Tone Mapping", "it": "Mappatura dei toni dinamica"}, "dark": {"en": "Off", "it": "Disattiva"}, "bright": {"en": "On if the film looks too dark", "it": "Attiva se il film sembra troppo scuro"}, "why": "hdr-tone-mapping", "source": "lg_manual", "menu": "official", "note": {"en": "On is brighter, but the TV changes the film scene by scene.", "it": "Se è attiva l'immagine è più luminosa, ma la TV modifica il film scena per scena."}}
+          ]
+        },
+        {
+          "path": [{"en": "Picture", "it": "Immagine"}, {"en": "Picture Mode Settings", "it": "Impostazioni Modalità immagine"}, {"en": "Picture Options", "it": "Opzioni immagini"}],
+          "settings": [
+            {"name": {"en": "Real Cinema", "it": "Cinema reale"}, "dark": {"en": "On", "it": "Attiva"}, "bright": {"en": "On", "it": "Attiva"}, "why": "match-frame-rate-and-dynamic-range", "source": "rtings", "menu": "official"},
+            {"name": "TruMotion", "dark": {"en": "Off", "it": "Disattiva"}, "bright": {"en": "Off", "it": "Disattiva"}, "why": "motion-interpolation", "source": "guide", "menu": "official"}
+          ]
+        },
+        {
+          "path": [{"en": "Picture", "it": "Immagine"}, {"en": "Additional Settings", "it": "Impostazioni Aggiuntive"}],
+          "settings": [
+            {"name": {"en": "HDMI Ultra HD Deep Colour", "it": "HDMI ULTRA HD Deep Colour"}, "dark": {"en": "On for the HDMI port of your player or console", "it": "Attiva per la porta HDMI del lettore o della console"}, "bright": {"en": "On for the HDMI port of your player or console", "it": "Attiva per la porta HDMI del lettore o della console"}, "why": "enhanced-hdmi-format", "source": "rtings", "menu": {"en": "seen", "it": "official"}, "note": {"en": "Needed for HDR from an external device. If an old device shows no picture, turn it off for that port.", "it": "Serve per l'HDR da un apparecchio esterno. Se un vecchio apparecchio non mostra l'immagine, disattivalo per quella porta."}}
           ]
         }
       ]
     }
   ],
   "notes": [
-    "**Use the same values everywhere.** When you finish, choose *Apply to all inputs* at the bottom of Picture Mode Settings. *Reset*, just below, brings the current picture mode back to its factory values.",
-    "**The values come from the American version** of this TV (UN7300), tested by RTINGS in January 2021. The menu names come from a European one. We assume the values suit both; check black level and sharpness with [test patterns](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).",
-    "**Films at 24 frames per second.** RTINGS found that Real Cinema shows them evenly when the source sends 24p. LG lists the European model at 50 Hz and we have not confirmed that it does the same. ❓",
-    "**Grey blacks at night are the panel, not your settings.** A dim, neutral light behind the TV makes them less visible ([why](../wiki/03-color.md#the-reference-viewing-environment)).",
-    "**Dialogue hard to hear?** The TV has two small speakers facing down. Try the *Clear Voice* sound mode, or a soundbar ([more](../wiki/06-audio.md#why-dialogue-is-hard-to-understand))."
+    {"en": "**Use the same values everywhere.** When you finish, choose *Apply to all inputs* at the bottom of Picture Mode Settings. *Reset*, just below, brings the current picture mode back to its factory values.", "it": "**Usa gli stessi valori ovunque.** Alla fine scegli *Applicare a tutti gli ingressi* in fondo a Impostazioni Modalità immagine. *Ripristina*, subito sotto, riporta la modalità ai valori di fabbrica."},
+    {"en": "**The values come from the American version** of this TV (UN7300), tested by RTINGS in January 2021. The menu names come from a European one. We assume the values suit both; check black level and sharpness with [test patterns](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).", "it": "**I valori vengono dalla versione americana** di questa TV (UN7300), provata da RTINGS a gennaio 2021. I nomi inglesi dei menu vengono da una TV europea, quelli italiani dalla guida utente LG. Pensiamo che i valori valgano per tutte e due: controlla livello del nero e nitidezza con le [immagini di prova](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness)."},
+    {"en": "**Films at 24 frames per second.** RTINGS found that Real Cinema shows them evenly when the source sends 24p. LG lists the European model at 50 Hz and we have not confirmed that it does the same. ❓", "it": "**Film a 24 fotogrammi al secondo.** RTINGS ha visto che Real Cinema (Cinema reale) li mostra con un ritmo regolare quando la sorgente invia 24p. Per il modello europeo LG indica 50 Hz e non abbiamo confermato che faccia lo stesso. ❓"},
+    {"en": "**Gray blacks at night are the panel, not your settings.** A dim, neutral light behind the TV makes them less visible ([why](../wiki/03-color.md#the-reference-viewing-environment)).", "it": "**I neri grigi di sera dipendono dal pannello, non dalle impostazioni.** Una luce debole e neutra dietro la TV li rende meno visibili ([perché](../wiki/03-color.md#the-reference-viewing-environment))."},
+    {"en": "**Dialogue hard to hear?** The TV has two small speakers facing down. Try the *Clear Voice* sound mode, or a soundbar ([more](../wiki/06-audio.md#why-dialogue-is-hard-to-understand)).", "it": "**Dialoghi difficili da capire?** La TV ha due piccoli altoparlanti rivolti in basso. Prova la modalità audio *Clear Voice*, oppure una soundbar ([approfondisci](../wiki/06-audio.md#why-dialogue-is-hard-to-understand))."}
   ]
 }

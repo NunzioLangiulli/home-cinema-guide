@@ -1,0 +1,55 @@
+# Italian version of the site: same settings as mkdocs.yml, Italian pages (it/) and names.
+INHERIT: mkdocs.yml
+site_name: Guida Home Cinema
+site_description: Impostazioni di immagine e suono della TV per guardare film a casa, con una fonte per ogni affermazione.
+site_url: https://nunziolangiulli.github.io/home-cinema-guide/it/
+docs_dir: site_src_it
+
+theme:
+  language: it
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Passa al tema scuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Passa al tema chiaro
+
+extra:
+  alternate:
+    - {name: English, link: ../, lang: en}
+    - {name: Italiano, link: ./, lang: it}
+
+nav:
+  - Home: README.md
+  - Trova la tua TV: tvs/README.md
+  - Guida rapida (ogni TV): QUICK-START.md
+  - Quali passaggi ti servono: settings/decision-tree.md
+  - Impostazioni:
+      - Le impostazioni spiegate: settings/settings-explained.md
+      - Nomi per marca: settings/names-by-brand.md
+      - Lettori e box per lo streaming: settings/players.md
+  - Wiki:
+      - Glossario: wiki/00-glossary.md
+      - Il percorso dell'immagine: wiki/01-image-pipeline.md
+      - Fotogrammi e movimento: wiki/02-frame-rate-and-motion.md
+      - Colore: wiki/03-color.md
+      - HDR: wiki/04-hdr.md
+      - Formati e bande nere: wiki/05-aspect-ratios.md
+      - Audio: wiki/06-audio.md
+      - Privacy e ACR: wiki/07-privacy-acr.md
+      - Calibrazione: wiki/08-calibration.md
+      - Pannelli delle TV: wiki/09-tv-panels.md
+      - Stanza e distanza: wiki/10-room-and-distance.md
+      - Luoghi comuni alla prova: wiki/11-popular-claims.md
+  - Fonti:
+      - Bibliografia: sources/bibliography.md
+  - Contribuire: CONTRIBUTING.md

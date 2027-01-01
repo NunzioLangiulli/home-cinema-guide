@@ -45,10 +45,17 @@ theme:
   favicon: assets/favicon.svg
 
 extra_css:
-  - assets/stylesheets/extra.css?v=3  # bump v= when the stylesheet changes (browser cache)
+  - assets/stylesheets/extra.css?v=5  # bump v= when the stylesheet changes (browser cache)
 
 extra_javascript:
-  - assets/javascripts/tv.js?v=1  # bump v= when the script changes
+  - assets/javascripts/tv.js?v=2  # bump v= when a script changes
+  - assets/javascripts/charts.js?v=1
+  - assets/javascripts/language.js?v=1
+
+extra:
+  alternate:  # the language menu; the Italian site is built by mkdocs.it.yml into it/
+    - {name: English, link: ./, lang: en}
+    - {name: Italiano, link: ./it/, lang: it}
 
 plugins:
   - search
@@ -80,6 +87,7 @@ nav:
   - Settings:
       - Settings explained: settings/settings-explained.md
       - Names by brand: settings/names-by-brand.md
+      - Players and streaming boxes: settings/players.md
   - Wiki:
       - Glossary: wiki/00-glossary.md
       - The image pipeline: wiki/01-image-pipeline.md
@@ -90,6 +98,9 @@ nav:
       - Audio: wiki/06-audio.md
       - Privacy and ACR: wiki/07-privacy-acr.md
       - Calibration: wiki/08-calibration.md
+      - TV panels: wiki/09-tv-panels.md
+      - Room and distance: wiki/10-room-and-distance.md
+      - Popular claims, checked: wiki/11-popular-claims.md
   - Sources:
       - Bibliography: sources/bibliography.md
   - Contributing: CONTRIBUTING.md

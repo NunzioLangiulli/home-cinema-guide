@@ -405,3 +405,29 @@
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
+
+/* ---------- Charts (assets/charts, drawn by tools/build_charts.py) ----- */
+.md-typeset img[src*="assets/charts/"],
+.md-typeset svg.hc-chart {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  margin: 1.2em 0;
+  border-radius: 12px;
+  box-shadow: 0 0 0 1px var(--hc-glass-border);
+}
+/* The page's own light/dark button wins over the system setting. */
+[data-md-color-scheme] .hc-chart {
+  --c-bg: #ffffff; --c-ink: #17233a; --c-mute: #56627a; --c-grid: #dde3ec;
+  --c-1: #2075d6; --c-2: #f47230; --c-3: #00b894;
+}
+@media screen {
+  [data-md-color-scheme="slate"] .hc-chart {
+    --c-bg: #10131b; --c-ink: #eceef5; --c-mute: #a3abbd; --c-grid: #2a3040;
+    --c-1: #2675d8; --c-2: #e76624; --c-3: #00a888;
+  }
+}
+@media print {
+  .md-typeset svg.hc-chart, .md-typeset img[src*="assets/charts/"] { break-inside: avoid; max-width: 440px; }
+}

@@ -1,0 +1,161 @@
+{
+  "slug": "hisense-u8q-2025",
+  "brand": "Hisense",
+  "series": "U8Q",
+  "year": 2025,
+  "models": ["55U8Q", "65U8Q", "75U8Q"],
+  "match": ["HISENSEU8Q", "85U8Q", "100U8Q"],
+  "exclude": ["U8QG", "U8QF"],
+  "checked": "2026-12-30",
+  "facts": [
+    {"label": {"en": "Screen", "it": "Schermo"}, "value": {"en": "4K LCD with quantum dots. The panel changes with the size: Hisense gives a contrast of 5000:1 at 65 inches and 2000:1 at 55 and 75", "it": "LCD 4K con quantum dot. Il pannello cambia con il formato: Hisense dichiara un contrasto di 5000:1 sul 65 pollici e di 2000:1 su 55 e 75"}, "source": "hisense65"},
+    {"label": {"en": "Backlight", "it": "Retroilluminazione"}, "value": {"en": "MiniLED: 1092, 2048, 2880, 3168 and 6144 zones at 55, 65, 75, 85 and 100 inches", "it": "MiniLED: 1092, 2048, 2880, 3168 e 6144 zone su 55, 65, 75, 85 e 100 pollici"}, "source": "fp_review"},
+    {"label": {"en": "Refresh rate", "it": "Frequenza"}, "value": "165 Hz", "source": "hisense65"},
+    {"label": "HDR", "value": {"en": "HDR10, HLG, HDR10+ and Dolby Vision IQ", "it": "HDR10, HLG, HDR10+ e Dolby Vision IQ"}, "source": "hisense65"},
+    {"label": {"en": "HDR brightness", "it": "Luminosità in HDR"}, "value": {"en": "Over 4000 nits on 10 % of the screen, about 2000 on 1 %", "it": "Oltre 4000 nit sul 10 % dello schermo, circa 2000 sull'1 %"}, "source": "fp_review"},
+    {"label": {"en": "Sound", "it": "Audio"}, "value": {"en": "4.1.2 channels", "it": "4.1.2 canali"}, "source": "fp_review"},
+    {"label": {"en": "System", "it": "Sistema"}, "value": "VIDAA", "source": "fp_review"}
+  ],
+  "sources": {
+    "fp_review": {"title": {"en": "FlatpanelsHD review", "it": "Recensione di FlatpanelsHD"}, "url": "https://www.flatpanelshd.com/review.php?subaction=showfull&id=1759478065"},
+    "fp_settings": {"title": {"en": "FlatpanelsHD settings", "it": "Impostazioni di FlatpanelsHD"}, "url": "https://www.flatpanelshd.com/guide.php?subaction=showfull&id=1439471411"},
+    "rtings": {"title": {"en": "RTINGS (American version)", "it": "RTINGS (versione americana)"}, "url": "https://www.rtings.com/tv/reviews/hisense/u8qg/settings"},
+    "hisense65": {"title": {"en": "Hisense product page", "it": "Pagina prodotto Hisense"}, "url": "https://hisense.fr/produit/televiseurs/mini-led/TV-SET-65U8Q-HSN/p/000000000020016068"},
+    "hisense": {"title": {"en": "Hisense manual", "it": "Manuale Hisense"}, "url": "https://www.hisense.com.my/wp-content/uploads/2025/08/93041_9603VIDAA_U9_EUEMCO_E-Manual_eng_202502%E5%AE%8C%E6%95%B4%E6%9F%A5%E7%9C%8B%E7%89%88.pdf"}
+  },
+  "sections": [
+    {
+      "content": "sdr",
+      "title": {"en": "SDR: most films, series and TV", "it": "SDR: la maggior parte di film, serie e TV"},
+      "intro": {"en": "Play something that is **not** HDR, press the settings button on the remote and open **Settings › Picture**. Set the picture mode first: the other values belong to the mode you are in.", "it": "Fai partire qualcosa che **non** sia in HDR, premi il tasto delle impostazioni sul telecomando e apri **Settings › Picture** (Impostazioni › Immagine). Imposta per prima la modalità immagine: gli altri valori appartengono alla modalità in cui sei. I nomi sono in inglese: non abbiamo trovato il manuale Hisense con i nomi italiani di questi menu."},
+      "screens": [
+        {
+          "path": ["Picture"],
+          "settings": [
+            {"name": "Picture Mode", "dark": "FILMMAKER", "bright": "FILMMAKER", "why": "picture-mode", "source": "fp_review", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "The most accurate mode FlatpanelsHD measured. The TV arrives in Energy Saving, which is not accurate. Cinema is usable in a bright room.", "it": "La modalità più fedele misurata da FlatpanelsHD. La TV arriva in Energy Saving, che non è fedele. Cinema va bene in una stanza luminosa."}}
+          ]
+        },
+        {
+          "path": ["Picture", "Picture Mode Settings"],
+          "settings": [
+            {"name": "Backlight", "dark": {"en": "About 53, then to your comfort", "it": "Circa 53, poi a tuo piacere"}, "bright": {"en": "Raise it as the room needs", "it": "Alzala quanto serve alla stanza"}, "why": "panel-brightness", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "These settings gave about 120 nits on the TV FlatpanelsHD measured.", "it": "Con queste impostazioni la TV misurata da FlatpanelsHD dava circa 120 nit."}},
+            {"name": "Brightness", "dark": "50", "bright": "50", "why": "brightness-black-point", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "This is the black level, not the light of the screen.", "it": "È il livello del nero, non la luce dello schermo."}},
+            {"name": "Contrast", "dark": "48", "bright": "48", "why": "contrast", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Colour Saturation", "dark": "50", "bright": "50", "why": "picture-enhancements", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Sharpness", "dark": "0", "bright": "0", "why": "sharpness", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}}
+          ]
+        },
+        {
+          "path": ["Picture", "Picture Mode Settings", "Advanced Settings", "Brightness"],
+          "settings": [
+            {"name": "Local Dimming", "dark": "Low", "bright": {"en": "Low, or higher if you see no halos", "it": "Low, o di più se non vedi aloni"}, "why": "local-dimming", "source": "fp_review", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "FlatpanelsHD found the higher levels too aggressive. RTINGS used High on the American version.", "it": "Secondo FlatpanelsHD i livelli più alti sono troppo aggressivi. RTINGS ha usato High sulla versione americana."}},
+            {"name": "Peaking Brightness", "dark": "Off", "bright": "Off", "why": "local-dimming", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "Reviewers call it Peak Brightness.", "it": "Nelle recensioni si chiama Peak Brightness."}},
+            {"name": "AI Brightness Burst", "dark": "Off", "bright": "Off", "why": "local-dimming", "source": "fp_settings", "menu": "unconfirmed"},
+            {"name": "Automatic Light Sensor", "dark": "Off", "bright": "Off", "why": "energy-saving-and-light-sensor", "source": "fp_review", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "It is inside *Light Sensor settings*. It follows the light in the room. Keep *Automatic Colour Temperature* off too.", "it": "È dentro *Light Sensor settings*. Segue la luce della stanza. Tieni spenta anche *Automatic Colour Temperature*."}},
+            {"name": "Adaptive Contrast", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "HDMI Dynamic Range", "dark": "Auto", "bright": "Auto", "why": "hdmi-black-level-range", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Dark Detail", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "HDR Enhancer", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "It makes SDR films look like HDR, which nobody approved.", "it": "Fa sembrare HDR i film in SDR, ma nessuno li ha approvati così."}},
+            {"name": "Gamma Adjustment", "dark": "2.2", "bright": "2.0", "why": "gamma", "source": "fp_review", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "These numbers look wrong but are measured: on this TV 2.2 behaves like 2.4, and 2.0 like 2.2. BT.1886 comes out too dark.", "it": "I numeri sembrano sbagliati ma sono misurati: su questa TV 2.2 si comporta come 2.4, e 2.0 come 2.2. BT.1886 risulta troppo scuro."}}
+          ]
+        },
+        {
+          "path": ["Picture", "Picture Mode Settings", "Advanced Settings", "Colour"],
+          "settings": [
+            {"name": "Colour Temperature", "dark": "Warm 1", "bright": "Warm 1", "why": "color-temperature", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "RTINGS used Warm 2 for SDR on the American version.", "it": "RTINGS ha usato Warm 2 per l'SDR sulla versione americana."}},
+            {"name": "Colour Gamut", "dark": {"en": "Leave the Filmmaker value", "it": "Lascia il valore di Filmmaker"}, "bright": {"en": "Leave the Filmmaker value", "it": "Lascia il valore di Filmmaker"}, "why": "picture-enhancements", "source": "guide", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Dynamic Colour Enhancer", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "White Balance, Colour Tuner", "dark": {"en": "Leave as it is", "it": "Lascia com'è"}, "bright": {"en": "Leave as it is", "it": "Lascia com'è"}, "why": "color-temperature", "source": "guide", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "Never copy another TV's numbers: every panel is different. Change them only if you measure the screen.", "it": "Non copiare mai i numeri di un'altra TV: ogni pannello è diverso. Cambiali solo se misuri lo schermo."}},
+            {"name": "Low Blue Light", "dark": "Off", "bright": "Off", "why": "color-temperature", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "It tints the whole picture towards yellow.", "it": "Tinge di giallo tutta l'immagine."}}
+          ]
+        },
+        {
+          "path": ["Picture", "Picture Mode Settings", "Advanced Settings", "Clarity"],
+          "settings": [
+            {"name": "Noise Reduction", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "The lowest level can help with old or poor recordings.", "it": "Il livello più basso può aiutare con registrazioni vecchie o rovinate."}},
+            {"name": "Digital Noise Reduction", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Gradient", "dark": "Low", "bright": "Low", "why": "picture-enhancements", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "Low softens steps in skies and fog.", "it": "Low attenua i gradini di colore nei cieli e nella nebbia."}},
+            {"name": "Super Resolution", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}}
+          ]
+        },
+        {
+          "path": ["Picture", "Picture Mode Settings", "Advanced Settings", "Motion"],
+          "settings": [
+            {"name": "Ultra Smooth Motion", "dark": "Off", "bright": "Off", "why": "motion-interpolation", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "*Film* is the mild option FlatpanelsHD mentions if bright camera pans look jerky. Sport: raise it to taste.", "it": "*Film* è l'opzione leggera che FlatpanelsHD indica se le panoramiche luminose vanno a scatti. Per lo sport alzala a piacere."}},
+            {"name": "Clear Motion", "dark": "Off", "bright": "Off", "why": "motion-interpolation", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}}
+          ]
+        },
+        {
+          "path": ["Picture", "Picture Mode Settings", "Advanced Settings"],
+          "settings": [
+            {"name": "Overscan", "dark": "Off", "bright": "Off", "why": "overscan-and-aspect", "source": "guide", "menu": {"en": "official", "it": "unconfirmed"}}
+          ]
+        },
+        {
+          "path": ["Picture", "Intelligent Mode Settings"],
+          "settings": [
+            {"name": "AI Picture Optimisation", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Content Type Auto Detection", "dark": "Off", "bright": "Off", "why": "picture-mode", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "Off keeps you in the mode you have just set. On lets the TV switch to Filmmaker by itself.", "it": "Con Off resti nella modalità che hai appena regolato. Con On la TV passa da sola a Filmmaker."}},
+            {"name": "AI Energy Mode", "dark": "Off", "bright": "Off", "why": "energy-saving-and-light-sensor", "source": "fp_settings", "menu": "unconfirmed"}
+          ]
+        },
+        {
+          "path": ["Picture"],
+          "settings": [
+            {"name": "Aspect Ratio", "dark": "Auto", "bright": "Auto", "why": "overscan-and-aspect", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}}
+          ]
+        }
+      ]
+    },
+    {
+      "content": "hdr",
+      "title": {"en": "HDR: 4K films and series marked HDR", "it": "HDR: film e serie in 4K con la scritta HDR"},
+      "intro": {"en": "Start an HDR film first: the TV keeps separate values for HDR and changes some of them by itself. What is not listed here stays as in the SDR list.", "it": "Fai partire prima un film in HDR: la TV tiene valori separati per l'HDR e ne cambia alcuni da sola. Quello che non trovi qui resta come nella lista SDR."},
+      "screens": [
+        {
+          "path": ["Picture"],
+          "settings": [
+            {"name": "Picture Mode (HDR10, HDR10+)", "dark": "FILMMAKER", "bright": "FILMMAKER", "why": "picture-mode", "source": "fp_review", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "RTINGS chose the same on the American version.", "it": "RTINGS ha scelto la stessa sulla versione americana."}},
+            {"name": "Picture Mode (Dolby Vision)", "dark": "Dolby Vision Dark", "bright": "Dolby Vision Dark", "why": "picture-mode", "source": "fp_review", "menu": "unconfirmed"}
+          ]
+        },
+        {
+          "path": ["Picture", "Picture Mode Settings"],
+          "settings": [
+            {"name": "Backlight", "dark": "100", "bright": "100", "why": "hdr-tone-mapping", "source": "rtings", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Brightness, Contrast", "dark": {"en": "Leave the HDR defaults", "it": "Lascia i valori HDR di fabbrica"}, "bright": {"en": "Leave the HDR defaults", "it": "Lascia i valori HDR di fabbrica"}, "why": "hdr-tone-mapping", "source": "guide", "menu": {"en": "official", "it": "unconfirmed"}}
+          ]
+        },
+        {
+          "path": ["Picture", "Picture Mode Settings", "Advanced Settings", "Brightness"],
+          "settings": [
+            {"name": "Local Dimming", "dark": "Low", "bright": {"en": "Low, or higher if you see no halos", "it": "Low, o di più se non vedi aloni"}, "why": "local-dimming", "source": "fp_review", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "Halos show most in dark HDR scenes.", "it": "Gli aloni si vedono soprattutto nelle scene HDR scure."}},
+            {"name": "Peaking Brightness", "dark": "High", "bright": "High", "why": "local-dimming", "source": "rtings", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Dynamic Tone Mapping", "dark": "Off", "bright": {"en": "On if the film looks too dark", "it": "On se il film sembra troppo scuro"}, "why": "hdr-tone-mapping", "source": "rtings", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "On is brighter, but the TV changes the film scene by scene.", "it": "Con On è più luminoso, ma la TV cambia il film scena per scena."}},
+            {"name": "Dark Detail", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "rtings", "menu": {"en": "official", "it": "unconfirmed"}}
+          ]
+        },
+        {
+          "path": ["Picture", "Picture Mode Settings", "Advanced Settings", "Colour"],
+          "settings": [
+            {"name": "Colour Temperature", "dark": "Warm 1", "bright": "Warm 1", "why": "color-temperature", "source": "rtings", "menu": {"en": "official", "it": "unconfirmed"}}
+          ]
+        },
+        {
+          "path": ["Connection", "HDMI & CEC"],
+          "intro": {"en": "Only for a player, console or streaming box. This menu is in Settings, outside Picture.", "it": "Serve solo per lettori, console o box per lo streaming. Questo menu è in Settings, fuori da Picture."},
+          "settings": [
+            {"name": "HDMI Format", "dark": {"en": "Enhanced Format, or Auto", "it": "Enhanced Format, oppure Auto"}, "bright": {"en": "Enhanced Format, or Auto", "it": "Enhanced Format, oppure Auto"}, "why": "enhanced-hdmi-format", "source": "hisense", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "If an old device shows no picture, choose Standard Format.", "it": "Se un vecchio apparecchio non mostra l'immagine, scegli Standard Format."}}
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {"en": "**Where the names come from.** The menu names come from Hisense's [English manual for these menus](https://www.hisense.com.my/wp-content/uploads/2025/08/93041_9603VIDAA_U9_EUEMCO_E-Manual_eng_202502%E5%AE%8C%E6%95%B4%E6%9F%A5%E7%9C%8B%E7%89%88.pdf) (VIDAA U9). The [manual Hisense publishes for the U8Q](https://partners.gorenje.com/fts/GetDigitDoc.aspx?sifra=20016068&jezik=fr&tipVsebine=1&docName=9655_u9_euauco_e-manual_fr.pdf), in French, lists the same items. The TV has it too: **Settings › Support › E-Manual**.", "it": "**Da dove vengono i nomi.** I nomi dei menu vengono dal [manuale inglese di Hisense per questi menu](https://www.hisense.com.my/wp-content/uploads/2025/08/93041_9603VIDAA_U9_EUEMCO_E-Manual_eng_202502%E5%AE%8C%E6%95%B4%E6%9F%A5%E7%9C%8B%E7%89%88.pdf) (VIDAA U9). Il [manuale che Hisense pubblica per la U8Q](https://partners.gorenje.com/fts/GetDigitDoc.aspx?sifra=20016068&jezik=fr&tipVsebine=1&docName=9655_u9_euauco_e-manual_fr.pdf), in francese, elenca le stesse voci. Lo trovi anche nella TV: **Settings › Support › E-Manual**. Lì i nomi sono nella lingua dei tuoi menu."},
+    {"en": "**Use the same values everywhere.** *Apply Picture Settings*, at the top of Picture Mode Settings, copies them to all sources. *Reset Current Mode* brings the picture mode back to its factory values.", "it": "**Usa gli stessi valori ovunque.** *Apply Picture Settings*, in cima a Picture Mode Settings, li copia su tutte le sorgenti. *Reset Current Mode* riporta la modalità immagine ai valori di fabbrica."},
+    {"en": "**U8Q is not U8QG or U8QF.** The U8QG is the American version, with Google TV and other menu names. The values marked RTINGS come from it. The U8QF is an older TV.", "it": "**U8Q non è U8QG né U8QF.** La U8QG è la versione americana, con Google TV e altri nomi nei menu. I valori con la fonte RTINGS vengono da quella. La U8QF è una TV più vecchia."},
+    {"en": "**Your panel may be different.** FlatpanelsHD tested the 65-inch and reports that the 55 and 75 can have an IPS-type panel, with grayer blacks at night. A dim, neutral light behind the TV helps ([why](../wiki/03-color.md#the-reference-viewing-environment)).", "it": "**Il tuo pannello può essere diverso.** FlatpanelsHD ha provato il 65 pollici e riferisce che il 55 e il 75 possono avere un pannello di tipo IPS, con neri più grigi di notte. Aiuta una luce neutra e debole dietro la TV ([perché](../wiki/03-color.md#the-reference-viewing-environment))."},
+    {"en": "**Values are a starting point.** Two TVs of the same series differ a little. Check black level and sharpness with [test patterns](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).", "it": "**I valori sono un punto di partenza.** Due TV della stessa serie sono un po' diverse. Controlla nero e nitidezza con le [immagini di prova](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness)."}
+  ]
+}

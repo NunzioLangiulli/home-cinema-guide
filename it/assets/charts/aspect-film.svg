@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="hc-chart" viewBox="0 0 480 568" width="480" height="568" role="img" aria-label="Un fotogramma IMAX è dieci volte il 35 mm. Negativo nella cinepresa, in scala. Numeri: area rispetto all&#x27;Academy">
+<style>
+.hc-chart{--c-bg:#ffffff;--c-ink:#17233a;--c-mute:#56627a;--c-grid:#dde3ec;--c-1:#2075d6;--c-2:#f47230;--c-3:#00b894;font-family:Inter,system-ui,"Segoe UI",Roboto,sans-serif}
+@media screen and (prefers-color-scheme:dark){.hc-chart{--c-bg:#10131b;--c-ink:#eceef5;--c-mute:#a3abbd;--c-grid:#2a3040;--c-1:#2675d8;--c-2:#e76624;--c-3:#00a888}}
+.hc-chart .bg{fill:var(--c-bg)}
+.hc-chart text{fill:var(--c-mute);font-size:12.5px}
+.hc-chart .title{fill:var(--c-ink);font-size:15px;font-weight:600}
+.hc-chart .ink{fill:var(--c-ink);font-weight:600}
+.hc-chart .clear{paint-order:stroke;stroke:var(--c-bg);stroke-width:4px;stroke-linejoin:round}
+.hc-chart .on1{fill:#ffffff;font-weight:600}
+.hc-chart .on2{fill:#1a1005;font-weight:600}
+.hc-chart .grid{stroke:var(--c-grid);stroke-width:1;fill:none}
+.hc-chart .line{stroke-width:2;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.hc-chart .hit{fill:transparent}
+.hc-chart .s1{stroke:var(--c-1)}.hc-chart .s2{stroke:var(--c-2)}.hc-chart .s3{stroke:var(--c-3)}
+.hc-chart .f1{fill:var(--c-1)}.hc-chart .f2{fill:var(--c-2)}.hc-chart .f3{fill:var(--c-3)}
+.hc-chart .outline{stroke:var(--c-mute);stroke-width:1.5;fill:none}
+.hc-chart .ink-dot{fill:var(--c-ink)}
+.hc-chart .soft1{fill:var(--c-1);opacity:.18}.hc-chart .soft2{fill:var(--c-2);opacity:.18}.hc-chart .soft3{fill:var(--c-3);opacity:.18}
+.hc-chart .panel{fill:var(--c-grid)}.hc-chart .black{fill:#000000}.hc-chart .white{fill:#ffffff}
+.hc-chart .dash{stroke-dasharray:5 4}
+.hc-chart .dot{stroke:var(--c-bg);stroke-width:2}
+</style>
+<rect class="bg" width="480" height="568" rx="12"/>
+<text x="18.0" y="28.0" class="title" text-anchor="start">Un fotogramma IMAX è dieci volte il 35 mm</text><text x="18.0" y="47.0" text-anchor="start">Negativo nella cinepresa, in scala. Numeri: area rispetto all&#x27;Academy</text>
+<g><title>22,0 × 16,0 mm: × 1 l'area di un fotogramma Academy</title><rect class="f1" x="18.0" y="103.3" width="88.0" height="64.0" rx="3"/><text x="62.0" y="139.8" class="on1" text-anchor="middle">× 1</text></g>
+<text x="18.0" y="185.3" class="ink" text-anchor="start">35 mm Academy</text>
+<text x="18.0" y="201.3" text-anchor="start">22,0 × 16,0 mm</text>
+<g><title>22,0 × 18,6 mm: × 1,2 l'area di un fotogramma Academy</title><rect class="f1" x="144.0" y="92.9" width="88.0" height="74.4" rx="3"/><text x="188.0" y="134.6" class="on1" text-anchor="middle">× 1,2</text></g>
+<text x="144.0" y="185.3" class="ink" text-anchor="start">35 mm scope</text>
+<text x="144.0" y="201.3" text-anchor="start">22,0 × 18,6 mm</text>
+<g><title>37,4 × 25,3 mm: × 2,7 l'area di un fotogramma Academy</title><rect class="f1" x="270.0" y="66.0" width="149.5" height="101.3" rx="3"/><text x="344.8" y="121.1" class="on1" text-anchor="middle">× 2,7</text></g>
+<text x="270.0" y="185.3" class="ink" text-anchor="start">VistaVision (35 mm)</text>
+<text x="270.0" y="201.3" text-anchor="start">37,4 × 25,3 mm</text>
+<g><title>52,5 × 23,0 mm: × 3,4 l'area di un fotogramma Academy</title><rect class="f1" x="18.0" y="225.3" width="209.9" height="92.0" rx="3"/><text x="123.0" y="275.8" class="on1" text-anchor="middle">× 3,4</text></g>
+<text x="241.9" y="255.3" class="ink" text-anchor="start">65 mm, 5 perforazioni</text>
+<text x="241.9" y="272.3" text-anchor="start">52,5 × 23,0 mm</text>
+<text x="241.9" y="289.3" text-anchor="start">Todd-AO, Ultra Panavision 70</text>
+<g><title>70,4 × 51,6 mm: × 10 l'area di un fotogramma Academy</title><rect class="f1" x="18.0" y="341.3" width="281.6" height="206.4" rx="3"/><text x="158.8" y="449.0" class="on1" text-anchor="middle">× 10</text></g>
+<text x="313.6" y="421.3" class="ink" text-anchor="start">IMAX 15/70</text>
+<text x="313.6" y="438.3" text-anchor="start">70,4 × 51,6 mm</text>
+<text x="313.6" y="455.3" text-anchor="start">pellicola 65 mm,</text>
+<text x="313.6" y="472.3" text-anchor="start">in orizzontale</text>
+</svg>

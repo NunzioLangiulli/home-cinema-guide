@@ -1,0 +1,138 @@
+{
+  "slug": "tcl-c7k-2025",
+  "brand": "TCL",
+  "series": "C7K",
+  "year": 2025,
+  "models": ["50C7K", "55C7K", "65C7K", "75C7K", "85C7K", "98C7K", "115C7K"],
+  "match": ["TCLC7K"],
+  "checked": "2026-12-30",
+  "facts": [
+    {"label": {"en": "Screen", "it": "Schermo"}, "value": {"en": "4K LCD with quantum dots, VA-type panel (HVA)", "it": "LCD 4K con quantum dot, pannello di tipo VA (HVA)"}, "source": "tcl_product"},
+    {"label": {"en": "Backlight", "it": "Retroilluminazione"}, "value": {"en": "MiniLED with local dimming, up to 2880 zones depending on the size", "it": "MiniLED con local dimming, fino a 2880 zone secondo il formato"}, "source": "fp_lineup"},
+    {"label": {"en": "Refresh rate", "it": "Frequenza"}, "value": "144 Hz", "source": "tcl_product"},
+    {"label": "HDR", "value": {"en": "HDR10, HLG, HDR10+ and Dolby Vision", "it": "HDR10, HLG, HDR10+ e Dolby Vision"}, "source": "tcl_product"},
+    {"label": {"en": "HDR brightness", "it": "Luminosità in HDR"}, "value": {"en": "2600 nits claimed by TCL, not a measurement", "it": "2600 nit dichiarati da TCL, non misurati"}, "source": "tcl_product"},
+    {"label": {"en": "System", "it": "Sistema"}, "value": "Google TV", "source": "tcl_product"}
+  ],
+  "sources": {
+    "avpasion": {"title": "AVPasión", "url": "https://www.avpasion.com/guia-mejores-ajustes-imagen-televisores-tcl-2025/"},
+    "rtings": {"title": {"en": "RTINGS (American version)", "it": "RTINGS (versione americana)"}, "url": "https://www.rtings.com/tv/reviews/tcl/qm7k/settings"},
+    "tcl_product": {"title": {"en": "TCL product page", "it": "Pagina prodotto TCL"}, "url": "https://www.tcl.com/it/it/tvs/55c7k"},
+    "fp_lineup": {"title": {"en": "FlatpanelsHD, TCL 2025 line-up", "it": "FlatpanelsHD, gamma TCL 2025"}, "url": "https://www.flatpanelshd.com/article.php?subaction=showfull&id=1750146301"}
+  },
+  "sections": [
+    {
+      "content": "sdr",
+      "title": {"en": "SDR: most films, series and TV", "it": "SDR: la maggior parte di film, serie e TV"},
+      "intro": {"en": "Play something that is **not** HDR, press the settings button (the gear) on the remote and choose **Picture**. Set the picture mode first: the other values belong to the mode you are in.", "it": "Fai partire qualcosa che **non** sia in HDR, premi il tasto delle impostazioni (l'ingranaggio) sul telecomando e scegli **Immagine**. Imposta per prima la modalità immagine: gli altri valori appartengono alla modalità in cui sei. Quasi tutti i nomi sono in inglese: non abbiamo trovato un documento TCL con i nomi italiani di questi menu."},
+      "screens": [
+        {
+          "path": [{"en": "Picture", "it": "Immagine"}],
+          "settings": [
+            {"name": "Picture Mode", "dark": "FILMMAKER MODE", "bright": "Movie", "why": "picture-mode", "source": "avpasion", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "AVPasión recommends Filmmaker. RTINGS found Movie the most accurate on the American version, in a moderately lit room.", "it": "AVPasión consiglia Filmmaker. RTINGS ha trovato Movie la più fedele sulla versione americana, in una stanza mediamente illuminata."}}
+          ]
+        },
+        {
+          "path": [{"en": "Picture", "it": "Immagine"}, "Brightness Settings"],
+          "settings": [
+            {"name": "Brightness", "dark": {"en": "About 20, then to your comfort", "it": "Circa 20, poi a tuo piacere"}, "bright": {"en": "Raise it as the room needs", "it": "Alzala quanto serve alla stanza"}, "why": "panel-brightness", "source": "avpasion", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "On the American version RTINGS measured about 200 nits at 22, in Movie with Peak Luminance on.", "it": "Sulla versione americana RTINGS ha misurato circa 200 nit a 22, in Movie con Peak Luminance attivo."}},
+            {"name": "Contrast", "dark": "90", "bright": "90", "why": "contrast", "source": "avpasion", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "RTINGS used 100.", "it": "RTINGS ha usato 100."}},
+            {"name": "Black Level", "dark": "50", "bright": "50", "why": "brightness-black-point", "source": "avpasion", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "This is the black level, not the light of the screen.", "it": "È il livello del nero, non la luce dello schermo."}},
+            {"name": "Gamma", "dark": "BT.1886", "bright": "2.2", "why": "gamma", "source": "avpasion", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "2.2 is the choice of RTINGS for a moderately lit room.", "it": "2.2 è la scelta di RTINGS per una stanza mediamente illuminata."}},
+            {"name": "Dynamic Contrast", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "avpasion", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Black Stretch", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "guide", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Local Dimming", "dark": "High", "bright": "High", "why": "local-dimming", "source": "avpasion", "menu": "unconfirmed", "note": {"en": "If halos around subtitles bother you, go down one level.", "it": "Se ti danno fastidio gli aloni intorno ai sottotitoli, scendi di un livello."}},
+            {"name": "Peak Luminance", "dark": "Off", "bright": "Off", "why": "local-dimming", "source": "avpasion", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Local Contrast", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "avpasion", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Dynamic Brightness", "dark": "Off", "bright": "Off", "why": "energy-saving-and-light-sensor", "source": "avpasion", "menu": {"en": "official", "it": "unconfirmed"}}
+          ]
+        },
+        {
+          "path": [{"en": "Picture", "it": "Immagine"}, "Color Settings"],
+          "intro": {"en": "With the menus in British English the TV may write *Colour*.", "it": "Se i menu sono in inglese britannico, la TV può scrivere *Colour*."},
+          "settings": [
+            {"name": "Color Saturation", "dark": "50", "bright": "50", "why": "picture-enhancements", "source": "avpasion", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Tint", "dark": "50", "bright": "50", "why": "picture-enhancements", "source": "avpasion", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Dynamic Color", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "avpasion", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Adaptive Color Temperature", "dark": "Off", "bright": "Off", "why": "color-temperature", "source": "guide", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Color Temperature", "dark": "Warm 5", "bright": "Warm 5", "why": "color-temperature", "source": "rtings", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "White Balance", "dark": {"en": "Leave as it is", "it": "Lascia com'è"}, "bright": {"en": "Leave as it is", "it": "Lascia com'è"}, "why": "color-temperature", "source": "guide", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "Never copy another TV's numbers: every panel is different. Change them only if you measure the screen.", "it": "Non copiare mai i numeri di un'altra TV: ogni pannello è diverso. Cambiali solo se misuri lo schermo."}},
+            {"name": "Color Space", "dark": "Auto", "bright": "Auto", "why": "picture-enhancements", "source": "avpasion", "menu": {"en": "official", "it": "unconfirmed"}}
+          ]
+        },
+        {
+          "path": [{"en": "Picture", "it": "Immagine"}, "Clarity Settings"],
+          "settings": [
+            {"name": "Sharpness", "dark": "0", "bright": "0", "why": "sharpness", "source": "rtings", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "AVPasión uses 3.", "it": "AVPasión usa 3."}},
+            {"name": "Digital Noise Reduction", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "avpasion", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Noise Reduction", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "avpasion", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "The lowest level can help with old or poor recordings.", "it": "Il livello più basso può aiutare con registrazioni vecchie o rovinate."}},
+            {"name": "Gradation Clear", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "avpasion", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "Use the lowest level if you see steps in skies and fog.", "it": "Usa il livello più basso se vedi gradini di colore nei cieli e nella nebbia."}},
+            {"name": "Super Resolution", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "guide", "menu": {"en": "official", "it": "unconfirmed"}}
+          ]
+        },
+        {
+          "path": [{"en": "Picture", "it": "Immagine"}, "Motion Settings"],
+          "settings": [
+            {"name": "Motion Clarity", "dark": "Off", "bright": "Off", "why": "motion-interpolation", "source": "rtings", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "RTINGS found that the American version shows 24-frame films evenly without it. Sport: turn it on and raise it to taste.", "it": "RTINGS ha verificato che la versione americana mostra bene i film a 24 fotogrammi anche senza. Per lo sport accendila e regolala a piacere."}},
+            {"name": "LED Motion Clear", "dark": "Off", "bright": "Off", "why": "motion-interpolation", "source": "avpasion", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "It flashes the backlight to make motion sharper, and makes the picture darker.", "it": "Fa lampeggiare la retroilluminazione per rendere più nitido il movimento, e scurisce l'immagine."}}
+          ]
+        },
+        {
+          "path": [{"en": "Picture", "it": "Immagine"}, {"en": "Eye Health Protection", "it": "Protezione della salute degli occhi"}],
+          "settings": [
+            {"name": "Adaptive Brightness", "dark": "Off", "bright": "Off", "why": "energy-saving-and-light-sensor", "source": "avpasion", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "It follows the light in the room. Turn it on only if you prefer automatic brightness to accuracy.", "it": "Segue la luce della stanza. Accendila solo se preferisci la luminosità automatica alla fedeltà."}},
+            {"name": {"en": "Blue Light Filter", "it": "Filtro per la Luce Blu"}, "dark": "Off", "bright": "Off", "why": "color-temperature", "source": "avpasion", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "It tints the whole picture towards yellow.", "it": "Tinge di giallo tutta l'immagine."}}
+          ]
+        },
+        {
+          "path": [{"en": "Picture", "it": "Immagine"}, "Screen Settings"],
+          "settings": [
+            {"name": "Aspect Ratio", "dark": "16:9", "bright": "16:9", "why": "overscan-and-aspect", "source": "guide", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Overscan", "dark": "Off", "bright": "Off", "why": "overscan-and-aspect", "source": "guide", "menu": {"en": "official", "it": "unconfirmed"}}
+          ]
+        }
+      ]
+    },
+    {
+      "content": "hdr",
+      "title": {"en": "HDR: 4K films and series marked HDR", "it": "HDR: film e serie in 4K con la scritta HDR"},
+      "intro": {"en": "Start an HDR film first: the TV keeps separate values for HDR and changes some of them by itself. What is not listed here stays as in the SDR list.", "it": "Fai partire prima un film in HDR: la TV tiene valori separati per l'HDR e ne cambia alcuni da sola. Quello che non trovi qui resta come nella lista SDR."},
+      "screens": [
+        {
+          "path": [{"en": "Picture", "it": "Immagine"}],
+          "settings": [
+            {"name": "Picture Mode (HDR10, HDR10+)", "dark": "Movie", "bright": "Movie", "why": "picture-mode", "source": "rtings", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "AVPasión, on the European version, chose the same.", "it": "AVPasión ha scelto la stessa sulla versione europea."}},
+            {"name": "Picture Mode (Dolby Vision)", "dark": {"en": "Dolby Vision Dark (or Filmmaker, after the 2026 update)", "it": "Dolby Vision Dark (o Filmmaker, dopo l'aggiornamento del 2026)"}, "bright": {"en": "Dolby Vision Dark (or Filmmaker, after the 2026 update)", "it": "Dolby Vision Dark (o Filmmaker, dopo l'aggiornamento del 2026)"}, "why": "picture-mode", "source": "avpasion", "menu": "unconfirmed"}
+          ]
+        },
+        {
+          "path": [{"en": "Picture", "it": "Immagine"}, "Brightness Settings"],
+          "settings": [
+            {"name": "Brightness", "dark": "100", "bright": "100", "why": "hdr-tone-mapping", "source": "rtings", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Contrast", "dark": "100", "bright": "100", "why": "hdr-tone-mapping", "source": "avpasion", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Black Level", "dark": "50", "bright": "50", "why": "brightness-black-point", "source": "rtings", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Gamma", "dark": "2.2", "bright": "2.2", "why": "hdr-tone-mapping", "source": "rtings", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Dynamic Tone Mapping", "dark": "Off", "bright": {"en": "Off; the lowest level if the film is too dark", "it": "Off; il livello più basso se il film è troppo scuro"}, "why": "hdr-tone-mapping", "source": "rtings", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Dynamic Contrast", "dark": "Off", "bright": "Off", "why": "picture-enhancements", "source": "rtings", "menu": {"en": "official", "it": "unconfirmed"}},
+            {"name": "Local Dimming", "dark": "High", "bright": "High", "why": "local-dimming", "source": "rtings", "menu": "unconfirmed", "note": {"en": "If halos around subtitles bother you, go down one level.", "it": "Se ti danno fastidio gli aloni intorno ai sottotitoli, scendi di un livello."}},
+            {"name": "Peak Luminance", "dark": "High Dynamic", "bright": "High Dynamic", "why": "local-dimming", "source": "rtings", "menu": {"en": "official", "it": "unconfirmed"}}
+          ]
+        },
+        {
+          "path": [{"en": "Settings of the HDMI input", "it": "Impostazioni dell'ingresso HDMI"}],
+          "intro": {"en": "Only for a player, console or streaming box. RTINGS names this setting but does not say where it is.", "it": "Serve solo per lettori, console o box per lo streaming. RTINGS cita questa voce ma non dice dove si trova."},
+          "settings": [
+            {"name": "HDMI Mode", "dark": {"en": "HDMI 2.1 or Auto", "it": "HDMI 2.1 o Auto"}, "bright": {"en": "HDMI 2.1 or Auto", "it": "HDMI 2.1 o Auto"}, "why": "enhanced-hdmi-format", "source": "rtings", "menu": "unconfirmed"}
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {"en": "**Where the names come from.** The menu names come from [TCL's guide to its Google TV menus](https://support.tcl.com/en_US/us-googletv-setup-configuration/tcl-google-tv-settings-and-user-manual-guide), based on the 2026 X11L. We have not seen these menus on a C7K; FlatpanelsHD lists the same names on the C8K, from the same year. The TV has its own manual too: open the **User Guide** app.", "it": "**Da dove vengono i nomi.** I nomi dei menu vengono dalla [guida di TCL ai menu dei suoi Google TV](https://support.tcl.com/en_US/us-googletv-setup-configuration/tcl-google-tv-settings-and-user-manual-guide), basata sulla X11L del 2026. Non abbiamo visto questi menu su una C7K; FlatpanelsHD riporta gli stessi nomi sulla C8K, dello stesso anno. Anche la TV ha un suo manuale: apri l'app **User Guide** (Guida per l'utente)."},
+    {"en": "**Use the same values everywhere.** *Apply All Picture Settings* copies them to every input; *Restore Defaults* brings the current picture mode back to its factory values.", "it": "**Usa gli stessi valori ovunque.** *Apply All Picture Settings* li copia su tutti gli ingressi; *Restore Defaults* riporta la modalità immagine in uso ai valori di fabbrica."},
+    {"en": "**Dolby Vision Dark or Filmmaker?** A TCL update of 2026 (v643) replaces *Dolby Vision Dark* with *Dolby Vision Filmmaker Mode* ([FlatpanelsHD](https://flatpanelshd.com/news.php?id=1779170232&subaction=showfull)). Use the one your TV shows.", "it": "**Dolby Vision Dark o Filmmaker?** Un aggiornamento TCL del 2026 (v643) sostituisce *Dolby Vision Dark* con *Dolby Vision Filmmaker Mode* ([FlatpanelsHD](https://flatpanelshd.com/news.php?id=1779170232&subaction=showfull)). Usa quella che trovi sulla tua TV."},
+    {"en": "**The American version is called QM7K.** The values marked RTINGS come from it. Those marked AVPasión come from a Spanish calibrator's guide for the C6K, C7K and C8K sold in Europe.", "it": "**La versione americana si chiama QM7K.** I valori con la fonte RTINGS vengono da quella. Quelli di AVPasión vengono dalla guida di un calibratore spagnolo per C6K, C7K e C8K vendute in Europa."},
+    {"en": "**Values are a starting point.** Two TVs of the same series differ a little. Check black level and sharpness with [test patterns](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).", "it": "**I valori sono un punto di partenza.** Due TV della stessa serie sono un po' diverse. Controlla nero e nitidezza con le [immagini di prova](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness)."}
+  ]
+}

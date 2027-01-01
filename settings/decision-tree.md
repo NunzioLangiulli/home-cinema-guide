@@ -1,14 +1,10 @@
 # Find your settings: a decision tree
 
-> Answer a few simple questions and follow the links. This page **does not add new advice**: every answer points to the section of the guide that explains what to set and why. If a summary here ever disagrees with the linked section, the linked section is right (and please [report it](../CONTRIBUTING.md)).
+> Seven short questions that tell you which steps apply to you. This page adds no new advice: each answer links to the section that explains what to set and why. If a summary here disagrees with the linked section, the section is right (please [tell us](../CONTRIBUTING.md)).
 
-Labels: ✅ verified · 🎬 reported · ⚠️ simplified · ❌ incorrect · ❓ unverified · 💬 opinion ([details](../README.md#how-to-read-the-reliability-labels)).
+**Is your TV in the list?** [Find your TV](../tvs/README.md) first: its page has the exact menu names. The questions below help with everything else.
 
-**How to use it.** Go through the questions in order. Questions 1–2 decide most of the picture; questions 3–6 add targeted steps; question 7 is sound. Whatever you answer, start with [Before you start](../QUICK-START.md#before-you-start-5-minutes): update the firmware, photograph your menus, and judge the TV in your usual light.
-
----
-
-**Is your TV in the list?** [Find your TV](../tvs/README.md) gives you a checklist with its own menu names; the questions below help with everything else.
+Go through the questions in order. The first two decide most of the picture. Whatever you answer, start with [Before you start](../QUICK-START.md#before-you-start-5-minutes).
 
 ---
 
@@ -16,52 +12,54 @@ Labels: ✅ verified · 🎬 reported · ⚠️ simplified · ❌ incorrect · �
 
 | If you have… | Do this | Details |
 |---|---|---|
-| **About 15 minutes**, no theory | The five most important settings, then check the source | [Level 1](../QUICK-START.md#level-1--the-five-things-that-matter-most-15-min), [Level 1b](../QUICK-START.md#level-1b--the-source-matters-as-much-as-the-tv) |
-| **About 45 minutes** and a few free test patterns | Black level, contrast, sharpness, color temperature, gamma, in that order | [Level 2](../QUICK-START.md#level-2--adjustments-with-test-patterns-45-min) |
-| **An evening** and a phone | White balance with a phone-camera app (the option this guide recommends for most people) | [Level 3](../QUICK-START.md#level-3--calibrating-white-balance-with-your-phone-one-evening), [Calibration](../wiki/08-calibration.md#in-short) |
-| **More**: you want measured precision | Colorimeter and software (free options exist) | [For enthusiasts who want to measure](../wiki/08-calibration.md#for-enthusiasts-who-want-to-measure) |
+| **About 15 minutes** | The five settings that matter most. If you use a box or a player, check that too | [Level 1](../QUICK-START.md#level-1--the-five-things-that-matter-most-15-min), [Level 1b](../QUICK-START.md#level-1b--the-source-matters-as-much-as-the-tv) |
+| **About 45 minutes more** and a USB stick | Black level, contrast, sharpness, color temperature and gamma, with our free test patterns | [Level 2](../QUICK-START.md#level-2--adjustments-with-test-patterns-45-min) |
+| **An evening** and a phone | White balance with a phone app | [Level 3](../QUICK-START.md#level-3--calibrating-white-balance-with-your-phone-one-evening), [Calibration](../wiki/08-calibration.md#in-short) |
+| **More**: you want to measure | A meter and software; free programs exist | [For enthusiasts](../wiki/08-calibration.md#for-enthusiasts-who-want-to-measure) |
 
-Each level builds on the one before: don't skip Level 1 to get to calibration ([recommended order](../wiki/08-calibration.md#recommended-order)).
+Each level builds on the one before. Don't skip Level 1 to get to calibration.
 
 ---
 
 ## 2. What is the room like when you watch?
 
-The guide distinguishes two cases: a **dark** room (the reference, like the grading suite where the film was approved) and a room **with light** (a justified deviation). There is no separate "dim" setting; if in doubt, try both on a film you know.
-
 | If the room is… | Do this | Details |
 |---|---|---|
-| **Dark** (evening, lights off) | Stay close to the reference: Filmmaker Mode, gamma **2.4 / BT.1886**, a dim neutral bias light behind the TV | [Gamma](settings-explained.md#gamma), [The room](../QUICK-START.md#level-2c--the-room), [Reference viewing environment](../wiki/03-color.md#the-reference-viewing-environment) |
-| **With light** (daytime, lamps on) | Keep Filmmaker Mode, **raise the panel light**, switch gamma to **2.2**, remove reflections. Don't fix it with saturation or dynamic contrast | [Panel brightness](settings-explained.md#panel-brightness), [Gamma](settings-explained.md#gamma), [Why Filmmaker Mode looks dark](../wiki/03-color.md#why-filmmaker-mode-looks-dark) |
+| **Dark** (evening, lights off) | Filmmaker Mode, low panel brightness, gamma **BT.1886 or 2.4**. If you like, a very dim, neutral light behind the TV | [Panel brightness](settings-explained.md#panel-brightness), [Gamma](settings-explained.md#gamma), [A light behind the TV](../wiki/10-room-and-distance.md#a-light-behind-the-tv) |
+| **With light** (daytime, lamps on) | Keep Filmmaker Mode, **raise the panel brightness**, choose gamma **2.2**, remove reflections. Don't use stronger colors or dynamic contrast instead | [Panel brightness](settings-explained.md#panel-brightness), [Gamma](settings-explained.md#gamma), [Light in the room](../wiki/10-room-and-distance.md#light-in-the-room) |
+| **Both**, on different days | Save the two versions in two picture modes, for example *Filmmaker* for the evening and *Cinema* for the day | [Picture mode](settings-explained.md#picture-mode) |
 
-✅ Why the bright-room path changes gamma and not colors: the UHD Alliance's ambient light compensation, approved by colorists, opens up the shadows with a gamma-only correction ([wiki](../wiki/03-color.md#why-filmmaker-mode-looks-dark)).
+✅ Why gamma and not colors: for HDR films in bright rooms, Hollywood colorists approved a correction that changes only the gamma ([more](../wiki/03-color.md#why-filmmaker-mode-looks-dark)).
 
-The room-light adjustments above are for **SDR**. For HDR, see question 3.
+These changes are for normal video (**SDR**). For HDR, see the next question.
 
 ---
 
 ## 3. What do you watch?
 
-Remember that **SDR, HDR10, HDR10+ and Dolby Vision have separate settings memories**: adjust each one while content in that format is playing ([Before you start, point 4](../QUICK-START.md#before-you-start-5-minutes)).
+Your TV keeps separate settings for SDR, HDR10, HDR10+ and Dolby Vision. Change each one while that kind of film is playing. A badge on the screen tells you which it is.
 
 | If you watch… | Do this | Details |
 |---|---|---|
-| **SDR** (most TV, many streams, Blu-ray) | Questions 1–2 cover it | [Level 1](../QUICK-START.md#level-1--the-five-things-that-matter-most-15-min), [Level 2](../QUICK-START.md#level-2--adjustments-with-test-patterns-45-min) |
-| **HDR10** (UHD Blu-ray, 4K streams) | Repeat mode, motion, sharpness and color temperature in HDR; leave panel light and contrast at **maximum**; choose a tone-mapping behavior | [Level 2, step 8](../QUICK-START.md#8-repeat-for-hdr), [HDR tone mapping](settings-explained.md#hdr-tone-mapping) |
-| **Dolby Vision or HDR10+** | Same as HDR10, in that format's own memory. In a bright room, the room-adaptive variants (Dolby Vision IQ, HDR10+ Adaptive) are the intended option | [HDR tone mapping](settings-explained.md#hdr-tone-mapping), [HDR10, HDR10+, Dolby Vision](../wiki/04-hdr.md#hdr10-hdr10-dolby-vision) |
-| **Also sports, games or 60 fps video** | Keep films in the reference mode; make a **second memory** (another picture mode) for the rest | [Level 2b, point 3](../QUICK-START.md#level-2b--motion-if-24p-stutters), [Picture mode](settings-explained.md#picture-mode) |
+| **SDR** (most TV, many streams, HD discs) | Questions 1 and 2 cover it | [Level 1](../QUICK-START.md#level-1--the-five-things-that-matter-most-15-min), [Level 2](../QUICK-START.md#level-2--adjustments-with-test-patterns-45-min) |
+| **HDR10** (4K discs and streams) | Repeat mode, motion, sharpness, color temperature and enhancements. Leave brightness, contrast and gamma at the **HDR default**; for the first two it is usually the maximum. Choose the tone mapping | [Level 2, step 8](../QUICK-START.md#8-repeat-for-hdr), [HDR tone mapping](settings-explained.md#hdr-tone-mapping) |
+| **Dolby Vision or HDR10+** | Choose the cinema mode in that format too. In a bright room, use the version that adapts to the light (Dolby Vision IQ, HDR10+ Adaptive) | [HDR tone mapping](settings-explained.md#hdr-tone-mapping), [The formats](../wiki/04-hdr.md#hdr10-hdr10-dolby-vision) |
+| **Sport, games or news too** | Use another picture mode for them, and leave the film mode alone | [Picture mode](settings-explained.md#picture-mode), [Level 2b](../QUICK-START.md#level-2b--motion-if-24p-stutters) |
 
-Which HDR formats your TV supports depends on the brand (for example, the guide's table lists Samsung without Dolby Vision): see [HDR10, HDR10+, Dolby Vision](../wiki/04-hdr.md#hdr10-hdr10-dolby-vision).
+Not every TV has every format: Samsung TVs, for example, don't have Dolby Vision ([table](../wiki/04-hdr.md#hdr10-hdr10-dolby-vision)).
 
 ---
 
 ## 4. What kind of panel do you have?
 
+Not sure? [Here is how to find out](../wiki/09-tv-panels.md#which-panel-do-i-have).
+
 | If your TV is… | Do this | Details |
 |---|---|---|
-| **LCD or Mini-LED** | Set local dimming; step it down only if you see blooming or "pumping" | [Level 2, step 6](../QUICK-START.md#6-local-dimming-lcdmini-led-only), [Local dimming](settings-explained.md#local-dimming) |
-| **OLED** (or a fast Mini-LED) and pans in 24 fps films look jerky | Check the source sends 24p first; only then try the lowest de-judder level | [Level 2b](../QUICK-START.md#level-2b--motion-if-24p-stutters), [Judder and stutter](../wiki/02-frame-rate-and-motion.md#judder-stutter-and-what-you-can-do) |
-| **OLED** and motion looks fine | Nothing extra: local dimming does not apply | [Local dimming](settings-explained.md#local-dimming) |
+| **LCD with local dimming**, or Mini-LED | Local dimming on *High*; one step down if halos bother you | [Local dimming](settings-explained.md#local-dimming), [Halos](../wiki/09-tv-panels.md#why-bright-things-have-a-halo) |
+| **LCD without local dimming** | Lower the panel brightness in the evening; a dim light behind the TV hides the gray of the blacks | [TV panels](../wiki/09-tv-panels.md#what-to-do) |
+| **OLED**, and slow camera movements look jerky | Check that the player sends 24p. If it still bothers you, the lowest step of motion smoothing | [Level 2b](../QUICK-START.md#level-2b--motion-if-24p-stutters), [Judder and stutter](../wiki/02-frame-rate-and-motion.md#judder-stutter-and-what-you-can-do) |
+| **OLED**, and motion looks fine | Nothing extra | [Burn-in, without panic](../wiki/09-tv-panels.md#burn-in-without-panic) |
 
 ---
 
@@ -69,21 +67,23 @@ Which HDR formats your TV supports depends on the brand (for example, the guide'
 
 | If you watch through… | Do this | Details |
 |---|---|---|
-| **The TV's own apps** | Questions 1–4 cover it | [Level 1](../QUICK-START.md#level-1--the-five-things-that-matter-most-15-min) |
-| **An external box** (Apple TV, Shield, Fire TV, Google TV…) | Turn on the enhanced HDMI format for that port; set the box to **match dynamic range and frame rate** | [Enhanced HDMI format](settings-explained.md#enhanced-hdmi-format), [Match frame rate and dynamic range](settings-explained.md#match-frame-rate-and-dynamic-range) (with an Apple TV 4K example) |
-| **A disc player** (UHD Blu-ray) | Enhanced HDMI format ON; check the HDMI black level matches the player | [Enhanced HDMI format](settings-explained.md#enhanced-hdmi-format), [HDMI black level](settings-explained.md#hdmi-black-level-range), [Disc vs streaming](../wiki/01-image-pipeline.md#compression-the-real-bottleneck) |
-| **A PC or console** | Check the HDMI black level (limited vs full): a mismatch is a common mistake | [HDMI black level](settings-explained.md#hdmi-black-level-range) |
+| **The TV's own apps** | Check that your plan includes 4K and HDR, and that HDR is on inside the app | [Plans](players.md#which-plan-gives-4k-hdr-and-atmos), [The TV's own apps](players.md#the-tvs-own-apps) |
+| **An external box** (Apple TV, Google TV, Fire TV, Shield…) | Turn on the enhanced format of the HDMI port. Set the box to **match frame rate and dynamic range**. On the Shield you start the matching by hand for each film | [Your box, step by step](players.md#what-to-do) |
+| **A 4K disc player** | Enhanced format on. Secondary audio **off**. On Sony players, *Dolby Vision Output* on only for Dolby Vision discs | [4K Blu-ray players](players.md#4k-blu-ray-players) |
+| **A console or a computer** | Check the HDMI black level: a mismatch is a common mistake | [HDMI black level](settings-explained.md#hdmi-black-level-range), [PlayStation 5](players.md#playstation-5), [Xbox](players.md#xbox-series-x-and-s), [Computer](players.md#computer) |
+
+Something not working? [Why does my film play in SDR, HD or stereo?](players.md#why-does-my-film-play-in-sdr-hd-or-stereo)
 
 ---
 
 ## 6. What brand is your TV, and what phone do you have?
 
-| If you need… | Go to | Notes |
+| If you need… | Go to | Good to know |
 |---|---|---|
-| **The menu name** of a setting on your TV | Your brand's column in [Names by brand](names-by-brand.md) | ❓ The whole table is unverified row by row: menus change every year. For your exact model, RTINGS's "settings" page or the manual is more reliable |
-| **Phone calibration with an iPhone** | *TV Calibrator* (free iPhone app) | [The TV Calibrator app](../wiki/08-calibration.md#the-tv-calibrator-app-iphone) |
-| **Phone calibration with a Samsung TV** | Samsung *Smart Calibration* (SmartThings app, Galaxy phone or iPhone) | [Other phone-based options](../wiki/08-calibration.md#other-phone-based-options) |
-| **Apple TV Color Balance** | Read the caveats first: it corrects the box, not the TV, and independent tests found mixed results | [Other phone-based options](../wiki/08-calibration.md#other-phone-based-options) |
+| **The menu name** of a setting | [Names by brand](names-by-brand.md) | Menus change every year. The page of [your TV](../tvs/README.md), if it exists, is more exact |
+| **To calibrate with an iPhone** | [*TV Calibrator*](../wiki/08-calibration.md#the-tv-calibrator-app-iphone), a free app | Good for getting close. ❓ No independent test found |
+| **To calibrate a Samsung TV** | [*Smart Calibration*](../wiki/08-calibration.md#other-phone-based-options), in the SmartThings app | ⚠️ The only independent test found it worse than Filmmaker Mode: compare before you keep it |
+| **Color Balance on an Apple TV** | [Read the limits first](../wiki/08-calibration.md#other-phone-based-options) | It corrects the box, not the TV, and tests were mixed. ❓ Apple's current guide no longer describes it |
 
 ---
 
@@ -91,11 +91,11 @@ Which HDR formats your TV supports depends on the brand (for example, the guide'
 
 | If your sound comes from… | Do this | Details |
 |---|---|---|
-| **The TV speakers** | Dialogue enhancement; night mode / DRC if needed | [Practical settings](../wiki/06-audio.md#practical-settings), [Why dialogue is hard to understand](../wiki/06-audio.md#why-dialogue-is-hard-to-understand) |
-| **A soundbar** over HDMI | TV output to eARC/ARC, format Passthrough / Bitstream / Auto; dialogue enhancement if needed | [Level 2d](../QUICK-START.md#level-2d--audio), [Practical settings](../wiki/06-audio.md#practical-settings) |
-| **An AV receiver** with speakers | Passthrough as above; run the receiver's microphone calibration; raise the center channel 2–3 dB if dialogue is hard to hear | [Level 2d](../QUICK-START.md#level-2d--audio), [Why dialogue is hard to understand](../wiki/06-audio.md#why-dialogue-is-hard-to-understand) |
-| **Dolby Atmos** (soundbar, upfiring modules or ceiling speakers) | Check placement and levels against the Dolby guidelines | [Atmos in practice](../wiki/06-audio.md#atmos-in-practice) |
-| **Lossless tracks** (TrueHD, DTS-HD) from a disc player | Player straight to the receiver, or through a TV with **eARC** (ARC is not enough) | [Practical settings](../wiki/06-audio.md#practical-settings) |
+| **The TV speakers** | Voice enhancement; night mode if needed | [Why dialogue is hard to understand](../wiki/06-audio.md#why-dialogue-is-hard-to-understand) |
+| **A soundbar** | HDMI port marked ARC or eARC, sound format on Passthrough, Bitstream or Auto | [Practical settings](../wiki/06-audio.md#practical-settings), [ARC, eARC or optical](../wiki/06-audio.md#hdmi-arc-earc-or-optical) |
+| **A receiver** with speakers | As above. Run the microphone calibration and check its result. If voices are weak, raise the center channel, starting with 2 or 3 dB | [Microphone calibration](../wiki/06-audio.md#microphone-calibration), [Where the speakers go](../wiki/06-audio.md#where-the-speakers-go) |
+| **Dolby Atmos** speakers or soundbar | Check the position of the speakers. An Apple TV 4K needs eARC, or a direct connection to the soundbar or receiver | [Atmos in practice](../wiki/06-audio.md#atmos-in-practice) |
+| **Discs with lossless sound** (TrueHD, DTS-HD) | Player straight into the receiver, or a TV with **eARC**. Some TVs do not pass DTS (LG dropped it in 2025): connect the player to the receiver | [Practical settings](../wiki/06-audio.md#practical-settings) |
 
 ---
 
@@ -103,6 +103,7 @@ Which HDR formats your TV supports depends on the brand (for example, the guide'
 
 | Do this | Details |
 |---|---|
-| Turn off content recognition (ACR) and personalized ads (5 minutes) | [Level 2e](../QUICK-START.md#level-2e--privacy-5-min-recommended), [Privacy and ACR](../wiki/07-privacy-acr.md) |
+| Turn off content recognition, personalized ads and, in Europe, HbbTV (5 minutes) | [Level 2e](../QUICK-START.md#level-2e--privacy-5-min-recommended), [Privacy](../wiki/07-privacy-acr.md#what-to-do) |
+| Check the distance and the reflections | [Room, distance and light](../wiki/10-room-and-distance.md#what-to-do) |
 | Tick off what you did | [Printable checklist](../QUICK-START.md#printable-checklist) |
-| Look up a term you don't know | [Glossary](../wiki/00-glossary.md) |
+| Look up a word you don't know | [Glossary](../wiki/00-glossary.md) |
