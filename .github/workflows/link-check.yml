@@ -22,6 +22,8 @@ jobs:
           # in70mm.com times out from GitHub runners but works from a normal connection (checked 2026-12-08);
           # it is still checked locally by _internal/extlinks.py.
           # ftc.gov and legislation.gov.uk answer 404 and 503 to every script, home page included (checked 2027-01-01).
+          # news.dolby.com and harman.com: lychee does not trust their certificate, browsers do (checked 2027-01-01).
+          # DOIs 10.3169 (J-STAGE, Japan): registered and read on 2026-12-30, but the site refused connections on 2027-01-01.
           args: >-
             --no-progress
             --accept 200,202,206,403,429
@@ -32,5 +34,8 @@ jobs:
             --exclude "in70mm\.com"
             --exclude "ftc\.gov"
             --exclude "legislation\.gov\.uk"
+            --exclude "news\.dolby\.com"
+            --exclude "www\.harman\.com"
+            --exclude "doi\.org/10\.3169"
             "./**/*.md"
           fail: true
