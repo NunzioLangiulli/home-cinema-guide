@@ -1,13 +1,21 @@
 # Room, distance and light
 
-> Where to put the TV, the sofa and the lamps, and why it often matters more than a menu setting. Every source is assessed in the [bibliography](../sources/bibliography.md); the labels are explained in the [README](../README.md#how-to-read-the-reliability-labels).
+> Where to put the TV, the sofa and the lamps, and why it often matters more than a menu setting. Every source is assessed in the [bibliography](../sources/bibliography.md); the labels are explained in the [README](../README.md#reliability-labels).
+
+## Plan your room
+
+Choose your TV and your distance. The planner shows how much of your view the screen fills, whether you can see 4K from there, how high to hang the TV, and where speakers would go.
+
+<div data-room-planner>The planner works on <a href="https://nunziolangiulli.github.io/home-cinema-guide/wiki/10-room-and-distance/">the website</a>. The table below has the main numbers.</div>
+
+The verdicts follow the rules explained on this page. Speakers have [their own page](17-speaker-layouts.md).
 
 ## What to do
 
-1. **Sit closer, or buy bigger.** Use the table below. Many people sit [too far away](#how-far-to-sit) for the size of their TV.
+1. **Sit closer, or buy bigger.** Use the planner or the table below. Many people sit [too far away](#viewing-distance) for the size of their TV.
 2. **Put the center of the screen at eye height**, measured while you sit. Slightly higher or lower is fine; above a fireplace is usually too high.
 3. **Remove every light you can see in the switched-off screen.** Sit down, turn the TV off and look at it: what you see there will also be in the film.
-4. **Close the curtains and dim the room.** Keep at most one weak, neutral light [behind the TV](#a-light-behind-the-tv).
+4. **Close the curtains and dim the room.** Keep at most one weak, neutral light [behind the TV](#light-behind-the-tv).
 5. **Keep the seats in front of the screen**, not at its sides, above all with an LCD TV.
 
 | Screen | For films, sit between | 4K shows more than HD if you sit closer than: usual rule | Same limit, 2025 study |
@@ -28,7 +36,7 @@
 
 **Starting from the sofa?** Multiply the distance in meters by 24 to get the smallest screen in inches, and by 33 for the largest. At 2.6 m that is 62 to 86 inches, so a 65", 75" or 85" TV.
 
-## How far to sit
+## Viewing distance
 
 What counts is how much of your view the screen fills. This is an angle, so a small screen seen from close up and a big one from far away can feel the same.
 
@@ -42,7 +50,7 @@ What counts is how much of your view the screen fills. This is an angle, so a sm
 
 ![Plan of a room, to scale. The screen of a 65-inch TV is 1.44 meters wide. The 40 degree seat is 2.0 meters away and the 30 degree seat 2.7 meters. Dashed lines show the limit for side seats, 30 degrees off center](../assets/charts/sofa-plan.svg)
 
-✅ Our drawing, from the same formula. The limit for side seats comes from the studio standard [below](#seats-to-the-side).
+✅ Our drawing, from the same formula. The limit for side seats comes from the studio standard [below](#side-seats).
 
 **These are not rules for comfort.** In a Japanese experiment, people watching a 65" TV preferred about 3.1 m, a little beyond our range ([Kubota and others, 2011](https://doi.org/10.3169/itej.65.1215), abstract). If the first row at the cinema is not for you, take the far end. For news and series, any distance works. 💬
 
@@ -60,7 +68,7 @@ What counts is how much of your view the screen fills. This is an angle, so a sm
 
 </details>
 
-## When 4K is actually visible
+## Distance and 4K
 
 4K has four times the pixels of HD (1080p), but from far away your eye cannot separate them. The limit is measured in **pixels per degree**: how many pixels fit in one degree of your view, about the width of your little finger at arm's length.
 
@@ -69,7 +77,7 @@ Two figures give the last two columns of the [table](#what-to-do):
 - **60 pixels per degree, the usual rule.** It comes from "20/20" vision, the reference line of the eye chart, and ITU standards use it to set viewing distances.
 - **94 pixels per degree, measured in 2025.** ✅ It is the average for black and white detail in a study with 18 people ([Ashraf, Chapiro and Mantiuk, *Nature Communications*](https://doi.org/10.1038/s41467-025-64679-2)). Many people see better than 20/20.
 
-Films are softer than the test patterns of the study. So expect a clear benefit from 4K inside the shorter distance, and little or nothing beyond the longer one. HDR and a [higher bitrate](01-image-pipeline.md#compression-the-real-bottleneck) are visible from any seat.
+Films are softer than the test patterns of the study. So expect a clear benefit from 4K inside the shorter distance, and little or nothing beyond the longer one. HDR and a [higher bitrate](01-image-pipeline.md#compression) are visible from any seat.
 
 **8K?** You would have to sit very close. On a 65" TV, 4K already gives 92 pixels per degree from the 40° seat, about all that the average eye in the study could see. ✅ In a blind test on an 88" 8K TV with 139 people, going from 4K to 8K did not significantly improve the experience ([Smith, Zink and Malik, 2020](https://doi.org/10.5594/JMI.2020.2999946)).
 
@@ -96,32 +104,32 @@ Sit down and have someone measure the height of your eyes, usually 1.1 to 1.2 m 
 
 - **How much higher is too much?** Every meter of distance allows 27 cm. At 2.7 m, the center can be up to 72 cm above your eyes; aim for much less. 💬
 - **"Eyes at the lower third of the screen"** is a common installer's rule. 💬 On a 65" TV it means 13 cm higher than centered, which is well inside the zone.
-- **If the TV must hang high**, tilt it down until it faces your eyes. The angle is 16° in the example above. Tilting helps the picture, because LCD screens lose contrast when seen from below or above ([panels](09-tv-panels.md#seen-from-the-side)). It does not help your neck.
+- **If the TV must hang high**, tilt it down until it faces your eyes. The angle is 16° in the example above. Tilting helps the picture, because LCD screens lose contrast when seen from below or above ([panels](09-tv-panels.md#viewing-angle)). It does not help your neck.
 - **Lower is better than higher.** A screen at eye height also mirrors less: from 2.7 m, a 65" TV reflects only what is between 0.3 and 2.0 m from the floor where you sit. Hung with its center at 1.9 m, it also reflects the ceiling lamp.
 
 <details markdown="1">
 <summary>For experts: what the evidence covers</summary>
 
 - ✅ EG 18 (withdrawn, for cinemas) reports discomfort for most viewers when the *top* of the picture is more than 35° above the horizontal, and prefers 15° to its center. THX also gives 15° for TVs ([THX](https://www.thx.com/faq/), search excerpt only).
-- Eye height: EG 18 uses 3 ft 8 in (1.12 m) for a typical seated viewer; Dolby places ear-level speakers at about 1.2 m ([audio](06-audio.md#atmos-in-practice)).
+- Eye height: EG 18 uses 3 ft 8 in (1.12 m) for a typical seated viewer; Dolby places ear-level speakers at about 1.2 m ([audio](17-speaker-layouts.md#height-speakers-and-atmos)).
 - ⚠️ Ergonomic studies favor targets *below* the eyes: at least 15° below in [Burgess-Limerick and others, 2000](https://doi.org/10.1518/001872000779656598) (abstract). They tested 12 people with a small monitor at 65 cm. A TV at 2 to 3 m asks less of the eyes, so the result does not transfer directly.
 - ❓ We found no published study on neck pain and the height of a living-room TV.
 - Mirrored heights: with the screen vertical, a point at the depth of your eyes is visible if its height is between 2 × bottom − eye and 2 × top − eye. With the center at 1.9 m, the upper limit is 3.5 m, above most ceilings.
 
 </details>
 
-## Seats to the side
+## Side seats
 
 Sit within **30°** of the center line. At 2.7 m that is 1.6 m to each side, enough for a three-seat sofa. ✅ It is the limit for viewers in the studio standard ([SMPTE ST 2080-3](https://pub.smpte.org/doc/st2080-3/20170413-pub/st2080-3-2017.pdf)).
 
-Beyond it, two things happen. The picture is squeezed: at 45° it looks 29 % narrower. And on many LCD TVs blacks turn gray and colors fade, while OLED changes little ([panels](09-tv-panels.md#seen-from-the-side)). If your sofa is L-shaped, turn the TV toward the seat that matters most, or consider the panel type before you buy.
+Beyond it, two things happen. The picture is squeezed: at 45° it looks 29 % narrower. And on many LCD TVs blacks turn gray and colors fade, while OLED changes little ([panels](09-tv-panels.md#viewing-angle)). If your sofa is L-shaped, turn the TV toward the seat that matters most, or consider the panel type before you buy.
 
 ## Light in the room
 
 Room light does two separate kinds of damage:
 
 1. **Mirror images.** A lamp or window reflected in the screen, sharp or blurred.
-2. **A gray veil.** Light from any direction that lands on the screen lifts the blacks everywhere, even if you cannot see its source. [How much contrast is lost](09-tv-panels.md#what-a-lit-room-does-to-black) depends on the screen.
+2. **A gray veil.** Light from any direction that lands on the screen lifts the blacks everywhere, even if you cannot see its source. [How much contrast is lost](09-tv-panels.md#black-in-a-lit-room) depends on the screen.
 
 ![Plan of a room, to scale, with a 65-inch TV and a viewer 2.7 meters away. A lamp behind the sofa and a window on the back wall lie inside the area mirrored by the screen. A lamp beside the TV and a side window lie outside it. A light strip behind the TV shines on the wall](../assets/charts/room-light.svg)
 
@@ -142,13 +150,13 @@ Room light does two separate kinds of damage:
 
 **If you cannot darken the room**, use a brighter picture and gamma 2.2: see [why Filmmaker Mode looks dark](03-color.md#why-filmmaker-mode-looks-dark). In a bright room by day, watch what suits the room and keep the dark film for the evening. 💬
 
-## A light behind the TV
+## Light behind the TV
 
 A weak light on the wall behind the TV, often called **bias light**, makes blacks look deeper. It does not change the TV: your eyes judge black by comparison with what surrounds it. It also softens the jump between a bright scene and a dark room.
 
 | | Choose | Why |
 |---|---|---|
-| Color | Neutral white, 6500 K (D65) | The same [white](03-color.md#white-why-d65) as the film; a warm light makes the picture look bluer |
+| Color | Neutral white, 6500 K (D65) | The same [white](03-color.md#white-point-d65) as the film; a warm light makes the picture look bluer |
 | Brightness | Very dim: **5 nits** on the wall | The current studio value |
 | Position | Behind the TV, facing the wall, invisible from the sofa | It must light the wall, not the screen or your eyes |
 | Effects | One fixed color | The reference is meant to stay still; lights that follow the picture are decoration 💬 |
@@ -204,11 +212,11 @@ None of them followed viewers for months, and none tested today's very bright TV
 
 </details>
 
-## Sound: the basics
+## Speakers in the room
 
-The room shapes the sound as much as the picture. The [audio page](06-audio.md) has the details; when you place the furniture, keep these in mind:
+The room shapes the sound as much as the picture. The page on [speaker layouts](17-speaker-layouts.md) has the details; when you place the furniture, keep these in mind:
 
 - **Leave room for the speakers.** Left and right go 22 to 30° from the center, wider than the TV. From 2.7 m, that is 1.1 to 1.6 m to each side.
 - **Ear height**, about 1.2 m, for the main speakers. A TV at eye height leaves space for a soundbar or center speaker just below it.
 - **Do not hide speakers** behind furniture or inside a closed cabinet.
-- **Upward-firing Atmos speakers** need a flat, reflective ceiling ([numbers](06-audio.md#atmos-in-practice)).
+- **Upward-firing Atmos speakers** need a flat, reflective ceiling ([numbers](17-speaker-layouts.md#height-speakers-and-atmos)).

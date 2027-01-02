@@ -1,14 +1,14 @@
 # HDR
 
-> Che cosa cambia con l'HDR, perché può sembrare scuro e che cosa vogliono dire i nomi dei formati. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#come-leggere-le-etichette-di-affidabilità).
+> Che cosa cambia con l'HDR, perché può sembrare scuro e che cosa vogliono dire i nomi dei formati. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#etichette-di-affidabilità).
 
 ## Che cosa fare
 
 1. Usa la **Filmmaker Mode** o la modalità **Cinema**. La TV tiene impostazioni separate per l'HDR, quindi regolale mentre va un film in HDR. All'avvio del film compare per un attimo una scritta (*HDR*, *HDR10+* o *Dolby Vision*).
 2. Lascia **luminosità del pannello e contrasto ai valori HDR di fabbrica**, di solito il massimo. In HDR è il film a dire quanto deve essere luminoso ogni punto.
 3. Se il film ti sembra troppo scuro, per prima cosa abbassa le luci della stanza. Poi prova l'impostazione del [tone mapping](../settings/settings-explained.md#tone-mapping-hdr): con *On*, *Active* o *Dinamico* (Dynamic) l'immagine è più luminosa, ma meno fedele al film.
-4. Non compare nessuna scritta? Di solito dipende [dall'abbonamento, dalla porta o dal lettore](../settings/players.md#perché-il-film-è-in-sdr-in-hd-o-in-stereo).
-5. Non scegliere una TV per il logo HDR sulla scatola. Guarda le [misure](#la-scritta-hdr-sulla-scatola).
+4. Non compare nessuna scritta? Di solito dipende [dall'abbonamento, dalla porta o dal lettore](../settings/players.md#film-in-sdr-hd-o-stereo-le-cause).
+5. Non scegliere una TV per il logo HDR sulla scatola. Guarda le [misure](#le-scritte-hdr-sulle-tv).
 
 💬 Una buona immagine normale (SDR) batte un HDR scadente. Su una TV che non è molto luminosa e non ha il [local dimming](../settings/settings-explained.md#local-dimming), l'HDR aggiunge poco.
 
@@ -17,8 +17,8 @@
 HDR vuol dire *high dynamic range*, gamma dinamica ampia: c'è più distanza tra il punto più scuro e il più luminoso. Il video normale si chiama SDR. La luminosità si misura in **nit**: una pagina bianca su una TV, di sera, ne ha circa 100.
 
 - **Alte luci più luminose:** riflessi, lampade, il sole.
-- **Più colori:** i film possono usare il gamut [P3](03-color.md#gamut-quali-colori), più ampio.
-- **Gradini più fini:** 10 bit per colore invece di 8, quindi nei cieli si vede meno [banding](01-image-pipeline.md#il-banding-non-dipende-dal-gamut).
+- **Più colori:** i film possono usare il gamut [P3](03-color.md#gamut), più ampio.
+- **Gradini più fini:** 10 bit per colore invece di 8, quindi nei cieli si vede meno [banding](01-image-pipeline.md#banding).
 
 **HDR non vuol dire "tutto più luminoso".** ✅ In uno studio sui primi film in HDR, i volti negli interni avevano in media 17 nit nella versione HDR e 15 in quella SDR ([ITU-R BT.2408](https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-BT.2408-7-2023-PDF-E.pdf), allegato 1). La luce in più va alle alte luci. Per un foglio di carta bianco l'ITU suggerisce circa **203 nit**; tutto quello che sta sopra è per le cose che brillano.
 
@@ -32,7 +32,7 @@ Il video normale è **relativo**: 100 % vuol dire "il bianco più luminoso che h
 
 | Curva | Tipo | Dove si usa |
 |---|---|---|
-| Gamma 2.4 ([BT.1886](03-color.md#gamma-perché-il-nero-conta-più-del-bianco)) | Relativa | Video normale (SDR) |
+| Gamma 2.4 ([BT.1886](03-color.md#gamma)) | Relativa | Video normale (SDR) |
 | **PQ** (SMPTE ST 2084, BT.2100) | Assoluta, fino a 10.000 nit | HDR10, HDR10+, Dolby Vision |
 | **HLG** (BT.2100) | Relativa; la leggono anche gli schermi SDR | TV in diretta, alcuni video dei telefoni |
 
@@ -88,9 +88,9 @@ Per i film usano tutti la PQ. A cambiare sono le informazioni in più (**metadat
 
 **Che cosa fare:** con le app della TV, niente. La TV e il servizio si accordano sul formato migliore che supportano entrambi. Su un lettore di dischi, su una NVIDIA Shield o nell'app di Netflix, controlla che Dolby Vision o HDR sia attivo ([Lettori](../settings/players.md)). Tieni la modalità immagine giusta in ogni formato: la TV le memorizza separatamente.
 
-**Per saperne di più:** la storia, i punti forti e deboli e un confronto completo, HLG compreso, sono in [I formati HDR, uno per uno](12-hdr-formats.md). I [file di prova HDR](16-test-files.md#file-hdr) mostrano quali formati usa davvero la tua TV.
+**Per saperne di più:** la storia, i punti forti e deboli e un confronto completo, HLG compreso, sono in [Formati HDR](12-hdr-formats.md). I [file di prova HDR](tests/2-hdr.md) mostrano quali formati usa davvero la tua TV.
 
-**In Europa Disney+ è un caso a parte:** nel 2026 ha perso il Dolby Vision, e su molti apparecchi anche il 4K e l'HDR, in undici paesi, Italia compresa ([dettagli](../settings/players.md#quale-piano-dà-4k-hdr-e-atmos)).
+**In Europa Disney+ è un caso a parte:** nel 2026 ha perso il Dolby Vision, e su molti dispositivi anche il 4K e l'HDR, in undici paesi, Italia compresa ([dettagli](../settings/players.md#abbonamenti-con-4k-hdr-e-atmos)).
 
 <details markdown="1">
 <summary>Per esperti: compatibilità e opinioni</summary>
@@ -101,7 +101,7 @@ Per i film usano tutti la PQ. A cambiare sono le informazioni in più (**metadat
 
 </details>
 
-## I nuovi formati: Dolby Vision 2 e HDR10+ Advanced
+## Dolby Vision 2 e HDR10+ Advanced
 
 Tutti e due sono arrivati sulle prime TV ad **agosto 2026**. E tutti e due aggiungono due cose: immagini più luminose per le stanze luminose, e il controllo del **motion smoothing** da parte del film.
 
@@ -118,11 +118,11 @@ Tutti e due sono arrivati sulle prime TV ad **agosto 2026**. E tutti e due aggiu
 
 💬 Oggi non compreremmo una TV per nessuno dei due formati.
 
-## La scritta "HDR" sulla scatola
+## Le scritte HDR sulle TV
 
 Su una TV, "HDR" di solito vuol dire soltanto che la TV **accetta** il segnale. Non promette nessuna luminosità.
 
-Guarda invece le misure indipendenti: luminosità di picco su una piccola zona, luminosità a schermo intero, contrasto e local dimming, copertura del P3. La pagina sui [pannelli delle TV](09-tv-panels.md#luminosità-una-piccola-lampada-o-un-campo-di-neve) riporta i valori tipici.
+Guarda invece le misure indipendenti: luminosità di picco su una piccola zona, luminosità a schermo intero, contrasto e local dimming, copertura del P3. La pagina sui [pannelli delle TV](09-tv-panels.md#luminosità) riporta i valori tipici.
 
 <details markdown="1">
 <summary>Per esperti: le certificazioni che fissano dei limiti</summary>
@@ -133,7 +133,7 @@ Guarda invece le misure indipendenti: luminosità di picco su una piccola zona, 
 
 </details>
 
-## Il "finto HDR" nello streaming
+## Finto HDR nello streaming
 
 Alcune versioni HDR sono appena più luminose dell'SDR. Più che finte sono **prudenti**: portano comunque 10 bit e più colori.
 
@@ -145,6 +145,6 @@ Alcune versioni HDR sono appena più luminose dell'SDR. Più che finte sono **pr
 <summary>Un approfondimento che non cambia le impostazioni della TV</summary>
 
 - Un video dedica la prima metà alle **foto** in HDR ([video 08:12](https://youtu.be/6hAVA6_Sczs?t=492)): le informazioni sul colore eliminate da Instagram ([Engadget](https://www.engadget.com/apps/instagram-says-a-bug-turned-your-photos-black-and-white-061802389.html)), l'sRGB come standard di base del web, il ColorSync di Apple (1993). Spiega bene perché la gestione del colore è difficile.
-- ⚠️ "L'sRGB è nato per fare il dito medio ad Apple" ([video 16:49](https://youtu.be/6hAVA6_Sczs?t=1009)) è una battuta, non storia. L'sRGB (HP e Microsoft, 1996) doveva dare agli apparecchi semplici un punto di partenza sensato.
+- ⚠️ "L'sRGB è nato per fare il dito medio ad Apple" ([video 16:49](https://youtu.be/6hAVA6_Sczs?t=1009)) è una battuta, non storia. L'sRGB (HP e Microsoft, 1996) doveva dare ai dispositivi semplici un punto di partenza sensato.
 
 </details>

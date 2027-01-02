@@ -1,11 +1,11 @@
-# Audio formats, one by one
+# Audio formats
 
-> Dolby Digital, Dolby Digital Plus, TrueHD, Atmos, DTS, DTS-HD, DTS:X and the others: history, method, strong and weak points, and how to know whether they arrive intact. The page on [audio](06-audio.md) covers speakers, settings and dialogue. Every source is assessed in the [bibliography](../sources/bibliography.md); the labels are explained in the [README](../README.md#how-to-read-the-reliability-labels).
+> Dolby Digital, Dolby Digital Plus, TrueHD, Atmos, DTS, DTS-HD, DTS:X and the others: history, method, strong and weak points, and how to know whether they arrive intact. [Audio basics](06-audio.md) covers settings and dialogue, and [Speaker layouts](17-speaker-layouts.md) the speakers. Every source is assessed in the [bibliography](../sources/bibliography.md); the labels are explained in the [README](../README.md#reliability-labels).
 
 ## What to do
 
 1. **TV speakers or stereo:** nothing. The TV decodes what it can and plays two channels.
-2. **Soundbar or receiver:** set the TV or box to *passthrough*, *bitstream* or *auto*, then play the [sound files](16-test-files.md#sound-files). The display of the soundbar should name the format.
+2. **Soundbar or receiver:** set the TV or box to *passthrough*, *bitstream* or *auto*, then play the [sound files](tests/6-sound.md). The display of the soundbar should name the format.
 3. **A film has no sound?** The format is probably DTS or TrueHD, and something in the chain doesn't accept it. Choose another audio track, or let the player decode to PCM.
 4. **Don't choose a film by its audio logo.** Mix, room and speakers count more. 💬
 
@@ -27,7 +27,7 @@ Coded sound must be decoded once, somewhere. There are two ways:
 
 ⚠️ **Third possibility: conversion.** Some TVs and boxes decode the sound and code it again as Dolby Digital. You hear 5.1, the soundbar shows *Dolby Digital*, and a little quality and the Atmos data are gone. In Kodi this is called *Dolby Digital transcoding* ([Kodi](https://kodi.wiki/view/Settings/System/Audio)).
 
-## All the formats at a glance
+## Comparison
 
 | Format | Year | Loss | Channels | Highest rate | Over ARC | Over eARC |
 |---|---|---|---|---|---|---|
@@ -128,7 +128,7 @@ Years are those of the first public use or standard; sources in the sections bel
 | Up to 7.1, 192 kHz | Many TVs and boxes pass on only the core |
 | | TVs without DTS refuse it completely |
 
-**Watch the display.** If it says *DTS* and not *DTS-HD MA*, you are hearing the core: 1.5 Mbps, lossy. Our [sound files](16-test-files.md#sound-files) include one in DTS-HD MA.
+**Watch the display.** If it says *DTS* and not *DTS-HD MA*, you are hearing the core: 1.5 Mbps, lossy. Our [sound files](tests/6-sound.md#t6-9) include one in DTS-HD MA.
 
 ## DTS:X
 
@@ -142,7 +142,7 @@ Years are those of the first public use or standard; sources in the sections bel
 | Three layers of compatibility: DTS, DTS-HD MA, DTS:X | TVs without DTS can't pass it on |
 | Can let you raise the dialogue alone, if the film allows it | The streaming version is different and needs newer devices |
 
-## PCM, AAC, FLAC, AC-4 and the rest
+## PCM, AAC, FLAC and AC-4
 
 | Format | In short | Strong point | Weak point |
 |---|---|---|---|
@@ -154,7 +154,7 @@ Years are those of the first public use or standard; sources in the sections bel
 | **Opus** | The sound of YouTube | Excellent at low rates, free | Always decoded by the player |
 | **Eclipsa Audio** | Open rival of Atmos by Google and Samsung | Free | [Very little content](06-audio.md#the-formats) |
 
-## Which one is better
+## The best format
 
 | Comparison | What we can say |
 |---|---|
@@ -166,7 +166,7 @@ Years are those of the first public use or standard; sources in the sections bel
 
 Order of importance: the mix, the speakers and where they are, the room, the settings, and only then the format. 💬
 
-## When the format does not arrive
+## If the format does not arrive
 
 | What you see | Likely cause | Try |
 |---|---|---|
@@ -188,7 +188,7 @@ Order of importance: the mix, the speakers and where they are, the room, the set
 - **Optical and ARC** have room for two channels of PCM. Dolby Digital, DTS and, over ARC, Dolby Digital Plus fit in. TrueHD and DTS-HD MA need the *high bit rate* mode, which only HDMI from version 1.3 on and eARC have. ✅ That mode starts above 6.1 Mbps ([FFmpeg developers](https://lists.ffmpeg.org/pipermail/ffmpeg-devel/2010-December/084195.html)).
 - **Dolby MAT** is the wrapper that carries TrueHD on HDMI; its newer version also carries PCM with Atmos positions. This is how an Apple TV or a console sends Atmos after decoding, and mixes its own sounds into it.
 - **Android** offers apps two ways: pass the sound on ready-packed (Kodi does the packing) or hand it over raw and let the system pack it. Some boxes accept only one of the two, which explains the two options in Kodi and the contradictory reports.
-- **Dialnorm.** Dolby tracks are often played a few dB lower than DTS ones because the decoder follows the [level of the dialogue](06-audio.md#loudness-why-the-volume-jumps). Match the levels before you compare.
+- **Dialnorm.** Dolby tracks are often played a few dB lower than DTS ones because the decoder follows the [level of the dialogue](06-audio.md#volume-jumps-and-loudness). Match the levels before you compare.
 - **Cost of lossless.** TrueHD and DTS-HD MA have a variable rate. The maximum is rarely reached; 2 to 6 Mbps is typical for films. 💬
 
 </details>

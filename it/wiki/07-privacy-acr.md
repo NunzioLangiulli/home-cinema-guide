@@ -1,6 +1,6 @@
-# Privacy: ACR e smart TV
+# Privacy e ACR
 
-> Che cosa può raccontare di te una smart TV a chi l'ha prodotta, come fermarla e che cosa dice la legge in Europa e negli Stati Uniti. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#come-leggere-le-etichette-di-affidabilità).
+> Che cosa può raccontare di te una smart TV a chi l'ha prodotta, come fermarla e che cosa dice la legge in Europa e negli Stati Uniti. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#etichette-di-affidabilità).
 
 ## Che cosa fare
 
@@ -21,16 +21,16 @@ Scegli fin dove vuoi arrivare. Ogni livello si aggiunge al precedente.
 5. In Europa disattiva **HbbTV**, il servizio "premi il tasto rosso" dei canali TV. Perdi i contenuti interattivi dei canali. [Perché](#hbbtv-il-tasto-rosso).
 6. Dopo ogni aggiornamento **ricontrolla**. I menu cambiano posto e possono comparire nuove condizioni.
 
-⚠️ **Su Samsung, Vizio e Roku l'interruttore potrebbe non bastare.** Uno studio del 2026 ha trovato traffico di tracciamento anche dopo il rifiuto ([risultati](#disattivarlo-funziona)). Con queste marche valuta il livello offline.
+⚠️ **Su Samsung, Vizio e Roku l'interruttore potrebbe non bastare.** Uno studio del 2026 ha trovato traffico di tracciamento anche dopo il rifiuto ([risultati](#effetto-della-disattivazione)). Con queste marche valuta il livello offline.
 
 ![Tre modi di collegare una TV. Sulla rete principale raggiunge internet e gli altri tuoi dispositivi, sulla rete ospiti solo internet, offline nessuno dei due: al suo posto va online un box collegato alla TV](../assets/charts/tv-network.svg)
 
 Il disegno è semplificato. Due note pratiche:
 
 - **Rete ospiti:** di solito non puoi più trasmettere alla TV da un telefono che sta sulla rete principale. Quando ti serve, collega anche il telefono alla rete ospiti ([CleanYourTV](https://cleanyour.tv/not-android)).
-- **TV offline:** stacca il cavo di rete e cancella il Wi-Fi salvato nel menu della TV. Le TV Roku hanno bisogno di internet una volta, per l'attivazione ([CleanYourTV](https://cleanyour.tv/not-android)). Un box come Apple TV, un lettore Google TV o una console ti ridà le app. Ha però le sue impostazioni di privacy: controlla anche quelle. Una TV offline non riceve nemmeno gli aggiornamenti e non ha HbbTV.
+- **TV offline:** stacca il cavo di rete e cancella il Wi-Fi salvato nel menu della TV. Le TV Roku hanno bisogno di internet una volta, per l'attivazione ([CleanYourTV](https://cleanyour.tv/not-android)). Un box come Apple TV, un box Google TV o una console ti ridà le app. Ha però le sue impostazioni di privacy: controlla anche quelle. Una TV offline non riceve nemmeno gli aggiornamenti e non ha HbbTV.
 
-## CleanYourTV: il progetto della comunità da seguire
+## CleanYourTV
 
 [**CleanYourTV**](https://cleanyour.tv/) ([GitHub](https://github.com/Gathin23/cleanyourtv), licenza MIT) è il nostro riferimento pratico principale. Segui i suoi passaggi per la tua TV: i menu cambiano più in fretta di questa pagina. È nato nell'ottobre 2026 ed elenca configurazioni provate per **568 modelli di TV di 156 marche** (controllato il 30 dicembre 2026).
 
@@ -39,7 +39,7 @@ Il disegno è semplificato. Due note pratiche:
 | **Samsung, LG, Roku, Vizio, Hisense VIDAA, Fire TV** | Una [guida passo per passo](https://cleanyour.tv/not-android) da seguire con il telecomando. Non si installa nulla e ogni passaggio si può annullare. Tre livelli: menu, rete ospiti, blocco DNS |
 | **Android TV e Google TV** (Sony, TCL, Xiaomi, alcune Philips e Hisense…) | Un computer si collega alla TV e spegne le app di tracciamento e pubblicità. Le disattiva, non le cancella, e un comando le riporta indietro |
 
-**Blocco DNS** significa che la tua rete si rifiuta di cercare gli indirizzi dei server di tracciamento noti. Aiuta, ma ferma solo i server in elenco. Gli autori dello studio del 2026 [più sotto](#disattivarlo-funziona) pubblicano un breve [elenco di server ACR](https://github.com/IlgarNEU/Watching-the-Watchers/tree/main/Blocklist). Nel loro laboratorio bloccarli non ha disturbato le TV.
+**Blocco DNS** significa che la tua rete si rifiuta di cercare gli indirizzi dei server di tracciamento noti. Aiuta, ma ferma solo i server in elenco. Gli autori dello studio del 2026 [più sotto](#effetto-della-disattivazione) pubblicano un breve [elenco di server ACR](https://github.com/IlgarNEU/Watching-the-Watchers/tree/main/Blocklist). Nel loro laboratorio bloccarli non ha disturbato le TV.
 
 ⚠️ **Prima di usare il metodo per Android:**
 
@@ -76,7 +76,7 @@ Tre cose da sapere:
 
 </details>
 
-## Che cosa mostrano le misure
+## Le misure
 
 ✅ Nel 2024 ricercatori di UCL, UC Davis e Universidad Carlos III hanno registrato il traffico di una Samsung e di una LG, nel Regno Unito e in California ([Anselmi et al., ACM IMC 2024](https://arxiv.org/abs/2409.06203)).
 
@@ -89,7 +89,7 @@ Fonte: tabelle 2 e 4 dello studio, con accesso all'account e tracciamento accett
 - **Netflix, YouTube, schermo condiviso e schermata Home:** molto meno traffico. Gli autori concludono che lì non partono impronte. ⚠️ È una loro deduzione, perché i dati sono cifrati, e piccoli contatti regolari continuavano.
 - **Entrare o uscire dall'account** non ha cambiato nulla di sostanziale.
 
-### Disattivarlo funziona?
+### Effetto della disattivazione
 
 Dipende dalla marca. Nello studio del 2024 il rifiuto ha fermato ogni contatto con i server ACR. Uno studio più ampio ha poi provato 12 TV vendute negli Stati Uniti, con 30 prove per ogni caso ([Watching the Watchers](https://watchingthewatchers.github.io/watchingthewatchers/), Northeastern University, in corso di pubblicazione a PoPETs 2027).
 
@@ -116,7 +116,7 @@ Dipende dalla marca. Nello studio del 2024 il rifiuto ha fermato ogni contatto c
 
 </details>
 
-## Gli altri modi in cui una TV ti traccia
+## Altri tracciamenti
 
 ### App
 
@@ -139,11 +139,11 @@ Con **HbbTV** i canali europei aprono pagine web sulla tua TV: programmi da rive
 - **Voce:** su LG questa funzione richiede un consenso a parte, e LG dice che di fabbrica è disattivata ([dichiarazione](https://www.lg.com/global/newsroom/news/statements/statement-understanding-privacy-on-lg-smart-tvs/)). ⚠️ Nel settembre 2026 Gamers Nexus ha segnalato sulle TV LG trascrizioni della voce e scansioni della rete di casa ([video](https://www.youtube.com/watch?v=6IFVTcM28KA)). LG nega di registrare in standby e dice che cercare gli altri dispositivi è una funzione normale. Non abbiamo verificato le condizioni della prova.
 - **Rete:** una TV può elencare i dispositivi che ha intorno. È per questo che serve la rete ospiti.
 
-## Chi usa i dati, e perché
+## Chi usa i dati
 
 I dati di visione servono a scegliere la pubblicità da mostrare in casa tua, a misurare se uno spot ha funzionato e a vendere dati di ascolto.
 
-- **Roku guadagna con la pubblicità e i servizi, non con gli apparecchi.** ✅ Gli apparecchi sono in perdita e l'utile viene dalla piattaforma ([relazione annuale 2025](https://image.roku.com/bWFya2V0aW5n/Roku-2025-Form10-K.pdf); [video 20:02](https://youtu.be/t_GK06_3UY8?t=1202)).
+- **Roku guadagna con la pubblicità e i servizi, non con i box.** ✅ I dispositivi sono in perdita e l'utile viene dalla piattaforma ([relazione annuale 2025](https://image.roku.com/bWFya2V0aW5n/Roku-2025-Form10-K.pdf); [video 20:02](https://youtu.be/t_GK06_3UY8?t=1202)).
 - **Samsung li vende anche in Europa.** Nel 2020 la sua divisione pubblicitaria dichiarava oltre 30 milioni di TV "abilitate agli annunci" in sette paesi europei, Italia compresa, e in Russia. Descriveva anche l'ACR, nelle case che avevano dato il consenso ([Samsung Ads Europe](https://images.samsung.com/is/content/samsung/assets/be/p6_gro2/p6_initial_info/pdf/Samsung_Ads_Consumer_QA_EU-FINAL_3.25.20.pdf)).
 - **Disattivare l'ACR non cancella il passato.** Roku dice di conservare ciò che ha raccolto mentre la funzione era attiva ([pagina di assistenza](https://support.roku.com/article/115005739288)).
 - ⚠️ I margini che a volte si citano per la pubblicità di LG sono la stima di un video, non dati pubblicati ([video 21:41](https://youtu.be/t_GK06_3UY8?t=1301)).
@@ -172,7 +172,7 @@ I dati di visione servono a scegliere la pubblicità da mostrare in casa tua, a 
 
 ⚠️ **Il Data Act probabilmente non copre quello che guardi.** La Commissione usa proprio una TV connessa come esempio: i dati sulla luminosità dello schermo rientrano, il film no ([spiegazione](https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained)). Anche il considerando 16 esclude i dati generati durante la riproduzione dei contenuti. Per la tua cronologia di visione usa il GDPR.
 
-### Che cosa è interpretazione
+### Consenso e ACR
 
 **La regola sul consenso vale per l'ACR?** Molto probabilmente sì, ma nessun documento europeo che abbiamo trovato lo nomina.
 
@@ -180,7 +180,7 @@ I dati di visione servono a scegliere la pubblicità da mostrare in casa tua, a 
 - L'ACR fa esattamente questo. Il passaggio da quei punti all'ACR è **una nostra deduzione**.
 - Le linee guida spiegano come le autorità leggono la legge. L'ultima parola spetta ai giudici.
 
-### Che cosa hanno fatto le autorità
+### Decisioni delle autorità
 
 | Paese | Decisione | Che cosa significa per una TV |
 |---|---|---|
@@ -192,7 +192,7 @@ I dati di visione servono a scegliere la pubblicità da mostrare in casa tua, a 
 
 ❓ Non abbiamo trovato **nessuna decisione europea o italiana sull'ACR in sé**, fino al 30 dicembre 2026. In Portogallo un'associazione di consumatori ha portato LG in tribunale; la causa è aperta ([teltarif](https://www.teltarif.de/en/lg-klage-verbraucherschutz-lauschangriff/news/107393.html)).
 
-### L'ACR è attivo sulle TV europee?
+### ACR sulle TV europee
 
 - **Regno Unito:** sì, misurato su LG e Samsung nel 2024 e su una Hisense nel 2026.
 - **UE:** ❓ non abbiamo trovato misure indipendenti su una TV venduta in Italia o altrove nell'UE. LG dice che l'ACR è disattivato di fabbrica e non è disponibile in tutti i mercati, ma non li elenca ([dichiarazione](https://www.lg.com/global/newsroom/news/statements/statement-understanding-privacy-on-lg-smart-tvs/)).
@@ -210,7 +210,7 @@ Quindi controlla i menu anche se vivi nell'UE. Se l'interruttore c'è, spegnilo.
 
 </details>
 
-## Che cosa è successo negli Stati Uniti
+## Stati Uniti
 
 Gli Stati Uniti non hanno una legge federale generale sulla privacy come il GDPR. Le cause si basano sulle norme che vietano di ingannare i consumatori.
 
@@ -239,7 +239,7 @@ Gli Stati Uniti non hanno una legge federale generale sulla privacy come il GDPR
 
 </details>
 
-## Luoghi comuni, controllati
+## Luoghi comuni
 
 | Affermazione | Verdetto |
 |---|---|

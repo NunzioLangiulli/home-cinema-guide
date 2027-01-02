@@ -222,8 +222,8 @@
               "source": "rtings",
               "menu": "official",
               "note": {
-                "en": "The factory value. Change it only with a [test pattern](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).",
-                "it": "È il valore di fabbrica. Cambialo solo con un'[immagine di prova](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness)."
+                "en": "The factory value. Change it only with a [test pattern](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness).",
+                "it": "È il valore di fabbrica. Cambialo solo con un'[immagine di prova](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness)."
               }
             },
             {
@@ -269,8 +269,8 @@
               "source": "guide",
               "menu": "official",
               "note": {
-                "en": "Only for devices connected by HDMI. The manual does not list the options.",
-                "it": "Solo per gli apparecchi collegati in HDMI. Il manuale non elenca le opzioni."
+                "en": "Only for boxes, players and computers connected by HDMI. The manual does not list the options.",
+                "it": "Solo per box, lettori e console collegati in HDMI. Il manuale non elenca le opzioni."
               }
             },
             {
@@ -577,7 +577,7 @@
                 "en": "Off",
                 "it": "Disattiva"
               },
-              "why": "motion-interpolation",
+              "why": "motion-smoothing",
               "source": "guide",
               "menu": "official",
               "note": {
@@ -955,7 +955,7 @@
                 "en": "Off",
                 "it": "Disattiva"
               },
-              "why": "motion-interpolation",
+              "why": "motion-smoothing",
               "source": "guide",
               "menu": "official"
             }
@@ -991,8 +991,8 @@
               "source": "lg_manual",
               "menu": "official",
               "note": {
-                "en": "Needed for HDR from an external device. If an old device shows no picture, choose Off for that port.",
-                "it": "Serve per l'HDR da un apparecchio esterno. Se un vecchio apparecchio non mostra l'immagine, scegli Disattiva per quella porta."
+                "en": "Needed for HDR from a box or player. If an old player shows no picture, choose Off for that port.",
+                "it": "Serve per l'HDR da un box o da un lettore. Se un vecchio lettore non mostra l'immagine, scegli Disattiva per quella porta."
               }
             }
           ]
@@ -1006,16 +1006,16 @@
       "it": "**Usa gli stessi valori ovunque.** Alla fine scegli *Applica a tutti gli ingressi* in Impostazioni avanzate. *Ripristina*, nello stesso menu, riporta la modalità ai valori di fabbrica."
     },
     {
-      "en": "**The values come from the UA77**, the American TV that looks most like this one: same year, same processor, 60 Hz and no local dimming. LG does not say that they are the same TV. ❓ Check black level and sharpness with [test patterns](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).",
-      "it": "**I valori vengono dalla UA77**, la TV americana che più somiglia a questa: stesso anno, stesso processore, 60 Hz e niente local dimming. LG non dice che siano la stessa TV. ❓ Controlla livello del nero e nitidezza con le [immagini di prova](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness)."
+      "en": "**The values come from the UA77**, the American TV that looks most like this one: same year, same processor, 60 Hz and no local dimming. LG does not say that they are the same TV. ❓ Check black level and sharpness with [test patterns](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness).",
+      "it": "**I valori vengono dalla UA77**, la TV americana che più somiglia a questa: stesso anno, stesso processore, 60 Hz e niente local dimming. LG non dice che siano la stessa TV. ❓ Controlla livello del nero e nitidezza con le [immagini di prova](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness)."
     },
     {
       "en": "**Gray blacks at night are the panel, not your settings.** A dim, neutral light behind the TV makes them less visible ([why](../wiki/03-color.md#the-reference-viewing-environment)).",
       "it": "**I neri grigi di sera dipendono dal pannello, non dalle impostazioni.** Una luce debole e neutra dietro la TV li rende meno visibili ([perché](../wiki/03-color.md#the-reference-viewing-environment))."
     },
     {
-      "en": "**Dialogue hard to hear?** Try *Clear Voice* in **Sound › Select Mode**, or a soundbar ([more](../wiki/06-audio.md#why-dialogue-is-hard-to-understand)).",
-      "it": "**Dialoghi difficili da capire?** Prova *Clear Voice* in **Audio › Modalità**, oppure una soundbar ([approfondisci](../wiki/06-audio.md#why-dialogue-is-hard-to-understand))."
+      "en": "**Dialogue hard to hear?** Try *Clear Voice* in **Sound › Select Mode**, or a soundbar ([more](../wiki/06-audio.md#unclear-dialogue)).",
+      "it": "**Dialoghi difficili da capire?** Prova *Clear Voice* in **Audio › Modalità**, oppure una soundbar ([approfondisci](../wiki/06-audio.md#unclear-dialogue))."
     }
   ]
 }

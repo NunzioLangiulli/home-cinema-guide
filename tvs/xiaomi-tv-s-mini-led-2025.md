@@ -18,19 +18,19 @@ Play something that is **not** HDR, press the settings button on the remote and 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
 | **Picture Mode**<br>The mode ChooseTV tested. It aims at the standard, even if this TV does not reach it. | Filmmaker | Filmmaker | [Why](../settings/settings-explained.md#picture-mode) · [ChooseTV](https://www.choose.tv/uk/tv/reviews/xiaomi/xiaomi-s-mini-2025_AEH) |
-| **Backlight** ❓<br>The light of the screen. It may be called Brightness. | Lower it until white is comfortable | Raise it as the room needs | [Why](../settings/settings-explained.md#panel-brightness) · this guide |
-| **Brightness or Black Level** ❓<br>This is the black level. Check it with a [test pattern](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness). | Leave the Filmmaker value | Leave the Filmmaker value | [Why](../settings/settings-explained.md#brightness-black-point) · this guide |
-| **Contrast, Saturation** ❓ | Leave the Filmmaker values | Leave the Filmmaker values | [Why](../settings/settings-explained.md#contrast) · this guide |
-| **Sharpness** ❓<br>If 0 looks blurred, go back to the Filmmaker value. | 0 | 0 | [Why](../settings/settings-explained.md#sharpness) · this guide |
-| **Gamma** ❓<br>ChooseTV measured a picture that is too bright in Filmmaker: a higher number makes it darker. | 2.4 or BT.1886; 2.2 if shadows disappear | 2.2 | [Why](../settings/settings-explained.md#gamma) · this guide |
-| **Color Temperature** ❓<br>If skin looks too red, try one step less warm. | Warm, the warmest | Warm, the warmest | [Why](../settings/settings-explained.md#color-temperature) · this guide |
-| **White Balance** ❓<br>Never copy another TV's numbers. Change them only if you measure the screen. | Leave as it is | Leave as it is | [Why](../settings/settings-explained.md#color-temperature) · this guide |
-| **Local Dimming** ❓ | Start from the Filmmaker value; lower it if you see the light change | High | [Why](../settings/settings-explained.md#local-dimming) · this guide |
-| **Dynamic Contrast** ❓ | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · this guide |
-| **Noise Reduction** ❓ | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · this guide |
-| **Colour Contour Removal**<br>ChooseTV found Low useful with poor sources, such as YouTube and TV channels. | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · this guide |
-| **Motion Smoothing**<br>Sport: turn it on and raise it to taste. | Off | Off | [Why](../settings/settings-explained.md#motion-interpolation) · this guide |
-| **Light Sensor** ❓<br>It follows the light in the room. | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · this guide |
+| **Backlight** ❓<br>The light of the screen. It may be called Brightness. | Lower it until white is comfortable | Raise it as the room needs | [Why](../settings/settings-explained.md#panel-brightness) · Home Cinema |
+| **Brightness or Black Level** ❓<br>This is the black level. Check it with a [test pattern](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness). | Leave the Filmmaker value | Leave the Filmmaker value | [Why](../settings/settings-explained.md#brightness-black-point) · Home Cinema |
+| **Contrast, Saturation** ❓ | Leave the Filmmaker values | Leave the Filmmaker values | [Why](../settings/settings-explained.md#contrast) · Home Cinema |
+| **Sharpness** ❓<br>If 0 looks blurred, go back to the Filmmaker value. | 0 | 0 | [Why](../settings/settings-explained.md#sharpness) · Home Cinema |
+| **Gamma** ❓<br>ChooseTV measured a picture that is too bright in Filmmaker: a higher number makes it darker. | 2.4 or BT.1886; 2.2 if shadows disappear | 2.2 | [Why](../settings/settings-explained.md#gamma) · Home Cinema |
+| **Color Temperature** ❓<br>If skin looks too red, try one step less warm. | Warm, the warmest | Warm, the warmest | [Why](../settings/settings-explained.md#color-temperature) · Home Cinema |
+| **White Balance** ❓<br>Never copy another TV's numbers. Change them only if you measure the screen. | Leave as it is | Leave as it is | [Why](../settings/settings-explained.md#color-temperature) · Home Cinema |
+| **Local Dimming** ❓ | Start from the Filmmaker value; lower it if you see the light change | High | [Why](../settings/settings-explained.md#local-dimming) · Home Cinema |
+| **Dynamic Contrast** ❓ | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · Home Cinema |
+| **Noise Reduction** ❓ | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · Home Cinema |
+| **Colour Contour Removal**<br>ChooseTV found Low useful with poor sources, such as YouTube and TV channels. | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · Home Cinema |
+| **Motion Smoothing**<br>Sport: turn it on and raise it to taste. | Off | Off | [Why](../settings/settings-explained.md#motion-smoothing) · Home Cinema |
+| **Light Sensor** ❓<br>It follows the light in the room. | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · Home Cinema |
 
 </div>
 
@@ -45,8 +45,8 @@ Start an HDR film first: the TV keeps separate values for HDR and changes some o
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
 | **Picture Mode** | Filmmaker | Filmmaker | [Why](../settings/settings-explained.md#picture-mode) · [ChooseTV](https://www.choose.tv/uk/tv/reviews/xiaomi/xiaomi-s-mini-2025_AEH) |
-| **Backlight, Contrast** ❓ | Leave the HDR defaults | Leave the HDR defaults | [Why](../settings/settings-explained.md#hdr-tone-mapping) · this guide |
-| **Dynamic Tone Mapping**<br>ChooseTV recommends On for this TV. On is brighter, but the TV changes the film scene by scene. | Off; On if the film looks too dark | On | [Why](../settings/settings-explained.md#hdr-tone-mapping) · this guide |
+| **Backlight, Contrast** ❓ | Leave the HDR defaults | Leave the HDR defaults | [Why](../settings/settings-explained.md#hdr-tone-mapping) · Home Cinema |
+| **Dynamic Tone Mapping**<br>ChooseTV recommends On for this TV. On is brighter, but the TV changes the film scene by scene. | Off; On if the film looks too dark | On | [Why](../settings/settings-explained.md#hdr-tone-mapping) · Home Cinema |
 | **Dolby Vision IQ**<br>It should adapt Dolby Vision to the light in the room. ChooseTV advises turning it off on this TV. | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · [ChooseTV](https://www.choose.tv/uk/tv/reviews/xiaomi/xiaomi-s-mini-2025_AEH) |
 
 </div>
@@ -74,6 +74,6 @@ Start an HDR film first: the TV keeps separate values for HDR and changes some o
 
 - ❓ after a name: we have not confirmed that the setting has this name, or sits here, on this TV.
 - These names come from a published test of this TV, not from the manufacturer's documents, so the spelling may differ a little on yours: *Picture Mode*, *Colour Contour Removal*, *Motion Smoothing*, *Dynamic Tone Mapping*, *Dolby Vision IQ*.
-- *Why and source* names where the **value** comes from. "This guide" means a general rule, explained behind the *Why* link, not a measurement of this TV.
-- White balance numbers are never listed: two TVs of the same model need different ones ([why](../wiki/03-color.md#why-identical-tvs-in-filmmaker-mode-dont-match)).
+- *Why and source* names where the **value** comes from. "Home Cinema" means a general rule, explained behind the *Why* link, not a measurement of this TV.
+- White balance numbers are never listed: two TVs of the same model need different ones ([why](../wiki/03-color.md#differences-between-identical-tvs)).
 - Something different on your TV? [Tell us](../CONTRIBUTING.md#add-or-correct-a-tv).

@@ -110,8 +110,8 @@
       "it": "**Usa gli stessi valori ovunque.** *Apply Picture Settings*, in cima a Picture Mode Settings, li copia su tutte le sorgenti. *Reset Current Mode* riporta la modalità immagine ai valori di fabbrica."
     },
     {
-      "en": "**Few measured values here.** ChooseTV measured this TV in Filmmaker and found whites slightly yellow and a picture slightly too bright. The site also sells a calibration service, so it has an interest. Most values below are this guide's general rules.",
-      "it": "**Qui i valori misurati sono pochi.** ChooseTV ha misurato questa TV in Filmmaker e ha trovato bianchi un po' gialli e un'immagine un po' troppo chiara. Il sito vende anche un servizio di calibrazione, quindi ha un interesse. La maggior parte dei valori qui sotto sono regole generali di questa guida."
+      "en": "**Few measured values here.** ChooseTV measured this TV in Filmmaker and found whites slightly yellow and a picture slightly too bright. The site also sells a calibration service, so it has an interest. Most values below are Home Cinema's general rules.",
+      "it": "**Qui i valori misurati sono pochi.** ChooseTV ha misurato questa TV in Filmmaker e ha trovato bianchi un po' gialli e un'immagine un po' troppo chiara. Il sito vende anche un servizio di calibrazione, quindi ha un interesse. La maggior parte dei valori qui sotto sono regole generali di Home Cinema."
     },
     {
       "en": "**HDR is limited on this TV.** It has no local dimming and no wide color range. ChooseTV describes its HDR as a brighter SDR, so good SDR settings matter more.",
@@ -196,8 +196,8 @@
                 "it": "unconfirmed"
               },
               "note": {
-                "en": "This is the black level, not the light of the screen. Check it with a [test pattern](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).",
-                "it": "È il livello del nero, non la luce dello schermo. Controllalo con un'[immagine di prova](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness)."
+                "en": "This is the black level, not the light of the screen. Check it with a [test pattern](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness).",
+                "it": "È il livello del nero, non la luce dello schermo. Controllalo con un'[immagine di prova](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness)."
               }
             },
             {
@@ -505,7 +505,7 @@
               "name": "Ultra Smooth Motion",
               "dark": "Off",
               "bright": "Off",
-              "why": "motion-interpolation",
+              "why": "motion-smoothing",
               "source": "filmmaker",
               "menu": {
                 "en": "official",
@@ -520,7 +520,7 @@
               "name": "Clear Motion",
               "dark": "Off",
               "bright": "Off",
-              "why": "motion-interpolation",
+              "why": "motion-smoothing",
               "source": "guide",
               "menu": {
                 "en": "official",
@@ -726,8 +726,8 @@
                 "it": "unconfirmed"
               },
               "note": {
-                "en": "If an old device shows no picture, choose Standard Format.",
-                "it": "Se un vecchio apparecchio non mostra l'immagine, scegli Standard Format."
+                "en": "If an old player shows no picture, choose Standard Format.",
+                "it": "Se un vecchio lettore non mostra l'immagine, scegli Standard Format."
               }
             }
           ]

@@ -81,8 +81,8 @@
         {
           "path": ["Picture", "Picture Mode Settings", "Advanced Settings", "Motion"],
           "settings": [
-            {"name": "Ultra Smooth Motion", "dark": "Off", "bright": "Off", "why": "motion-interpolation", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "*Film* is the mild option FlatpanelsHD mentions if bright camera pans look jerky. Sport: raise it to taste.", "it": "*Film* è l'opzione leggera che FlatpanelsHD indica se le panoramiche luminose vanno a scatti. Per lo sport alzala a piacere."}},
-            {"name": "Clear Motion", "dark": "Off", "bright": "Off", "why": "motion-interpolation", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}}
+            {"name": "Ultra Smooth Motion", "dark": "Off", "bright": "Off", "why": "motion-smoothing", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "*Film* is the mild option FlatpanelsHD mentions if bright camera pans look jerky. Sport: raise it to taste.", "it": "*Film* è l'opzione leggera che FlatpanelsHD indica se le panoramiche luminose vanno a scatti. Per lo sport alzala a piacere."}},
+            {"name": "Clear Motion", "dark": "Off", "bright": "Off", "why": "motion-smoothing", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}}
           ]
         },
         {
@@ -145,7 +145,7 @@
           "path": ["Connection", "HDMI & CEC"],
           "intro": {"en": "Only for a player, console or streaming box. This menu is in Settings, outside Picture.", "it": "Serve solo per lettori, console o box per lo streaming. Questo menu è in Settings, fuori da Picture."},
           "settings": [
-            {"name": "HDMI Format", "dark": {"en": "Enhanced Format, or Auto", "it": "Enhanced Format, oppure Auto"}, "bright": {"en": "Enhanced Format, or Auto", "it": "Enhanced Format, oppure Auto"}, "why": "enhanced-hdmi-format", "source": "hisense", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "If an old device shows no picture, choose Standard Format.", "it": "Se un vecchio apparecchio non mostra l'immagine, scegli Standard Format."}}
+            {"name": "HDMI Format", "dark": {"en": "Enhanced Format, or Auto", "it": "Enhanced Format, oppure Auto"}, "bright": {"en": "Enhanced Format, or Auto", "it": "Enhanced Format, oppure Auto"}, "why": "enhanced-hdmi-format", "source": "hisense", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "If an old player shows no picture, choose Standard Format.", "it": "Se un vecchio lettore non mostra l'immagine, scegli Standard Format."}}
           ]
         }
       ]
@@ -156,6 +156,6 @@
     {"en": "**Use the same values everywhere.** *Apply Picture Settings*, at the top of Picture Mode Settings, copies them to all sources. *Reset Current Mode* brings the picture mode back to its factory values.", "it": "**Usa gli stessi valori ovunque.** *Apply Picture Settings*, in cima a Picture Mode Settings, li copia su tutte le sorgenti. *Reset Current Mode* riporta la modalità immagine ai valori di fabbrica."},
     {"en": "**U8Q is not U8QG or U8QF.** The U8QG is the American version, with Google TV and other menu names. The values marked RTINGS come from it. The U8QF is an older TV.", "it": "**U8Q non è U8QG né U8QF.** La U8QG è la versione americana, con Google TV e altri nomi nei menu. I valori con la fonte RTINGS vengono da quella. La U8QF è una TV più vecchia."},
     {"en": "**Your panel may be different.** FlatpanelsHD tested the 65-inch and reports that the 55 and 75 can have an IPS-type panel, with grayer blacks at night. A dim, neutral light behind the TV helps ([why](../wiki/03-color.md#the-reference-viewing-environment)).", "it": "**Il tuo pannello può essere diverso.** FlatpanelsHD ha provato il 65 pollici e riferisce che il 55 e il 75 possono avere un pannello di tipo IPS, con neri più grigi di notte. Aiuta una luce neutra e debole dietro la TV ([perché](../wiki/03-color.md#the-reference-viewing-environment))."},
-    {"en": "**Values are a starting point.** Two TVs of the same series differ a little. Check black level and sharpness with [test patterns](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).", "it": "**I valori sono un punto di partenza.** Due TV della stessa serie sono un po' diverse. Controlla nero e nitidezza con le [immagini di prova](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness)."}
+    {"en": "**Values are a starting point.** Two TVs of the same series differ a little. Check black level and sharpness with [test patterns](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness).", "it": "**I valori sono un punto di partenza.** Due TV della stessa serie sono un po' diverse. Controlla nero e nitidezza con le [immagini di prova](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness)."}
   ]
 }

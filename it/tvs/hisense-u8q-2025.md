@@ -48,9 +48,9 @@ Fai partire qualcosa che **non** sia in HDR, premi il tasto delle impostazioni s
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
 | **Colour Temperature** ❓<br>RTINGS ha usato Warm 2 per l'SDR sulla versione americana. | Warm 1 | Warm 1 | [Perché](../settings/settings-explained.md#temperatura-colore) · [Impostazioni di FlatpanelsHD](https://www.flatpanelshd.com/guide.php?subaction=showfull&id=1439471411) |
-| **Colour Gamut** ❓ | Lascia il valore di Filmmaker | Lascia il valore di Filmmaker | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
+| **Colour Gamut** ❓ | Lascia il valore di Filmmaker | Lascia il valore di Filmmaker | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
 | **Dynamic Colour Enhancer** ❓ | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · [Impostazioni di FlatpanelsHD](https://www.flatpanelshd.com/guide.php?subaction=showfull&id=1439471411) |
-| **White Balance, Colour Tuner** ❓<br>Non copiare mai i numeri di un'altra TV: ogni pannello è diverso. Cambiali solo se misuri lo schermo. | Lascia com'è | Lascia com'è | [Perché](../settings/settings-explained.md#temperatura-colore) · questa guida |
+| **White Balance, Colour Tuner** ❓<br>Non copiare mai i numeri di un'altra TV: ogni pannello è diverso. Cambiali solo se misuri lo schermo. | Lascia com'è | Lascia com'è | [Perché](../settings/settings-explained.md#temperatura-colore) · Home Cinema |
 | **Low Blue Light** ❓<br>Tinge di giallo tutta l'immagine. | Off | Off | [Perché](../settings/settings-explained.md#temperatura-colore) · [Impostazioni di FlatpanelsHD](https://www.flatpanelshd.com/guide.php?subaction=showfull&id=1439471411) |
 
 ### 5. Picture › Picture Mode Settings › Advanced Settings › Clarity
@@ -66,14 +66,14 @@ Fai partire qualcosa che **non** sia in HDR, premi il tasto delle impostazioni s
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Ultra Smooth Motion** ❓<br>*Film* è l'opzione leggera che FlatpanelsHD indica se le panoramiche luminose vanno a scatti. Per lo sport alzala a piacere. | Off | Off | [Perché](../settings/settings-explained.md#motion-smoothing-fluidità-artificiale) · [Impostazioni di FlatpanelsHD](https://www.flatpanelshd.com/guide.php?subaction=showfull&id=1439471411) |
-| **Clear Motion** ❓ | Off | Off | [Perché](../settings/settings-explained.md#motion-smoothing-fluidità-artificiale) · [Impostazioni di FlatpanelsHD](https://www.flatpanelshd.com/guide.php?subaction=showfull&id=1439471411) |
+| **Ultra Smooth Motion** ❓<br>*Film* è l'opzione leggera che FlatpanelsHD indica se le panoramiche luminose vanno a scatti. Per lo sport alzala a piacere. | Off | Off | [Perché](../settings/settings-explained.md#motion-smoothing) · [Impostazioni di FlatpanelsHD](https://www.flatpanelshd.com/guide.php?subaction=showfull&id=1439471411) |
+| **Clear Motion** ❓ | Off | Off | [Perché](../settings/settings-explained.md#motion-smoothing) · [Impostazioni di FlatpanelsHD](https://www.flatpanelshd.com/guide.php?subaction=showfull&id=1439471411) |
 
 ### 7. Picture › Picture Mode Settings › Advanced Settings
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Overscan** ❓ | Off | Off | [Perché](../settings/settings-explained.md#overscan-e-formato) · questa guida |
+| **Overscan** ❓ | Off | Off | [Perché](../settings/settings-explained.md#overscan-e-formato) · Home Cinema |
 
 ### 8. Picture › Intelligent Mode Settings
 
@@ -109,7 +109,7 @@ Fai partire prima un film in HDR: la TV tiene valori separati per l'HDR e ne cam
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
 | **Backlight** ❓ | 100 | 100 | [Perché](../settings/settings-explained.md#tone-mapping-hdr) · [RTINGS (versione americana)](https://www.rtings.com/tv/reviews/hisense/u8qg/settings) |
-| **Brightness, Contrast** ❓ | Lascia i valori HDR di fabbrica | Lascia i valori HDR di fabbrica | [Perché](../settings/settings-explained.md#tone-mapping-hdr) · questa guida |
+| **Brightness, Contrast** ❓ | Lascia i valori HDR di fabbrica | Lascia i valori HDR di fabbrica | [Perché](../settings/settings-explained.md#tone-mapping-hdr) · Home Cinema |
 
 ### 3. Picture › Picture Mode Settings › Advanced Settings › Brightness
 
@@ -132,7 +132,7 @@ Serve solo per lettori, console o box per lo streaming. Questo menu è in Settin
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **HDMI Format** ❓<br>Se un vecchio apparecchio non mostra l'immagine, scegli Standard Format. | Enhanced Format, oppure Auto | Enhanced Format, oppure Auto | [Perché](../settings/settings-explained.md#formato-hdmi-avanzato) · [Manuale Hisense](https://www.hisense.com.my/wp-content/uploads/2025/08/93041_9603VIDAA_U9_EUEMCO_E-Manual_eng_202502%E5%AE%8C%E6%95%B4%E6%9F%A5%E7%9C%8B%E7%89%88.pdf) |
+| **HDMI Format** ❓<br>Se un vecchio lettore non mostra l'immagine, scegli Standard Format. | Enhanced Format, oppure Auto | Enhanced Format, oppure Auto | [Perché](../settings/settings-explained.md#formato-hdmi-avanzato) · [Manuale Hisense](https://www.hisense.com.my/wp-content/uploads/2025/08/93041_9603VIDAA_U9_EUEMCO_E-Manual_eng_202502%E5%AE%8C%E6%95%B4%E6%9F%A5%E7%9C%8B%E7%89%88.pdf) |
 
 </div>
 
@@ -160,6 +160,6 @@ Serve solo per lettori, console o box per lo streaming. Questo menu è in Settin
 
 - ❓ dopo un nome: non abbiamo confermato che su questa TV l'impostazione si chiami così o si trovi qui.
 - Tra parentesi trovi il nome inglese, utile se i menu della TV sono in inglese.
-- *Perché e fonte* dice da dove viene il **valore**. "Questa guida" indica una regola generale, spiegata nel link *Perché*, non una misura di questa TV.
-- I numeri del bilanciamento del bianco non ci sono mai: due TV dello stesso modello ne richiedono di diversi ([perché](../wiki/03-color.md#perché-due-tv-identiche-in-filmmaker-mode-non-sono-uguali)).
+- *Perché e fonte* dice da dove viene il **valore**. "Home Cinema" indica una regola generale, spiegata nel link *Perché*, non una misura di questa TV.
+- I numeri del bilanciamento del bianco non ci sono mai: due TV dello stesso modello ne richiedono di diversi ([perché](../wiki/03-color.md#differenze-fra-tv-identiche)).
 - Sulla tua TV è diverso? [Scrivici](../CONTRIBUTING.md#aggiungere-o-correggere-una-tv).

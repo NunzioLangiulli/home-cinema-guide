@@ -338,8 +338,8 @@
               "source": "guide",
               "menu": "official",
               "note": {
-                "en": "Change it only with a [test pattern](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).",
-                "it": "Cambialo solo con un'[immagine di prova](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness)."
+                "en": "Change it only with a [test pattern](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness).",
+                "it": "Cambialo solo con un'[immagine di prova](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness)."
               }
             },
             {
@@ -553,7 +553,7 @@
               "name": "Intelligent Frame Creation",
               "dark": "Off",
               "bright": "Off",
-              "why": "motion-interpolation",
+              "why": "motion-smoothing",
               "source": "guide",
               "menu": "official",
               "note": {
@@ -953,7 +953,7 @@
               "name": "Intelligent Frame Creation",
               "dark": "Off",
               "bright": "Off",
-              "why": "motion-interpolation",
+              "why": "motion-smoothing",
               "source": "guide",
               "menu": "official"
             }
@@ -992,8 +992,8 @@
               "source": "manual",
               "menu": "official",
               "note": {
-                "en": "Mode3 is for consoles and PCs at 120 Hz or more. If an old device shows no picture, choose Mode1 for that port.",
-                "it": "Modalità3 serve a console e PC a 120 Hz o più. Se un vecchio apparecchio non mostra l'immagine, scegli Modalità1 per quella porta."
+                "en": "Mode3 is for consoles and PCs at 120 Hz or more. If an old player shows no picture, choose Mode1 for that port.",
+                "it": "Modalità3 serve a console e PC a 120 Hz o più. Se un vecchio lettore non mostra l'immagine, scegli Modalità1 per quella porta."
               }
             }
           ]
@@ -1007,12 +1007,12 @@
       "it": "**Usa gli stessi valori ovunque.** In Opzioni cerca la voce che sincronizza le impostazioni immagine di tutti gli ingressi: nel menu inglese si chiama *All Inputs Picture Settings Sync*. Il nome italiano non è confermato. ❓"
     },
     {
-      "en": "**American values, European TV.** RTINGS tested the American version. We assume the values suit the European one too. Check black level and sharpness with [test patterns](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).",
-      "it": "**Valori americani, TV europea.** RTINGS ha provato la versione americana. Pensiamo che i valori valgano anche per quella europea. Controlla livello del nero e nitidezza con le [immagini di prova](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness)."
+      "en": "**American values, European TV.** RTINGS tested the American version. We assume the values suit the European one too. Check black level and sharpness with [test patterns](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness).",
+      "it": "**Valori americani, TV europea.** RTINGS ha provato la versione americana. Pensiamo che i valori valgano anche per quella europea. Controlla livello del nero e nitidezza con le [immagini di prova](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness)."
     },
     {
-      "en": "**Dialogue hard to hear?** Try *Dialogue enhancement* in the sound settings ([more](../wiki/06-audio.md#why-dialogue-is-hard-to-understand)).",
-      "it": "**Dialoghi difficili da capire?** Prova *Enfasi dei dialoghi* nelle impostazioni audio ([approfondisci](../wiki/06-audio.md#why-dialogue-is-hard-to-understand))."
+      "en": "**Dialogue hard to hear?** Try *Dialogue enhancement* in the sound settings ([more](../wiki/06-audio.md#unclear-dialogue)).",
+      "it": "**Dialoghi difficili da capire?** Prova *Enfasi dei dialoghi* nelle impostazioni audio ([approfondisci](../wiki/06-audio.md#unclear-dialogue))."
     }
   ]
 }

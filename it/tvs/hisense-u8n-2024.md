@@ -23,19 +23,19 @@ Fai partire qualcosa che **non** sia in HDR, premi il tasto delle impostazioni s
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Backlight** ❓<br>È l'unico comando di luminosità da cambiare con la luce della stanza. | Abbassala finché il bianco è comodo per gli occhi | Alzala quanto serve alla stanza | [Perché](../settings/settings-explained.md#luminosità-del-pannello) · questa guida |
-| **Brightness** ❓<br>È il livello del nero, non la luce dello schermo. Controllalo con un'[immagine di prova](../wiki/08-calibration.md#immagini-di-prova-per-nero-e-nitidezza). | Lascia il valore di Filmmaker | Lascia il valore di Filmmaker | [Perché](../settings/settings-explained.md#luminosità-livello-del-nero) · questa guida |
-| **Contrast, Colour Saturation** ❓ | Lascia i valori di Filmmaker | Lascia i valori di Filmmaker | [Perché](../settings/settings-explained.md#contrasto) · questa guida |
-| **Sharpness** ❓<br>RTINGS ha usato 7 sulla versione americana. | 0 | 0 | [Perché](../settings/settings-explained.md#nitidezza) · questa guida |
+| **Backlight** ❓<br>È l'unico comando di luminosità da cambiare con la luce della stanza. | Abbassala finché il bianco è comodo per gli occhi | Alzala quanto serve alla stanza | [Perché](../settings/settings-explained.md#luminosità-del-pannello) · Home Cinema |
+| **Brightness** ❓<br>È il livello del nero, non la luce dello schermo. Controllalo con un'[immagine di prova](../wiki/08-calibration.md#immagini-di-prova-per-nero-e-nitidezza). | Lascia il valore di Filmmaker | Lascia il valore di Filmmaker | [Perché](../settings/settings-explained.md#luminosità-livello-del-nero) · Home Cinema |
+| **Contrast, Colour Saturation** ❓ | Lascia i valori di Filmmaker | Lascia i valori di Filmmaker | [Perché](../settings/settings-explained.md#contrasto) · Home Cinema |
+| **Sharpness** ❓<br>RTINGS ha usato 7 sulla versione americana. | 0 | 0 | [Perché](../settings/settings-explained.md#nitidezza) · Home Cinema |
 
 ### 3. Picture › Picture Mode Settings › Advanced Settings › Brightness
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
 | **Local Dimming** ❓<br>RTINGS e What Hi-Fi? usano High. Abbassalo se vedi la luce cambiare intorno agli oggetti chiari. | High | High | [Perché](../settings/settings-explained.md#local-dimming) · [RTINGS](https://www.rtings.com/tv/reviews/hisense/u8-u8n/settings) |
-| **Automatic Light Sensor** ❓<br>È dentro *Light Sensor settings*. Segue la luce della stanza. Tieni spenta anche *Automatic Colour Temperature*. | Off | Off | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · questa guida |
+| **Automatic Light Sensor** ❓<br>È dentro *Light Sensor settings*. Segue la luce della stanza. Tieni spenta anche *Automatic Colour Temperature*. | Off | Off | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · Home Cinema |
 | **Adaptive Contrast** ❓<br>What Hi-Fi? preferiva Low in Filmmaker. | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · [RTINGS](https://www.rtings.com/tv/reviews/hisense/u8-u8n/settings) |
-| **HDMI Dynamic Range** ❓ | Auto | Auto | [Perché](../settings/settings-explained.md#livello-del-nero-hdmi-range) · questa guida |
+| **HDMI Dynamic Range** ❓ | Auto | Auto | [Perché](../settings/settings-explained.md#livello-del-nero-hdmi-range) · Home Cinema |
 | **Dark Detail** ❓ | Off | Off | [Perché](../settings/settings-explained.md#luminosità-livello-del-nero) · [RTINGS](https://www.rtings.com/tv/reviews/hisense/u8-u8n/settings) |
 | **HDR Enhancer** ❓<br>Fa sembrare HDR i film in SDR, ma nessuno li ha approvati così. | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · [RTINGS](https://www.rtings.com/tv/reviews/hisense/u8-u8n/settings) |
 | **Gamma Adjustment** ❓<br>AVForums l'ha misurato vicino allo standard, un po' scuro nelle parti chiare. In una stanza luminosa RTINGS ha usato 2.2. | Lascia il valore di Filmmaker | Lascia il valore di Filmmaker | [Perché](../settings/settings-explained.md#gamma) · [AVForums](https://www.avforums.com/reviews/hisense-u8n-65u8nqtuk-4k-uled-review.21915/) |
@@ -45,9 +45,9 @@ Fai partire qualcosa che **non** sia in HDR, premi il tasto delle impostazioni s
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
 | **Colour Temperature** ❓<br>AVForums ha misurato bianchi fedeli in Filmmaker. Se con Warm 1 i neri sembrano grigi, prova Warm 2: What Hi-Fi? l'ha notato sulla sua TV e sospetta un errore del software. | Lascia il valore di Filmmaker | Lascia il valore di Filmmaker | [Perché](../settings/settings-explained.md#temperatura-colore) · [AVForums](https://www.avforums.com/reviews/hisense-u8n-65u8nqtuk-4k-uled-review.21915/) |
-| **Colour Gamut** ❓ | Lascia il valore di Filmmaker | Lascia il valore di Filmmaker | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
-| **White Balance, Colour Tuner** ❓<br>Non copiare mai i numeri di un'altra TV: ogni pannello è diverso. Cambiali solo se misuri lo schermo. | Lascia com'è | Lascia com'è | [Perché](../settings/settings-explained.md#temperatura-colore) · questa guida |
-| **Low Blue Light** ❓<br>Tinge di giallo tutta l'immagine. | Off | Off | [Perché](../settings/settings-explained.md#temperatura-colore) · questa guida |
+| **Colour Gamut** ❓ | Lascia il valore di Filmmaker | Lascia il valore di Filmmaker | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
+| **White Balance, Colour Tuner** ❓<br>Non copiare mai i numeri di un'altra TV: ogni pannello è diverso. Cambiali solo se misuri lo schermo. | Lascia com'è | Lascia com'è | [Perché](../settings/settings-explained.md#temperatura-colore) · Home Cinema |
+| **Low Blue Light** ❓<br>Tinge di giallo tutta l'immagine. | Off | Off | [Perché](../settings/settings-explained.md#temperatura-colore) · Home Cinema |
 
 ### 5. Picture › Picture Mode Settings › Advanced Settings › Clarity
 
@@ -55,34 +55,34 @@ Fai partire qualcosa che **non** sia in HDR, premi il tasto delle impostazioni s
 |---|---|---|---|
 | **Noise Reduction** ❓<br>Il livello più basso può aiutare con registrazioni vecchie o rovinate. | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · [RTINGS](https://www.rtings.com/tv/reviews/hisense/u8-u8n/settings) |
 | **Digital Noise Reduction** ❓ | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · [RTINGS](https://www.rtings.com/tv/reviews/hisense/u8-u8n/settings) |
-| **Gradient** ❓<br>Usa il livello più basso se vedi gradini di colore nei cieli e nella nebbia. | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
+| **Gradient** ❓<br>Usa il livello più basso se vedi gradini di colore nei cieli e nella nebbia. | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
 | **Super Resolution** ❓ | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · [RTINGS](https://www.rtings.com/tv/reviews/hisense/u8-u8n/settings) |
 
 ### 6. Picture › Picture Mode Settings › Advanced Settings › Motion
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Ultra Smooth Motion** ❓<br>AVForums ha visto scorrere bene i film a 24 fotogrammi. What Hi-Fi? preferiva *Film*, una fluidità leggera. Per lo sport alzala a piacere. | Off | Off | [Perché](../settings/settings-explained.md#motion-smoothing-fluidità-artificiale) · [AVForums](https://www.avforums.com/reviews/hisense-u8n-65u8nqtuk-4k-uled-review.21915/) |
-| **Clear Motion** ❓ | Off | Off | [Perché](../settings/settings-explained.md#motion-smoothing-fluidità-artificiale) · questa guida |
+| **Ultra Smooth Motion** ❓<br>AVForums ha visto scorrere bene i film a 24 fotogrammi. What Hi-Fi? preferiva *Film*, una fluidità leggera. Per lo sport alzala a piacere. | Off | Off | [Perché](../settings/settings-explained.md#motion-smoothing) · [AVForums](https://www.avforums.com/reviews/hisense-u8n-65u8nqtuk-4k-uled-review.21915/) |
+| **Clear Motion** ❓ | Off | Off | [Perché](../settings/settings-explained.md#motion-smoothing) · Home Cinema |
 
 ### 7. Picture › Picture Mode Settings › Advanced Settings
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Overscan** ❓ | Off | Off | [Perché](../settings/settings-explained.md#overscan-e-formato) · questa guida |
+| **Overscan** ❓ | Off | Off | [Perché](../settings/settings-explained.md#overscan-e-formato) · Home Cinema |
 
 ### 8. Picture › Intelligent Mode Settings
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **AI Picture Optimisation** ❓ | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
-| **Content Type Auto Detection** ❓<br>Con Off resti nella modalità che hai appena regolato. Con On la TV passa da sola a Filmmaker. | Off | Off | [Perché](../settings/settings-explained.md#modalità-immagine) · questa guida |
+| **AI Picture Optimisation** ❓ | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
+| **Content Type Auto Detection** ❓<br>Con Off resti nella modalità che hai appena regolato. Con On la TV passa da sola a Filmmaker. | Off | Off | [Perché](../settings/settings-explained.md#modalità-immagine) · Home Cinema |
 
 ### 9. Picture
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Aspect Ratio** ❓ | Auto | Auto | [Perché](../settings/settings-explained.md#overscan-e-formato) · questa guida |
+| **Aspect Ratio** ❓ | Auto | Auto | [Perché](../settings/settings-explained.md#overscan-e-formato) · Home Cinema |
 
 </div>
 
@@ -118,7 +118,7 @@ Serve solo per lettori, console o box per lo streaming. Questo menu è in Settin
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **HDMI Format** ❓<br>Se un vecchio apparecchio non mostra l'immagine, scegli Standard Format. | Enhanced Format, oppure Auto | Enhanced Format, oppure Auto | [Perché](../settings/settings-explained.md#formato-hdmi-avanzato) · [Manuale Hisense](https://fullspecs.net/manuals/9133_hisense-75u6n-pro-3a995f86f992716636b9ee9f807f9f0b.pdf) |
+| **HDMI Format** ❓<br>Se un vecchio lettore non mostra l'immagine, scegli Standard Format. | Enhanced Format, oppure Auto | Enhanced Format, oppure Auto | [Perché](../settings/settings-explained.md#formato-hdmi-avanzato) · [Manuale Hisense](https://fullspecs.net/manuals/9133_hisense-75u6n-pro-3a995f86f992716636b9ee9f807f9f0b.pdf) |
 
 </div>
 
@@ -146,6 +146,6 @@ Serve solo per lettori, console o box per lo streaming. Questo menu è in Settin
 
 - ❓ dopo un nome: non abbiamo confermato che su questa TV l'impostazione si chiami così o si trovi qui.
 - Tra parentesi trovi il nome inglese, utile se i menu della TV sono in inglese.
-- *Perché e fonte* dice da dove viene il **valore**. "Questa guida" indica una regola generale, spiegata nel link *Perché*, non una misura di questa TV.
-- I numeri del bilanciamento del bianco non ci sono mai: due TV dello stesso modello ne richiedono di diversi ([perché](../wiki/03-color.md#perché-due-tv-identiche-in-filmmaker-mode-non-sono-uguali)).
+- *Perché e fonte* dice da dove viene il **valore**. "Home Cinema" indica una regola generale, spiegata nel link *Perché*, non una misura di questa TV.
+- I numeri del bilanciamento del bianco non ci sono mai: due TV dello stesso modello ne richiedono di diversi ([perché](../wiki/03-color.md#differenze-fra-tv-identiche)).
 - Sulla tua TV è diverso? [Scrivici](../CONTRIBUTING.md#aggiungere-o-correggere-una-tv).

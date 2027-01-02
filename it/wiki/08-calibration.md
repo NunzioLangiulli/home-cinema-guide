@@ -1,6 +1,6 @@
 # Calibrazione
 
-> Come avvicinare una TV al riferimento: prima a occhio con le immagini di prova, poi con un telefono, poi con uno strumento. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#come-leggere-le-etichette-di-affidabilità).
+> Come avvicinare una TV al riferimento: prima a occhio con le immagini di prova, poi con un telefono, poi con uno strumento. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#etichette-di-affidabilità).
 
 ## In breve
 
@@ -8,10 +8,10 @@ Parti dall'alto e fermati quando sei contento. Quasi tutto il miglioramento arri
 
 | Livello | Ti serve | Che cosa sistema | Che cosa non può fare |
 |---|---|---|---|
-| 0. **Menu** | La [guida rapida](../QUICK-START.md): 15 minuti, gratis | Quasi tutta l'immagine: modalità, movimento, temperatura colore | Il bianco resta come esce dalla fabbrica |
+| 0. **Menu** | L'[avvio rapido](../QUICK-START.md): 15 minuti, gratis | Quasi tutta l'immagine: modalità, movimento, temperatura colore | Il bianco resta come esce dalla fabbrica |
 | 1. **Immagini di prova e i tuoi occhi** | [Le nostre immagini di prova](#immagini-di-prova-per-nero-e-nitidezza) su una chiavetta USB: 30 minuti, gratis | Nero, livello del bianco, nitidezza, bordi tagliati | Il colore del bianco: [i tuoi occhi non sanno giudicarlo](03-color.md#perché-locchio-non-sa-giudicare-il-bianco) |
 | 2. **Fotocamera del telefono** (il nostro consiglio per quasi tutti) | [Un'app per iPhone](#lapp-tv-calibrator-iphone) o [lo strumento del produttore](#altre-soluzioni-con-il-telefono): una serata, gratis | Il bilanciamento del bianco, passo dopo passo | La precisione di un laboratorio. Controlla il risultato e annullalo se l'immagine peggiora |
-| 3. **Colorimetro** | [Un sensore](#per-appassionati-che-vogliono-misurare), da circa 260 dollari, e un programma gratuito: più serate | Bilanciamento del bianco, gamma e colori, con i numeri | Ci vuole pratica |
+| 3. **Colorimetro** | [Un sensore](#calibrazione-con-una-sonda), da circa 260 dollari, e un programma gratuito: più serate | Bilanciamento del bianco, gamma e colori, con i numeri | Ci vuole pratica |
 | 4. **Professionista** | [Un calibratore](#calibrazione-professionale) con strumenti di riferimento: i prezzi variano molto | Tutto ciò che la TV permette | I limiti del pannello |
 
 Tre regole valgono a ogni livello:
@@ -26,9 +26,9 @@ Mandi alla TV un segnale che conosci, per esempio un grigio medio. Misuri la luc
 
 | Che cosa si regola | Obiettivo | Dove nel menu |
 |---|---|---|
-| **Bilanciamento del bianco** (scala di grigi): ogni grigio deve essere neutro | [D65](03-color.md#bianco-perché-d65) | *Gain* e *offset* (2 punti), poi 10 o 20 punti |
+| **Bilanciamento del bianco** (scala di grigi): ogni grigio deve essere neutro | [D65](03-color.md#punto-di-bianco-d65) | *Gain* e *offset* (2 punti), poi 10 o 20 punti |
 | **Gamma**: quanto in fretta i grigi salgono dal nero al bianco | BT.1886 o 2.2 per i video normali, [PQ](04-hdr.md#le-curve) per l'HDR | Gamma, a volte con 10 o 20 punti |
-| **Colori**: rosso, verde, blu, ciano, magenta, giallo | [Il gamut del film](03-color.md#gamut-quali-colori) | Gestione del colore (CMS): tinta, saturazione, luminanza |
+| **Colori**: rosso, verde, blu, ciano, magenta, giallo | [Il gamut del film](03-color.md#gamut) | Gestione del colore (CMS): tinta, saturazione, luminanza |
 
 Comincia dai controlli a 2 punti. L'**offset** (anche *bias* o *cut*) agisce soprattutto sui grigi scuri. Il **gain** cambia tutti i grigi della stessa percentuale, quindi si usa per quelli chiari. Ce n'è uno di ciascuno per il rosso, il verde e il blu.
 
@@ -38,7 +38,7 @@ Comincia dai controlli a 2 punti. L'**offset** (anche *bias* o *cut*) agisce sop
 
 🎬 Un video divulgativo mostra i controlli a 2 punti ([video 24:57](https://youtu.be/Ki1QMLMkt0A?t=1497)) e la logica della calibrazione ([video 27:36](https://youtu.be/Ki1QMLMkt0A?t=1656)).
 
-### Quanto errore riesci a vedere
+### Errori visibili
 
 Gli errori di colore si esprimono in **ΔE** ("delta E"): la distanza tra il colore che dovresti avere e quello che hai. Zero è perfetto.
 
@@ -76,7 +76,7 @@ Livello del nero, livello del bianco e nitidezza si possono regolare a occhio. D
 
 **[Scarica tutte le immagini di prova (ZIP)](../../assets/patterns/home-cinema-patterns.zip)**, oppure una alla volta. Usa il video; l'immagine fissa serve solo se il video non parte.
 
-Le trovi anche nel **[pacchetto di prova](https://nunziolangiulli.github.io/home-cinema-guide/assets/test-pack/home-cinema-test-pack.zip)** completo, insieme ai file per HDR, codec, movimento e audio ([che cosa contiene](16-test-files.md)).
+Le trovi anche nel **[pacchetto di prova](https://nunziolangiulli.github.io/home-cinema-guide/assets/test-pack/home-cinema-test-pack.zip)** completo, insieme ai file per HDR, codec, movimento e audio ([che cosa contiene](16-test-files.md)). Che cosa guardare in ognuna, con un rimedio per ogni difetto, è in [Nero, bianco e nitidezza](tests/1-basics.md): il codice QR sullo schermo apre quella pagina. I video sono solo in inglese.
 
 | Immagine di prova | Che cosa regola | Video | Immagine fissa |
 |---|---|---|---|
@@ -86,9 +86,9 @@ Le trovi anche nel **[pacchetto di prova](https://nunziolangiulli.github.io/home
 | 4. Scala di grigi | Un controllo generale | [MP4](../../assets/patterns/4-gray-steps.mp4) | [PNG](../../assets/patterns/4-gray-steps.png) |
 | 5. Proporzioni | Il rapporto d'aspetto | [MP4](../../assets/patterns/5-shape.mp4) | [PNG](../../assets/patterns/5-shape.png) |
 
-### Come portarle sulla TV
+### Copiare le immagini sulla TV
 
-1. Copia i file su una chiavetta USB, inseriscila nella TV e apri il lettore multimediale. Su una TV o un box Android puoi anche [mandarli nella memoria interna via Wi-Fi](16-test-files.md#come-mettere-i-file-sulla-tv-o-sul-box).
+1. Copia i file su una chiavetta USB, inseriscila nella TV e apri il lettore multimediale. Su una TV o un box Android puoi anche [mandarli nella memoria interna via Wi-Fi](tests/get-the-files.md#copiare-i-file).
 2. Avvia il video. Dura tre minuti: se te ne servono di più, imposta la ripetizione nel lettore.
 3. **Controlla la modalità immagine.** Il lettore può usarne una sua. Scegli quella che usi per i film.
 4. Prepara la stanza come quando guardi un film: luci basse o spente.
@@ -206,7 +206,7 @@ Prima imposta la qualità su **2160p (4K)**. Le immagini restano solo pochi seco
 
 ⚠️ Ci sono due limiti. YouTube comprime l'immagine e ammorbidisce le righe più sottili, quindi la nitidezza che trovi può essere un po' troppo alta. L'immagine per il nero non ha barre sotto il nero, quindi se nascondi il quadrato dell'1 % perdi il primissimo gradino delle ombre. Sono errori piccoli, accettabili per un controllo veloce. Se lo 0 % e l'1 % non si distinguono mai, controlla il [livello del nero HDMI](../settings/settings-explained.md#livello-del-nero-hdmi-range). Su un LCD lo sfondo resta un po' grigio con qualsiasi valore: è la retroilluminazione.
 
-## Perché la fotocamera del telefono è l'idea giusta
+## Calibrazione con il telefono
 
 Gli occhi si adattano a qualsiasi bianco, quindi non possono dirti se la TV è a D65. Serve qualcosa che lo misuri. Quasi nessuno comprerà mai un colorimetro, ma un telefono ce l'hanno già tutti.
 
@@ -253,18 +253,18 @@ Vengono dalla [pagina dell'app](https://slidebean.com/tv-calibrator#tvc-patterns
 
 Queste servono all'app: sono grigi e colori da misurare. Per livello del nero, livello del bianco e nitidezza usa [le immagini di prova qui sopra](#immagini-di-prova-per-nero-e-nitidezza).
 
-### Come ottenere il massimo
+### Consigli per l'app
 
-1. Fai prima la [guida rapida](../QUICK-START.md) e le prove a occhio.
+1. Fai prima l'[avvio rapido](../QUICK-START.md) e le prove a occhio.
 2. Lascia accesa la TV per un'ora e fai buio nella stanza.
 3. Metti il telefono su un supporto, a **15-30 cm** dallo schermo, puntato dritto al centro. Fai partire ogni video dall'inizio.
-4. **Scegli il tipo di pannello giusto** nell'app. Conta più di tutto il resto ([perché](#che-cosa-dice-il-codice-sorgente)).
+4. **Scegli il tipo di pannello giusto** nell'app. Conta più di tutto il resto ([perché](#codice-sorgente)).
 5. Annota i tuoi valori, poi fai il **bilanciamento del bianco a 2 punti**. Passa ai 10 o 20 punti e ai colori solo se l'app mostra errori evidenti.
 6. Alla fine misura di nuovo. Se i numeri ballano, fermati e rimetti i valori di prima.
 7. Guarda un film che conosci, con della pelle e con nuvole grigie o cemento. Dai qualche minuto agli occhi. Se dopo vedi ancora una tinta, torna indietro.
 8. Su quasi tutte le TV SDR, HDR10 e Dolby Vision hanno impostazioni separate: ripeti per quelli che usi.
 
-### Che cosa dice il codice sorgente
+### Codice sorgente
 
 Il 30 dicembre 2026 abbiamo letto la versione 1.1, senza eseguirla. Nell'App Store c'era già la 1.2, il cui codice quel giorno non era pubblico.
 
@@ -278,7 +278,7 @@ Il 30 dicembre 2026 abbiamo letto la versione 1.1, senza eseguirla. Nell'App Sto
 
 ### Limiti noti
 
-- **Fotocamera e pannello.** La correzione funziona meglio sui pannelli simili a quelli su cui è stata ricavata. Vale anche per i [colorimetri professionali](#per-appassionati-che-vogliono-misurare), che hanno bisogno a loro volta di una correzione per ogni tecnologia.
+- **Fotocamera e pannello.** La correzione funziona meglio sui pannelli simili a quelli su cui è stata ricavata. Vale anche per i [colorimetri professionali](#calibrazione-con-una-sonda), che hanno bisogno a loro volta di una correzione per ogni tecnologia.
 - **Immagini su YouTube.** La compressione può spostare un po' livelli e colori. Per il bilanciamento del bianco va bene, e i file da scaricare evitano il problema.
 - **Android.** L'app è solo per iPhone. ❓ Non abbiamo trovato un equivalente per Android con un metodo pubblicato. Per le TV Samsung c'è lo strumento del produttore, qui sotto.
 
@@ -294,9 +294,9 @@ Il 30 dicembre 2026 abbiamo letto la versione 1.1, senza eseguirla. Nell'App Sto
 
 - ✅ I risultati sono contrastanti. Nelle misure di HDTVTest ha migliorato una LG C9, ha migliorato una Samsung Q80T rendendola però bluastra, e ha peggiorato una Sony X900H e un monitor da studio. Partendo da una cattiva modalità *Standard* ha migliorato tutte e tre le TV, ma ha aggiunto bande visibili nelle zone sfumate ([AFTVnews](https://www.aftvnews.com/apple-tvs-new-screen-calibration-feature-can-make-the-color-accuracy-and-image-quality-worse/), [MacRumors](https://www.macrumors.com/2021/05/18/apple-tv-color-balance-quality-colors-worse), [Engadget](https://www.engadget.com/apple-tv-color-balance-calibration-tests-101007281.html)).
 - Non usarlo su una TV già calibrata. Una modalità fedele sulla TV è un rimedio migliore di una correzione nel box.
-- ❓ La [guida attuale](https://support.apple.com/guide/tv/calibrate-video-and-audio-atvb228b7711/tvos) di Apple descrive solo *Zoom e overscan* (Zoom and Overscan) e *Barre colore* (Color Bars). Non abbiamo potuto controllare su un apparecchio se Color Balance c'è ancora.
+- ❓ La [guida attuale](https://support.apple.com/guide/tv/calibrate-video-and-audio-atvb228b7711/tvos) di Apple descrive solo *Zoom e overscan* (Zoom and Overscan) e *Barre colore* (Color Bars). Non abbiamo potuto controllare su un dispositivo se Color Balance c'è ancora.
 
-## Per appassionati che vogliono misurare
+## Calibrazione con una sonda
 
 Il **colorimetro** è un piccolo sensore che si appende davanti allo schermo. Un programma mostra una serie di immagini, legge il sensore e disegna gli errori. Tu li correggi nel menu della TV.
 
@@ -329,7 +329,7 @@ Il **colorimetro** è un piccolo sensore che si appende davanti allo schermo. Un
 
 </details>
 
-### HDR: che cosa si può calibrare e che cosa no
+### Calibrazione dell'HDR
 
 Fai prima l'SDR. In HDR di solito si corregge il bilanciamento del bianco e ci si ferma lì.
 
@@ -352,7 +352,7 @@ Un professionista porta un colorimetro di riferimento, uno spettrometro per corr
 
 💬 Ha senso per una TV costosa in una stanza buia. Con una TV economica è meglio mettere quei soldi nella prossima TV o nell'audio. Le TV recenti di fascia alta sono spesso già fedeli nella loro modalità migliore ([Tom's Guide](https://www.tomsguide.com/tvs/is-a-professional-tv-calibration-worth-it-read-this-first)).
 
-## Ogni quanto ripeterla
+## Ogni quanto
 
 - **TV nuova:** usala per qualche settimana prima di misurare, così si assesta 💬 ([Sound & Vision](https://www.soundandvision.com/content/calibrate-your-tv)).
 - **A occhio (livello 1):** ripeti dopo un aggiornamento del firmware, dopo un ripristino o se qualcosa sembra sbagliato. Gli aggiornamenti possono cambiare una modalità immagine. 💬
@@ -363,7 +363,7 @@ Un professionista porta un colorimetro di riferimento, uno spettrometro per corr
 
 ## Ordine consigliato
 
-1. Impostazioni di base ([guida rapida](../QUICK-START.md)).
+1. Impostazioni di base ([avvio rapido](../QUICK-START.md)).
 2. [Nero, bianco e nitidezza](#immagini-di-prova-per-nero-e-nitidezza) con le immagini di prova.
 3. Bilanciamento del bianco a 2 punti, con un telefono o uno strumento.
 4. 10 o 20 punti e gamma, se le letture mostrano errori.

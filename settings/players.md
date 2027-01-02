@@ -1,20 +1,22 @@
-# Players and streaming boxes
+# Streaming boxes and players
 
-> How to set the device that plays the film, so that the TV receives the right signal: apps, boxes, disc players, consoles, cables and subscriptions. Every source is assessed in the [bibliography](../sources/bibliography.md); the labels are explained in the [README](../README.md#how-to-read-the-reliability-labels).
+> How to set the box or player that plays the film, so that the TV receives the right signal: apps, boxes, disc players, consoles, cables and subscriptions. Every source is assessed in the [bibliography](../sources/bibliography.md); the labels are explained in the [README](../README.md#reliability-labels).
 
 ## What to do
 
-| On the player | Set it to | Why |
+These settings are on the box or player, except the first. The picture settings stay [on the TV](tv-or-box.md).
+
+| Setting | Set it to | Why |
 |---|---|---|
 | HDMI port on the TV | One with the [enhanced format](settings-explained.md#enhanced-hdmi-format) on | Without it, HDR may not work |
 | Resolution | 4K, or Automatic | 4K films keep all their detail |
 | Dynamic range | **Match the content**. If the box asks for a fixed format too, choose 4K SDR | SDR films stay SDR, HDR films switch to HDR |
-| Frame rate | **Match the content** | Films arrive at 24 per second, without [judder](../wiki/02-frame-rate-and-motion.md#judder-stutter-and-what-you-can-do) |
+| Frame rate | **Match the content** | Films arrive at 24 per second, without [judder](../wiki/02-frame-rate-and-motion.md#judder-and-stutter) |
 | Color format | YCbCr, or Automatic | It avoids [wrong blacks](settings-explained.md#hdmi-black-level-range) |
 | Sound | Automatic on a streaming box; *Bitstream* on a disc player | Surround and Atmos reach your [soundbar or receiver](../wiki/06-audio.md#practical-settings) |
 | App and plan | The plan with 4K, and data use on High or Automatic | The cheaper plans often stop at 1080p |
 
-Then play a film you know is in HDR. Your TV should show an HDR or Dolby Vision badge for a moment. To try every format, one at a time, use the [test files](../wiki/16-test-files.md). If it doesn't, go to [Why does my film play in SDR, HD or stereo?](#why-does-my-film-play-in-sdr-hd-or-stereo)
+Then play a film you know is in HDR. Your TV should show an HDR or Dolby Vision badge for a moment. If it doesn't, go to [Film in SDR, HD or stereo: the causes](#film-in-sdr-hd-or-stereo-the-causes). To try every format, one at a time, use the [test files](../wiki/16-test-files.md).
 
 Jump to your device: [TV apps](#the-tvs-own-apps) · [Apple TV 4K](#apple-tv-4k) · [Google TV](#google-tv-streamer-and-chromecast) · [Fire TV](#amazon-fire-tv) · [NVIDIA Shield](#nvidia-shield) · [Roku](#roku) · [Disc players](#4k-blu-ray-players) · [PlayStation 5](#playstation-5) · [Xbox](#xbox-series-x-and-s) · [Computer](#computer) · [Sky and NOW](#sky-and-now)
 
@@ -26,7 +28,7 @@ A film is a file with 24 pictures per second, in SDR (standard brightness) or HD
 
 ![Diagram of a 24 frames per second SDR film going through a box. With matching on, the box sends 24 Hz SDR and the TV shows even motion in its SDR mode. With matching off, the box repeats frames and turns SDR into HDR, so motion is uneven and the TV uses its HDR mode](../assets/charts/signal-chain.svg)
 
-Diagram: our own drawing. The effect on motion is measured in [Frame rate and motion](../wiki/02-frame-rate-and-motion.md#judder-stutter-and-what-you-can-do).
+Diagram: our own drawing. The effect on motion is measured in [Frame rate and motion](../wiki/02-frame-rate-and-motion.md#judder-and-stutter).
 
 Two settings fix this. **Match frame rate** changes the refresh rate to suit the film. **Match dynamic range** switches between SDR and HDR. The screen may go black for a second or two at each change. That is normal.
 
@@ -44,7 +46,7 @@ Matching needs the app's help on some systems. If it works in one app and not in
 
 ## The TV's own apps
 
-There is no HDMI cable and no box to set: the app and the TV are one device. Check three things.
+There is no HDMI cable and no box to set: the app runs on the TV itself. Check three things.
 
 1. The **picture mode** in SDR and again in HDR, while a film plays. TVs [store them separately](settings-explained.md#picture-mode).
 2. **HDR inside the app.** ✅ Netflix has its own switch, and says that some devices start with HDR off: open the menu, then *Get Help › Video › HDR On* ([Netflix](https://help.netflix.com/en/node/13444)).
@@ -89,7 +91,7 @@ There is no HDMI cable and no box to set: the app and the TV are one device. Che
 
 TVs with Google TV built in use the same system, but each brand can rename the menus.
 
-### What a Google TV Streamer can play
+### Formats of the Google TV Streamer
 
 So that you know which results of our [test files](../wiki/16-test-files.md) are normal.
 
@@ -98,9 +100,9 @@ So that you know which results of our [test files](../wiki/16-test-files.md) are
 | **Video** | ✅ H.264, HEVC, VP9 and AV1, up to 4K at 60 ([Google's list for app makers](https://developers.google.com/cast/docs/media)) | VVC: Google doesn't list it |
 | **HDR** | ✅ HDR10, HDR10+, HLG and Dolby Vision ([Google](https://support.google.com/chromecast/answer/3046409?hl=en)) | Formats that **your TV** lacks. LG TVs have no HDR10+; some TVs have no Dolby Vision |
 | **Sound** | ✅ Dolby Digital, Dolby Digital Plus, Dolby Atmos ([Google](https://support.google.com/chromecast/answer/3046409?hl=en)) | TrueHD and every DTS as they are: Google doesn't list them. Kodi can decode them and send PCM; whether all the channels arrive is unverified ❓ |
-| **Films at 24** | Even steps in *pan-24*, with Kodi and *Adjust display refresh rate* on | Uneven steps in an app that doesn't ask for the change |
+| **Films at 24** | Even steps in [0.6a](../wiki/tests/0-start-here.md#t0-6a), with Kodi and *Adjust display refresh rate* on | Uneven steps in an app that doesn't ask for the change |
 
-⚠️ **Atmos:** Google's [list for app makers](https://developers.google.com/cast/docs/media) adds *no passthrough*. What reaches a soundbar is something we have not verified ❓: play one of the [Atmos clips](../wiki/16-test-files.md#what-the-pack-cant-contain) and read its display.
+⚠️ **Atmos:** Google's [list for app makers](https://developers.google.com/cast/docs/media) adds *no passthrough*. What reaches a soundbar is something we have not verified ❓: play one of the [Atmos clips](../wiki/tests/other-clips.md#atmos-and-dtsx-clips) and read its display.
 
 ✅ With Android's usual method, a change of frequency needs both the setting and the app's request ([Android for developers](https://developer.android.com/media/optimize/performance/frame-rate)). So a clip that runs evenly in Kodi doesn't prove that every app does. Compare: start a film in the app and read the frequency on the TV's information screen.
 
@@ -275,13 +277,13 @@ Needs: our calculation from the standard 4K timings, for 4:2:2 color. Cables: [H
 | Prime Video, for Dolby Vision (US page) | [25 Mbps](https://www.amazon.com/gp/help/customer/display.html?nodeId=TgOTJ3ON5Q3ftaI7ZF) |
 | HBO Max | [25 Mbps, better 50](https://help.hbomax.com/it-it/Answer/Detail/000002523) |
 
-**Aim for 25 Mbps free at the TV**, measured there and not next to the router. More speed than that doesn't improve the picture: each service has a [maximum of its own](../wiki/01-image-pipeline.md#compression-the-real-bottleneck).
+**Aim for 25 Mbps free at the TV**, measured there and not next to the router. More speed than that doesn't improve the picture: each service has a [maximum of its own](../wiki/01-image-pipeline.md#compression).
 
 **Wi-Fi or Ethernet?** Both are fine if the speed holds. A cable is steadier 💬. ✅ On Wi-Fi, Apple recommends the 5 or 6 GHz band for 4K ([Apple](https://support.apple.com/en-us/102339)).
 
 **Data use.** Netflix has a setting that can limit quality. In a browser open *Account › Profiles › Playback settings* and choose *High* or *Auto*. High uses up to 7 GB per hour in 4K ([Netflix](https://help.netflix.com/en/node/87)), about 16 Mbps. Disney+ has one on each device, under *App Settings* ([Disney+](https://help.disneyplus.com/en-GB/article/disneyplus-managing-data-usage)).
 
-## Which plan gives 4K, HDR and Atmos
+## Plans with 4K, HDR and Atmos
 
 Checked on 2026-12-30. Plans change often and differ by country: follow the link before you pay. We leave prices out.
 
@@ -304,20 +306,20 @@ At the end of October [FlatpanelsHD](https://www.flatpanelshd.com/news.php?id=17
 
 If you pay for Premium in one of these countries, check your device on that page. The TV's own app may give you 4K where the box doesn't.
 
-## Why does my film play in SDR, HD or stereo?
+## Film in SDR, HD or stereo: the causes
 
 Start from the top. The first rows are the most common causes.
 
 | What you see | Likely cause | What to do |
 |---|---|---|
-| No 4K or HDR badge on the film's page | The plan, the film or the device doesn't have it | Check the [plan](#which-plan-gives-4k-hdr-and-atmos). Try a title you know: Netflix suggests *Our Planet* for HDR |
+| No 4K or HDR badge on the film's page | The plan, the film, the TV or the box doesn't have it | Check the [plan](#plans-with-4k-hdr-and-atmos). Try a title you know: Netflix suggests *Our Planet* for HDR |
 | Badge there, but the TV stays in SDR | HDMI port without the enhanced format | Turn it [on for that port](settings-explained.md#enhanced-hdmi-format), then restart the box |
 | HDR works in one app only | HDR off inside the app | Netflix: *Get Help › Video › HDR On* |
 | 4K refused, or a message about HDCP | An old receiver, port or adapter in the chain | Connect the box straight to the TV to test. If that works, the device in between is the problem |
 | Soft picture for the first seconds | Streaming starts low and climbs | Wait a minute. If it stays soft, test the speed at the TV and the app's data setting |
 | HD on a computer | Browser limit | Use [the right browser](#computer), or the TV's app |
 | **Everything** is in HDR, and SDR films look too vivid | The box is fixed on HDR | Turn on [match dynamic range](#why-the-player-matters) |
-| Films move in small jerks | The box is fixed at 50 or 60 Hz | Turn on match frame rate; see [judder](../wiki/02-frame-rate-and-motion.md#judder-stutter-and-what-you-can-do) |
+| Films move in small jerks | The box is fixed at 50 or 60 Hz | Turn on match frame rate; see [judder](../wiki/02-frame-rate-and-motion.md#judder-and-stutter) |
 | Gray blacks, or no detail in the dark | Player and TV disagree on the black level | Choose YCbCr or Automatic, then check the [HDMI black level](settings-explained.md#hdmi-black-level-range) |
 | Sparkles, flicker, black screen | Cable too slow, too long or damaged | Use a [Premium High Speed cable](#cable-and-hdmi-port), or lower the format to 4:2:0 |
 | Stereo instead of 5.1 | Stereo track chosen, or output set to PCM or stereo | Pick the track marked *5.1* or *Atmos* in the film's audio menu; set the output to Automatic ([Netflix](https://help.netflix.com/en/node/14163)) |

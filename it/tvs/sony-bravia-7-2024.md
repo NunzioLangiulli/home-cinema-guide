@@ -17,14 +17,14 @@ Avvia qualcosa che **non** sia HDR, premi il pulsante **Impostazioni rapide** de
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Tipo di contenuto** (Content type)<br>Gioco e PC servono per console e computer. | Video/Immagini | Video/Immagini | [Perché](../settings/settings-explained.md#modalità-immagine) · questa guida |
+| **Tipo di contenuto** (Content type)<br>Gioco e PC servono per console e computer. | Video/Immagini | Video/Immagini | [Perché](../settings/settings-explained.md#modalità-immagine) · Home Cinema |
 
 ### 2. Visualizzazione e suono › Immagine e Suono › Immagine › Base
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
 | **Modalità Immagine** (Picture mode)<br>La modalità più fedele secondo RTINGS. Non abbiamo trovato il nome italiano di Professional: nel menu potrebbe essere tradotto. | Professional | Professional | [Perché](../settings/settings-explained.md#modalità-immagine) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-7-qled/settings) |
-| **Modalità calibrata per Netflix, Prime Video…** (Netflix, Prime Video… calibrated mode)<br>Un interruttore per ogni app che la prevede. In quell'app la TV usa un'immagine vicina a quella voluta dagli autori. | Sì | Sì | [Perché](../settings/settings-explained.md#modalità-immagine) · questa guida |
+| **Modalità calibrata per Netflix, Prime Video…** (Netflix, Prime Video… calibrated mode)<br>Un interruttore per ogni app che la prevede. In quell'app la TV usa un'immagine vicina a quella voluta dagli autori. | Sì | Sì | [Perché](../settings/settings-explained.md#modalità-immagine) · Home Cinema |
 
 ### 3. Visualizzazione e suono › Immagine e Suono › Immagine › Luminosità
 
@@ -34,7 +34,7 @@ La guida di Sony nomina questo gruppo ma non tutte le sue voci. RTINGS le ha tro
 |---|---|---|---|
 | **Luminosità** (Brightness)<br>È la luce dello schermo. RTINGS ha misurato circa 200 nit a 7 su una TV da 65 pollici: un punto di partenza per una stanza con un po' di luce. | Abbassala finché il bianco è comodo da guardare | Alzala quanto serve alla stanza | [Perché](../settings/settings-explained.md#luminosità-del-pannello) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-7-qled/settings) |
 | **Contrasto** (Contrast) ❓ | 90 | 90 | [Perché](../settings/settings-explained.md#contrasto) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-7-qled/settings) |
-| **Gamma** ❓<br>RTINGS ha usato 0. Su BRAVIA 5 e 8 II consiglia -2 per una stanza buia, e pensiamo che qui la scala sia la stessa. | -2 | 0 | [Perché](../settings/settings-explained.md#gamma) · questa guida |
+| **Gamma** ❓<br>RTINGS ha usato 0. Su BRAVIA 5 e 8 II consiglia -2 per una stanza buia, e pensiamo che qui la scala sia la stessa. | -2 | 0 | [Perché](../settings/settings-explained.md#gamma) · Home Cinema |
 | **Intensità del nero** (Black level) ❓ | 50 | 50 | [Perché](../settings/settings-explained.md#luminosità-livello-del-nero) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-7-qled/settings) |
 | **Regolazione del nero** (Black adjust) ❓ | No | No | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-7-qled/settings) |
 | **Super contrasto** (Adv. contrast enhancer) ❓ | No | No | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-7-qled/settings) |
@@ -46,13 +46,13 @@ La guida di Sony nomina questo gruppo ma non tutte le sue voci. RTINGS le ha tro
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
 | **Temp. Colore** (Colour temperature) ❓ | Esperto 1 (Expert 1) | Esperto 1 (Expert 1) | [Perché](../settings/settings-explained.md#temperatura-colore) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-7-qled/settings) |
-| **Colore Brillante** (Live Colour) ❓ | No | No | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
+| **Colore Brillante** (Live Colour) ❓ | No | No | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
 
 ### 5. Visualizzazione e suono › Immagine e Suono › Immagine › Regolazione avanzata del colore
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Controlli temperatura colore** (Adv. colour temperature)<br>Cambiali solo se misuri lo schermo. Non copiare mai i numeri di un'altra TV. | Lascia il valore di fabbrica | Lascia il valore di fabbrica | [Perché](../settings/settings-explained.md#temperatura-colore) · questa guida |
+| **Controlli temperatura colore** (Adv. colour temperature)<br>Cambiali solo se misuri lo schermo. Non copiare mai i numeri di un'altra TV. | Lascia il valore di fabbrica | Lascia il valore di fabbrica | [Perché](../settings/settings-explained.md#temperatura-colore) · Home Cinema |
 
 ### 6. Visualizzazione e suono › Immagine e Suono › Immagine › Limpido
 
@@ -68,15 +68,15 @@ La guida di Sony nomina questo gruppo ma non tutte le sue voci. RTINGS le ha tro
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Motionflow**<br>I cursori sono *Fluidità (Film)*, *Fluidità (Fotocamera)* e *Nitidezza*. Se le panoramiche lente vanno a scatti, porta *Fluidità (Film)* a 1: è un effetto leggero, vicino a 30 fotogrammi al secondo. | Personale, con tutti i cursori al minimo | Personale, con tutti i cursori al minimo | [Perché](../settings/settings-explained.md#motion-smoothing-fluidità-artificiale) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-7-qled/settings) |
-| **Modalità Film** (Film mode)<br>RTINGS la chiama CineMotion, il nome americano. Con i cursori al minimo mostra regolari i film a 24 fotogrammi dalle app della TV e dai decoder a 60 Hz. | Alto | Alto | [Perché](../settings/settings-explained.md#adattare-fotogrammi-e-intervallo-dinamico) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-7-qled/settings) |
+| **Motionflow**<br>I cursori sono *Fluidità (Film)*, *Fluidità (Fotocamera)* e *Nitidezza*. Se le panoramiche lente vanno a scatti, porta *Fluidità (Film)* a 1: è un effetto leggero, vicino a 30 fotogrammi al secondo. | Personale, con tutti i cursori al minimo | Personale, con tutti i cursori al minimo | [Perché](../settings/settings-explained.md#motion-smoothing) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-7-qled/settings) |
+| **Modalità Film** (Film mode)<br>RTINGS la chiama CineMotion, il nome americano. Con i cursori al minimo mostra regolari i film a 24 fotogrammi dalle app della TV e dai decoder a 60 Hz. | Alto | Alto | [Perché](../settings/settings-explained.md#adattamento-di-frequenza-e-intervallo-dinamico) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-7-qled/settings) |
 
 ### 8. Visualizzazione e suono › Immagine e Suono › Immagine › Segnale video
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Estensione colore** (Colour space) | Auto | Auto | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
-| **Gamma video HDMI** (HDMI video range) ❓ | Auto | Auto | [Perché](../settings/settings-explained.md#livello-del-nero-hdmi-range) · questa guida |
+| **Estensione colore** (Colour space) | Auto | Auto | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
+| **Gamma video HDMI** (HDMI video range) ❓ | Auto | Auto | [Perché](../settings/settings-explained.md#livello-del-nero-hdmi-range) · Home Cinema |
 
 ### 9. Visualizzazione e suono › Ambient Optimisation Pro › Regolazione automatica in base ai sensori
 
@@ -125,20 +125,20 @@ Avvia prima un film HDR. La TV cambia da sola alcuni valori: Luminosità, per es
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Motionflow** | Personale, con tutti i cursori al minimo | Personale, con tutti i cursori al minimo | [Perché](../settings/settings-explained.md#motion-smoothing-fluidità-artificiale) · questa guida |
-| **Modalità Film** (Film mode)<br>RTINGS la chiama CineMotion, il nome americano. Con i cursori al minimo mostra regolari i film a 24 fotogrammi dalle app della TV e dai decoder a 60 Hz. | Alto | Alto | [Perché](../settings/settings-explained.md#adattare-fotogrammi-e-intervallo-dinamico) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-7-qled/settings) |
+| **Motionflow** | Personale, con tutti i cursori al minimo | Personale, con tutti i cursori al minimo | [Perché](../settings/settings-explained.md#motion-smoothing) · Home Cinema |
+| **Modalità Film** (Film mode)<br>RTINGS la chiama CineMotion, il nome americano. Con i cursori al minimo mostra regolari i film a 24 fotogrammi dalle app della TV e dai decoder a 60 Hz. | Alto | Alto | [Perché](../settings/settings-explained.md#adattamento-di-frequenza-e-intervallo-dinamico) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-7-qled/settings) |
 
 ### 5. Visualizzazione e suono › Immagine e Suono › Immagine › Segnale video
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Modalità HDR** (HDR mode) | Auto | Auto | [Perché](../settings/settings-explained.md#adattare-fotogrammi-e-intervallo-dinamico) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-7-qled/settings) |
+| **Modalità HDR** (HDR mode) | Auto | Auto | [Perché](../settings/settings-explained.md#adattamento-di-frequenza-e-intervallo-dinamico) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-7-qled/settings) |
 
 ### 6. Canali & Ingressi › Ingressi esterni
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Formato segnale HDMI/VRR** (HDMI signal format/VRR)<br>Formato standard serve per i dispositivi vecchi. Formato avanzato (superiore), se la porta ce l'ha, serve per console e PC a 100 o 120 Hz. Se un dispositivo non dà immagine, torna a Standard. | Formato avanzato per la porta del lettore | Formato avanzato per la porta del lettore | [Perché](../settings/settings-explained.md#formato-hdmi-avanzato) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-7-qled/settings) |
+| **Formato segnale HDMI/VRR** (HDMI signal format/VRR)<br>Formato standard serve per i lettori vecchi. Formato avanzato (superiore), se la porta ce l'ha, serve per console e PC a 100 o 120 Hz. Se non vedi l'immagine, torna a Standard. | Formato avanzato per la porta del lettore | Formato avanzato per la porta del lettore | [Perché](../settings/settings-explained.md#formato-hdmi-avanzato) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-7-qled/settings) |
 
 </div>
 
@@ -149,7 +149,7 @@ Avvia prima un film HDR. La TV cambia da sola alcuni valori: Luminosità, per es
 - **I film a 24 fotogrammi al secondo** scorrono regolari da un lettore che invia 24p. Dalle app della TV e dai decoder a 60 Hz servono le impostazioni di Movimento qui sopra, secondo le prove di RTINGS.
 - **Porte HDMI.** Solo le porte 3 e 4 accettano il 4K a 120 Hz. La 3 è anche quella per la soundbar (eARC).
 - **Bordi dell'immagine tagliati?** Premi MENU sul telecomando durante il film e controlla *Formato Immagine* e *Area Schermo*.
-- **Dialoghi difficili da capire?** Prova *Ottimizzatore dialogo* nelle impostazioni del suono, oppure una soundbar ([di più](../wiki/06-audio.md#perché-i-dialoghi-si-capiscono-male)).
+- **Dialoghi difficili da capire?** Prova *Ottimizzatore dialogo* nelle impostazioni del suono, oppure una soundbar ([di più](../wiki/06-audio.md#dialoghi-poco-chiari)).
 
 ## Questa TV
 
@@ -166,6 +166,6 @@ Avvia prima un film HDR. La TV cambia da sola alcuni valori: Luminosità, per es
 
 - ❓ dopo un nome: non abbiamo confermato che su questa TV l'impostazione si chiami così o si trovi qui.
 - Tra parentesi trovi il nome inglese, utile se i menu della TV sono in inglese.
-- *Perché e fonte* dice da dove viene il **valore**. "Questa guida" indica una regola generale, spiegata nel link *Perché*, non una misura di questa TV.
-- I numeri del bilanciamento del bianco non ci sono mai: due TV dello stesso modello ne richiedono di diversi ([perché](../wiki/03-color.md#perché-due-tv-identiche-in-filmmaker-mode-non-sono-uguali)).
+- *Perché e fonte* dice da dove viene il **valore**. "Home Cinema" indica una regola generale, spiegata nel link *Perché*, non una misura di questa TV.
+- I numeri del bilanciamento del bianco non ci sono mai: due TV dello stesso modello ne richiedono di diversi ([perché](../wiki/03-color.md#differenze-fra-tv-identiche)).
 - Sulla tua TV è diverso? [Scrivici](../CONTRIBUTING.md#aggiungere-o-correggere-una-tv).

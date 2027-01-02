@@ -28,23 +28,23 @@ Play something that is **not** HDR, press the left button on the remote to open 
 | **Sharpness** | 0 | 0 | [Why](../settings/settings-explained.md#sharpness) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/qn90d-qn90dd-qled/settings) |
 | **Colour** | 25 | 25 | [Why](../settings/settings-explained.md#picture-enhancements) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/qn90d-qn90dd-qled/settings) |
 | **Tint (G/R)** | 0 | 0 | [Why](../settings/settings-explained.md#picture-enhancements) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/qn90d-qn90dd-qled/settings) |
-| **Auto HDR Remastering**<br>It makes SDR look like HDR. Not every model has it. | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · this guide |
+| **Auto HDR Remastering**<br>It makes SDR look like HDR. Not every model has it. | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · Home Cinema |
 | **Contrast Enhancer** | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/qn90d-qn90dd-qled/settings) |
 | **Shadow Detail**<br>This is Samsung's black level control: higher values lighten the dark parts. | 0 | 0 | [Why](../settings/settings-explained.md#brightness-black-point) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/qn90d-qn90dd-qled/settings) |
-| **Gamma**<br>RTINGS used 2.2, for a room with some light. The manual does not list the options. | BT.1886 | 2.2 | [Why](../settings/settings-explained.md#gamma) · this guide |
+| **Gamma**<br>RTINGS used 2.2, for a room with some light. The manual does not list the options. | BT.1886 | 2.2 | [Why](../settings/settings-explained.md#gamma) · Home Cinema |
 | **Local Dimming**<br>Lower it if you notice zones changing. | High | High | [Why](../settings/settings-explained.md#local-dimming) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/qn90d-qn90dd-qled/settings) |
 | **Colour Space Settings** | Auto | Auto | [Why](../settings/settings-explained.md#picture-enhancements) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/qn90d-qn90dd-qled/settings) |
 | **Colour Tone**<br>The manual does not list the options. Choose the warmest one. | Warm2 | Warm2 | [Why](../settings/settings-explained.md#color-temperature) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/qn90d-qn90dd-qled/settings) |
-| **White Balance**<br>Change it only if you measure the screen. Never copy another TV's numbers. | Leave the default | Leave the default | [Why](../settings/settings-explained.md#color-temperature) · this guide |
-| **Picture Clarity Settings**<br>If slow pans look jerky, choose Custom and set *Judder Reduction* to 3 at most: it is a light smoothing, close to 30 frames per second. | Off | Off | [Why](../settings/settings-explained.md#motion-interpolation) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/qn90d-qn90dd-qled/settings) |
-| **Blue Light Reduction**<br>Not every model has it. | Off | Off | [Why](../settings/settings-explained.md#color-temperature) · this guide |
-| **Picture Size Settings** | 16:9 Standard | 16:9 Standard | [Why](../settings/settings-explained.md#overscan-and-aspect) · this guide |
+| **White Balance**<br>Change it only if you measure the screen. Never copy another TV's numbers. | Leave the default | Leave the default | [Why](../settings/settings-explained.md#color-temperature) · Home Cinema |
+| **Picture Clarity Settings**<br>If slow pans look jerky, choose Custom and set *Judder Reduction* to 3 at most: it is a light smoothing, close to 30 frames per second. | Off | Off | [Why](../settings/settings-explained.md#motion-smoothing) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/qn90d-qn90dd-qled/settings) |
+| **Blue Light Reduction**<br>Not every model has it. | Off | Off | [Why](../settings/settings-explained.md#color-temperature) · Home Cinema |
+| **Picture Size Settings** | 16:9 Standard | 16:9 Standard | [Why](../settings/settings-explained.md#overscan-and-aspect) · Home Cinema |
 
 ### 3. All Settings › Picture › EyeComfort Mode Settings
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **EyeComfort Mode**<br>After sunset it makes the picture warmer and darker. | Off | Off | [Why](../settings/settings-explained.md#color-temperature) · this guide |
+| **EyeComfort Mode**<br>After sunset it makes the picture warmer and darker. | Off | Off | [Why](../settings/settings-explained.md#color-temperature) · Home Cinema |
 
 ### 4. All Settings › Advanced Features › AI Mode Settings
 
@@ -64,7 +64,7 @@ Play something that is **not** HDR, press the left button on the remote to open 
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **HDMI Black Level**<br>You can change it only when the device sends an RGB signal. If it is gray, there is nothing to do. | Auto | Auto | [Why](../settings/settings-explained.md#hdmi-black-level-range) · this guide |
+| **HDMI Black Level**<br>You can change it only when the box, player or computer sends an RGB signal. If it is gray, there is nothing to do. | Auto | Auto | [Why](../settings/settings-explained.md#hdmi-black-level-range) · Home Cinema |
 
 </div>
 
@@ -87,30 +87,30 @@ Start an HDR film first. The TV then changes some values by itself, so check the
 | **Brightness** | Leave the HDR default | Leave the HDR default | [Why](../settings/settings-explained.md#panel-brightness) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/qn90d-qn90dd-qled/settings) |
 | **Contrast** | Leave the HDR default | Leave the HDR default | [Why](../settings/settings-explained.md#contrast) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/qn90d-qn90dd-qled/settings) |
 | **HDR Tone Mapping**<br>Static follows the film. Active is brighter, but the TV changes the scenes. The manual does not list the options. | Static | Active if the film looks too dark | [Why](../settings/settings-explained.md#hdr-tone-mapping) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/qn90d-qn90dd-qled/settings) |
-| **Contrast Enhancer** | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · this guide |
-| **Gamma** | Leave the HDR default | Leave the HDR default | [Why](../settings/settings-explained.md#hdr-tone-mapping) · this guide |
-| **Local Dimming** | High | High | [Why](../settings/settings-explained.md#local-dimming) · this guide |
+| **Contrast Enhancer** | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · Home Cinema |
+| **Gamma** | Leave the HDR default | Leave the HDR default | [Why](../settings/settings-explained.md#hdr-tone-mapping) · Home Cinema |
+| **Local Dimming** | High | High | [Why](../settings/settings-explained.md#local-dimming) · Home Cinema |
 | **Colour Space Settings** | Auto | Auto | [Why](../settings/settings-explained.md#picture-enhancements) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/qn90d-qn90dd-qled/settings) |
-| **Colour Tone** | Warm2 | Warm2 | [Why](../settings/settings-explained.md#color-temperature) · this guide |
-| **Picture Clarity Settings** | Off | Off | [Why](../settings/settings-explained.md#motion-interpolation) · this guide |
+| **Colour Tone** | Warm2 | Warm2 | [Why](../settings/settings-explained.md#color-temperature) · Home Cinema |
+| **Picture Clarity Settings** | Off | Off | [Why](../settings/settings-explained.md#motion-smoothing) · Home Cinema |
 
 ### 3. All Settings › General & Privacy › External Device Manager
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Input Signal Plus**<br>Without it, the TV cannot receive HDR from an external device. If an old device shows no picture, turn it off for that port. | On for the HDMI port of your player or console | On for the HDMI port of your player or console | [Why](../settings/settings-explained.md#enhanced-hdmi-format) · [Samsung e-manual](https://www.samsung.com/uk/support/model/QE55QN90DATXXU/) |
+| **Input Signal Plus**<br>Without it, the TV cannot receive HDR from a box or player. If an old player shows no picture, turn it off for that port. | On for the HDMI port of your player or console | On for the HDMI port of your player or console | [Why](../settings/settings-explained.md#enhanced-hdmi-format) · [Samsung e-manual](https://www.samsung.com/uk/support/model/QE55QN90DATXXU/) |
 
 </div>
 
 ## Good to know
 
 - **Use the same values everywhere.** When you finish, open *Apply Picture Settings* in Expert Settings and choose all sources. *Reset Picture* brings the current mode back to its factory values.
-- **American values, European names.** The values come from the American version of this TV, tested by RTINGS. We assume they suit the European one too; check black level and sharpness with [test patterns](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).
+- **American values, European names.** The values come from the American version of this TV, tested by RTINGS. We assume they suit the European one too; check black level and sharpness with [test patterns](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness).
 - **Where the names come from.** Samsung's e-manual of August 2025, linked on the [support page](https://www.samsung.com/uk/support/model/QE55QN90DATXXU/). It covers many models, so your TV may lack some of these settings.
 - **Films at 24 frames per second** play evenly from players and from the TV's own apps, according to RTINGS' tests.
 - **No Dolby Vision.** Discs and streams in Dolby Vision play in HDR10 or HDR10+ instead. There is nothing to set.
 - **A phone can calibrate it.** *Smart Calibration*, in the Picture menu, works with the SmartThings app ([more](../wiki/08-calibration.md#other-phone-based-options)). Set the picture mode first.
-- **Dialogue hard to hear?** Try *Active Voice Amplifier* in AI Mode Settings, or a soundbar ([more](../wiki/06-audio.md#why-dialogue-is-hard-to-understand)).
+- **Dialogue hard to hear?** Try *Active Voice Amplifier* in AI Mode Settings, or a soundbar ([more](../wiki/06-audio.md#unclear-dialogue)).
 
 ## About this TV
 
@@ -126,6 +126,6 @@ Start an HDR film first. The TV then changes some values by itself, so check the
 ## How to read this page
 
 - ❓ after a name: we have not confirmed that the setting has this name, or sits here, on this TV.
-- *Why and source* names where the **value** comes from. "This guide" means a general rule, explained behind the *Why* link, not a measurement of this TV.
-- White balance numbers are never listed: two TVs of the same model need different ones ([why](../wiki/03-color.md#why-identical-tvs-in-filmmaker-mode-dont-match)).
+- *Why and source* names where the **value** comes from. "Home Cinema" means a general rule, explained behind the *Why* link, not a measurement of this TV.
+- White balance numbers are never listed: two TVs of the same model need different ones ([why](../wiki/03-color.md#differences-between-identical-tvs)).
 - Something different on your TV? [Tell us](../CONTRIBUTING.md#add-or-correct-a-tv).

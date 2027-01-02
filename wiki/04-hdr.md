@@ -1,14 +1,14 @@
 # HDR
 
-> What HDR changes, why it can look dark, and what the format names mean. Every source is assessed in the [bibliography](../sources/bibliography.md); the labels are explained in the [README](../README.md#how-to-read-the-reliability-labels).
+> What HDR changes, why it can look dark, and what the format names mean. Every source is assessed in the [bibliography](../sources/bibliography.md); the labels are explained in the [README](../README.md#reliability-labels).
 
 ## What to do
 
 1. Use **Filmmaker Mode** or **Cinema**. The TV keeps separate settings for HDR, so set them while an HDR film is playing. A badge (*HDR*, *HDR10+* or *Dolby Vision*) appears for a moment when it starts.
 2. Leave **panel brightness and contrast at the HDR defaults**, usually the maximum. In HDR the film itself says how bright each point should be.
 3. If the film looks too dark, dim the room first. Then try the [tone mapping](../settings/settings-explained.md#hdr-tone-mapping) setting: *On*, *Active* or *Dynamic* is brighter, and less faithful to the film.
-4. No badge at all? The cause is usually the [plan, the port or the player](../settings/players.md#why-does-my-film-play-in-sdr-hd-or-stereo).
-5. Do not choose a TV by the HDR logo on the box. Look at [measurements](#the-hdr-label-on-the-box).
+4. No badge at all? The cause is usually the [plan, the port or the player](../settings/players.md#film-in-sdr-hd-or-stereo-the-causes).
+5. Do not choose a TV by the HDR logo on the box. Look at [measurements](#hdr-labels-on-tvs).
 
 💬 A good normal picture (SDR) beats poor HDR. On a TV that can't get very bright and has no [local dimming](../settings/settings-explained.md#local-dimming), HDR adds little.
 
@@ -17,8 +17,8 @@
 HDR means *high dynamic range*: a larger distance between the darkest and the brightest point. Normal video is called SDR. Brightness is measured in **nits**; a white page on a TV in the evening is about 100.
 
 - **Brighter highlights:** reflections, lamps, the sun.
-- **More colors:** films can use the wider [P3 range](03-color.md#gamut-which-colors).
-- **Finer steps:** 10 bits per color instead of 8, so skies show less [banding](01-image-pipeline.md#banding-is-not-a-gamut-problem).
+- **More colors:** films can use the wider [P3 range](03-color.md#gamut).
+- **Finer steps:** 10 bits per color instead of 8, so skies show less [banding](01-image-pipeline.md#banding).
 
 **HDR is not "everything brighter".** ✅ In a study of early HDR films, faces indoors averaged 17 nits in the HDR version and 15 in the SDR one ([ITU-R BT.2408](https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-BT.2408-7-2023-PDF-E.pdf), annex 1). The extra light goes to the highlights. The ITU suggests about **203 nits** for a white sheet of paper; everything above is for things that shine.
 
@@ -32,7 +32,7 @@ Normal video is **relative**: 100 % means "the brightest white you have". HDR fo
 
 | Curve | Type | Used for |
 |---|---|---|
-| Gamma 2.4 ([BT.1886](03-color.md#gamma-why-black-matters-more-than-white)) | Relative | Normal video (SDR) |
+| Gamma 2.4 ([BT.1886](03-color.md#gamma)) | Relative | Normal video (SDR) |
 | **PQ** (SMPTE ST 2084, BT.2100) | Absolute, up to 10,000 nits | HDR10, HDR10+, Dolby Vision |
 | **HLG** (BT.2100) | Relative; also readable by SDR screens | Live TV, some phone videos |
 
@@ -88,9 +88,9 @@ For films they all use PQ. The difference is the extra information (**metadata**
 
 **What to do:** with the TV's own apps, nothing. The TV and the service agree on the best format both support. On a disc player, on an NVIDIA Shield or in the Netflix app, check that Dolby Vision or HDR is on ([Players](../settings/players.md)). Keep the right picture mode active in each format, because TVs store them separately.
 
-**More:** history, strong and weak points and a full comparison, HLG included, are in [HDR formats, one by one](12-hdr-formats.md). The [HDR test files](16-test-files.md#hdr-files) show which formats your TV really uses.
+**More:** history, strong and weak points and a full comparison, HLG included, are in [HDR formats](12-hdr-formats.md). The [HDR files](tests/2-hdr.md) show which formats your TV really uses.
 
-**In Europe Disney+ is a special case:** in 2026 it lost Dolby Vision, and on many devices 4K and HDR too, in eleven countries, Italy included ([details](../settings/players.md#which-plan-gives-4k-hdr-and-atmos)).
+**In Europe Disney+ is a special case:** in 2026 it lost Dolby Vision, and on many devices 4K and HDR too, in eleven countries, Italy included ([details](../settings/players.md#plans-with-4k-hdr-and-atmos)).
 
 <details markdown="1">
 <summary>For experts: compatibility and opinions</summary>
@@ -101,7 +101,7 @@ For films they all use PQ. The difference is the extra information (**metadata**
 
 </details>
 
-## The new formats: Dolby Vision 2 and HDR10+ Advanced
+## Dolby Vision 2 and HDR10+ Advanced
 
 Both arrived on the first TVs in **August 2026**. Both add two things: brighter pictures for bright rooms, and control of **motion smoothing** from the film itself.
 
@@ -118,11 +118,11 @@ Both arrived on the first TVs in **August 2026**. Both add two things: brighter 
 
 💬 We would not buy a TV for either format today.
 
-## The "HDR" label on the box
+## HDR labels on TVs
 
 For TVs, "HDR" usually means only that the TV **accepts** the signal. It does not promise a brightness.
 
-Look instead at independent measurements: peak brightness on a small area, brightness of the whole screen, contrast and local dimming, coverage of P3. The page on [TV panels](09-tv-panels.md#brightness-a-small-lamp-or-a-snowy-field) shows typical values.
+Look instead at independent measurements: peak brightness on a small area, brightness of the whole screen, contrast and local dimming, coverage of P3. The page on [TV panels](09-tv-panels.md#brightness) shows typical values.
 
 <details markdown="1">
 <summary>For experts: certifications that do set limits</summary>
@@ -133,7 +133,7 @@ Look instead at independent measurements: peak brightness on a small area, brigh
 
 </details>
 
-## "Fake HDR" in streaming
+## Fake HDR in streaming
 
 Some HDR versions barely go brighter than SDR. They are **cautious** rather than fake: they still bring 10 bits and more colors.
 

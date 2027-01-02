@@ -1,12 +1,12 @@
-# Video codecs, one by one
+# Video codecs
 
-> A codec shrinks the film so that it fits on a disc or through your connection. This page covers MPEG-2, H.264, HEVC, VP9, AV1, VVC and AV2: history, method, strong and weak points. Every source is assessed in the [bibliography](../sources/bibliography.md); the labels are explained in the [README](../README.md#how-to-read-the-reliability-labels).
+> A codec shrinks the film so that it fits on a disc or through your connection. This page covers MPEG-2, H.264, HEVC, VP9, AV1, VVC and AV2: history, method, strong and weak points. Every source is assessed in the [bibliography](../sources/bibliography.md); the labels are explained in the [README](../README.md#reliability-labels).
 
 ## What to do
 
 1. **Watching streaming or discs: nothing.** The service sends the codec your TV can play.
 2. **Buying a TV or a box today:** it should play HEVC 10 bit and AV1 10 bit, in 4K at 60 pictures per second. VVC is not needed yet.
-3. **Playing your own files:** use the [codec test files](16-test-files.md#codec-files) to find out what your device plays smoothly.
+3. **Playing your own files:** use the [codec test files](tests/3-codecs.md) to find out what your device plays smoothly.
 4. **Don't judge quality by the codec's name.** A generous H.264 disc looks better than a starved AV1 stream.
 
 ## Why compression is needed
@@ -19,7 +19,7 @@
 
 Every generation uses larger and more flexible blocks and more ways to predict. It saves data and needs more computing power, which is why TVs have a dedicated chip and **can't learn a new codec by an update**.
 
-## All the codecs at a glance
+## Comparison
 
 | Codec | Year | Where you meet it | Bits | HDR | Who plays it |
 |---|---|---|---|---|---|
@@ -33,7 +33,7 @@ Every generation uses larger and more flexible blocks and more ways to predict. 
 
 ✅ Years from the first edition of each standard: [H.262](https://www.itu.int/rec/T-REC-H.262/en) (July 1995), [H.264](https://www.itu.int/rec/T-REC-H.264/en) (May 2003), [H.265](https://www.itu.int/rec/T-REC-H.265/en) (April 2013), [VP9](https://www.webmproject.org/vp9/) (June 2013), [AV1](https://aomedia.org/press%20releases/the-alliance-for-open-media-kickstarts-video-innovation-era-with-av1-release/) (March 2018), [H.266](https://www.itu.int/rec/T-REC-H.266/en) (August 2020), [AV2](https://www.techspot.com/news/112690-av2-promises-30-better-compression-than-av1-costs.html) (June 2026).
 
-## How much each one saves
+## Data saved by each codec
 
 ![Data needed for the same quality in 4K, H.264 as 100: HEVC about 41, AV1 about 34, VVC about 24](../assets/charts/codec-savings.svg)
 
@@ -101,7 +101,7 @@ Every generation uses larger and more flexible blocks and more ways to predict. 
 | 10 bits in the basic profile, so HDR is always possible | Slow to encode well |
 | **Film grain synthesis** | Dolby Vision in AV1 is still rare 💬 |
 
-**Film grain synthesis** is its most interesting tool for films. The service removes the grain, sends a description of it, and your TV draws a similar one. ✅ Netflix reports a large saving on grainy films ([details](01-image-pipeline.md#remasters-grain-and-ai)). ⚠️ The grain you see is then *similar* to the film's, not the same. **Check it:** in our [film grain file](16-test-files.md#codec-files) two words appear only if your player draws the grain.
+**Film grain synthesis** is its most interesting tool for films. The service removes the grain, sends a description of it, and your TV draws a similar one. ✅ Netflix reports a large saving on grainy films ([details](01-image-pipeline.md#remasters-grain-and-ai)). ⚠️ The grain you see is then *similar* to the film's, not the same. **Check it:** in our [film grain file](tests/3-codecs.md#t3-11) two words appear only if your player draws the grain.
 
 ⚠️ **"Royalty-free" is disputed.** The members give their patents for free, but other companies say they own patents that AV1 uses, and sell licenses for them ([Streaming Media](https://www.streamingmedia.com/articles/editorial/featured-articles/decoding-the-landscape-recent-developments-in-video-codec-licensing-163913.aspx)). For you, as a viewer, it changes nothing.
 

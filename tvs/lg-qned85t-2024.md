@@ -27,28 +27,28 @@ The room decides the mode: use the first one in the evening and the second in da
 |---|---|---|---|
 | **Panel Brightness**<br>RTINGS measured about 200 nits at 54 on its 65-inch TV. A film studio works at about 100. | Below 54: lower it until white is comfortable | 54 or more, as the room needs | [Why](../settings/settings-explained.md#panel-brightness) · [RTINGS](https://www.rtings.com/tv/reviews/lg/qned85t/settings) |
 | **Adjust Contrast** | 80 | 80 | [Why](../settings/settings-explained.md#contrast) · [RTINGS](https://www.rtings.com/tv/reviews/lg/qned85t/settings) |
-| **Black Level**<br>The factory value. Change it only with a [test pattern](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness). | 50 | 50 | [Why](../settings/settings-explained.md#brightness-black-point) · this guide |
+| **Black Level**<br>The factory value. Change it only with a [test pattern](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness). | 50 | 50 | [Why](../settings/settings-explained.md#brightness-black-point) · Home Cinema |
 | **Auto Dynamic Contrast** | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · [RTINGS](https://www.rtings.com/tv/reviews/lg/qned85t/settings) |
-| **Gamma (Adjust Brightness)**<br>RTINGS used 2.2, for a room with some light. | BT.1886 | 2.2 | [Why](../settings/settings-explained.md#gamma) · this guide |
+| **Gamma (Adjust Brightness)**<br>RTINGS used 2.2, for a room with some light. | BT.1886 | 2.2 | [Why](../settings/settings-explained.md#gamma) · Home Cinema |
 | **LED Local Dimming**<br>Go down to Medium if light halos around subtitles bother you. | High | High | [Why](../settings/settings-explained.md#local-dimming) · [RTINGS](https://www.rtings.com/tv/reviews/lg/qned85t/settings) |
-| **Video Range**<br>Only for devices connected by HDMI. The manual does not list the options. | Auto | Auto | [Why](../settings/settings-explained.md#hdmi-black-level-range) · this guide |
-| **Motion Eye Care**<br>It changes the brightness by itself, following the picture. The guide covers the whole range: your TV may not have it. | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · this guide |
+| **Video Range**<br>Only for boxes, players and computers connected by HDMI. The manual does not list the options. | Auto | Auto | [Why](../settings/settings-explained.md#hdmi-black-level-range) · Home Cinema |
+| **Motion Eye Care**<br>It changes the brightness by itself, following the picture. The guide covers the whole range: your TV may not have it. | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · Home Cinema |
 
 ### 3. Picture › Advanced Settings › Colour
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Colour Depth** | Leave the mode's own value | Leave the mode's own value | [Why](../settings/settings-explained.md#picture-enhancements) · this guide |
-| **Tint** | 0 | 0 | [Why](../settings/settings-explained.md#picture-enhancements) · this guide |
+| **Colour Depth** | Leave the mode's own value | Leave the mode's own value | [Why](../settings/settings-explained.md#picture-enhancements) · Home Cinema |
+| **Tint** | 0 | 0 | [Why](../settings/settings-explained.md#picture-enhancements) · Home Cinema |
 | **Colour Gamut**<br>Native makes every color more vivid than the film. | Auto Detect | Auto Detect | [Why](../settings/settings-explained.md#picture-enhancements) · [RTINGS](https://www.rtings.com/tv/reviews/lg/qned85t/settings) |
-| **Fine Tune**<br>Color by color corrections, only for people who measure the screen. | Leave as it is | Leave as it is | [Why](../settings/settings-explained.md#color-temperature) · this guide |
+| **Fine Tune**<br>Color by color corrections, only for people who measure the screen. | Leave as it is | Leave as it is | [Why](../settings/settings-explained.md#color-temperature) · Home Cinema |
 
 ### 4. Picture › Advanced Settings › Colour › White Balance
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
 | **Colour Temperature**<br>On LG's 2024 TVs Warm 50 is the neutral white. On the 2025 ones it is Warm 40. | Warm 50 | Warm 50 | [Why](../settings/settings-explained.md#color-temperature) · [RTINGS](https://www.rtings.com/tv/reviews/lg/qned85t/settings) |
-| **Red/Green/Blue**<br>Change them only if you measure the screen, for example with a phone app. Never copy another TV's numbers: every panel is different. | Leave as it is | Leave as it is | [Why](../settings/settings-explained.md#color-temperature) · this guide |
+| **Red/Green/Blue**<br>Change them only if you measure the screen, for example with a phone app. Never copy another TV's numbers: every panel is different. | Leave as it is | Leave as it is | [Why](../settings/settings-explained.md#color-temperature) · Home Cinema |
 
 ### 5. Picture › Advanced Settings › Clarity
 
@@ -60,20 +60,20 @@ The room decides the mode: use the first one in the evening and the second in da
 | **MPEG Noise Reduction** | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · [Filmmaker Mode FAQ](https://filmmakermode.com/faq/) |
 | **Smooth Gradation**<br>Try Low if you see steps in skies and fog. | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · [RTINGS](https://www.rtings.com/tv/reviews/lg/qned85t/settings) |
 | **Real Cinema**<br>Shows 24-frame films evenly, without inventing frames. | On | On | [Why](../settings/settings-explained.md#match-frame-rate-and-dynamic-range) · [RTINGS](https://www.rtings.com/tv/reviews/lg/qned85t/settings) |
-| **TruMotion**<br>If the slight jerkiness of films bothers you, try Cinematic Movement. It smooths a little, but it does invent frames. For sport use what you like. | Off | Off | [Why](../settings/settings-explained.md#motion-interpolation) · this guide |
+| **TruMotion**<br>If the slight jerkiness of films bothers you, try Cinematic Movement. It smooths a little, but it does invent frames. For sport use what you like. | Off | Off | [Why](../settings/settings-explained.md#motion-smoothing) · Home Cinema |
 
 ### 6. Picture › Aspect Ratio
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Just Scan**<br>Shows the whole picture, without cutting the edges. The black bars of a film are part of it. | On | On | [Why](../settings/settings-explained.md#overscan-and-aspect) · this guide |
+| **Just Scan**<br>Shows the whole picture, without cutting the edges. The black bars of a film are part of it. | On | On | [Why](../settings/settings-explained.md#overscan-and-aspect) · Home Cinema |
 
 ### 7. Picture › Advanced Settings
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **FILMMAKER MODE Auto Start**<br>When it is on, the TV changes mode by itself if the film asks for it. Off keeps the mode you chose for the light in the room. | Off | Off | [Why](../settings/settings-explained.md#picture-mode) · this guide |
-| **Reduce Blue Light**<br>It tints the whole picture towards yellow. | Off | Off | [Why](../settings/settings-explained.md#color-temperature) · this guide |
+| **FILMMAKER MODE Auto Start**<br>When it is on, the TV changes mode by itself if the film asks for it. Off keeps the mode you chose for the light in the room. | Off | Off | [Why](../settings/settings-explained.md#picture-mode) · Home Cinema |
+| **Reduce Blue Light**<br>It tints the whole picture towards yellow. | Off | Off | [Why](../settings/settings-explained.md#color-temperature) · Home Cinema |
 
 ### 8. General › Energy Saving
 
@@ -81,7 +81,7 @@ Check this last: LG says that changing the picture mode can also change the ener
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Energy Saving Step**<br>With Auto the TV dims the picture when the room is dark. With Auto or Maximum you may not be able to change the light of the screen. | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · this guide |
+| **Energy Saving Step**<br>With Auto the TV dims the picture when the room is dark. With Auto or Maximum you may not be able to change the light of the screen. | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · Home Cinema |
 
 </div>
 
@@ -120,22 +120,22 @@ Start an HDR film first: the TV keeps separate values for HDR and changes some o
 |---|---|---|---|
 | **Adjust Sharpness** | 0 | 0 | [Why](../settings/settings-explained.md#sharpness) · [RTINGS](https://www.rtings.com/tv/reviews/lg/qned85t/settings) |
 | **Real Cinema** | On | On | [Why](../settings/settings-explained.md#match-frame-rate-and-dynamic-range) · [RTINGS](https://www.rtings.com/tv/reviews/lg/qned85t/settings) |
-| **TruMotion** | Off | Off | [Why](../settings/settings-explained.md#motion-interpolation) · this guide |
+| **TruMotion** | Off | Off | [Why](../settings/settings-explained.md#motion-smoothing) · Home Cinema |
 
 ### 5. General › External Devices › HDMI Settings
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **HDMI Deep Colour**<br>Needed for HDR from an external device. If an old device shows no picture, choose Off for that port. | 4K for the port of your player or console | 4K for the port of your player or console | [Why](../settings/settings-explained.md#enhanced-hdmi-format) · [LG user guide](https://www.lg.com/it/supporto/prodotto/lg-55QNED85T6C) |
+| **HDMI Deep Colour**<br>Needed for HDR from a box or player. If an old player shows no picture, choose Off for that port. | 4K for the port of your player or console | 4K for the port of your player or console | [Why](../settings/settings-explained.md#enhanced-hdmi-format) · [LG user guide](https://www.lg.com/it/supporto/prodotto/lg-55QNED85T6C) |
 
 </div>
 
 ## Good to know
 
 - **Use the same values everywhere.** When you finish, choose *Apply to All Inputs* in Advanced Settings. *Reset*, in the same menu, brings the current mode back to its factory values.
-- **American values, European names.** RTINGS tested the American 65-inch; LG's guide gives the European names. We assume the values suit both. Check black level and sharpness with [test patterns](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).
+- **American values, European names.** RTINGS tested the American 65-inch; LG's guide gives the European names. We assume the values suit both. Check black level and sharpness with [test patterns](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness).
 - **Your menus may be newer.** These names come from LG's guide for webOS 24. The guide for webOS 25 has the same picture menus, with a few extra items.
-- **Dialogue hard to hear?** Try *Clear Voice* in **Sound › Select Mode**, or a soundbar ([more](../wiki/06-audio.md#why-dialogue-is-hard-to-understand)).
+- **Dialogue hard to hear?** Try *Clear Voice* in **Sound › Select Mode**, or a soundbar ([more](../wiki/06-audio.md#unclear-dialogue)).
 
 ## About this TV
 
@@ -151,6 +151,6 @@ Start an HDR film first: the TV keeps separate values for HDR and changes some o
 ## How to read this page
 
 - ❓ after a name: we have not confirmed that the setting has this name, or sits here, on this TV.
-- *Why and source* names where the **value** comes from. "This guide" means a general rule, explained behind the *Why* link, not a measurement of this TV.
-- White balance numbers are never listed: two TVs of the same model need different ones ([why](../wiki/03-color.md#why-identical-tvs-in-filmmaker-mode-dont-match)).
+- *Why and source* names where the **value** comes from. "Home Cinema" means a general rule, explained behind the *Why* link, not a measurement of this TV.
+- White balance numbers are never listed: two TVs of the same model need different ones ([why](../wiki/03-color.md#differences-between-identical-tvs)).
 - Something different on your TV? [Tell us](../CONTRIBUTING.md#add-or-correct-a-tv).

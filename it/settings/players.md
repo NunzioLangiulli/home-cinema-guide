@@ -1,22 +1,24 @@
-# Lettori e box per lo streaming
+# Box e lettori
 
-> Come impostare l'apparecchio che riproduce il film, perché alla TV arrivi il segnale giusto: app, box, lettori di dischi, console, cavi e abbonamenti. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#come-leggere-le-etichette-di-affidabilità).
+> Come impostare il box o il lettore che riproduce il film, perché alla TV arrivi il segnale giusto: app, box, lettori di dischi, console, cavi e abbonamenti. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#etichette-di-affidabilità).
 
 ## Che cosa fare
 
-| Sul lettore | Scegli | Perché |
+Queste impostazioni sono sul box o sul lettore, tranne la prima. Quelle dell'immagine restano [sulla TV](tv-or-box.md).
+
+| Impostazione | Scegli | Perché |
 |---|---|---|
 | Porta HDMI della TV | Una con il [formato avanzato](settings-explained.md#formato-hdmi-avanzato) attivo | Senza, l'HDR potrebbe non funzionare |
 | Risoluzione | 4K, oppure Automatico | I film in 4K conservano tutto il dettaglio |
-| Gamma dinamica | **Adatta ai contenuti**. Se il box chiede anche un formato fisso, scegli 4K SDR | I film SDR restano in SDR, quelli HDR passano in HDR |
-| Frequenza dei fotogrammi | **Adatta ai contenuti** | I film arrivano a 24 fotogrammi al secondo, senza [judder](../wiki/02-frame-rate-and-motion.md#judder-stutter-e-che-cosa-puoi-fare) |
+| Intervallo dinamico | **Adatta ai contenuti**. Se il box chiede anche un formato fisso, scegli 4K SDR | I film SDR restano in SDR, quelli HDR passano in HDR |
+| Frequenza dei fotogrammi | **Adatta ai contenuti** | I film arrivano a 24 fotogrammi al secondo, senza [judder](../wiki/02-frame-rate-and-motion.md#judder-e-stutter) |
 | Formato colore | YCbCr, oppure Automatico | Eviti [neri sbagliati](settings-explained.md#livello-del-nero-hdmi-range) |
 | Audio | Automatico su un box per lo streaming; *Bitstream* su un lettore di dischi | Surround e Atmos arrivano alla [soundbar o al sintoamplificatore](../wiki/06-audio.md#impostazioni-pratiche) |
 | App e abbonamento | Il piano con il 4K, e il consumo dati su Alto o Automatico | I piani più economici spesso si fermano a 1080p |
 
-Poi fai partire un film che sai essere in HDR. Per un attimo la TV dovrebbe mostrare un simbolo HDR o Dolby Vision. Per provare tutti i formati, uno per volta, usa i [file di prova](../wiki/16-test-files.md). Se non compare, vai a [Perché il film è in SDR, in HD o in stereo?](#perché-il-film-è-in-sdr-in-hd-o-in-stereo)
+Poi avvia un film che sai essere in HDR. Per un attimo la TV dovrebbe mostrare un simbolo HDR o Dolby Vision. Se non compare, vai a [Film in SDR, HD o stereo: le cause](#film-in-sdr-hd-o-stereo-le-cause). Per provare tutti i formati, uno per volta, usa i [file di prova](../wiki/16-test-files.md).
 
-Vai al tuo apparecchio: [app della TV](#le-app-della-tv) · [Apple TV 4K](#apple-tv-4k) · [Google TV](#google-tv-streamer-e-chromecast) · [Fire TV](#amazon-fire-tv) · [NVIDIA Shield](#nvidia-shield) · [Roku](#roku) · [lettori di dischi](#lettori-blu-ray-4k) · [PlayStation 5](#playstation-5) · [Xbox](#xbox-series-x-e-s) · [computer](#computer) · [Sky e NOW](#sky-e-now)
+Vai al tuo modello: [app della TV](#le-app-della-tv) · [Apple TV 4K](#apple-tv-4k) · [Google TV](#google-tv-streamer-e-chromecast) · [Fire TV](#amazon-fire-tv) · [NVIDIA Shield](#nvidia-shield) · [Roku](#roku) · [lettori di dischi](#lettori-blu-ray-4k) · [PlayStation 5](#playstation-5) · [Xbox](#xbox-series-x-e-s) · [computer](#computer) · [Sky e NOW](#sky-e-now)
 
 I nomi dei menu vengono da pagine ufficiali lette il 30 dicembre 2026, salvo dove un'etichetta dice altro. Tra parentesi trovi il nome inglese; se c'è solo quello, non abbiamo trovato il nome italiano in una fonte ufficiale. Gli aggiornamenti spostano spesso le voci.
 
@@ -26,7 +28,7 @@ Un film è un file con 24 immagini al secondo, in SDR (luminosità standard) o i
 
 ![Schema di un film SDR a 24 fotogrammi al secondo che passa per un box. Con l'adattamento attivo il box invia 24 Hz in SDR e la TV mostra un movimento regolare nella sua modalità SDR. Con l'adattamento spento il box ripete dei fotogrammi e trasforma l'SDR in HDR: il movimento è irregolare e la TV usa la modalità HDR](../assets/charts/signal-chain.svg)
 
-Schema: disegno nostro. L'effetto sul movimento è misurato in [Fotogrammi e movimento](../wiki/02-frame-rate-and-motion.md#judder-stutter-e-che-cosa-puoi-fare).
+Schema: disegno nostro. L'effetto sul movimento è misurato in [Fotogrammi e movimento](../wiki/02-frame-rate-and-motion.md#judder-e-stutter).
 
 Due impostazioni risolvono il problema. **Adatta alla frequenza dei fotogrammi** cambia la frequenza dello schermo in base al film. **Adatta all'intervallo dinamico** passa da SDR a HDR e viceversa. A ogni cambio lo schermo può restare nero per un secondo o due. È normale.
 
@@ -44,7 +46,7 @@ Su alcuni sistemi anche l'app deve fare la sua parte. Se l'adattamento funziona 
 
 ## Le app della TV
 
-Qui non ci sono cavi HDMI né box da impostare: l'app e la TV sono lo stesso apparecchio. Controlla tre cose.
+Qui non ci sono cavi HDMI né box da impostare: l'app gira sulla TV stessa. Controlla tre cose.
 
 1. La **modalità immagine**, una volta in SDR e una in HDR, mentre un film è in riproduzione. Le TV [le memorizzano separatamente](settings-explained.md#modalità-immagine).
 2. L'**HDR dentro l'app.** ✅ Netflix ha un interruttore tutto suo e avverte che su alcuni dispositivi l'HDR all'inizio è spento: apri il menu, poi *Chiedi assistenza › Video › HDR attivato* (*Get Help › Video › HDR On*, [Netflix](https://help.netflix.com/en/node/13444)).
@@ -89,7 +91,7 @@ Qui non ci sono cavi HDMI né box da impostare: l'app e la TV sono lo stesso app
 
 Le TV con Google TV integrato usano lo stesso sistema, ma ogni marca può cambiare i nomi dei menu.
 
-### Che cosa sa leggere un Google TV Streamer
+### Formati del Google TV Streamer
 
 Così sai quali risultati dei nostri [file di prova](../wiki/16-test-files.md) sono normali.
 
@@ -98,9 +100,9 @@ Così sai quali risultati dei nostri [file di prova](../wiki/16-test-files.md) s
 | **Video** | ✅ H.264, HEVC, VP9 e AV1, fino al 4K a 60 ([elenco di Google per chi fa app](https://developers.google.com/cast/docs/media)) | Il VVC: Google non lo elenca |
 | **HDR** | ✅ HDR10, HDR10+, HLG e Dolby Vision ([Google](https://support.google.com/chromecast/answer/3046409?hl=en)) | I formati che mancano alla **tua TV**. Le TV LG non hanno l'HDR10+; alcune non hanno il Dolby Vision |
 | **Audio** | ✅ Dolby Digital, Dolby Digital Plus, Dolby Atmos ([Google](https://support.google.com/chromecast/answer/3046409?hl=en)) | TrueHD e tutti i DTS così come sono: Google non li elenca. Kodi può decodificarli e mandare PCM; se arrivano tutti i canali non è verificato ❓ |
-| **Film a 24** | Passi regolari in *pan-24*, con Kodi e *Adjust display refresh rate* attivo | Passi zoppicanti in un'app che non chiede il cambio |
+| **Film a 24** | Passi regolari in [0.6a](../wiki/tests/0-start-here.md#t0-6a), con Kodi e *Adjust display refresh rate* attivo | Passi zoppicanti in un'app che non chiede il cambio |
 
-⚠️ **Atmos:** l'[elenco di Google per chi fa app](https://developers.google.com/cast/docs/media) aggiunge *no passthrough*. Che cosa arrivi a una soundbar non l'abbiamo verificato ❓: apri uno dei [filmati Atmos](../wiki/16-test-files.md#che-cosa-il-pacchetto-non-può-contenere) e leggi il suo display.
+⚠️ **Atmos:** l'[elenco di Google per chi fa app](https://developers.google.com/cast/docs/media) aggiunge *no passthrough*. Che cosa arrivi a una soundbar non l'abbiamo verificato ❓: apri uno dei [filmati Atmos](../wiki/tests/other-clips.md#filmati-atmos-e-dtsx) e leggi il suo display.
 
 ✅ Con il metodo abituale di Android, un cambio di frequenza richiede sia l'impostazione sia la richiesta dell'app ([Android per sviluppatori](https://developer.android.com/media/optimize/performance/frame-rate)). Quindi un filmato regolare in Kodi non dimostra che lo siano tutte le app. Confronta: avvia un film nell'app e leggi la frequenza sulla schermata informativa della TV.
 
@@ -158,7 +160,7 @@ L'**audio secondario** è il suono dei menu e dei commenti a comparsa. Il lettor
 
 **Due prese HDMI.** Usa la principale per la TV e quella audio per un vecchio sintoamplificatore. Sul Panasonic metti *Modo Uscita HDMI(AUDIO)* (HDMI(AUDIO) Output Mode) su *Solo Audio*, altrimenti il lettore non invia 4K e HDR.
 
-**Ottimizzatore HDR** (HDR Optimizer, Panasonic). Il lettore può adattare alla tua TV i film HDR10 molto luminosi prima di inviarli. Indica il tipo di schermo in *Tipo TV HDR* (HDR TV Type). Funziona solo con l'HDR10. Se il [tone mapping](settings-explained.md#tone-mapping-hdr) della TV ti piace, lascialo spento: il lavoro deve farlo un solo apparecchio, non due 💬.
+**Ottimizzatore HDR** (HDR Optimizer, Panasonic). Il lettore può adattare alla tua TV i film HDR10 molto luminosi prima di inviarli. Indica il tipo di schermo in *Tipo TV HDR* (HDR TV Type). Funziona solo con l'HDR10. Se il [tone mapping](settings-explained.md#tone-mapping-hdr) della TV ti piace, lascialo spento: il lavoro deve farlo il lettore o la TV, non tutti e due 💬.
 
 **Altri lettori universali.** Il [manuale del Magnetar UDP800](https://img.audiomania.ru/data/magnetar_udp_800.pdf) (copia sul sito di un negozio) parte da *Automatic* per HDR, Dolby Vision e audio HDMI. ❓ Non abbiamo trovato un manuale per i lettori Reavon.
 
@@ -249,7 +251,7 @@ Quanto serve: calcolo nostro dai tempi standard del 4K, per il colore 4:2:2. Cav
 | Ultra High Speed | 48 Gbps | 4K a 120 Hz e 8K, per i giochi |
 
 - ✅ I cavi certificati Premium e Ultra hanno sulla confezione un'etichetta con un codice da inquadrare ([Premium](https://www.hdmi.org/spec/premiumcable), [Ultra](https://www.hdmi.org/spec21sub/ultrahighspeedcable)). "Cavo HDMI 2.1", da solo, non è il nome di una certificazione.
-- ❌ "Un cavo migliore dà colori migliori." L'HDMI è digitale. Un cavo che non regge mostra puntini luminosi, interruzioni o uno schermo nero, oppure gli apparecchi ripiegano su un formato più leggero. L'immagine non diventa più morbida né più pallida.
+- ❌ "Un cavo migliore dà colori migliori." L'HDMI è digitale. Un cavo che non regge mostra puntini luminosi, interruzioni o uno schermo nero, oppure TV e box ripiegano su un formato più leggero. L'immagine non diventa più morbida né più pallida.
 - **Ultra96** è una classe più recente, da 96 Gbps ([HDMI.org](https://www.hdmi.org/spec2sub/ultrahdmicables)). Nessun film ne ha bisogno.
 - Più corto è, meglio è. Per le distanze lunghe compra un cavo certificato di quella lunghezza.
 
@@ -275,13 +277,13 @@ Quanto serve: calcolo nostro dai tempi standard del 4K, per il colore 4:2:2. Cav
 | Prime Video, per il Dolby Vision (pagina americana) | [25 Mbps](https://www.amazon.com/gp/help/customer/display.html?nodeId=TgOTJ3ON5Q3ftaI7ZF) |
 | HBO Max | [25 Mbps, meglio 50](https://help.hbomax.com/it-it/Answer/Detail/000002523) |
 
-**Punta a 25 Mbps liberi alla TV**, misurati lì e non accanto al router. Una linea più veloce non migliora l'immagine: ogni servizio ha un [suo massimo](../wiki/01-image-pipeline.md#la-compressione-il-vero-collo-di-bottiglia).
+**Punta a 25 Mbps liberi alla TV**, misurati lì e non accanto al router. Una linea più veloce non migliora l'immagine: ogni servizio ha un [suo massimo](../wiki/01-image-pipeline.md#compressione).
 
 **Wi-Fi o Ethernet?** Vanno bene entrambi, se la velocità tiene. Il cavo è più stabile 💬. ✅ Con il Wi-Fi, per il 4K Apple consiglia la banda a 5 o 6 GHz ([Apple](https://support.apple.com/en-us/102339)).
 
 **Consumo dati.** Netflix ha un'impostazione che può limitare la qualità. In un browser apri *Account › Profili › Impostazioni di riproduzione* (*Playback settings*) e scegli *Alto* o *Auto*. Alto consuma fino a 7 GB all'ora in 4K ([Netflix](https://help.netflix.com/en/node/87)), cioè circa 16 Mbps. Disney+ ne ha una su ogni dispositivo, in *Impostazioni app* (*App Settings*, [Disney+](https://help.disneyplus.com/en-GB/article/disneyplus-managing-data-usage)).
 
-## Quale piano dà 4K, HDR e Atmos
+## Abbonamenti con 4K, HDR e Atmos
 
 Dati controllati il 30 dicembre 2026. I piani cambiano spesso e variano da un paese all'altro: apri il link prima di pagare. I prezzi non li riportiamo.
 
@@ -296,7 +298,7 @@ Dati controllati il 30 dicembre 2026. I piani cambiano spesso e variano da un pa
 | **NOW** (Italia) | Opzione Premium, per il 4K. L'HDR non è nominato | 1080p o 720p | ✅ [NOW](https://www.nowtv.it/assistenza/articolo/4k-uhd-su-now) |
 | **Sky** (Italia) | Opzione Ultra HD | HD | ✅ [Sky](https://assistenza.sky.it/sky-q/guida-sky-q-4k) |
 
-Il piano è solo la prima condizione. Anche il film, l'app, l'apparecchio e il cavo devono supportare il formato.
+Il piano è solo la prima condizione. Anche il film, l'app, la TV, il box e il cavo devono supportare il formato.
 
 **Disney+ in Europa è un caso a parte.** ⚠️ Nel 2026 una causa sui brevetti con InterDigital ha tolto il Dolby Vision, e su molti dispositivi anche 4K e HDR, agli abbonati di undici paesi dell'UE: Austria, Belgio, Danimarca, Finlandia, Francia, Germania, Italia, Paesi Bassi, Portogallo, Romania e Svezia ([FlatpanelsHD, ottobre 2026](https://www.flatpanelshd.com/news.php?subaction=showfull&id=1792580357)). Il 4K sta tornando da agosto e l'HDR10 da ottobre, ma solo sui dispositivi che sanno riprodurre un altro formato video, il VP9.
 
@@ -304,20 +306,20 @@ A fine ottobre [FlatpanelsHD](https://www.flatpanelshd.com/news.php?id=179333343
 
 Se paghi il piano Premium in uno di questi paesi, cerca il tuo dispositivo in quella pagina. L'app della TV può darti il 4K dove il box non lo dà.
 
-## Perché il film è in SDR, in HD o in stereo?
+## Film in SDR, HD o stereo: le cause
 
 Parti dall'alto: le prime righe sono le cause più comuni.
 
 | Che cosa vedi | Causa probabile | Che cosa fare |
 |---|---|---|
-| Nessun simbolo 4K o HDR nella pagina del film | Il piano, il film o il dispositivo non lo prevede | Controlla il [piano](#quale-piano-dà-4k-hdr-e-atmos). Prova un titolo sicuro: per l'HDR Netflix suggerisce *Il nostro pianeta* (*Our Planet*) |
+| Nessun simbolo 4K o HDR nella pagina del film | Il piano, il film, la TV o il box non lo prevede | Controlla il [piano](#abbonamenti-con-4k-hdr-e-atmos). Prova un titolo sicuro: per l'HDR Netflix suggerisce *Il nostro pianeta* (*Our Planet*) |
 | Il simbolo c'è, ma la TV resta in SDR | Porta HDMI senza il formato avanzato | [Attivalo per quella porta](settings-explained.md#formato-hdmi-avanzato), poi riavvia il box |
 | L'HDR funziona in un'app e non in un'altra | HDR spento dentro l'app | Netflix: *Chiedi assistenza › Video › HDR attivato* |
-| 4K rifiutato, o un messaggio sull'HDCP | Un sintoamplificatore, una porta o un adattatore vecchio lungo il percorso | Per prova collega il box direttamente alla TV. Se così funziona, il problema è l'apparecchio in mezzo |
+| 4K rifiutato, o un messaggio sull'HDCP | Un sintoamplificatore, una porta o un adattatore vecchio lungo il percorso | Per prova collega il box direttamente alla TV. Se così funziona, il problema è quello che c'è in mezzo |
 | Immagine poco nitida nei primi secondi | Lo streaming parte basso e poi sale | Aspetta un minuto. Se non migliora, misura la velocità alla TV e controlla il consumo dati nell'app |
 | HD su un computer | Limite del browser | Usa [il browser giusto](#computer), o l'app della TV |
 | **Tutto** è in HDR, e i film SDR hanno colori troppo accesi | Il box è fisso su HDR | Attiva [l'adattamento all'intervallo dinamico](#perché-il-lettore-conta) |
-| I film vanno a piccoli scatti | Il box è fisso a 50 o 60 Hz | Attiva l'adattamento alla frequenza dei fotogrammi; vedi [judder](../wiki/02-frame-rate-and-motion.md#judder-stutter-e-che-cosa-puoi-fare) |
+| I film vanno a piccoli scatti | Il box è fisso a 50 o 60 Hz | Attiva l'adattamento alla frequenza dei fotogrammi; vedi [judder](../wiki/02-frame-rate-and-motion.md#judder-e-stutter) |
 | Neri grigi, o nessun dettaglio nel buio | Lettore e TV non concordano sul livello del nero | Scegli YCbCr o Automatico, poi controlla il [livello del nero HDMI](settings-explained.md#livello-del-nero-hdmi-range) |
 | Puntini luminosi, sfarfallio, schermo nero | Cavo troppo lento, troppo lungo o rovinato | Usa un [cavo Premium High Speed](#cavo-e-porta-hdmi), o scendi al formato 4:2:0 |
 | Stereo invece di 5.1 | Traccia stereo selezionata, o uscita su PCM o stereo | Scegli la traccia *5.1* o *Atmos* nel menu audio del film; metti l'uscita su Automatico ([Netflix](https://help.netflix.com/en/node/14163)) |

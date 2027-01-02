@@ -1,4 +1,4 @@
-"""Draw the guide's charts as SVG files, in English and in Italian.
+"""Draw the site's charts as SVG files, in English and in Italian.
 
 Each file in tools/charts/ draws the charts of one topic and lists them in CHARTS.
 English goes to assets/charts/, Italian to it/assets/charts/, with the same file names.

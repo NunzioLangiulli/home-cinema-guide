@@ -1,34 +1,35 @@
-# Settings explained, one by one
+# TV settings
 
-> What each setting on your TV does, what to choose, and what goes wrong if you leave it alone. Every source is assessed in the [bibliography](../sources/bibliography.md); the labels are explained in the [README](../README.md#how-to-read-the-reliability-labels).
+> What each setting on your TV does, what to choose, and what goes wrong if you leave it alone. Every source is assessed in the [bibliography](../sources/bibliography.md); the labels are explained in the [README](../README.md#reliability-labels).
 
 ## What to do
 
 Go down this list in order. "Dark room" means the evening with the lights off or nearly off. "Bright room" means daylight or lamps on.
 
-| Setting | Dark room | Bright room |
-|---|---|---|
-| [Picture mode](#picture-mode) | Filmmaker Mode, or Cinema / Movie | The same, or the brighter cinema mode if your TV has two |
-| [Motion smoothing](#motion-interpolation) | Off | Off |
-| [Picture size](#overscan-and-aspect) | The one that cuts nothing | The same |
-| [Energy saving, light sensor](#energy-saving-and-light-sensor) | Off | Off |
-| [Panel brightness](#panel-brightness) | Low: white must not dazzle you | Higher, until the picture is clear |
-| [Black level](#brightness-black-point) | Factory value, checked with a pattern | The same |
-| [HDMI black level](#hdmi-black-level-range) | Auto | Auto |
-| [Contrast](#contrast) | Factory value of the cinema mode | The same |
-| [Sharpness](#sharpness) | 0 on most brands, 50 on most Sony TVs | The same |
-| [Color temperature](#color-temperature) | The warmest neutral option, such as *Warm 2* | The same |
-| [Gamma](#gamma) | BT.1886 or 2.4 | 2.2 |
-| [Local dimming](#local-dimming) (some LCD TVs) | High, one step down if halos bother you | High |
-| [Picture enhancements](#picture-enhancements) | Off | Off |
-| [HDMI enhanced format](#enhanced-hdmi-format) | On for the port of your player | The same |
-| [Match content](#match-frame-rate-and-dynamic-range) (on the player) | On | On |
-| [HDR tone mapping](#hdr-tone-mapping) | Off or *Static* | *On* or *Active*, if the film looks too dark |
+| Setting | Dark room | Bright room | Where |
+|---|---|---|---|
+| [Picture mode](#picture-mode) | Filmmaker Mode, or Cinema / Movie | The same, or the brighter cinema mode if your TV has two | <span class="on-tv">TV</span> |
+| [Motion smoothing](#motion-smoothing) | Off | Off | <span class="on-tv">TV</span> |
+| [Picture size](#overscan-and-aspect) | The one that cuts nothing | The same | <span class="on-tv">TV</span> |
+| [Energy saving and light sensor](#energy-saving-and-light-sensor) | Off | Off | <span class="on-tv">TV</span> |
+| [Panel brightness](#panel-brightness) | Low: white must not dazzle you | Higher, until the picture is clear | <span class="on-tv">TV</span> |
+| [Black level](#brightness-black-point) | Factory value, checked with a pattern | The same | <span class="on-tv">TV</span> |
+| [HDMI black level](#hdmi-black-level-range) | Auto | Auto | <span class="on-tv">TV</span> <span class="on-box">Box</span> |
+| [Contrast](#contrast) | Factory value of the cinema mode | The same | <span class="on-tv">TV</span> |
+| [Sharpness](#sharpness) | 0 on most brands, 50 on most Sony TVs | The same | <span class="on-tv">TV</span> |
+| [Color temperature](#color-temperature) | The warmest neutral option, such as *Warm 2* | The same | <span class="on-tv">TV</span> |
+| [Gamma](#gamma) | BT.1886 or 2.4 | 2.2 | <span class="on-tv">TV</span> |
+| [Local dimming](#local-dimming) (some LCD TVs) | High, one step down if halos bother you | High | <span class="on-tv">TV</span> |
+| [Picture enhancements](#picture-enhancements) | Off | Off | <span class="on-tv">TV</span> <span class="on-box">Box</span> |
+| [Enhanced HDMI format](#enhanced-hdmi-format) | On for the port of your player | The same | <span class="on-tv">TV</span> |
+| [Match frame rate and dynamic range](#match-frame-rate-and-dynamic-range) | On | On | <span class="on-box">Box</span> |
+| [HDR tone mapping](#hdr-tone-mapping) | Off or *Static* | *On* or *Active*, if the film looks too dark | <span class="on-tv">TV</span> |
 
-**Two things to know before you start:**
+**Three things to know before you start:**
 
 1. **Your TV has several sets of values, not one.** Normal video (SDR) and high dynamic range (HDR10, HDR10+, Dolby Vision) are stored separately, and so is each picture mode. Change a setting while the right kind of film is playing.
-2. **The names change with the brand.** We give a few examples here. Look for yours in [Names by brand](names-by-brand.md), or on [your TV's own page](../tvs/README.md).
+2. **The names change with the brand.** We give a few examples here. Look for yours in [Menu names by brand](names-by-brand.md), or on [your TV's own page](../tvs/README.md).
+3. **Using a box?** Everything marked TV stays on the TV. Start a film on the box first, then open the TV's menu: many TVs keep separate values for each HDMI port. [TV or box](tv-or-box.md) has the steps.
 
 ---
 
@@ -48,7 +49,7 @@ For sport, news and games use a different mode. Then your film settings stay unt
 <summary>For experts: what Filmmaker Mode requires, and similar modes</summary>
 
 - ✅ Filmmaker Mode is a trademark of the UHD Alliance, introduced in 2019. It turns off motion interpolation, sharpening, noise reduction and other "enhancements" ([FAQ](https://filmmakermode.com/faq/)). It also asks for a D65 white, the original frame rate and shape, and no overscan unless the content asks for it ([What Hi-Fi](https://www.whathifi.com/advice/what-is-filmmaker-mode-is-it-any-good-and-should-you-turn-it-on), [TechCrunch, 2019](https://techcrunch.com/2019/08/29/filmmaker-mode-will-automatically-turn-off-all-the-dumb-motion-smoothing-and-noise-reduction-on-new-tvs)). It covers SDR and HDR.
-- **It is not calibration.** Processing is off, but each panel still leaves the factory with small errors ([why](../wiki/03-color.md#why-identical-tvs-in-filmmaker-mode-dont-match)).
+- **It is not calibration.** Processing is off, but each panel still leaves the factory with small errors ([why](../wiki/03-color.md#differences-between-identical-tvs)).
 - ✅ **"Filmmaker Mode is dark."** The UHD Alliance agrees: the mode works in surroundings of about 5 nits, and in brighter rooms viewers lose shadow detail ([white paper, October 2025](https://alliance.experienceuhd.com/wp-content/uploads/2025/10/UHDA-White-Paper-on-Ambient-Light-Compensation-for-Filmmaker-Mode-v4-clean.pdf)). Its answer is a [correction for room light](#energy-saving-and-light-sensor), not a different mode.
 - **Modes of the streaming services.** Some TVs, such as recent Sony ones, switch by themselves to *Netflix Adaptive Calibrated Mode* or *Prime Video Calibrated Mode*. 🎬 They aim at the same accuracy, often with a light sensor ([Digital Trends, 2024](https://youtu.be/c5kzlI6dqyg?t=631)).
 - 🎬 Some TVs also change the *color* of white with the room light inside Filmmaker Mode ([Digital Trends, on a Hisense](https://youtu.be/c5kzlI6dqyg?t=487)). That moves away from D65 on purpose. Turn it off if you want the reference.
@@ -58,7 +59,7 @@ For sport, news and games use a different mode. Then your film settings stay unt
 
 ---
 
-## Motion interpolation
+## Motion smoothing
 
 **Set it to:** Off for films and series, in a dark and in a bright room. For sport, choose what you like.
 
@@ -70,16 +71,16 @@ Examples of names: *TruMotion* (LG), *Picture Clarity* (Samsung), *Motionflow* (
 
 **If films look jerky with it off,** first check that your player sends films [at their own speed](#match-frame-rate-and-dynamic-range). If slow camera movements still bother you, try the **lowest** step: *Cinematic Movement* on LG, *Judder Reduction* at 1 to 3 on Samsung, *Smoothness (Film)* on Sony. It does invent pictures, but few. That is your choice to make, not a mistake.
 
-**Check it** with *pan-24* and *faults-60* from the [test files](../wiki/16-test-files.md#motion-files): the second shows what each fault looks like.
+**Check it** with our [test files](../wiki/16-test-files.md) [0.6a](../wiki/tests/0-start-here.md#t0-6a) and [4.8](../wiki/tests/4-motion.md#t4-8): the second shows what each fault looks like.
 
 Some TVs also have an item such as *LED Motion Clear* or *Clear Motion*. It switches the light of the screen off for an instant between pictures. Movement looks sharper, but the picture gets darker and can flicker. Leave it off for films.
 
 <details markdown="1">
 <summary>For experts: judder, stutter and a popular contradiction</summary>
 
-- ✅ Filmmaker Mode switches interpolation off ([FAQ](https://filmmakermode.com/faq/)). Films are normally exposed for 1/48 of a second per picture, and that blur is part of their look ([more](../wiki/02-frame-rate-and-motion.md#shutter-angle-why-motion-blur-is-part-of-the-look)).
+- ✅ Filmmaker Mode switches interpolation off ([FAQ](https://filmmakermode.com/faq/)). Films are normally exposed for 1/48 of a second per picture, and that blur is part of their look ([more](../wiki/02-frame-rate-and-motion.md#shutter-angle-and-motion-blur)).
 - ⚠️ One explainer tells you to "stay away from motion smoothing" ([video 33:32](https://youtu.be/Ki1QMLMkt0A?t=2012)) and also to turn on *de-judder* ([video 11:54](https://youtu.be/Ki1QMLMkt0A?t=714)). They are the same technology at different strengths.
-- ⚠️ It also blames 3:2 pulldown for the jerkiness. A 120 Hz TV that receives 24p shows every picture five times, so there is no pulldown ([the chart](../wiki/02-frame-rate-and-motion.md#films-are-24-tv-is-50-or-60)). What is left is *stutter*, which fast panels such as OLED make more visible ([RTINGS](https://www.rtings.com/tv/learn/research/motion-cadence)).
+- ⚠️ It also blames 3:2 pulldown for the jerkiness. A 120 Hz TV that receives 24p shows every picture five times, so there is no pulldown ([the chart](../wiki/02-frame-rate-and-motion.md#24-50-and-60-hz)). What is left is *stutter*, which fast panels such as OLED make more visible ([RTINGS](https://www.rtings.com/tv/learn/research/motion-cadence)).
 - **A similar name for a different thing.** Some brands have an item that shows 24p evenly and invents nothing: *Real Cinema* on LG, *CineMotion* on Sony, called *Film mode* in Europe. ✅ RTINGS recommends keeping it on ([RTINGS, 2026](https://youtu.be/GxhZpRxB1b8?t=383)). On Sony the interpolation is *Motionflow › Smoothness (Film)*, which works "by using frame interpolation" ([Sony](https://helpguide.sony.net/tv/naep2/v1/en/contents/TP1002101663.html)).
 
 </details>
@@ -103,7 +104,7 @@ To check, play [test pattern 3](../wiki/08-calibration.md#3-sharpness-and-cut-of
 
 - ✅ Filmmaker Mode allows overscan only when the content asks for it ([What Hi-Fi](https://www.whathifi.com/advice/what-is-filmmaker-mode-is-it-any-good-and-should-you-turn-it-on)). On the Panasonic we checked, the shape of the picture is locked in that mode ([details](../wiki/05-aspect-ratios.md#what-to-do)).
 - Philips: *Original* loses nothing, while *Fit to screen* and *Fill screen* enlarge the picture, according to the manual. So the same words can mean opposite things on two brands.
-- Bars do not harm an OLED in normal use: see [Can the bars damage an OLED?](../wiki/05-aspect-ratios.md#can-the-bars-damage-an-oled)
+- Bars do not harm an OLED in normal use: see [Bars and OLED burn-in](../wiki/05-aspect-ratios.md#bars-and-oled-burn-in)
 
 </details>
 
@@ -158,7 +159,7 @@ Examples of names: *Backlight*, *OLED Pixel Brightness* (LG), *OLED contrast* (P
 - The numbers in the menu are not nits, and the same number gives a different light on another TV.
 - ✅ The same recommendation prefers the backlight control to changing the signal level, because it keeps all the steps of the picture (section 2.1.6.5).
 - *Peak Brightness* or *Peak Luminance* lets small bright areas go above the rest. In a dark room, keep the value of the cinema mode. In HDR, use *High*.
-- A lower setting also means less heat and less [wear](../wiki/09-tv-panels.md#burn-in-without-panic).
+- A lower setting also means less heat and less [wear](../wiki/09-tv-panels.md#burn-in).
 
 </details>
 
@@ -182,7 +183,7 @@ Examples of names: *Black Level* (LG, Panasonic, Sony, TCL), *Shadow Detail* (Sa
 
 If the shadows are too dark only when the lamps are on, don't touch this setting. Use [gamma](#gamma).
 
-**Check it** with *black-words*, in the [test files](../wiki/16-test-files.md#check-your-settings-in-ten-steps).
+**Check it** with [0.4](../wiki/tests/0-start-here.md#t0-4) of our [test files](../wiki/16-test-files.md).
 
 <details markdown="1">
 <summary>For experts: the standard, and patterns without bars below black</summary>
@@ -233,7 +234,7 @@ If the item is gray and you can't change it, there is nothing to do. Samsung all
 
 In HDR, leave it at the default, usually the maximum.
 
-**Check it** with *white-words*, in the [test files](../wiki/16-test-files.md#check-your-settings-in-ten-steps).
+**Check it** with [0.5](../wiki/tests/0-start-here.md#t0-5) of our [test files](../wiki/16-test-files.md).
 
 <details markdown="1">
 <summary>For experts: codes and tints</summary>
@@ -283,7 +284,7 @@ In HDR, leave it at the default, usually the maximum.
 | Philips | *Warm* |
 | TCL, Hisense | *Warm*, with a number that changes with the model |
 
-**What it does.** It decides whether white is bluish (*cool*) or yellowish (*warm*). Films are made for one exact white, called [D65](../wiki/03-color.md#white-why-d65). The warm option is the one that comes closest.
+**What it does.** It decides whether white is bluish (*cool*) or yellowish (*warm*). Films are made for one exact white, called [D65](../wiki/03-color.md#white-point-d65). The warm option is the one that comes closest.
 
 **If you leave it.** Everything has a blue tint: pale faces, cold sunsets.
 
@@ -291,15 +292,15 @@ In HDR, leave it at the default, usually the maximum.
 
 **Turn off "eye comfort" and "blue light" filters** during a film. They tint the picture on purpose. So do the items that adapt the color of white to the room.
 
-**White balance** (*red, green, blue gain and offset*, *2 or 20 points*) is the fine adjustment of the same thing. Don't touch it by eye and don't copy numbers from another TV. You need something that measures: a [phone app](../wiki/08-calibration.md#why-a-phone-camera-is-the-right-idea) is enough to start.
+**White balance** (*red, green, blue gain and offset*, *2 or 20 points*) is the fine adjustment of the same thing. Don't touch it by eye and don't copy numbers from another TV. You need something that measures: a [phone app](../wiki/08-calibration.md#calibration-with-a-phone) is enough to start.
 
 <details markdown="1">
 <summary>For experts: how far off "cool" is, and where the values come from</summary>
 
-- ✅ D65, about 6500 K, is the white of HD, 4K and HDR video ([ITU-R BT.709](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.709-6-201506-I!!PDF-E.pdf), [BT.2100](https://www.itu.int/rec/R-REC-BT.2100)). A white of 9300 K is a much larger error than anything calibration deals with ([table](../wiki/08-calibration.md#how-big-an-error-can-you-see)).
+- ✅ D65, about 6500 K, is the white of HD, 4K and HDR video ([ITU-R BT.709](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.709-6-201506-I!!PDF-E.pdf), [BT.2100](https://www.itu.int/rec/R-REC-BT.2100)). A white of 9300 K is a much larger error than anything calibration deals with ([table](../wiki/08-calibration.md#visible-errors)).
 - LG 2025: *Warm 40* according to [HDTVTest](https://youtu.be/YQ9E7RK0gDM?t=120). Sony: RTINGS uses *Expert 1* in SDR and *Expert 2* in HDR on every Sony TV we checked ([example](https://www.rtings.com/tv/reviews/sony/bravia-8-ii-oled/settings)). TCL is *Warm 5* on the 2025 models; Hisense is *Warm 1* on the U8Q, according to FlatpanelsHD.
 - What *gain* and *offset* do is in [this chart](../wiki/08-calibration.md#what-calibrating-means).
-- 🎬 A video shows how fast the eye adapts ([video 09:46](https://youtu.be/Ki1QMLMkt0A?t=586)). ⚠️ What it says about "bluer" Japanese TV is [only partly documented](../wiki/03-color.md#white-why-d65).
+- 🎬 A video shows how fast the eye adapts ([video 09:46](https://youtu.be/Ki1QMLMkt0A?t=586)). ⚠️ What it says about "bluer" Japanese TV is [only partly documented](../wiki/03-color.md#white-point-d65).
 
 </details>
 
@@ -324,7 +325,7 @@ In HDR, leave it at the default, usually the maximum.
 <details markdown="1">
 <summary>For experts: the standard, the exceptions, and the evidence for 2.2</summary>
 
-- ✅ [ITU-R BT.1886](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1886-0-201103-I!!PDF-E.pdf) (2011) is the reference curve for screens in a studio: an exponent of 2.4, corrected for the black level of the screen. [More](../wiki/03-color.md#gamma-why-black-matters-more-than-white).
+- ✅ [ITU-R BT.1886](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1886-0-201103-I!!PDF-E.pdf) (2011) is the reference curve for screens in a studio: an exponent of 2.4, corrected for the black level of the screen. [More](../wiki/03-color.md#gamma).
 - RTINGS gives the same advice: BT.1886 or 2.4 in the dark, 2.2 in a brighter room ([RTINGS, 2026](https://youtu.be/GxhZpRxB1b8?t=239)). Its own settings pages use 2.2, because they assume a moderately lit room.
 - The correction approved for Filmmaker Mode works the same way: the brighter the room, the lower the exponent ([UHD Alliance](https://alliance.experienceuhd.com/wp-content/uploads/2025/10/UHDA-White-Paper-on-Ambient-Light-Compensation-for-Filmmaker-Mode-v4-clean.pdf), table on p. 4).
 - **The name in the menu is not always the truth.** ✅ On the Hisense U8Q, FlatpanelsHD measured *BT.1886* as too dark: the *2.2* setting gave a real 2.4, and *2.0* a real 2.2 ([review](https://www.flatpanelshd.com/review.php?subaction=showfull&id=1759478065)). Our [page for that TV](../tvs/hisense-u8q-2025.md) uses the corrected values.
@@ -349,11 +350,11 @@ Examples of names: *Local Dimming* (Samsung, TCL, Hisense), *LED Local Dimming* 
 
 ![Chart of the calculated glow around a 5 millimeter spot of 1,000 nits on a 65 inch LCD. With 72 zones it spreads more than 15 centimeters to each side, with 1,530 zones about 4, with 20,736 zones about 1. The glow next to the spot is 0.2 nits in all three cases. On an OLED it is zero](../assets/charts/panel-halo.svg)
 
-Our calculation; the model and its limits are in [TV panels](../wiki/09-tv-panels.md#why-bright-things-have-a-halo).
+Our calculation; the model and its limits are in [TV panels](../wiki/09-tv-panels.md#halos).
 
 **How to judge it.** Play a night scene with white subtitles, lights off, from your usual seat.
 
-**Check it** with *local-dimming-hdr*, in the [test files](../wiki/16-test-files.md#check-your-settings-in-ten-steps).
+**Check it** with [0.9](../wiki/tests/0-start-here.md#t0-9) of our [test files](../wiki/16-test-files.md).
 
 <details markdown="1">
 <summary>For experts: exceptions and similar names</summary>
@@ -395,15 +396,15 @@ Our calculation; the model and its limits are in [TV panels](../wiki/09-tv-panel
 
 In a bright room, try [panel brightness](#panel-brightness) and [gamma 2.2](#gamma) before any contrast enhancer.
 
-**Check it** with *noise-reduction-24* and *constant-center*, in the [test files](../wiki/16-test-files.md#check-your-settings-in-ten-steps).
+**Check it** with [0.7](../wiki/tests/0-start-here.md#t0-7) and [0.8](../wiki/tests/0-start-here.md#t0-8) of our [test files](../wiki/16-test-files.md).
 
 <details markdown="1">
 <summary>For experts: sources, stripes and grain</summary>
 
 - ✅ Filmmaker Mode disables sharpening, noise reduction and similar processing ([FAQ](https://filmmakermode.com/faq/)).
-- **Stripes** (*banding*) come from compression and from 8-bit video ([why](../wiki/01-image-pipeline.md#banding-is-not-a-gamut-problem)). Some OLEDs add their own in dark gradients, and there the lowest step helps ([panels](../wiki/09-tv-panels.md#uneven-screens-and-bands)).
+- **Stripes** (*banding*) come from compression and from 8-bit video ([why](../wiki/01-image-pipeline.md#banding)). Some OLEDs add their own in dark gradients, and there the lowest step helps ([panels](../wiki/09-tv-panels.md#screen-uniformity)).
 - **Grain** carries the finest detail of a film ([why](../wiki/01-image-pipeline.md#remasters-grain-and-ai)).
-- **Color space:** films use Rec.709 or P3, and the signal says which. *Auto* reads it ([gamut](../wiki/03-color.md#gamut-which-colors)).
+- **Color space:** films use Rec.709 or P3, and the signal says which. *Auto* reads it ([gamut](../wiki/03-color.md#gamut)).
 - 💬 A video suggests a low dynamic contrast in a very bright room ([video 24:24](https://youtu.be/Ki1QMLMkt0A?t=1464)). It changes the gamma from scene to scene, so we would try the fixed changes first.
 - **See it for yourself:** play the [gray steps pattern](../wiki/08-calibration.md#4-and-5-check-the-result) and turn the enhancers on one at a time.
 
@@ -437,7 +438,7 @@ Examples of names: *Input Signal Plus* (Samsung), *HDMI Deep Colour: 4K* (LG), *
 
 **Set it to:** On, both of them. These two settings are usually **on the box or player**, not on the TV. On the TV, keep *Real Cinema* (LG), *CineMotion* or *Film mode* (Sony) on or in automatic.
 
-Examples of names: *Match Content* (Apple TV), *Match content frame rate* (Google TV), *Match Original Frame Rate* (Fire TV). [Players and streaming boxes](players.md) has the steps for each device.
+Examples of names: *Match Content* (Apple TV), *Match content frame rate* (Google TV), *Match Original Frame Rate* (Fire TV). [Streaming boxes and players](players.md) has the steps for each device.
 
 **What they do.** The box sends each film as it is: 24 pictures per second if it has 24, HDR only if it is HDR.
 
@@ -449,14 +450,14 @@ Our own drawing.
 
 The screen may go black for a second or two when a film starts. That is the switch taking place, not a fault.
 
-**Check it** with *pan-24* and *pan-25* (even steps) and *sdr-no-badge* (no HDR badge), in the [test files](../wiki/16-test-files.md#check-your-settings-in-ten-steps). All the other ways to adapt the frames are [here](../wiki/02-frame-rate-and-motion.md#every-way-to-fit-24-pictures-into-a-tv).
+**Check it** with [0.6a](../wiki/tests/0-start-here.md#t0-6a) and [0.6b](../wiki/tests/0-start-here.md#t0-6b) (even steps) and [0.1](../wiki/tests/0-start-here.md#t0-1) (no HDR logo) of our [test files](../wiki/16-test-files.md). All the other ways to adapt the frames are [here](../wiki/02-frame-rate-and-motion.md#how-a-tv-shows-24-fps).
 
 <details markdown="1">
 <summary>For experts: Apple TV as an example, QMS, and why VRR is not the answer</summary>
 
 - **Apple TV 4K:** Format *4K SDR* (50 Hz in Europe, 60 Hz in North America), *Match Dynamic Range* and *Match Frame Rate* on, *YCbCr*, Chroma *4:2:0*, or *4:4:4* if the picture stays stable, Audio Format *Auto* with Dolby Atmos on. Sources and reasons are in [Players](players.md#apple-tv-4k).
 - **Chroma.** 💬 The choice between 4:2:0, 4:2:2 and 4:4:4 makes little difference with films, which are stored as 4:2:0 ([why](../wiki/01-image-pipeline.md#chroma-subsampling-444-422-420)).
-- **24p without judder** needs a refresh rate that is a multiple of 24 ([RTINGS](https://www.rtings.com/tv/learn/research/motion-cadence); [chart](../wiki/02-frame-rate-and-motion.md#films-are-24-tv-is-50-or-60)). No special cable is needed.
+- **24p without judder** needs a refresh rate that is a multiple of 24 ([RTINGS](https://www.rtings.com/tv/learn/research/motion-cadence); [chart](../wiki/02-frame-rate-and-motion.md#24-50-and-60-hz)). No special cable is needed.
 - ⚠️ A video recommends **VRR** and a VRR cable for this ([video 34:33](https://youtu.be/CFol4HFxVec?t=2073)). VRR is made for games, whose frame rate changes all the time.
 - **QMS** (*Quick Media Switching*, HDMI 2.1a) uses the VRR mechanism to change frame rate without the black screen ([HDMI.org](https://hdmi.org/spec2sub/quickmediaswitching), [What Hi-Fi](https://www.whathifi.com/advice/what-is-quick-media-switching-qms-the-latest-hdmi-21-feature-explained)). Both devices must support it, for example an Apple TV 4K from 2022 on with a recent LG or Samsung OLED. A change between SDR and HDR can still blank the screen.
 - ✅ *CineMotion* and *Film mode* are the same Sony item: the American guide ([*CineMotion*](https://helpguide.sony.net/tv/musltn1/v1/en-003/print.html)) and the European ones describe them with the same words. It shows 24p evenly and invents nothing.
@@ -491,13 +492,13 @@ Examples of names: *Dynamic Tone Mapping* (LG, TCL, Hisense), *HDR Tone Mapping*
 - There is no required method, so there is no exact reference: each maker decides ([more](../wiki/04-hdr.md#tone-mapping)).
 - **Gamma in HDR.** Some TVs show a *Gamma* item with *ST.2084* or a similar name. Leave it: it is the PQ curve.
 - ⚠️ "Dolby Vision is backwards compatible with HDR10" ([video 29:22](https://youtu.be/6hAVA6_Sczs?t=1762)) is true for [some profiles only](../wiki/04-hdr.md#hdr10-hdr10-dolby-vision).
-- ❌ "400 nits is enough to put HDR on the box" ([video 26:09](https://youtu.be/6hAVA6_Sczs?t=1569)): for TVs [there is no minimum](../wiki/04-hdr.md#the-hdr-label-on-the-box).
+- ❌ "400 nits is enough to put HDR on the box" ([video 26:09](https://youtu.be/6hAVA6_Sczs?t=1569)): for TVs [there is no minimum](../wiki/04-hdr.md#hdr-labels-on-tvs).
 
 </details>
 
 ---
 
-## Summary: what is "reference" and what is "choice"
+## Summary: reference and choice
 
 The *reference* is how the film was approved in the studio. A *justified change* moves away from it for a good reason.
 

@@ -1,6 +1,6 @@
-# Audio
+# Basi dell'audio
 
-> Come capire le parole, come collegare gli apparecchi e che cosa vogliono dire i nomi dei formati. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#come-leggere-le-etichette-di-affidabilità).
+> Come capire le parole, come collegare TV, box e soundbar e che cosa vogliono dire i nomi dei formati. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#etichette-di-affidabilità).
 
 ## Che cosa fare
 
@@ -8,8 +8,8 @@
 |---|---|---|
 | **Gli altoparlanti della TV** | Attiva la funzione che rinforza le voci | Modalità notte; poi valuta una [soundbar](#soundbar) |
 | **Una soundbar** | Collegala alla presa HDMI con la scritta **ARC o eARC** e fai uscire dalla TV il segnale originale ([impostazioni](#impostazioni-pratiche)) | Alza il canale centrale o il livello delle voci |
-| **Un sintoamplificatore con i diffusori** | [Sistema i diffusori](#dove-vanno-i-diffusori), poi fai la [calibrazione con il microfono](#calibrazione-con-il-microfono) | Alza il centrale, partendo da 2 o 3 dB |
-| **Le cuffie** | Usale la sera tardi, a un [volume sicuro](#quanto-volume-è-sicuro) | Prova l'audio spaziale e tienilo se ti piace |
+| **Un sintoamplificatore con i diffusori** | [Sistema i diffusori](17-speaker-layouts.md#angoli-e-posizioni), poi fai la [calibrazione con il microfono](17-speaker-layouts.md#calibrazione-con-il-microfono) | Alza il centrale, partendo da 2 o 3 dB |
+| **Le cuffie** | Usale la sera tardi, a un [volume sicuro](#volume-sicuro) | Prova l'audio spaziale e tienilo se ti piace |
 
 Tre rimedi che non costano niente:
 
@@ -19,7 +19,7 @@ Tre rimedi che non costano niente:
 
 💬 Se vuoi spendere, un diffusore dedicato alle voci vale più di una lunga lista di formati.
 
-## Perché i dialoghi si capiscono male
+## Dialoghi poco chiari
 
 Non capita solo a te. In un sondaggio online tedesco su 2126 persone, il 68 % ha detto di faticare spesso o molto spesso a capire il parlato in TV. Tra chi ha più di 60 anni si arriva al 90 % ([Torcoli e altri, 2021](https://arxiv.org/abs/2112.09494)). ⚠️ Ha risposto chi voleva, quindi chi ha il problema può essere più presente che nella popolazione.
 
@@ -56,7 +56,7 @@ Non c'è una causa sola. ✅ Una rassegna del 2024 le divide in sei gruppi, dall
 
 </details>
 
-## Loudness: perché il volume sale e scende
+## Sbalzi di volume e loudness
 
 La loudness è il volume medio percepito di un programma. Si misura in **LUFS** (scritto anche LKFS: è la stessa cosa). La scala è negativa: −23 è più forte di −27.
 
@@ -100,7 +100,7 @@ Che cosa vogliono dire le parole:
 
 - **Bitstream** o **passthrough**: l'audio codificato originale arriva alla soundbar o al sintoamplificatore, che lo decodifica. Nella maggior parte degli impianti l'Atmos ne ha bisogno.
 - **PCM**: la TV o il lettore decodifica prima e manda i canali già pronti. Per lo stereo va bene. Le posizioni dell'Atmos di solito si perdono. Anche Apple TV 4K decodifica prima, ma le conserva se *Dolby Atmos* è attivo nelle sue [impostazioni audio](../settings/players.md#apple-tv-4k).
-- **Auto**: gli apparecchi si mettono d'accordo da soli. Parti da qui.
+- **Auto**: TV, box e soundbar si mettono d'accordo da soli. Parti da qui.
 
 **Controlla che funzioni.** Avvia un film con il marchio Atmos e guarda il display o l'app della soundbar o del sintoamplificatore. Dovrebbe comparire il nome del formato.
 
@@ -159,118 +159,17 @@ Il terzo numero conta i diffusori sopra di te: **5.1.4** vuol dire cinque intorn
 <summary>Per esperti: bed, gruppi e JOC</summary>
 
 - ✅ Lo standard per i cinema dà lo stesso conto: un bed di 9.1 canali e 118 oggetti, 128 in tutto ([SMPTE ST 2098-2](https://pub.smpte.org/latest/st2098-2/st2098-2-2022.pdf), sezione 10.2.5).
-- ✅ L'Atmos in streaming è una traccia Dolby Digital Plus 5.1 con dati aggiuntivi che ricostruiscono gli oggetti, chiamati JOC (joint object coding). Gli oggetti sono al massimo 16 ([ETSI TS 103 420](https://www.etsi.org/deliver/etsi_ts/103400_103499/103420/01.02.01_60/ts_103420v010201p.pdf), sezione 6.3.2.4). Un apparecchio senza Atmos riproduce la parte 5.1.
+- ✅ L'Atmos in streaming è una traccia Dolby Digital Plus 5.1 con dati aggiuntivi che ricostruiscono gli oggetti, chiamati JOC (joint object coding). Gli oggetti sono al massimo 16 ([ETSI TS 103 420](https://www.etsi.org/deliver/etsi_ts/103400_103499/103420/01.02.01_60/ts_103420v010201p.pdf), sezione 6.3.2.4). Un dispositivo senza Atmos riproduce la parte 5.1.
 - La documentazione Dolby chiede almeno 384 kbps con 12 elementi e 448 con 16. Un elemento è il canale dei bassi, quindi 16 vuol dire in realtà 15.1.
 - ❓ Secondo una pagina di Avid che non siamo riusciti ad aprire esiste anche un'impostazione a 14 elementi.
-- ✅ Nemmeno il **DTS:X** è legato a una disposizione dei diffusori. Può anche lasciarti alzare solo i dialoghi, se il film e l'apparecchio lo permettono ([HDTVTest](https://www.hdtvtest.co.uk/news/lg-quitely-drops-support-for-dts-sound-on-its-2025-t-vs)).
-- ⚠️ Un video divulgativo dice che il microfono di calibrazione adatta l'Atmos alla tua stanza ([video 06:06](https://youtu.be/SNwoI6531us?t=366)). In realtà sono due cose distinte: il decoder Atmos usa la disposizione dei diffusori che dichiari, mentre il [microfono](#calibrazione-con-il-microfono) corregge distanze, livelli e timbro, con o senza Atmos.
+- ✅ Nemmeno il **DTS:X** è legato a una disposizione dei diffusori. Può anche lasciarti alzare solo i dialoghi, se il film e il dispositivo lo permettono ([HDTVTest](https://www.hdtvtest.co.uk/news/lg-quitely-drops-support-for-dts-sound-on-its-2025-t-vs)).
+- ⚠️ Un video divulgativo dice che il microfono di calibrazione adatta l'Atmos alla tua stanza ([video 06:06](https://youtu.be/SNwoI6531us?t=366)). In realtà sono due cose distinte: il decoder Atmos usa la disposizione dei diffusori che dichiari, mentre il [microfono](17-speaker-layouts.md#calibrazione-con-il-microfono) corregge distanze, livelli e timbro, con o senza Atmos.
 
 </details>
 
-## L'Atmos in pratica
+## Diffusori e stanza
 
-Senza diffusori sopra di te, o qualcosa che li imiti, l'Atmos suona come un normale surround. Per avere l'altezza ci sono tre strade:
-
-![Vista di lato di una stanza con il soffitto a 2,5 metri. I diffusori a soffitto mandano il suono diretto da 45 gradi, con 30-55 ammessi. Un diffusore rivolto verso l'alto lo fa rimbalzare sul soffitto: arriva da 41 gradi dopo 4,0 metri invece di 3](../assets/charts/height-speakers.svg)
-
-In scala, geometria nostra. Gli angoli dei diffusori a soffitto vengono dalle [linee guida di installazione Dolby](https://displaydaily.com/wp-content/uploads/2014/10/dolby-atmos-home-theater-installation-guidelines.pdf).
-
-1. **Diffusori a soffitto.** I più precisi. Punta a 45° sopra le orecchie, davanti e dietro.
-2. **Diffusori rivolti verso l'alto** (upfiring), appoggiati sopra quelli anteriori o posteriori. Usano il soffitto come uno specchio.
-3. **Una soundbar Atmos.** La stessa idea in un solo apparecchio. I modelli con diffusori posteriori separati partono avvantaggiati. 💬
-
-✅ Per RTINGS i diffusori rivolti verso l'alto e l'altezza virtuale non collocano i suoni con la chiarezza dei veri diffusori a soffitto ([metodo di prova](https://www.rtings.com/soundbar/tests/sound/height-channel-sound)). ❌ Quindi "una soundbar Atmos equivale ai diffusori a soffitto" è sbagliato. ⚠️ Le linee guida Dolby dicono che i diffusori rivolti verso l'alto possono essere perfino preferibili; Dolby però vende il formato.
-
-| Elemento | Indicazione di Dolby |
-|---|---|
-| Diffusori principali | All'altezza delle orecchie, circa 1,2 m; quelli posteriori al massimo a 1,25 volte l'altezza di quelli anteriori |
-| Diffusori a soffitto | A 45° sopra di te (30-55° va bene), in linea con sinistro e destro, a 2-3 volte l'altezza delle orecchie |
-| Diffusori rivolti verso l'alto | All'altezza delle orecchie o poco sopra, mai oltre metà parete; ad almeno 0,9 m da chi ascolta, meglio 1,5 |
-| Soffitto per il rimbalzo | Piatto, rigido, alto da 2,3 a 4,3 m; l'ideale è non superare 3,66 m |
-| Soundbar | Niente tra lei e il soffitto; non dentro un mobile ([Dolby](https://professional.dolby.com/siteassets/tv/home/dolby-atmos/dolby-atmos-for-sound-bar-applications.pdf)) |
-| Da evitare | Tutti i diffusori nel soffitto; surround che suonano in due direzioni (dipoli) |
-
-**Diffusori senza un posto fisso.** Con **Dolby Atmos FlexConnect** alcune TV usano diffusori senza fili messi dove vuoi e adattano il suono alla loro posizione. C'è su alcune [TV TCL dal 2025](https://news.dolby.com/en-WW/250332-tcl-brings-dolby-atmos-flexconnect-to-2025-qd-mini-led-tvs/) e su alcune [TV LG del 2025 e del 2026](https://www.whathifi.com/tv-home-cinema/surround-sound-systems/a-big-dolby-atmos-feature-is-being-added-to-some-lg-oled-tvs-but-not-all-models). Controlla quali diffusori accetta la tua TV: quelle LG funzionano solo con diffusori LG. ❓ Non abbiamo trovato misure che lo confrontino con diffusori messi nei posti standard.
-
-Se il soffitto è inclinato, molto alto o rivestito di pannelli fonoassorbenti, il suono dei diffusori rivolti verso l'alto ha poco su cui rimbalzare. In quel caso conviene un buon 5.1. 💬
-
-Quando hai sistemato i diffusori, indica al sintoamplificatore la disposizione che hai scelto e fai la [calibrazione con il microfono](#calibrazione-con-il-microfono).
-
-<details markdown="1">
-<summary>Per esperti: livelli, ritardi e rimbalzo</summary>
-
-- Dolby chiede lo stesso livello da ogni diffusore nel posto principale: da 79 a 82 dB SPL, con ponderazione C e rumore rosa a −20 dBFS.
-- Per i diffusori rivolti verso l'alto, la distanza impostata nel sintoamplificatore deve comprendere il percorso fino al soffitto e ritorno. Nella figura sono 4,0 m, non 3. Dolby avverte che la calibrazione automatica può sbagliarla, e chiede di controllare anche il livello del subwoofer.
-- Il rimbalzo: con il soffitto all'altezza *C* e diffusore e orecchie all'altezza *e*, il suono sembra arrivare da un'immagine riflessa a 2*C* − *e*. L'angolo è atan(2(*C* − *e*) / distanza): atan(2,6 / 3) = 41°.
-- ✅ Anche la disposizione 5.1.4 dell'ITU mette i diffusori in alto tra 30 e 55° sopra chi ascolta ([ITU-R BS.2051-3](https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.2051-3-202205-I!!PDF-E.pdf), sistema D).
-- ❓ Non abbiamo trovato prove di ascolto pubblicate che confrontino direttamente i diffusori Atmos rivolti verso l'alto con quelli a soffitto.
-
-</details>
-
-## Dove vanno i diffusori
-
-![Pianta degli angoli dei diffusori vista dall'alto. Sinistro e destro a 22-30 gradi dal centro; surround a 100-120 gradi nel 5.1; nel 7.1.4 laterali a 90-110, posteriori a 135-150 e quattro diffusori sul soffitto, in linea con sinistro e destro. Il subwoofer non è disegnato](../assets/charts/speaker-angles.svg)
-
-Gli angoli partono dal centro dello schermo, visto dal tuo posto. Quelli dei frontali e del 7.1 vengono dalle linee guida Dolby, quelli dei surround nel 5.1 dall'ITU.
-
-- **Sinistro e destro:** da 22 a 30° per lato. A 30° i due diffusori e il tuo posto formano un triangolo con i lati uguali.
-- **Centrale:** subito sotto o sopra lo schermo, puntato verso le orecchie.
-- **Surround:** ai tuoi lati e un po' più indietro, non negli angoli lontani.
-- **Distanza:** se un diffusore è più vicino degli altri, il sintoamplificatore può ritardarlo. Con la calibrazione lo fa da solo.
-
-💬 Non preoccuparti per qualche grado. Contano di più livelli uguali e nessun ostacolo tra i diffusori e le orecchie.
-
-⚠️ Sui surround del 5.1 i documenti non sono del tutto d'accordo. Tutti però li mettono di lato o un po' dietro di te:
-
-| Documento | Surround nel 5.1 |
-|---|---|
-| [ITU-R BS.775-4](https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.775-4-202212-I!!PDF-E.pdf) | Da 100 a 120°, "la posizione precisa non è necessaria" |
-| [Dolby, guida al 5.1](https://www.dolby.com/siteassets/about/support/guide/setup-guides/5.1-virtual-speakers-setup/5_1_virtual_speaker_setup.pdf) | Da 110 a 120° |
-| [Dolby, linee guida Atmos](https://displaydaily.com/wp-content/uploads/2014/10/dolby-atmos-home-theater-installation-guidelines.pdf), 5.1.2 e 5.1.4 | Da 90 a 110° |
-
-Lo standard ITU mette sinistro e destro esattamente a 30°. Altre disposizioni: [le guide Dolby ai diffusori](https://www.dolby.com/about/support/guide/speaker-setup-guides/).
-
-## Il subwoofer
-
-Il subwoofer riproduce i bassi profondi che i diffusori piccoli non riescono a dare.
-
-1. **Imposta i diffusori su "small"** (piccoli) nel sintoamplificatore, a meno che non siano grandi modelli da pavimento. 💬 Così i loro bassi profondi vanno al subwoofer.
-2. **Parti da una frequenza di taglio (crossover) di 80 Hz.** È la frequenza sotto la quale lavora il subwoofer. Con diffusori molto piccoli può servire un valore più alto.
-3. **Prova posti diversi.** I bassi cambiano molto da un punto all'altro della stanza. In un angolo sono più forti, ma non sempre più uniformi. 💬
-4. **Abbassalo** se riesci a sentire dove si trova. 💬
-
-Perché 80 Hz? È una scelta di THX degli anni Ottanta: sotto quella frequenza l'orecchio fatica a capire da dove arriva un suono ([KEF](https://us.kef.com/blogs/news/theres-more-to-home-theater-than-the-80-hz-crossover), che produce diffusori).
-
-<details markdown="1">
-<summary>Per esperti: LFE, gestione dei bassi e due subwoofer</summary>
-
-- ✅ Il canale ".1" (**LFE**, effetti a bassa frequenza) va da 20 a 120 Hz. È registrato 10 dB più basso e riprodotto 10 dB più alto, perché quegli effetti sovraccaricherebbero un canale normale ([ITU-R BS.775-4](https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.775-4-202212-I!!PDF-E.pdf)). Ci pensa il sintoamplificatore: non aggiungere tu altri 10 dB.
-- ✅ L'LFE è un di più. I canali principali hanno i loro bassi, quindi con diffusori piccoli il subwoofer deve ricevere sia quelli sia l'LFE. Per l'ITU mandargli solo il canale LFE è un errore. Nella riduzione a stereo l'LFE spesso viene scartato.
-- ✅ Uno studio di Todd Welti di Harman, in una stanza rettangolare, ha trovato che due subwoofer a metà di pareti opposte vanno quasi bene come quattro, e che oltre quattro non si guadagna niente ([PDF](https://www.harman.com/Documents/multsubs.pdf)). L'obiettivo era avere bassi uniformi su più posti. Harman vende subwoofer.
-
-</details>
-
-## Calibrazione con il microfono
-
-La maggior parte dei sintoamplificatori e alcune soundbar hanno un microfono in dotazione o usano quello del telefono. I nomi cambiano (Audyssey, Dirac, YPAO, Room EQ), il lavoro è lo stesso: misurare distanza e livello di ogni diffusore, poi correggere il timbro in base alla stanza.
-
-1. Fai silenzio nella stanza e metti il microfono dove ti siedi, all'altezza delle orecchie.
-2. Misura tutte le posizioni che il programma ti chiede.
-3. **Controlla il risultato:** numero di diffusori, distanze plausibili, frequenza di taglio, livello del subwoofer.
-4. Ascolta con la correzione attiva e spenta. Tieni quello che preferisci.
-
-✅ La correzione non migliora sempre le cose. In una prova in doppio cieco con 8 ascoltatori esperti, tre sistemi su cinque sono stati nettamente preferiti all'assenza di correzione, uno è finito alla pari e uno molto peggio ([Olive e altri, 2009](https://seanolive.blogspot.com/2009/11/subjective-and-objective-evaluation-of.html)). ⚠️ L'autore lavorava per Harman e due dei cinque sistemi erano prototipi Harman. I sistemi di oggi sono diversi.
-
-**Prima viene la stanza.** Nessun software toglie il rimbombo. Le linee guida Dolby chiedono di assorbire il suono dove rimbalza su pareti e pavimento: un tappeto tra te e i diffusori, tende davanti ai vetri, libri alle pareti.
-
-<details markdown="1">
-<summary>Per esperti: che cosa può fare la correzione e che cosa no</summary>
-
-- ✅ Lo stesso autore riferisce che la stanza può cambiare il livello di oltre 18 dB sotto i 300-500 Hz. È lì che la correzione aiuta di più.
-- ✅ Il risultato preferito non era piatto. Piaceva una risposta che scende dolcemente dai bassi agli acuti.
-- ✅ Per le sale di ascolto critico l'ITU indica un tempo di riverberazione di 0,25 × (V / 100)^(1/3) secondi, con V in metri cubi, e prime riflessioni almeno 10 dB sotto il suono diretto ([ITU-R BS.1116-3](https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1116-3-201502-I!!PDF-E.pdf)). Per un salotto di 50 m³ sono 0,2 s: poche case ci arrivano. 💬
-
-</details>
+Disposizioni, angoli, diffusori d'altezza, subwoofer e calibrazione con il microfono hanno [una pagina propria](17-speaker-layouts.md), con uno strumento interattivo per la tua stanza.
 
 ## Soundbar
 
@@ -335,7 +234,7 @@ La differenza si sente? ❓ Non abbiamo trovato prove in cieco pubblicate che co
 
 **Atmos e DTS:X non sono codec.** Sono informazioni in più che viaggiano dentro uno dei formati qui sopra.
 
-**Per saperne di più:** la storia, i punti forti e deboli di ognuno, e che cosa fare quando un formato non arriva, sono in [I formati audio, uno per uno](15-audio-formats.md). Per scoprire che cosa riproducono davvero la TV, il box e la soundbar, usa i [file di prova audio](16-test-files.md#file-audio).
+**Per saperne di più:** la storia, i punti forti e deboli di ognuno, e che cosa fare quando un formato non arriva, sono in [Formati audio](15-audio-formats.md). Per scoprire che cosa riproducono davvero la TV, il box e la soundbar, usa i [file di prova audio](tests/6-sound.md).
 
 **Eclipsa Audio** è un rivale più recente e aperto, creato da Google e Samsung. Funziona sulle [TV Samsung dal 2025](https://news.samsung.com/uk/samsung-brings-eclipsa-audio-3d-technology-developed-with-google-to-2025-tvs-and-soundbars), e le TV LG del 2026 sanno riprodurre il formato su cui si basa ([What Hi-Fi](https://www.whathifi.com/tv-home-cinema/televisions/lgs-latest-oled-tvs-include-an-alternative-to-dolby-atmos-made-by-its-biggest-rival)). Si trova soprattutto su YouTube, quindi per i film non cambia ancora niente. 💬
 
@@ -344,7 +243,7 @@ Nello streaming il DTS:X è più raro. Disney+ lo usa da maggio 2024 per i suoi 
 <details markdown="1">
 <summary>Per esperti: compatibilità e limiti</summary>
 
-- ⚠️ "Il TrueHD non era compatibile con gli apparecchi vecchi, il DTS-HD sì" ([video 26:23](https://youtu.be/SNwoI6531us?t=1583)) è vero a metà. Una traccia DTS-HD contiene un nucleo DTS normale, che i vecchi decoder sanno leggere. Una traccia TrueHD non ce l'ha, quindi i Blu-ray devono affiancarle una traccia Dolby Digital ([High-Def Digest](https://www.highdefdigest.com/news/show/High-Def_FAQ_Blu-ray_and_HD_DVD_Audio_Explained/1064); anche [Dolby](https://professional.dolby.com/tv/dolby-truehd/) descrive una traccia di accompagnamento a 640 kbps). In un modo o nell'altro, gli apparecchi vecchi suonano.
+- ⚠️ "Il TrueHD non era compatibile con i dispositivi vecchi, il DTS-HD sì" ([video 26:23](https://youtu.be/SNwoI6531us?t=1583)) è vero a metà. Una traccia DTS-HD contiene un nucleo DTS normale, che i vecchi decoder sanno leggere. Una traccia TrueHD non ce l'ha, quindi i Blu-ray devono affiancarle una traccia Dolby Digital ([High-Def Digest](https://www.highdefdigest.com/news/show/High-Def_FAQ_Blu-ray_and_HD_DVD_Audio_Explained/1064); anche [Dolby](https://professional.dolby.com/tv/dolby-truehd/) descrive una traccia di accompagnamento a 640 kbps). In un modo o nell'altro, i dispositivi vecchi suonano.
 - I 6,1 Mbps del Dolby Digital Plus si ricavano dal campo che indica la dimensione dei suoi blocchi: 2048 parole da 16 bit ogni 256 campioni a 48 kHz = 6,144 Mbps.
 - 🎬 Sui DVD il DTS poteva usare 1,5 Mbps, quasi quattro volte il Dolby Digital ([video 25:18](https://youtu.be/SNwoI6531us?t=1518)). ✅ Molti DVD usavano la metà, 768 kbps, per risparmiare spazio ([documento tecnico DTS](https://www.fast-and-wide.com/images/stories/White_papers/dts_hd_whitepaper.pdf), 2006).
 - ✅ I 24,5 Mbps del DTS-HD Master Audio sono il limite su Blu-ray; su HD DVD era 18 ([documento tecnico DTS](https://www.fast-and-wide.com/images/stories/White_papers/dts_hd_whitepaper.pdf)).
@@ -352,7 +251,7 @@ Nello streaming il DTS:X è più raro. Disney+ lo usa da maggio 2024 per i suoi 
 
 </details>
 
-## Breve storia
+## Storia
 
 | Anno | Che cosa | Primo film o uso |
 |---|---|---|
@@ -378,7 +277,7 @@ Nello streaming il DTS:X è più raro. Disney+ lo usa da maggio 2024 per i suoi 
 
 </details>
 
-## Quanto volume è sicuro
+## Volume sicuro
 
 ✅ L'Organizzazione mondiale della sanità ragiona a settimana: 80 dB fino a 40 ore, oppure 90 dB per 4 ore. Una normale conversazione è a circa 60 dB ([OMS](https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening)).
 

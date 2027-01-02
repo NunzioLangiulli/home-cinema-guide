@@ -1,6 +1,6 @@
-# Il percorso dell'immagine, dal set al salotto
+# Qualità e risoluzione dei film
 
-> Come arriva un film sulla tua TV, che cosa si perde per strada e come scegliere la versione migliore. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#come-leggere-le-etichette-di-affidabilità).
+> Come arriva un film sulla tua TV, che cosa si perde per strada e come scegliere la versione migliore. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#etichette-di-affidabilità).
 
 ## Che cosa fare
 
@@ -12,17 +12,17 @@
 
 | Il tuo caso | La scelta migliore |
 |---|---|
-| Ami il film e il disco 4K ha buone recensioni | **Blu-ray 4K.** Contiene [da 3 a 6 volte i dati dell'immagine](#la-compressione-il-vero-collo-di-bottiglia) di uno streaming 4K |
+| Ami il film e il disco 4K ha buone recensioni | **Blu-ray 4K.** Contiene [da 3 a 6 volte i dati dell'immagine](#compressione) di uno streaming 4K |
 | Il disco 4K è "upscaled from a 2K master", cioè ingrandito da un master 2K | Spesso resta la versione migliore, grazie all'HDR e ai dati in più. Aspettati colori e contrasto migliori e solo un po' di dettaglio in più |
 | Le recensioni criticano volti di cera, grana sparita o ritocchi con l'IA | Prima di pagare, confronta il disco 4K con il vecchio Blu-ray HD. [Più nuovo non vuol dire sempre migliore](#rimasterizzazioni-grana-e-ia) |
 | Il disco 4K non esiste | Blu-ray HD o streaming 4K. Se lo streaming è in HDR, scegli quello 💬 |
-| Lo guarderai una volta sola | Streaming, con [l'abbonamento che comprende il 4K](../settings/players.md#quale-piano-dà-4k-hdr-e-atmos). Il divano e la [modalità immagine](../settings/settings-explained.md#modalità-immagine) contano più del servizio 💬 |
+| Lo guarderai una volta sola | Streaming, con [l'abbonamento che comprende il 4K](../settings/players.md#abbonamenti-con-4k-hdr-e-atmos). Il divano e la [modalità immagine](../settings/settings-explained.md#modalità-immagine) contano più del servizio 💬 |
 
 Per un disco 4K serve un [lettore Blu-ray 4K](../settings/players.md#lettori-blu-ray-4k): quelli normali non lo leggono. I dischi 4K non hanno blocchi regionali, quindi vanno bene anche se li compri all'estero ([High-Def Digest](https://bluray.highdefdigest.com/news/show/everything-we-know-about-ultra-hd-bluray/26595)). Il Blu-ray HD nella stessa confezione invece può averne uno.
 
-**Tre parole sulla confezione che non dicono abbastanza.** "4K" è la dimensione dell'immagine sul disco, qualunque fosse quella del film finito. "Rimasterizzato" dice che qualcuno ci ha lavorato, non che ha lavorato bene. "HDR" non dice [quanto diventa luminosa l'immagine](04-hdr.md#la-scritta-hdr-sulla-scatola).
+**Tre parole sulla confezione che non dicono abbastanza.** "4K" è la dimensione dell'immagine sul disco, qualunque fosse quella del film finito. "Rimasterizzato" dice che qualcuno ci ha lavorato, non che ha lavorato bene. "HDR" non dice [quanto diventa luminosa l'immagine](04-hdr.md#le-scritte-hdr-sulle-tv).
 
-## Il viaggio di un film
+## Dalla cinepresa alla TV
 
 | Tappa | Che cosa succede | Che cosa cambia |
 |---|---|---|
@@ -34,15 +34,15 @@ Per un disco 4K serve un [lettore Blu-ray 4K](../settings/players.md#lettori-blu
 
 ![Barre in scala con i dati dell'immagine di un film 4K al secondo. Il film non compresso richiede 7.644 megabit al secondo, il file per il cinema fino a 250, un Blu-ray 4K fino a 100, uno streaming 4K da 12 a 26](../assets/charts/film-path.svg)
 
-✅ La prima barra è un nostro calcolo: 4096 × 2160 pixel, tre valori da 12 bit ciascuno, 24 volte al secondo. Il limite del cinema è nella [specifica DCI](https://documents.dcimovies.com/DCSS/release/1.5.1/), quello del disco in una [guida Dolby](https://professional.dolby.com/siteassets/pdfs/dolby_vision_uhd_bluray_authoring_workflow.pdf) che cita la specifica del Blu-ray. I valori dello streaming sono [mediane misurate](#la-compressione-il-vero-collo-di-bottiglia).
+✅ La prima barra è un nostro calcolo: 4096 × 2160 pixel, tre valori da 12 bit ciascuno, 24 volte al secondo. Il limite del cinema è nella [specifica DCI](https://documents.dcimovies.com/DCSS/release/1.5.1/), quello del disco in una [guida Dolby](https://professional.dolby.com/siteassets/pdfs/dolby_vision_uhd_bluray_authoring_workflow.pdf) che cita la specifica del Blu-ray. I valori dello streaming sono [mediane misurate](#compressione).
 
 Uno streaming conserva meno dell'1 % di quei dati, un disco circa l'1 %. Questo non significa l'1 % della qualità. La compressione butta via per primo ciò che l'occhio nota meno, e lo fa molto bene. Le differenze si vedono nelle scene difficili: grana, fumo, pioggia, cieli scuri.
 
-### Prima dei computer: pellicola dall'inizio alla fine
+### La pellicola prima dei computer
 
 Per gran parte del secolo scorso i computer non c'entravano. Il montatore tagliava una copia economica, la *copia lavoro*. Poi il laboratorio tagliava il negativo originale allo stesso modo. Il colore di ogni scena si regolava in stampa, dosando la luce rossa, verde e blu. Nelle sale arrivavano copie di copie ([il processo, passo per passo](https://www.dehancer.com/learn/articles/the-classic-color-film-production-process)).
 
-Oggi è una buona notizia. Il negativo originale contiene [più dettaglio delle copie](#quanta-risoluzione-ha-la-pellicola) viste dal pubblico. Una nuova scansione di un vecchio film può quindi apparire più nitida a casa tua che in molti cinema dell'epoca. 💬
+Oggi è una buona notizia. Il negativo originale contiene [più dettaglio delle copie](#risoluzione-della-pellicola) viste dal pubblico. Una nuova scansione di un vecchio film può quindi apparire più nitida a casa tua che in molti cinema dell'epoca. 💬
 
 ### Il Digital Intermediate
 
@@ -61,7 +61,7 @@ A rendere famoso il metodo è stato *Fratello, dove sei?* (*O Brother, Where Art
 
 </details>
 
-## 4K nativo o 2K ingrandito?
+## 4K nativo e 2K ingrandito
 
 Se il master è in 2K, una versione "4K" è un **upscaling**: un computer ingrandisce l'immagine e non compare nessun nuovo dettaglio. Per averne di più c'è un solo modo: tornare al negativo, scansionarlo di nuovo e ricostruire il film. Se il film è stato girato in digitale, lo studio deve ricostruirlo dai file della cinepresa, sempre che contengano più di 2K.
 
@@ -90,12 +90,12 @@ Controllato il 30 dicembre 2026.
 - **La media può nascondere un disaccordo.** Per *The Social Network* i voti vanno da 4 a 10. Guarda i singoli voti nella pagina del disco.
 - **La riga *Master* non indica la fonte**, e almeno in un caso qui sopra altri articoli la smentiscono. Se il tuo acquisto dipende da quella riga, controlla una recensione.
 - **Le note sull'IA** citano una fonte per ogni disco e distinguono ciò che ha confermato lo studio da ciò che ha riferito un recensore.
-- **I dati sullo streaming** li misura la stessa persona, con apparecchi di consumo. Il metodo non è descritto nei dettagli e una parte dei dati è riservata agli abbonati.
+- **I dati sullo streaming** li misura la stessa persona, con dispositivi di consumo. Il metodo non è descritto nei dettagli e una parte dei dati è riservata agli abbonati.
 - ⚠️ Per lo stesso scopo si consiglia spesso il sito *Real or Fake 4K*, ma non è più al suo indirizzo: il 30 dicembre 2026 portava a un sito che non c'entra nulla.
 
 </details>
 
-### Quanta risoluzione ha la pellicola?
+### Risoluzione della pellicola
 
 Circa 4K per un buon negativo 35 mm, molto meno per le copie proiettate nei cinema.
 
@@ -116,7 +116,7 @@ Circa 4K per un buon negativo 35 mm, molto meno per le copie proiettate nei cine
 
 ### IMAX 70 mm
 
-Un negativo IMAX ha circa **dieci volte** l'area di un classico fotogramma 35 mm e tre volte quella della normale pellicola 65 mm ([disegnati in scala](05-aspect-ratios.md#breve-storia-dei-formati)). Più area vuol dire più dettaglio e grana più fine.
+Un negativo IMAX ha circa **dieci volte** l'area di un classico fotogramma 35 mm e tre volte quella della normale pellicola 65 mm ([disegnati in scala](05-aspect-ratios.md#storia-dei-formati)). Più area vuol dire più dettaglio e grana più fine.
 
 A casa lo vedi scansionato e ridotto a 4K, come tutto il resto. Restano un'immagine molto pulita, con poca grana, e a volte scene che [riempiono tutto lo schermo](05-aspect-ratios.md#imax-e-i-film-che-cambiano-formato). 💬
 
@@ -128,11 +128,11 @@ A casa lo vedi scansionato e ridotto a 4K, come tutto il resto. Restano un'immag
 
 </details>
 
-## Quando il 4K si vede davvero
+## Quando il 4K si vede
 
 Dipende dalla grandezza dello schermo e da dove ti siedi. Su una TV da 65" il 4K comincia a mostrare più dettaglio dell'HD a una distanza tra **4,0 e 2,6 m**. Più ti avvicini, più la differenza cresce. Da più lontano restano gli altri vantaggi di una versione 4K: l'HDR e i dati in più.
 
-La tabella per tutte le misure, la formula e gli studi sono in [Stanza, distanza e luce](10-room-and-distance.md#quando-il-4k-si-vede-davvero).
+La tabella per tutte le misure, la formula e gli studi sono in [Stanza, distanza e luce](10-room-and-distance.md#distanza-e-4k).
 
 ## Rimasterizzazioni, grana e IA
 
@@ -168,7 +168,7 @@ L'IA è quindi uno strumento, e il risultato dipende da come la si usa. 4KFilmDb
 
 </details>
 
-## La compressione, il vero collo di bottiglia
+## Compressione
 
 Il **bitrate** è la quantità di dati al secondo, in megabit (Mbps). A parità di tipo di compressione, più dati vogliono dire particolari più fini e meno errori.
 
@@ -219,7 +219,7 @@ L'occhio vede i dettagli fini molto meglio nella luminosità che nel colore. Il 
 
 ✅ Disegno nostro; i tre schemi sono definiti nella [ITU-R BT.2020](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2020-2-201510-I!!PDF-E.pdf).
 
-**Che cosa fare: niente.** Quasi tutti i film ti arrivano in 4:2:0 e nessuna impostazione può riportare indietro i campioni mancanti. Su un disco 4K il colore ha comunque la risoluzione dell'HD. Se scegli 4:4:4 o 4:2:2 nel menu di un lettore o di un box, decidi solo quale apparecchio riempie i vuoti. Lascia *Auto*, oppure segui la pagina sui [lettori](../settings/players.md#perché-il-lettore-conta). La scelta conta per il testo sullo schermo di un computer.
+**Che cosa fare: niente.** Quasi tutti i film ti arrivano in 4:2:0 e nessuna impostazione può riportare indietro i campioni mancanti. Su un disco 4K il colore ha comunque la risoluzione dell'HD. Se scegli 4:4:4 o 4:2:2 nel menu di un lettore o di un box, decidi solo se i vuoti li riempie il lettore o la TV. Lascia *Auto*, oppure segui la pagina sui [lettori](../settings/players.md#perché-il-lettore-conta). La scelta conta per il testo sullo schermo di un computer.
 
 <details markdown="1">
 <summary>Per esperti: nomi, prove e un'avvertenza</summary>
@@ -231,7 +231,7 @@ L'occhio vede i dettagli fini molto meglio nella luminosità che nel colore. Il 
 
 </details>
 
-## Il banding non dipende dal gamut
+## Banding
 
 Il **banding** è quello che vedi quando un cielo uniforme si spezza in strisce. Le cause sono due:
 
@@ -249,7 +249,7 @@ Il **banding** è quello che vedi quando un cielo uniforme si spezza in strisce.
 
 **Che cosa fare:** scegli la versione HDR o 4K, su disco se puoi. Se le strisce ti danno ancora fastidio, metti la [riduzione del banding](../settings/settings-explained.md#miglioramenti-dellimmagine) della TV al livello più basso.
 
-❌ Un video attribuisce le strisce nelle scene arancioni di *Blade Runner 2049* allo spazio colore Rec.709: gli arancioni intermedi "non esistono" ([video 18:31](https://youtu.be/yN0H_WfWOp4?t=1111)). Il [gamut](03-color.md#gamut-quali-colori) decide *quali* colori sono possibili; i bit e la compressione decidono *quanti livelli* ci sono tra due colori.
+❌ Un video attribuisce le strisce nelle scene arancioni di *Blade Runner 2049* allo spazio colore Rec.709: gli arancioni intermedi "non esistono" ([video 18:31](https://youtu.be/yN0H_WfWOp4?t=1111)). Il [gamut](03-color.md#gamut) decide *quali* colori sono possibili; i bit e la compressione decidono *quanti livelli* ci sono tra due colori.
 
 <details markdown="1">
 <summary>Per esperti: livelli, prove e altre due correzioni</summary>
@@ -258,7 +258,7 @@ Il **banding** è quello che vedi quando un cielo uniforme si spezza in strisce.
 - Le scene scure sono il caso peggiore. Al 5 % del segnale, un passo a 8 bit vale il 23 % di luce in più, un passo a 10 bit il 6 % (calcolo nostro, gamma 2.4).
 - L'HDR distribuisce i suoi codici su un intervallo di luce molto più ampio, quindi dei 10 bit ha *bisogno*. Non è automaticamente quattro volte più sfumato dell'SDR.
 - ✅ Il banding sfugge alle solite misure di qualità. In uno studio di Netflix, gli spettatori hanno visto strisce fastidiose in video che ottenevano buoni punteggi con le metriche standard. Un leggero rumore aggiunto apposta (*dithering*) le nasconde ([Tandon e altri, 2021](https://arxiv.org/abs/2102.00079)).
-- ⚠️ Lo stesso video dice che il Rec.709 copre il 35 % dei colori visibili e il DCI-P3 il 53 %. Sono cifre ripetute spesso, ma le aree sul consueto diagramma CIE 1931 ne danno altre: noi calcoliamo 33,5 % e 45,5 %, e 63,4 % per il Rec.2020. Il metodo è in [Colore](03-color.md#gamut-quali-colori). Il video chiama inoltre il P3 uno standard di compressione, mentre è un insieme di colori.
+- ⚠️ Lo stesso video dice che il Rec.709 copre il 35 % dei colori visibili e il DCI-P3 il 53 %. Sono cifre ripetute spesso, ma le aree sul consueto diagramma CIE 1931 ne danno altre: noi calcoliamo 33,5 % e 45,5 %, e 63,4 % per il Rec.2020. Il metodo è in [Colore](03-color.md#gamut). Il video chiama inoltre il P3 uno standard di compressione, mentre è un insieme di colori.
 - 🎬 Un film masterizzato in P3 e registrato in un file Rec.2020 non guadagna colori ([video 24:34](https://youtu.be/yN0H_WfWOp4?t=1474)). Lo stesso video dice che *Spider-Man: Into the Spider-Verse* (Spider-Man - Un nuovo universo) usa davvero colori oltre il P3 ([video 25:07](https://youtu.be/yN0H_WfWOp4?t=1507)).
 
 </details>

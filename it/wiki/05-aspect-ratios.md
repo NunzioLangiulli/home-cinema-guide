@@ -1,6 +1,6 @@
 # Formati e bande nere
 
-> Perché i film lasciano bande nere sulla tua TV, che cosa farne e come il cinema è arrivato ad avere tanti formati. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#come-leggere-le-etichette-di-affidabilità).
+> Perché i film lasciano bande nere sulla tua TV, che cosa farne e come il cinema è arrivato ad avere tanti formati. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#etichette-di-affidabilità).
 
 ## Che cosa fare
 
@@ -12,7 +12,7 @@
 | Una vecchia serie in 4:3 appare schiacciata, con le persone troppo larghe | Qualcosa allarga l'immagine. Scegli *Original*, *Auto* o *4:3* sulla TV, poi controlla il lettore |
 | Le bande vanno e vengono durante il film | Niente. Il film [cambia formato apposta](#imax-e-i-film-che-cambiano-formato) |
 | I sottotitoli compaiono dentro la banda | Bene: non coprono l'immagine. Un motivo in più per non usare lo zoom |
-| Temi che le bande lascino il segno su un OLED | Guarda i film normalmente e varia quello che guardi ([dettagli](#le-bande-possono-rovinare-un-oled)) |
+| Temi che le bande lascino il segno su un OLED | Guarda i film normalmente e varia quello che guardi ([dettagli](#bande-e-burn-in-degli-oled)) |
 | Un proiettore con uno schermo ultra-largo | È l'unico caso in cui ingrandire ha senso ([dettagli](#schermi-ultra-larghi-per-proiettori)) |
 
 **Le bande sopra, sotto *e* su entrambi i lati** sono un'altra cosa. L'immagine è stata rimpicciolita due volte: una dal file video e una dal lettore o dalla TV. Controlla le dimensioni dell'immagine su tutti e due. Se la cornice fa parte del file stesso, lo zoom è un rimedio accettabile.
@@ -39,7 +39,7 @@ Per togliere le bande devi rinunciare a qualcos'altro:
 
 💬 Il regista e il direttore della fotografia hanno scelto quel rettangolo e hanno disposto ogni cosa al suo interno. Se l'immagine ti sembra piccola, uno schermo più grande o un divano più vicino aiutano più dello zoom.
 
-## Quanto schermo occupano le bande
+## Dimensione delle bande
 
 | Formato del film | Parte nera di una TV 16:9 | Dove lo trovi |
 |---|---|---|
@@ -70,7 +70,7 @@ Una conseguenza curiosa: una serie in 4:3 e un film in 2,39 usano quasi la stess
 
 </details>
 
-## Le bande possono rovinare un OLED?
+## Bande e burn-in degli OLED
 
 Un pixel OLED invecchia mentre è acceso. Sotto una banda nera i pixel riposano, quindi dopo migliaia di ore quella zona potrebbe diventare un po' più luminosa del resto.
 
@@ -135,12 +135,12 @@ Nemmeno il disco mostra tutto il fotogramma della pellicola IMAX: passando da 1,
 - ✅ La cinepresa IMAX a pellicola espone 70,41 × 51,61 mm su pellicola 65 mm ([SMPTE 417M](https://pub.smpte.org/latest/st417/st0417-2005_stable2015.pdf)). Se ne proiettano al massimo 69,60 × 48,56 mm, un rapporto di 1,435 ([SMPTE 419M](https://pub.smpte.org/pub/st419/st0419-2005_stable2016.pdf)).
 - ⚠️ Molti siti, e il [Film Atlas](https://mail.filmatlas.com/entry/288), indicano per la cinepresa un'altezza di 52,63 mm. Lo stesso Film Atlas riporta però anche la misura in pollici, 2,032, cioè 51,61 mm: per questo seguiamo lo standard.
 - "15/70" significa 15 perforazioni per fotogramma, su pellicola 70 mm per la proiezione. La pellicola scorre in orizzontale.
-- ⚠️ "L'IMAX non si può montare in digitale" ([video 32:52](https://youtu.be/JYg0rBfAz6U?t=1972)): i negativi IMAX si scansionano normalmente, in 8K per *Oppenheimer* (vedi [il percorso dell'immagine](01-image-pipeline.md#imax-70-mm)). Il taglio a mano del negativo serve per le copie su pellicola.
+- ⚠️ "L'IMAX non si può montare in digitale" ([video 32:52](https://youtu.be/JYg0rBfAz6U?t=1972)): i negativi IMAX si scansionano normalmente, in 8K per *Oppenheimer* (vedi [qualità dei film](01-image-pipeline.md#imax-70-mm)). Il taglio a mano del negativo serve per le copie su pellicola.
 - 1,90 è vicino al chip intero di un proiettore per il cinema digitale: 4096 ÷ 2160 = 1,896.
 
 </details>
 
-## Breve storia dei formati
+## Storia dei formati
 
 | Anno | Sistema | Formato | Che cosa c'era di nuovo |
 |---|---|---|---|
@@ -164,7 +164,7 @@ Nemmeno il disco mostra tutto il fotogramma della pellicola IMAX: passando da 1,
 
 ✅ Calcolo nostro da [SMPTE 59](https://pub.smpte.org/latest/st59/st0059-1998_stable2015.pdf), [SMPTE 215](https://pub.smpte.org/latest/st215/st0215-1995_stable2015.pdf), [SMPTE 417M](https://pub.smpte.org/latest/st417/st0417-2005_stable2015.pdf) e, per il VistaVision, dal [Film Atlas](https://www.filmatlas.com/entry/163). Un negativo più grande vuol dire grana più fine e più dettaglio.
 
-### Come un film largo entra in una pellicola stretta
+### Immagini larghe su pellicola stretta
 
 Durante le riprese, un obiettivo **anamorfico** comprime l'immagine in orizzontale. Al cinema una seconda lente la riallarga.
 
@@ -227,7 +227,7 @@ Per *House of the Dragon* gli autori volevano il 2,4 e HBO disse di no. Si accor
 
 Un video aggiunge altri motivi per cui i servizi di streaming accettano le bande ([video 35:35](https://youtu.be/JYg0rBfAz6U?t=2135)): meno pixel da creare negli effetti visivi 🎬, zone nere che non richiedono quasi dati ⚠️ (vero, ma il guadagno è piccolo) e bande che semplicemente "fanno cinema" 💬.
 
-## Quando la versione TV mostra di più o di meno
+## Versioni TV che mostrano di più o di meno
 
 Le vecchie videocassette, i DVD e le trasmissioni TV riempivano spesso lo schermo 4:3. C'erano due modi per farlo:
 

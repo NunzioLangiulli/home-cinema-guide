@@ -18,8 +18,8 @@ Avvia qualcosa che **non** sia HDR, premi il pulsante **Impostazioni rapide** de
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
 | **Modalità Immagine** (Picture mode)<br>La modalità più fedele secondo RTINGS. Non abbiamo trovato il nome italiano di Professional: nel menu potrebbe essere tradotto. | Professional | Professional | [Perché](../settings/settings-explained.md#modalità-immagine) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-3-ii/settings) |
-| **Sens. Luce Amb.** (Light sensor)<br>Se è attivo, l'immagine cambia con la luce della stanza. | No | No | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · questa guida |
-| **Immagine automatica** (Auto picture mode)<br>Lasciala su No per restare nella modalità appena impostata. Attivala se giochi con una console. | No | No | [Perché](../settings/settings-explained.md#modalità-immagine) · questa guida |
+| **Sens. Luce Amb.** (Light sensor)<br>Se è attivo, l'immagine cambia con la luce della stanza. | No | No | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · Home Cinema |
+| **Immagine automatica** (Auto picture mode)<br>Lasciala su No per restare nella modalità appena impostata. Attivala se giochi con una console. | No | No | [Perché](../settings/settings-explained.md#modalità-immagine) · Home Cinema |
 
 ### 2. Visualizzazione e suono › Immagine › Avanzate › Luminosità
 
@@ -27,47 +27,47 @@ Avvia qualcosa che **non** sia HDR, premi il pulsante **Impostazioni rapide** de
 |---|---|---|---|
 | **Luminosità** (Brightness)<br>È la luce dello schermo. RTINGS ha misurato circa 100 nit al minimo, giusti per una stanza buia, e 200 nit a 16. | Abbassala finché il bianco è comodo da guardare | Alzala quanto serve alla stanza | [Perché](../settings/settings-explained.md#luminosità-del-pannello) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-3-ii/settings) |
 | **Contrasto** (Contrast) | 90 | 90 | [Perché](../settings/settings-explained.md#contrasto) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-3-ii/settings) |
-| **Gamma**<br>RTINGS ha usato 0. Su BRAVIA 5 e 8 II consiglia -2 per una stanza buia, e pensiamo che qui la scala sia la stessa. | -2 | 0 | [Perché](../settings/settings-explained.md#gamma) · questa guida |
-| **Intensità del nero** (Black level) | 50 | 50 | [Perché](../settings/settings-explained.md#luminosità-livello-del-nero) · questa guida |
-| **Regolazione del nero** (Black adjust) | No | No | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
-| **Super contrasto** (Adv. contrast enhancer) | No | No | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
+| **Gamma**<br>RTINGS ha usato 0. Su BRAVIA 5 e 8 II consiglia -2 per una stanza buia, e pensiamo che qui la scala sia la stessa. | -2 | 0 | [Perché](../settings/settings-explained.md#gamma) · Home Cinema |
+| **Intensità del nero** (Black level) | 50 | 50 | [Perché](../settings/settings-explained.md#luminosità-livello-del-nero) · Home Cinema |
+| **Regolazione del nero** (Black adjust) | No | No | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
+| **Super contrasto** (Adv. contrast enhancer) | No | No | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
 
 ### 3. Visualizzazione e suono › Immagine › Avanzate › Colore
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
 | **Temp. Colore** (Colour temperature) | Esperto 1 (Expert 1) | Esperto 1 (Expert 1) | [Perché](../settings/settings-explained.md#temperatura-colore) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-3-ii/settings) |
-| **Colore Brillante** (Live Colour) | No | No | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
-| **Controlli temperatura colore** (Adv. colour temperature)<br>Cambiali solo se misuri lo schermo. Non copiare mai i numeri di un'altra TV. | Lascia il valore di fabbrica | Lascia il valore di fabbrica | [Perché](../settings/settings-explained.md#temperatura-colore) · questa guida |
+| **Colore Brillante** (Live Colour) | No | No | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
+| **Controlli temperatura colore** (Adv. colour temperature)<br>Cambiali solo se misuri lo schermo. Non copiare mai i numeri di un'altra TV. | Lascia il valore di fabbrica | Lascia il valore di fabbrica | [Perché](../settings/settings-explained.md#temperatura-colore) · Home Cinema |
 
 ### 4. Visualizzazione e suono › Immagine › Avanzate › Limpido
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
 | **Nitidezza** (Sharpness) | Lascia il valore di fabbrica | Lascia il valore di fabbrica | [Perché](../settings/settings-explained.md#nitidezza) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-3-ii/settings) |
-| **Reality Creation**<br>Auto può aiutare con i video vecchi o a bassa risoluzione. | No | No | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
-| **Riduzione del rumore saltuario** (Random noise reduction) | No | No | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
-| **Riduzione del rumore digitale** (Digital noise reduction) | No | No | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
+| **Reality Creation**<br>Auto può aiutare con i video vecchi o a bassa risoluzione. | No | No | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
+| **Riduzione del rumore saltuario** (Random noise reduction) | No | No | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
+| **Riduzione del rumore digitale** (Digital noise reduction) | No | No | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
 
 ### 5. Visualizzazione e suono › Immagine › Avanzate › Movimento
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Motionflow**<br>I cursori sono *Fluidità (Film)*, *Fluidità (Fotocamera)* e *Nitidezza*. Se le panoramiche lente vanno a scatti, porta *Fluidità (Film)* a 1: è un effetto leggero, vicino a 30 fotogrammi al secondo. | Personale, con tutti i cursori al minimo | Personale, con tutti i cursori al minimo | [Perché](../settings/settings-explained.md#motion-smoothing-fluidità-artificiale) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-3-ii/settings) |
-| **Modalità Film** (Film mode)<br>In America si chiama CineMotion. Serve a mostrare regolari i film a 24 fotogrammi. | Lascia il valore di fabbrica | Lascia il valore di fabbrica | [Perché](../settings/settings-explained.md#adattare-fotogrammi-e-intervallo-dinamico) · questa guida |
+| **Motionflow**<br>I cursori sono *Fluidità (Film)*, *Fluidità (Fotocamera)* e *Nitidezza*. Se le panoramiche lente vanno a scatti, porta *Fluidità (Film)* a 1: è un effetto leggero, vicino a 30 fotogrammi al secondo. | Personale, con tutti i cursori al minimo | Personale, con tutti i cursori al minimo | [Perché](../settings/settings-explained.md#motion-smoothing) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-3-ii/settings) |
+| **Modalità Film** (Film mode)<br>In America si chiama CineMotion. Serve a mostrare regolari i film a 24 fotogrammi. | Lascia il valore di fabbrica | Lascia il valore di fabbrica | [Perché](../settings/settings-explained.md#adattamento-di-frequenza-e-intervallo-dinamico) · Home Cinema |
 
 ### 6. Visualizzazione e suono › Immagine › Avanzate › Segnale video
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Estensione colore** (Colour space) | Auto | Auto | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
-| **Gamma video HDMI** (HDMI video range) | Auto | Auto | [Perché](../settings/settings-explained.md#livello-del-nero-hdmi-range) · questa guida |
+| **Estensione colore** (Colour space) | Auto | Auto | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
+| **Gamma video HDMI** (HDMI video range) | Auto | Auto | [Perché](../settings/settings-explained.md#livello-del-nero-hdmi-range) · Home Cinema |
 
 ### 7. Impostazioni rapide › Dashboard eco
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Risparmio Energia** (Power saving) | No | No | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · questa guida |
+| **Risparmio Energia** (Power saving) | No | No | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · Home Cinema |
 
 </div>
 
@@ -101,20 +101,20 @@ Avvia prima un film HDR. La TV cambia da sola alcuni valori: Luminosità, per es
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Motionflow** | Personale, con tutti i cursori al minimo | Personale, con tutti i cursori al minimo | [Perché](../settings/settings-explained.md#motion-smoothing-fluidità-artificiale) · questa guida |
-| **Modalità Film** (Film mode)<br>In America si chiama CineMotion. Serve a mostrare regolari i film a 24 fotogrammi. | Lascia il valore di fabbrica | Lascia il valore di fabbrica | [Perché](../settings/settings-explained.md#adattare-fotogrammi-e-intervallo-dinamico) · questa guida |
+| **Motionflow** | Personale, con tutti i cursori al minimo | Personale, con tutti i cursori al minimo | [Perché](../settings/settings-explained.md#motion-smoothing) · Home Cinema |
+| **Modalità Film** (Film mode)<br>In America si chiama CineMotion. Serve a mostrare regolari i film a 24 fotogrammi. | Lascia il valore di fabbrica | Lascia il valore di fabbrica | [Perché](../settings/settings-explained.md#adattamento-di-frequenza-e-intervallo-dinamico) · Home Cinema |
 
 ### 5. Visualizzazione e suono › Immagine › Avanzate › Segnale video
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Modalità HDR** (HDR mode) | Auto | Auto | [Perché](../settings/settings-explained.md#adattare-fotogrammi-e-intervallo-dinamico) · questa guida |
+| **Modalità HDR** (HDR mode) | Auto | Auto | [Perché](../settings/settings-explained.md#adattamento-di-frequenza-e-intervallo-dinamico) · Home Cinema |
 
 ### 6. Canali & Ingressi › Ingressi esterni
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Formato segnale HDMI/VRR** (HDMI signal format/VRR)<br>Formato standard serve per i dispositivi vecchi. Formato avanzato (superiore), se la porta ce l'ha, serve per console e PC a 100 o 120 Hz. Se un dispositivo non dà immagine, torna a Standard. | Formato avanzato per la porta del lettore | Formato avanzato per la porta del lettore | [Perché](../settings/settings-explained.md#formato-hdmi-avanzato) · questa guida |
+| **Formato segnale HDMI/VRR** (HDMI signal format/VRR)<br>Formato standard serve per i lettori vecchi. Formato avanzato (superiore), se la porta ce l'ha, serve per console e PC a 100 o 120 Hz. Se non vedi l'immagine, torna a Standard. | Formato avanzato per la porta del lettore | Formato avanzato per la porta del lettore | [Perché](../settings/settings-explained.md#formato-hdmi-avanzato) · Home Cinema |
 
 </div>
 
@@ -125,7 +125,7 @@ Avvia prima un film HDR. La TV cambia da sola alcuni valori: Luminosità, per es
 - **I film a 24 fotogrammi al secondo** scorrono regolari da un lettore che invia 24p. Dalle app della TV e dai decoder a 60 Hz servono le impostazioni di Movimento qui sopra, secondo le prove di RTINGS.
 - **I neri grigi di sera dipendono dal pannello, non dalle impostazioni.** Una luce debole e neutra dietro la TV li rende meno visibili ([perché](../wiki/03-color.md#lambiente-di-visione-di-riferimento)).
 - **Bordi dell'immagine tagliati?** Controlla *Formato Immagine* e *Area Schermo* in Visualizzazione e suono › Controllo Schermo.
-- **Dialoghi difficili da capire?** Prova *Ottimizzatore dialogo* nelle impostazioni del suono, oppure una soundbar ([di più](../wiki/06-audio.md#perché-i-dialoghi-si-capiscono-male)).
+- **Dialoghi difficili da capire?** Prova *Ottimizzatore dialogo* nelle impostazioni del suono, oppure una soundbar ([di più](../wiki/06-audio.md#dialoghi-poco-chiari)).
 
 ## Questa TV
 
@@ -142,6 +142,6 @@ Avvia prima un film HDR. La TV cambia da sola alcuni valori: Luminosità, per es
 
 - ❓ dopo un nome: non abbiamo confermato che su questa TV l'impostazione si chiami così o si trovi qui.
 - Tra parentesi trovi il nome inglese, utile se i menu della TV sono in inglese.
-- *Perché e fonte* dice da dove viene il **valore**. "Questa guida" indica una regola generale, spiegata nel link *Perché*, non una misura di questa TV.
-- I numeri del bilanciamento del bianco non ci sono mai: due TV dello stesso modello ne richiedono di diversi ([perché](../wiki/03-color.md#perché-due-tv-identiche-in-filmmaker-mode-non-sono-uguali)).
+- *Perché e fonte* dice da dove viene il **valore**. "Home Cinema" indica una regola generale, spiegata nel link *Perché*, non una misura di questa TV.
+- I numeri del bilanciamento del bianco non ci sono mai: due TV dello stesso modello ne richiedono di diversi ([perché](../wiki/03-color.md#differenze-fra-tv-identiche)).
 - Sulla tua TV è diverso? [Scrivici](../CONTRIBUTING.md#aggiungere-o-correggere-una-tv).

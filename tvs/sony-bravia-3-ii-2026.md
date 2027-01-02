@@ -18,8 +18,8 @@ Play something that is **not** HDR, press the **Quick Settings** button on the r
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
 | **Picture mode**<br>The most accurate mode RTINGS found. In the menu the name can be followed by (SDR). | Professional | Professional | [Why](../settings/settings-explained.md#picture-mode) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-3-ii/settings) |
-| **Light sensor**<br>With it on, the picture changes with the light of the room. | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · this guide |
-| **Auto picture mode**<br>Leave it off to stay in the mode you have just set. Turn it on if you play with a console. | Off | Off | [Why](../settings/settings-explained.md#picture-mode) · this guide |
+| **Light sensor**<br>With it on, the picture changes with the light of the room. | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · Home Cinema |
+| **Auto picture mode**<br>Leave it off to stay in the mode you have just set. Turn it on if you play with a console. | Off | Off | [Why](../settings/settings-explained.md#picture-mode) · Home Cinema |
 
 ### 2. Display & Sound › Picture › Advanced › Brightness
 
@@ -27,47 +27,47 @@ Play something that is **not** HDR, press the **Quick Settings** button on the r
 |---|---|---|---|
 | **Brightness**<br>The light of the screen. RTINGS measured about 100 nits at the minimum, right for a dark room, and 200 nits at 16. | Lower it until white is comfortable | Raise it as the room needs | [Why](../settings/settings-explained.md#panel-brightness) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-3-ii/settings) |
 | **Contrast** | 90 | 90 | [Why](../settings/settings-explained.md#contrast) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-3-ii/settings) |
-| **Gamma**<br>RTINGS used 0. On the BRAVIA 5 and 8 II it suggests -2 for a dark room, and we assume the scale is the same here. | -2 | 0 | [Why](../settings/settings-explained.md#gamma) · this guide |
-| **Black level** | 50 | 50 | [Why](../settings/settings-explained.md#brightness-black-point) · this guide |
-| **Black adjust** | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · this guide |
-| **Adv. contrast enhancer** | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · this guide |
+| **Gamma**<br>RTINGS used 0. On the BRAVIA 5 and 8 II it suggests -2 for a dark room, and we assume the scale is the same here. | -2 | 0 | [Why](../settings/settings-explained.md#gamma) · Home Cinema |
+| **Black level** | 50 | 50 | [Why](../settings/settings-explained.md#brightness-black-point) · Home Cinema |
+| **Black adjust** | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · Home Cinema |
+| **Adv. contrast enhancer** | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · Home Cinema |
 
 ### 3. Display & Sound › Picture › Advanced › Colour
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
 | **Colour temperature** | Expert 1 | Expert 1 | [Why](../settings/settings-explained.md#color-temperature) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-3-ii/settings) |
-| **Live Colour** | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · this guide |
-| **Adv. colour temperature**<br>Change it only if you measure the screen. Never copy another TV's numbers. | Leave the default | Leave the default | [Why](../settings/settings-explained.md#color-temperature) · this guide |
+| **Live Colour** | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · Home Cinema |
+| **Adv. colour temperature**<br>Change it only if you measure the screen. Never copy another TV's numbers. | Leave the default | Leave the default | [Why](../settings/settings-explained.md#color-temperature) · Home Cinema |
 
 ### 4. Display & Sound › Picture › Advanced › Clarity
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
 | **Sharpness** | Leave the default | Leave the default | [Why](../settings/settings-explained.md#sharpness) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-3-ii/settings) |
-| **Reality Creation**<br>Auto can help with old or low-resolution video. | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · this guide |
-| **Random noise reduction** | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · this guide |
-| **Digital noise reduction** | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · this guide |
+| **Reality Creation**<br>Auto can help with old or low-resolution video. | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · Home Cinema |
+| **Random noise reduction** | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · Home Cinema |
+| **Digital noise reduction** | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · Home Cinema |
 
 ### 5. Display & Sound › Picture › Advanced › Motion
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Motionflow**<br>The sliders are *Smoothness (Film)*, *Smoothness (Camera)* and *Clearness*. If slow pans look jerky, raise *Smoothness (Film)* to 1: a light smoothing, close to 30 frames per second. | Custom, with all sliders at minimum | Custom, with all sliders at minimum | [Why](../settings/settings-explained.md#motion-interpolation) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-3-ii/settings) |
-| **Film mode**<br>Called CineMotion in America. It plays 24-frame films smoothly. | Leave the default | Leave the default | [Why](../settings/settings-explained.md#match-frame-rate-and-dynamic-range) · this guide |
+| **Motionflow**<br>The sliders are *Smoothness (Film)*, *Smoothness (Camera)* and *Clearness*. If slow pans look jerky, raise *Smoothness (Film)* to 1: a light smoothing, close to 30 frames per second. | Custom, with all sliders at minimum | Custom, with all sliders at minimum | [Why](../settings/settings-explained.md#motion-smoothing) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-3-ii/settings) |
+| **Film mode**<br>Called CineMotion in America. It plays 24-frame films smoothly. | Leave the default | Leave the default | [Why](../settings/settings-explained.md#match-frame-rate-and-dynamic-range) · Home Cinema |
 
 ### 6. Display & Sound › Picture › Advanced › Video signal
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Colour space** | Auto | Auto | [Why](../settings/settings-explained.md#picture-enhancements) · this guide |
-| **HDMI video range** | Auto | Auto | [Why](../settings/settings-explained.md#hdmi-black-level-range) · this guide |
+| **Colour space** | Auto | Auto | [Why](../settings/settings-explained.md#picture-enhancements) · Home Cinema |
+| **HDMI video range** | Auto | Auto | [Why](../settings/settings-explained.md#hdmi-black-level-range) · Home Cinema |
 
 ### 7. Quick Settings › Eco Dashboard
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Power saving** | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · this guide |
+| **Power saving** | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · Home Cinema |
 
 </div>
 
@@ -101,31 +101,31 @@ Start an HDR film first. The TV then changes some values by itself: Brightness, 
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Motionflow** | Custom, with all sliders at minimum | Custom, with all sliders at minimum | [Why](../settings/settings-explained.md#motion-interpolation) · this guide |
-| **Film mode**<br>Called CineMotion in America. It plays 24-frame films smoothly. | Leave the default | Leave the default | [Why](../settings/settings-explained.md#match-frame-rate-and-dynamic-range) · this guide |
+| **Motionflow** | Custom, with all sliders at minimum | Custom, with all sliders at minimum | [Why](../settings/settings-explained.md#motion-smoothing) · Home Cinema |
+| **Film mode**<br>Called CineMotion in America. It plays 24-frame films smoothly. | Leave the default | Leave the default | [Why](../settings/settings-explained.md#match-frame-rate-and-dynamic-range) · Home Cinema |
 
 ### 5. Display & Sound › Picture › Advanced › Video signal
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **HDR mode** | Auto | Auto | [Why](../settings/settings-explained.md#match-frame-rate-and-dynamic-range) · this guide |
+| **HDR mode** | Auto | Auto | [Why](../settings/settings-explained.md#match-frame-rate-and-dynamic-range) · Home Cinema |
 
 ### 6. Channels & Inputs › External inputs
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **HDMI signal format/VRR**<br>Standard format is for old devices. Enhanced format (Advanced), where the port has it, is for consoles and PCs at 100 or 120 Hz. If a device shows no picture, go back to Standard. | Enhanced format for the port of your player | Enhanced format for the port of your player | [Why](../settings/settings-explained.md#enhanced-hdmi-format) · this guide |
+| **HDMI signal format/VRR**<br>Standard format is for old players. Enhanced format (Advanced), where the port has it, is for consoles and PCs at 100 or 120 Hz. If there is no picture, go back to Standard. | Enhanced format for the port of your player | Enhanced format for the port of your player | [Why](../settings/settings-explained.md#enhanced-hdmi-format) · Home Cinema |
 
 </div>
 
 ## Good to know
 
 - **Where the names come from.** The [Sony guide](https://helpguide.sony.net/tv/naep2/v1/en/print.html) for this TV.
-- **American values, European names.** The values come from the American version of this TV, tested by RTINGS. We assume they suit the European one too; check black level and sharpness with [test patterns](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).
+- **American values, European names.** The values come from the American version of this TV, tested by RTINGS. We assume they suit the European one too; check black level and sharpness with [test patterns](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness).
 - **Films at 24 frames per second** play evenly from a player that sends 24p. From the TV's apps and 60 Hz boxes they need the Motion settings above, according to RTINGS' tests.
 - **Gray blacks at night are the panel, not your settings.** A dim, neutral light behind the TV makes them less visible ([why](../wiki/03-color.md#the-reference-viewing-environment)).
 - **Edges of the picture cut off?** Check *Wide mode* and *Display area* in Display & Sound › Screen.
-- **Dialogue hard to hear?** Try *Dialogue enhancer* in the sound settings, or a soundbar ([more](../wiki/06-audio.md#why-dialogue-is-hard-to-understand)).
+- **Dialogue hard to hear?** Try *Dialogue enhancer* in the sound settings, or a soundbar ([more](../wiki/06-audio.md#unclear-dialogue)).
 
 ## About this TV
 
@@ -141,6 +141,6 @@ Start an HDR film first. The TV then changes some values by itself: Brightness, 
 ## How to read this page
 
 - ❓ after a name: we have not confirmed that the setting has this name, or sits here, on this TV.
-- *Why and source* names where the **value** comes from. "This guide" means a general rule, explained behind the *Why* link, not a measurement of this TV.
-- White balance numbers are never listed: two TVs of the same model need different ones ([why](../wiki/03-color.md#why-identical-tvs-in-filmmaker-mode-dont-match)).
+- *Why and source* names where the **value** comes from. "Home Cinema" means a general rule, explained behind the *Why* link, not a measurement of this TV.
+- White balance numbers are never listed: two TVs of the same model need different ones ([why](../wiki/03-color.md#differences-between-identical-tvs)).
 - Something different on your TV? [Tell us](../CONTRIBUTING.md#add-or-correct-a-tv).

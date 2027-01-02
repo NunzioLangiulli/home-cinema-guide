@@ -24,48 +24,48 @@ Avvia qualcosa che **non** sia HDR, premi il tasto sinistra del telecomando per 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
 | **Luminosità** (Brightness)<br>È la luce dello schermo, da 0 a 50. L'unico controllo da cambiare con la luce della stanza. | Abbassala finché il bianco è comodo da guardare | Alzala quanto serve alla stanza | [Perché](../settings/settings-explained.md#luminosità-del-pannello) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/qn90f/settings) |
-| **Contrasto** (Contrast)<br>Per l'SDR RTINGS non indica un numero su questa TV; sui modelli simili usa 45. | Lascia il valore di fabbrica | Lascia il valore di fabbrica | [Perché](../settings/settings-explained.md#contrasto) · questa guida |
-| **Nitidezza** (Sharpness)<br>RTINGS non ha visto contorni artificiali neanche a 5, utile con i video a bassa risoluzione. | 0 | 0 | [Perché](../settings/settings-explained.md#nitidezza) · questa guida |
-| **Colore** (Colour) | 25 | 25 | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
-| **Tinta (V/R)** (Tint (G/R)) | 0 | 0 | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
+| **Contrasto** (Contrast)<br>Per l'SDR RTINGS non indica un numero su questa TV; sui modelli simili usa 45. | Lascia il valore di fabbrica | Lascia il valore di fabbrica | [Perché](../settings/settings-explained.md#contrasto) · Home Cinema |
+| **Nitidezza** (Sharpness)<br>RTINGS non ha visto contorni artificiali neanche a 5, utile con i video a bassa risoluzione. | 0 | 0 | [Perché](../settings/settings-explained.md#nitidezza) · Home Cinema |
+| **Colore** (Colour) | 25 | 25 | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
+| **Tinta (V/R)** (Tint (G/R)) | 0 | 0 | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
 | **Rimasterizzazione automatica HDR** (Auto HDR Remastering)<br>Fa sembrare HDR ciò che è SDR. Non tutti i modelli ce l'hanno. | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/qn90f/settings) |
 | **Ottimizzatore contrasto** (Contrast Enhancer) | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/qn90f/settings) |
 | **Dettagli ombre** (Shadow Detail)<br>È il controllo del nero di Samsung: valori più alti schiariscono le parti scure. | 0 | 0 | [Perché](../settings/settings-explained.md#luminosità-livello-del-nero) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/qn90f/settings) |
-| **Gamma**<br>RTINGS non indica il gamma per questa TV; 2.2 è quello che usa sulle altre TV Samsung che abbiamo controllato. | BT.1886 | 2.2 | [Perché](../settings/settings-explained.md#gamma) · questa guida |
+| **Gamma**<br>RTINGS non indica il gamma per questa TV; 2.2 è quello che usa sulle altre TV Samsung che abbiamo controllato. | BT.1886 | 2.2 | [Perché](../settings/settings-explained.md#gamma) · Home Cinema |
 | **Attenuazione locale** (Local Dimming)<br>Basso o Standard se vedi le zone cambiare. In Standard la TV segue anche la luce della stanza. | Alto | Alto | [Perché](../settings/settings-explained.md#local-dimming) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/qn90f/settings) |
 | **Impostazioni Spazio colore** (Colour Space Settings) | Auto | Auto | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/qn90f/settings) |
 | **Ottimizzatore di colore** (Colour Booster)<br>Alcuni modelli hanno invece *Color Booster Pro*: vale lo stesso consiglio. | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/qn90f/settings) |
 | **Toni colore** (Colour Tone)<br>Il manuale non elenca le opzioni e non abbiamo trovato il nome italiano: scegli la più calda. | Il tono più caldo (Warm2) | Il tono più caldo (Warm2) | [Perché](../settings/settings-explained.md#temperatura-colore) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/qn90f/settings) |
-| **Bilan bianco** (White Balance)<br>Cambialo solo se misuri lo schermo. Non copiare mai i numeri di un'altra TV. | Lascia il valore di fabbrica | Lascia il valore di fabbrica | [Perché](../settings/settings-explained.md#temperatura-colore) · questa guida |
-| **Impostazioni nitidezza schermo** (Picture Clarity Settings)<br>Se le panoramiche lente vanno a scatti, scegli Personalizza e porta *Riduzione vibrazioni* ❓ al massimo a 3: è un effetto leggero, vicino a 30 fotogrammi al secondo. | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#motion-smoothing-fluidità-artificiale) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/qn90f/settings) |
-| **Riduzione della luce blu** (Blue Light Reduction)<br>Non tutti i modelli ce l'hanno. | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#temperatura-colore) · questa guida |
-| **Impostazioni dimensione immagine** (Picture Size Settings) | 16:9 standard | 16:9 standard | [Perché](../settings/settings-explained.md#overscan-e-formato) · questa guida |
+| **Bilan bianco** (White Balance)<br>Cambialo solo se misuri lo schermo. Non copiare mai i numeri di un'altra TV. | Lascia il valore di fabbrica | Lascia il valore di fabbrica | [Perché](../settings/settings-explained.md#temperatura-colore) · Home Cinema |
+| **Impostazioni nitidezza schermo** (Picture Clarity Settings)<br>Se le panoramiche lente vanno a scatti, scegli Personalizza e porta *Riduzione vibrazioni* ❓ al massimo a 3: è un effetto leggero, vicino a 30 fotogrammi al secondo. | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#motion-smoothing) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/qn90f/settings) |
+| **Riduzione della luce blu** (Blue Light Reduction)<br>Non tutti i modelli ce l'hanno. | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#temperatura-colore) · Home Cinema |
+| **Impostazioni dimensione immagine** (Picture Size Settings) | 16:9 standard | 16:9 standard | [Perché](../settings/settings-explained.md#overscan-e-formato) · Home Cinema |
 
 ### 3. Tutte le impostazioni › Immagine › Impostazioni Modalità comfort degli occhi
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Modal. comfort occhi** (EyeComfort Mode)<br>Dopo il tramonto rende l'immagine più calda e più scura. | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#temperatura-colore) · questa guida |
+| **Modal. comfort occhi** (EyeComfort Mode)<br>Dopo il tramonto rende l'immagine più calda e più scura. | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#temperatura-colore) · Home Cinema |
 
 ### 4. Tutte le impostazioni › Funzioni avanzate › Impostazioni di Modalità AI
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Immagine adattiva** (Adaptive Picture)<br>Cambia l'immagine da sola. Finché è attiva, le impostazioni della schermata successiva non sono disponibili. | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · questa guida |
+| **Immagine adattiva** (Adaptive Picture)<br>Cambia l'immagine da sola. Finché è attiva, le impostazioni della schermata successiva non sono disponibili. | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · Home Cinema |
 
 ### 5. Tutte le impostazioni › Generale e privacy › Risparmio energetico
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Soluzione per il risparmio energetico** (Energy Saving Solution) | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · questa guida |
-| **Ottimizzazione della luminosità** (Brightness Optimisation)<br>È il sensore di luce. Se preferisci tenerlo attivo, alza *Luminosità minima* perché l'immagine non diventi troppo scura. | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · questa guida |
-| **Illuminazione moto** (Motion Lighting)<br>Cambia la luminosità quando l'immagine si muove. | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · questa guida |
+| **Soluzione per il risparmio energetico** (Energy Saving Solution) | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · Home Cinema |
+| **Ottimizzazione della luminosità** (Brightness Optimisation)<br>È il sensore di luce. Se preferisci tenerlo attivo, alza *Luminosità minima* perché l'immagine non diventi troppo scura. | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · Home Cinema |
+| **Illuminazione moto** (Motion Lighting)<br>Cambia la luminosità quando l'immagine si muove. | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · Home Cinema |
 
 ### 6. Tutte le impostazioni › Generale e privacy › Gestione dispositivi esterni
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Livello di nero HDMI** (HDMI Black Level)<br>Puoi cambiarlo solo quando il dispositivo invia un segnale RGB. Se è grigio, non devi fare nulla. | Auto | Auto | [Perché](../settings/settings-explained.md#livello-del-nero-hdmi-range) · questa guida |
+| **Livello di nero HDMI** (HDMI Black Level)<br>Puoi cambiarlo solo quando il box, il lettore o il computer invia un segnale RGB. Se è grigio, non devi fare nulla. | Auto | Auto | [Perché](../settings/settings-explained.md#livello-del-nero-hdmi-range) · Home Cinema |
 
 </div>
 
@@ -89,17 +89,17 @@ Avvia prima un film HDR. La TV cambia da sola alcuni valori: ricontrollali qui.
 | **Contrasto** (Contrast) | 50 (massimo) | 50 (massimo) | [Perché](../settings/settings-explained.md#contrasto) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/qn90f/settings) |
 | **Mappatura dei toni HDR** (HDR Tone Mapping)<br>Static segue il film. Active è più luminosa, ma la TV modifica le scene. Il manuale non elenca le opzioni: i loro nomi in italiano non sono confermati. | Static (statica) | Active (attiva) se il film sembra troppo scuro | [Perché](../settings/settings-explained.md#tone-mapping-hdr) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/qn90f/settings) |
 | **Ottimizzatore contrasto** (Contrast Enhancer) | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/qn90f/settings) |
-| **Gamma** | Lascia il valore HDR di fabbrica | Lascia il valore HDR di fabbrica | [Perché](../settings/settings-explained.md#tone-mapping-hdr) · questa guida |
+| **Gamma** | Lascia il valore HDR di fabbrica | Lascia il valore HDR di fabbrica | [Perché](../settings/settings-explained.md#tone-mapping-hdr) · Home Cinema |
 | **Attenuazione locale** (Local Dimming) | Alto | Alto | [Perché](../settings/settings-explained.md#local-dimming) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/qn90f/settings) |
 | **Impostazioni Spazio colore** (Colour Space Settings) | Auto | Auto | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/qn90f/settings) |
 | **Toni colore** (Colour Tone) | Il tono più caldo (Warm2) | Il tono più caldo (Warm2) | [Perché](../settings/settings-explained.md#temperatura-colore) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/qn90f/settings) |
-| **Impostazioni nitidezza schermo** (Picture Clarity Settings) | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#motion-smoothing-fluidità-artificiale) · questa guida |
+| **Impostazioni nitidezza schermo** (Picture Clarity Settings) | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#motion-smoothing) · Home Cinema |
 
 ### 3. Tutte le impostazioni › Generale e privacy › Gestione dispositivi esterni
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Segnale di ingresso Plus** (Input Signal Plus)<br>Senza, la TV non riceve l'HDR da un dispositivo esterno. Se un vecchio dispositivo non dà immagine, disattivalo per quella porta. | On per la porta HDMI del lettore o della console | On per la porta HDMI del lettore o della console | [Perché](../settings/settings-explained.md#formato-hdmi-avanzato) · [Manuale Samsung](https://www.samsung.com/uk/support/model/QE55QN90FATXXU/) |
+| **Segnale di ingresso Plus** (Input Signal Plus)<br>Senza, la TV non riceve l'HDR da un box o da un lettore. Se un vecchio lettore non dà immagine, disattivalo per quella porta. | On per la porta HDMI del lettore o della console | On per la porta HDMI del lettore o della console | [Perché](../settings/settings-explained.md#formato-hdmi-avanzato) · [Manuale Samsung](https://www.samsung.com/uk/support/model/QE55QN90FATXXU/) |
 
 </div>
 
@@ -112,7 +112,7 @@ Avvia prima un film HDR. La TV cambia da sola alcuni valori: ricontrollali qui.
 - **I film a 24 fotogrammi al secondo** scorrono regolari dai lettori e dalle app della TV, secondo le prove di RTINGS.
 - **Niente Dolby Vision.** Dischi e streaming in Dolby Vision si vedono in HDR10 o HDR10+. Non devi impostare nulla.
 - **Puoi calibrarla con il telefono.** *Calibrazione intelligente*, nel menu Immagine, funziona con l'app SmartThings ([di più](../wiki/08-calibration.md#altre-soluzioni-con-il-telefono)). Prima scegli la modalità immagine.
-- **Dialoghi difficili da capire?** Prova *Amplificatore vocale attivo* in Impostazioni di Modalità AI, oppure una soundbar ([di più](../wiki/06-audio.md#perché-i-dialoghi-si-capiscono-male)).
+- **Dialoghi difficili da capire?** Prova *Amplificatore vocale attivo* in Impostazioni di Modalità AI, oppure una soundbar ([di più](../wiki/06-audio.md#dialoghi-poco-chiari)).
 
 ## Questa TV
 
@@ -130,6 +130,6 @@ Avvia prima un film HDR. La TV cambia da sola alcuni valori: ricontrollali qui.
 
 - ❓ dopo un nome: non abbiamo confermato che su questa TV l'impostazione si chiami così o si trovi qui.
 - Tra parentesi trovi il nome inglese, utile se i menu della TV sono in inglese.
-- *Perché e fonte* dice da dove viene il **valore**. "Questa guida" indica una regola generale, spiegata nel link *Perché*, non una misura di questa TV.
-- I numeri del bilanciamento del bianco non ci sono mai: due TV dello stesso modello ne richiedono di diversi ([perché](../wiki/03-color.md#perché-due-tv-identiche-in-filmmaker-mode-non-sono-uguali)).
+- *Perché e fonte* dice da dove viene il **valore**. "Home Cinema" indica una regola generale, spiegata nel link *Perché*, non una misura di questa TV.
+- I numeri del bilanciamento del bianco non ci sono mai: due TV dello stesso modello ne richiedono di diversi ([perché](../wiki/03-color.md#differenze-fra-tv-identiche)).
 - Sulla tua TV è diverso? [Scrivici](../CONTRIBUTING.md#aggiungere-o-correggere-una-tv).

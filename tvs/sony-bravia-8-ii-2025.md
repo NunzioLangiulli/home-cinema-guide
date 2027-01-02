@@ -17,14 +17,14 @@ Play something that is **not** HDR, press the **Quick Settings** button on the r
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Content type**<br>Game and PC are for consoles and computers. | Video/Images | Video/Images | [Why](../settings/settings-explained.md#picture-mode) · this guide |
+| **Content type**<br>Game and PC are for consoles and computers. | Video/Images | Video/Images | [Why](../settings/settings-explained.md#picture-mode) · Home Cinema |
 
 ### 2. Display & Sound › Picture & Sound › Picture › Basic
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
 | **Picture mode**<br>The most accurate mode RTINGS found. In the menu the name can be followed by (SDR). | Professional | Professional | [Why](../settings/settings-explained.md#picture-mode) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-8-ii-oled/settings) |
-| **Netflix, Prime Video… calibrated mode**<br>One switch for each app that has it. In that app the TV then uses a picture close to what the makers intended. | On | On | [Why](../settings/settings-explained.md#picture-mode) · this guide |
+| **Netflix, Prime Video… calibrated mode**<br>One switch for each app that has it. In that app the TV then uses a picture close to what the makers intended. | On | On | [Why](../settings/settings-explained.md#picture-mode) · Home Cinema |
 
 ### 3. Display & Sound › Picture & Sound › Picture › Brightness
 
@@ -35,7 +35,7 @@ Sony's guide names this group but not every item in it. RTINGS found these items
 | **Brightness**<br>The light of the screen. RTINGS measured about 200 nits at the minimum, with Peak luminance on High, on a 65-inch TV: in a dark room you may need to lower Peak luminance too. | Lower it until white is comfortable | Raise it as the room needs | [Why](../settings/settings-explained.md#panel-brightness) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-8-ii-oled/settings) |
 | **Contrast** | 90 | 90 | [Why](../settings/settings-explained.md#contrast) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-8-ii-oled/settings) |
 | **Gamma**<br>RTINGS used 0 and suggests -2 in a dark room. | -2 | 0 | [Why](../settings/settings-explained.md#gamma) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-8-ii-oled/settings) |
-| **Black level** ❓ | 50 | 50 | [Why](../settings/settings-explained.md#brightness-black-point) · this guide |
+| **Black level** ❓ | 50 | 50 | [Why](../settings/settings-explained.md#brightness-black-point) · Home Cinema |
 | **Black adjust** ❓ | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-8-ii-oled/settings) |
 | **Adv. contrast enhancer** ❓ | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-8-ii-oled/settings) |
 | **Peak luminance**<br>If the picture is too bright even with Brightness at the minimum, lower this one. | High | High | [Why](../settings/settings-explained.md#panel-brightness) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-8-ii-oled/settings) |
@@ -45,13 +45,13 @@ Sony's guide names this group but not every item in it. RTINGS found these items
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
 | **Colour temperature** | Expert 1 | Expert 1 | [Why](../settings/settings-explained.md#color-temperature) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-8-ii-oled/settings) |
-| **Live Colour** ❓ | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · this guide |
+| **Live Colour** ❓ | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · Home Cinema |
 
 ### 5. Display & Sound › Picture & Sound › Picture › Advanced colour adjustment
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Adv. colour temperature**<br>Change it only if you measure the screen. Never copy another TV's numbers. | Leave the default | Leave the default | [Why](../settings/settings-explained.md#color-temperature) · this guide |
+| **Adv. colour temperature**<br>Change it only if you measure the screen. Never copy another TV's numbers. | Leave the default | Leave the default | [Why](../settings/settings-explained.md#color-temperature) · Home Cinema |
 
 ### 6. Display & Sound › Picture & Sound › Picture › Clarity
 
@@ -66,7 +66,7 @@ Sony's guide names this group but not every item in it. RTINGS found these items
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Motionflow**<br>The sliders are *Smoothness (Film)*, *Smoothness (Camera)* and *Clearness*. If slow pans look jerky, raise *Smoothness (Film)* to 1: a light smoothing, close to 30 frames per second. | Custom, with all sliders at minimum | Custom, with all sliders at minimum | [Why](../settings/settings-explained.md#motion-interpolation) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-8-ii-oled/settings) |
+| **Motionflow**<br>The sliders are *Smoothness (Film)*, *Smoothness (Camera)* and *Clearness*. If slow pans look jerky, raise *Smoothness (Film)* to 1: a light smoothing, close to 30 frames per second. | Custom, with all sliders at minimum | Custom, with all sliders at minimum | [Why](../settings/settings-explained.md#motion-smoothing) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-8-ii-oled/settings) |
 | **Film mode**<br>RTINGS calls it CineMotion, its American name. With the sliders at minimum, it shows 24-frame films evenly from the TV's apps and from 60 Hz boxes. | High | High | [Why](../settings/settings-explained.md#match-frame-rate-and-dynamic-range) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-8-ii-oled/settings) |
 
 ### 8. Display & Sound › Picture & Sound › Picture › Video signal
@@ -74,19 +74,19 @@ Sony's guide names this group but not every item in it. RTINGS found these items
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
 | **Colour space** | Auto | Auto | [Why](../settings/settings-explained.md#picture-enhancements) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-8-ii-oled/settings) |
-| **HDMI video range** ❓ | Auto | Auto | [Why](../settings/settings-explained.md#hdmi-black-level-range) · this guide |
+| **HDMI video range** ❓ | Auto | Auto | [Why](../settings/settings-explained.md#hdmi-black-level-range) · Home Cinema |
 
 ### 9. Display & Sound › Ambient Optimisation Pro › Auto adjust according to sensors
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Auto adjust according to ambient light**<br>With it on, the picture changes with the light of the room. | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · this guide |
+| **Auto adjust according to ambient light**<br>With it on, the picture changes with the light of the room. | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · Home Cinema |
 
 ### 10. Quick Settings › Eco Dashboard
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Power saving** | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · this guide |
+| **Power saving** | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · Home Cinema |
 
 </div>
 
@@ -122,32 +122,32 @@ Start an HDR film first. The TV then changes some values by itself: Brightness, 
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Motionflow** | Custom, with all sliders at minimum | Custom, with all sliders at minimum | [Why](../settings/settings-explained.md#motion-interpolation) · this guide |
+| **Motionflow** | Custom, with all sliders at minimum | Custom, with all sliders at minimum | [Why](../settings/settings-explained.md#motion-smoothing) · Home Cinema |
 | **Film mode**<br>RTINGS calls it CineMotion, its American name. With the sliders at minimum, it shows 24-frame films evenly from the TV's apps and from 60 Hz boxes. | High | High | [Why](../settings/settings-explained.md#match-frame-rate-and-dynamic-range) · [RTINGS](https://www.rtings.com/tv/reviews/sony/bravia-8-ii-oled/settings) |
 
 ### 5. Display & Sound › Picture & Sound › Picture › Video signal
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **HDR mode** | Auto | Auto | [Why](../settings/settings-explained.md#match-frame-rate-and-dynamic-range) · this guide |
+| **HDR mode** | Auto | Auto | [Why](../settings/settings-explained.md#match-frame-rate-and-dynamic-range) · Home Cinema |
 
 ### 6. Channels & Inputs › External inputs
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **HDMI signal format/VRR**<br>Standard format is for old devices. Enhanced format (Advanced), where the port has it, is for consoles and PCs at 100 or 120 Hz. If a device shows no picture, go back to Standard. | Enhanced format for the port of your player | Enhanced format for the port of your player | [Why](../settings/settings-explained.md#enhanced-hdmi-format) · this guide |
+| **HDMI signal format/VRR**<br>Standard format is for old players. Enhanced format (Advanced), where the port has it, is for consoles and PCs at 100 or 120 Hz. If there is no picture, go back to Standard. | Enhanced format for the port of your player | Enhanced format for the port of your player | [Why](../settings/settings-explained.md#enhanced-hdmi-format) · Home Cinema |
 
 </div>
 
 ## Good to know
 
 - **Where the names come from.** The [Sony guide](https://helpguide.sony.net/tv/maep1/v1/en/print.html) for this TV gives the paths and the main names; the single items come from RTINGS and from Sony's guides for other Google TVs. In the menu some names are followed by (SDR) or (HDR).
-- **American values, European names.** The values come from the American version of this TV, tested by RTINGS. We assume they suit the European one too; check black level and sharpness with [test patterns](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).
+- **American values, European names.** The values come from the American version of this TV, tested by RTINGS. We assume they suit the European one too; check black level and sharpness with [test patterns](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness).
 - **Films at 24 frames per second** play evenly from a player that sends 24p. From the TV's apps and 60 Hz boxes they need the Motion settings above, according to RTINGS' tests.
 - **Leave the panel protection on.** *Pixel shift*, in Expert panel settings, protects the OLED screen and does not change colors.
 - **Two model numbers.** Sony sells it as K-55XR8M2 and K-65XR8M2 in the UK, and as XR80M2 in other countries.
 - **Edges of the picture cut off?** Press MENU on the remote during the film and check *Wide mode* and *Display area*.
-- **Dialogue hard to hear?** Try *Dialogue enhancer* in the sound settings, or a soundbar ([more](../wiki/06-audio.md#why-dialogue-is-hard-to-understand)).
+- **Dialogue hard to hear?** Try *Dialogue enhancer* in the sound settings, or a soundbar ([more](../wiki/06-audio.md#unclear-dialogue)).
 
 ## About this TV
 
@@ -163,6 +163,6 @@ Start an HDR film first. The TV then changes some values by itself: Brightness, 
 
 - ❓ after a name: we have not confirmed that the setting has this name, or sits here, on this TV.
 - These names come from a published test of this TV, not from the manufacturer's documents, so the spelling may differ a little on yours: *Contrast*, *Gamma*, *Peak luminance*, *Colour temperature*, *Sharpness*, *Reality Creation*, *HDR tone mapping*.
-- *Why and source* names where the **value** comes from. "This guide" means a general rule, explained behind the *Why* link, not a measurement of this TV.
-- White balance numbers are never listed: two TVs of the same model need different ones ([why](../wiki/03-color.md#why-identical-tvs-in-filmmaker-mode-dont-match)).
+- *Why and source* names where the **value** comes from. "Home Cinema" means a general rule, explained behind the *Why* link, not a measurement of this TV.
+- White balance numbers are never listed: two TVs of the same model need different ones ([why](../wiki/03-color.md#differences-between-identical-tvs)).
 - Something different on your TV? [Tell us](../CONTRIBUTING.md#add-or-correct-a-tv).

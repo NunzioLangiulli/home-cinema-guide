@@ -28,47 +28,47 @@ In Filmmaker Mode most of these values are already right. Go through the list on
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **OLED contrast**<br>Despite the name, this is the main light control to change with the room. Filmmaker Mode starts well above the 100 nits of a film studio. | Lower it until white is comfortable | Raise it as the room needs | [Why](../settings/settings-explained.md#panel-brightness) · this guide |
-| **Peak light** | Leave the mode's own value | Leave the mode's own value | [Why](../settings/settings-explained.md#panel-brightness) · this guide |
-| **Ambient light level optimisation** | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · this guide |
-| **Video level** | Leave the mode's own value | Leave the mode's own value | [Why](../settings/settings-explained.md#contrast) · this guide |
+| **OLED contrast**<br>Despite the name, this is the main light control to change with the room. Filmmaker Mode starts well above the 100 nits of a film studio. | Lower it until white is comfortable | Raise it as the room needs | [Why](../settings/settings-explained.md#panel-brightness) · Home Cinema |
+| **Peak light** | Leave the mode's own value | Leave the mode's own value | [Why](../settings/settings-explained.md#panel-brightness) · Home Cinema |
+| **Ambient light level optimisation** | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · Home Cinema |
+| **Video level** | Leave the mode's own value | Leave the mode's own value | [Why](../settings/settings-explained.md#contrast) · Home Cinema |
 
 ### 3. Display and sound › Picture › Contrast › Dark details
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Ambient dark detail optimisation**<br>If it is on, you may not be able to change Gamma. | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · this guide |
-| **Gamma**<br>The manual does not say which step means 2.2 or 2.4. The value of Filmmaker Mode is the best starting point. | Leave the mode's own value | One step brighter if dark scenes are hard to see | [Why](../settings/settings-explained.md#gamma) · this guide |
-| **Black level**<br>Philips gives 50 as the reference value. Change it only with a [test pattern](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness). | 50 | 50 | [Why](../settings/settings-explained.md#brightness-black-point) · [Philips user manual](https://tpvpxm.saas.contentserv.com/admin/rest/xcstream/stream/assets/HealthTech/TPV-TV/Consumer%20TV/OLED/800%20Series/2025_GTV_9972_U_EU_v8_250604_ENG_20250611_134406.pdf) |
+| **Ambient dark detail optimisation**<br>If it is on, you may not be able to change Gamma. | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · Home Cinema |
+| **Gamma**<br>The manual does not say which step means 2.2 or 2.4. The value of Filmmaker Mode is the best starting point. | Leave the mode's own value | One step brighter if dark scenes are hard to see | [Why](../settings/settings-explained.md#gamma) · Home Cinema |
+| **Black level**<br>Philips gives 50 as the reference value. Change it only with a [test pattern](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness). | 50 | 50 | [Why](../settings/settings-explained.md#brightness-black-point) · [Philips user manual](https://tpvpxm.saas.contentserv.com/admin/rest/xcstream/stream/assets/HealthTech/TPV-TV/Consumer%20TV/OLED/800%20Series/2025_GTV_9972_U_EU_v8_250604_ENG_20250611_134406.pdf) |
 
 ### 4. Display and sound › Picture › Contrast › Contrast enhancement
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Contrast optimiser**<br>Philips says it makes normal films look like HDR. The film was not made that way. | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · this guide |
+| **Contrast optimiser**<br>Philips says it makes normal films look like HDR. The film was not made that way. | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · Home Cinema |
 
 ### 5. Display and sound › Picture › Colour
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Saturation** | Leave the mode's own value | Leave the mode's own value | [Why](../settings/settings-explained.md#picture-enhancements) · this guide |
-| **Gamut optimiser**<br>The other options make colors more vivid than the film. | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · this guide |
-| **Colour control**<br>Change it only if you measure the screen, for example with a phone app. Never copy another TV's numbers: every panel is different. | Leave as it is | Leave as it is | [Why](../settings/settings-explained.md#color-temperature) · this guide |
+| **Saturation** | Leave the mode's own value | Leave the mode's own value | [Why](../settings/settings-explained.md#picture-enhancements) · Home Cinema |
+| **Gamut optimiser**<br>The other options make colors more vivid than the film. | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · Home Cinema |
+| **Colour control**<br>Change it only if you measure the screen, for example with a phone app. Never copy another TV's numbers: every panel is different. | Leave as it is | Leave as it is | [Why](../settings/settings-explained.md#color-temperature) · Home Cinema |
 
 ### 6. Display and sound › Picture › Colour › Colour temperature
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Ambient colour temperature optimisation** | Off | Off | [Why](../settings/settings-explained.md#color-temperature) · this guide |
-| **Whitepoint**<br>If Filmmaker Mode shows another value, keep that one: it is the mode Expert Reviews measured. | Warm | Warm | [Why](../settings/settings-explained.md#color-temperature) · this guide |
-| **2 / 20 whitepoint alignment**<br>Change it only if you measure the screen, for example with a phone app. Never copy another TV's numbers: every panel is different. | Leave as it is | Leave as it is | [Why](../settings/settings-explained.md#color-temperature) · this guide |
+| **Ambient colour temperature optimisation** | Off | Off | [Why](../settings/settings-explained.md#color-temperature) · Home Cinema |
+| **Whitepoint**<br>If Filmmaker Mode shows another value, keep that one: it is the mode Expert Reviews measured. | Warm | Warm | [Why](../settings/settings-explained.md#color-temperature) · Home Cinema |
+| **2 / 20 whitepoint alignment**<br>Change it only if you measure the screen, for example with a phone app. Never copy another TV's numbers: every panel is different. | Leave as it is | Leave as it is | [Why](../settings/settings-explained.md#color-temperature) · Home Cinema |
 
 ### 7. Display and sound › Picture › Sharpness
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Enhancement**<br>We found no measurement of the neutral value on this TV ❓. If 0 looks blurred, raise it until a [test pattern](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness) is clean, without outlines. | 0 | 0 | [Why](../settings/settings-explained.md#sharpness) · this guide |
-| **Texture enhancement** | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · this guide |
+| **Enhancement**<br>We found no measurement of the neutral value on this TV ❓. If 0 looks blurred, raise it until a [test pattern](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness) is clean, without outlines. | 0 | 0 | [Why](../settings/settings-explained.md#sharpness) · Home Cinema |
+| **Texture enhancement** | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · Home Cinema |
 
 ### 8. Display and sound › Picture › Picture noise
 
@@ -81,13 +81,13 @@ In Filmmaker Mode most of these values are already right. Go through the list on
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Motion styles**<br>If the slight jerkiness of films bothers you, try Pure Cinema or Movie. On the OLED910, What Hi-Fi found Movie already chosen in Filmmaker Mode and liked it. Both do invent frames. | Off | Off | [Why](../settings/settings-explained.md#motion-interpolation) · this guide |
+| **Motion styles**<br>If the slight jerkiness of films bothers you, try Pure Cinema or Movie. On the OLED910, What Hi-Fi found Movie already chosen in Filmmaker Mode and liked it. Both do invent frames. | Off | Off | [Why](../settings/settings-explained.md#motion-smoothing) · Home Cinema |
 
 ### 10. Display and sound › Screen
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Picture format**<br>Shows the picture as it arrives, black bars included. | Original | Original | [Why](../settings/settings-explained.md#overscan-and-aspect) · this guide |
+| **Picture format**<br>Shows the picture as it arrives, black bars included. | Original | Original | [Why](../settings/settings-explained.md#overscan-and-aspect) · Home Cinema |
 
 ### 11. Eco settings
 
@@ -119,13 +119,13 @@ Start an HDR film first: the TV has separate picture styles for HDR. Expert Revi
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **OLED contrast**<br>In HDR the film decides how bright each scene is. Don't lower it. | Leave the mode's own value | Leave the mode's own value | [Why](../settings/settings-explained.md#hdr-tone-mapping) · this guide |
+| **OLED contrast**<br>In HDR the film decides how bright each scene is. Don't lower it. | Leave the mode's own value | Leave the mode's own value | [Why](../settings/settings-explained.md#hdr-tone-mapping) · Home Cinema |
 
 ### 3. Display and sound › Picture › Contrast › HDR control
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Ambient HDR optimisation**<br>The HDR10 effect can be changed only when this is off. | Off | Off | [Why](../settings/settings-explained.md#hdr-tone-mapping) · this guide |
+| **Ambient HDR optimisation**<br>The HDR10 effect can be changed only when this is off. | Off | Off | [Why](../settings/settings-explained.md#hdr-tone-mapping) · Home Cinema |
 | **HDR tone mapping**<br>The value found in HDR Filmmaker Mode. What Hi-Fi calls its effect subtle and leaves it on. | AI Adaptive | AI Adaptive | [Why](../settings/settings-explained.md#hdr-tone-mapping) · [What Hi-Fi?, OLED910](https://www.whathifi.com/tv-home-cinema/philips-oled910) |
 | **HDR10 effect**<br>Brighter options lose detail in the brightest areas. | More details | More details, or Balanced if it looks too dark | [Why](../settings/settings-explained.md#hdr-tone-mapping) · [What Hi-Fi?, OLED910](https://www.whathifi.com/tv-home-cinema/philips-oled910) |
 
@@ -133,15 +133,15 @@ Start an HDR film first: the TV has separate picture styles for HDR. Expert Revi
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Motion styles** | Off | Off | [Why](../settings/settings-explained.md#motion-interpolation) · this guide |
+| **Motion styles** | Off | Off | [Why](../settings/settings-explained.md#motion-smoothing) · Home Cinema |
 
 ### 5. Channels and inputs › External Inputs › HDMI (port)
 
-Switch to the HDMI device first, then open Settings.
+Switch to the box or player first, then open Settings.
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **HDMI Ultra HD**<br>Needed for the best signal from an external device. If an old device shows no picture, choose Standard for that port. | Optimal | Optimal | [Why](../settings/settings-explained.md#enhanced-hdmi-format) · [Philips user manual](https://tpvpxm.saas.contentserv.com/admin/rest/xcstream/stream/assets/HealthTech/TPV-TV/Consumer%20TV/OLED/800%20Series/2025_GTV_9972_U_EU_v8_250604_ENG_20250611_134406.pdf) |
+| **HDMI Ultra HD**<br>Needed for the best signal from a box or player. If an old player shows no picture, choose Standard for that port. | Optimal | Optimal | [Why](../settings/settings-explained.md#enhanced-hdmi-format) · [Philips user manual](https://tpvpxm.saas.contentserv.com/admin/rest/xcstream/stream/assets/HealthTech/TPV-TV/Consumer%20TV/OLED/800%20Series/2025_GTV_9972_U_EU_v8_250604_ENG_20250611_134406.pdf) |
 
 </div>
 
@@ -151,7 +151,7 @@ Switch to the HDMI device first, then open Settings.
 - **The style can change by itself.** *Auto Film Picture style* switches style when the TV recognizes a film. Leave it off if you want the style you chose.
 - **Start again.** *Restore picture style*, in the Picture menu, brings the style back to its factory values.
 - **Ambilight** is not part of the film. In a dark room use a dim, fixed, neutral white instead of colors that follow the picture ([why](../wiki/03-color.md#the-reference-viewing-environment)).
-- **Dialogue hard to hear?** Try *Clear dialogue* in **Display and sound › Sound › Personal settings**, or a soundbar ([more](../wiki/06-audio.md#why-dialogue-is-hard-to-understand)).
+- **Dialogue hard to hear?** Try *Clear dialogue* in **Display and sound › Sound › Personal settings**, or a soundbar ([more](../wiki/06-audio.md#unclear-dialogue)).
 
 ## About this TV
 
@@ -169,6 +169,6 @@ Switch to the HDMI device first, then open Settings.
 ## How to read this page
 
 - ❓ after a name: we have not confirmed that the setting has this name, or sits here, on this TV.
-- *Why and source* names where the **value** comes from. "This guide" means a general rule, explained behind the *Why* link, not a measurement of this TV.
-- White balance numbers are never listed: two TVs of the same model need different ones ([why](../wiki/03-color.md#why-identical-tvs-in-filmmaker-mode-dont-match)).
+- *Why and source* names where the **value** comes from. "Home Cinema" means a general rule, explained behind the *Why* link, not a measurement of this TV.
+- White balance numbers are never listed: two TVs of the same model need different ones ([why](../wiki/03-color.md#differences-between-identical-tvs)).
 - Something different on your TV? [Tell us](../CONTRIBUTING.md#add-or-correct-a-tv).

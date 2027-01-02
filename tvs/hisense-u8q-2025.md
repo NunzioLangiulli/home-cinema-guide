@@ -48,9 +48,9 @@ Play something that is **not** HDR, press the settings button on the remote and 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
 | **Colour Temperature**<br>RTINGS used Warm 2 for SDR on the American version. | Warm 1 | Warm 1 | [Why](../settings/settings-explained.md#color-temperature) · [FlatpanelsHD settings](https://www.flatpanelshd.com/guide.php?subaction=showfull&id=1439471411) |
-| **Colour Gamut** | Leave the Filmmaker value | Leave the Filmmaker value | [Why](../settings/settings-explained.md#picture-enhancements) · this guide |
+| **Colour Gamut** | Leave the Filmmaker value | Leave the Filmmaker value | [Why](../settings/settings-explained.md#picture-enhancements) · Home Cinema |
 | **Dynamic Colour Enhancer** | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · [FlatpanelsHD settings](https://www.flatpanelshd.com/guide.php?subaction=showfull&id=1439471411) |
-| **White Balance, Colour Tuner**<br>Never copy another TV's numbers: every panel is different. Change them only if you measure the screen. | Leave as it is | Leave as it is | [Why](../settings/settings-explained.md#color-temperature) · this guide |
+| **White Balance, Colour Tuner**<br>Never copy another TV's numbers: every panel is different. Change them only if you measure the screen. | Leave as it is | Leave as it is | [Why](../settings/settings-explained.md#color-temperature) · Home Cinema |
 | **Low Blue Light**<br>It tints the whole picture towards yellow. | Off | Off | [Why](../settings/settings-explained.md#color-temperature) · [FlatpanelsHD settings](https://www.flatpanelshd.com/guide.php?subaction=showfull&id=1439471411) |
 
 ### 5. Picture › Picture Mode Settings › Advanced Settings › Clarity
@@ -66,14 +66,14 @@ Play something that is **not** HDR, press the settings button on the remote and 
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Ultra Smooth Motion**<br>*Film* is the mild option FlatpanelsHD mentions if bright camera pans look jerky. Sport: raise it to taste. | Off | Off | [Why](../settings/settings-explained.md#motion-interpolation) · [FlatpanelsHD settings](https://www.flatpanelshd.com/guide.php?subaction=showfull&id=1439471411) |
-| **Clear Motion** | Off | Off | [Why](../settings/settings-explained.md#motion-interpolation) · [FlatpanelsHD settings](https://www.flatpanelshd.com/guide.php?subaction=showfull&id=1439471411) |
+| **Ultra Smooth Motion**<br>*Film* is the mild option FlatpanelsHD mentions if bright camera pans look jerky. Sport: raise it to taste. | Off | Off | [Why](../settings/settings-explained.md#motion-smoothing) · [FlatpanelsHD settings](https://www.flatpanelshd.com/guide.php?subaction=showfull&id=1439471411) |
+| **Clear Motion** | Off | Off | [Why](../settings/settings-explained.md#motion-smoothing) · [FlatpanelsHD settings](https://www.flatpanelshd.com/guide.php?subaction=showfull&id=1439471411) |
 
 ### 7. Picture › Picture Mode Settings › Advanced Settings
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Overscan** | Off | Off | [Why](../settings/settings-explained.md#overscan-and-aspect) · this guide |
+| **Overscan** | Off | Off | [Why](../settings/settings-explained.md#overscan-and-aspect) · Home Cinema |
 
 ### 8. Picture › Intelligent Mode Settings
 
@@ -109,7 +109,7 @@ Start an HDR film first: the TV keeps separate values for HDR and changes some o
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
 | **Backlight** | 100 | 100 | [Why](../settings/settings-explained.md#hdr-tone-mapping) · [RTINGS (American version)](https://www.rtings.com/tv/reviews/hisense/u8qg/settings) |
-| **Brightness, Contrast** | Leave the HDR defaults | Leave the HDR defaults | [Why](../settings/settings-explained.md#hdr-tone-mapping) · this guide |
+| **Brightness, Contrast** | Leave the HDR defaults | Leave the HDR defaults | [Why](../settings/settings-explained.md#hdr-tone-mapping) · Home Cinema |
 
 ### 3. Picture › Picture Mode Settings › Advanced Settings › Brightness
 
@@ -132,7 +132,7 @@ Only for a player, console or streaming box. This menu is in Settings, outside P
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **HDMI Format**<br>If an old device shows no picture, choose Standard Format. | Enhanced Format, or Auto | Enhanced Format, or Auto | [Why](../settings/settings-explained.md#enhanced-hdmi-format) · [Hisense manual](https://www.hisense.com.my/wp-content/uploads/2025/08/93041_9603VIDAA_U9_EUEMCO_E-Manual_eng_202502%E5%AE%8C%E6%95%B4%E6%9F%A5%E7%9C%8B%E7%89%88.pdf) |
+| **HDMI Format**<br>If an old player shows no picture, choose Standard Format. | Enhanced Format, or Auto | Enhanced Format, or Auto | [Why](../settings/settings-explained.md#enhanced-hdmi-format) · [Hisense manual](https://www.hisense.com.my/wp-content/uploads/2025/08/93041_9603VIDAA_U9_EUEMCO_E-Manual_eng_202502%E5%AE%8C%E6%95%B4%E6%9F%A5%E7%9C%8B%E7%89%88.pdf) |
 
 </div>
 
@@ -142,7 +142,7 @@ Only for a player, console or streaming box. This menu is in Settings, outside P
 - **Use the same values everywhere.** *Apply Picture Settings*, at the top of Picture Mode Settings, copies them to all sources. *Reset Current Mode* brings the picture mode back to its factory values.
 - **U8Q is not U8QG or U8QF.** The U8QG is the American version, with Google TV and other menu names. The values marked RTINGS come from it. The U8QF is an older TV.
 - **Your panel may be different.** FlatpanelsHD tested the 65-inch and reports that the 55 and 75 can have an IPS-type panel, with grayer blacks at night. A dim, neutral light behind the TV helps ([why](../wiki/03-color.md#the-reference-viewing-environment)).
-- **Values are a starting point.** Two TVs of the same series differ a little. Check black level and sharpness with [test patterns](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).
+- **Values are a starting point.** Two TVs of the same series differ a little. Check black level and sharpness with [test patterns](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness).
 
 ## About this TV
 
@@ -159,6 +159,6 @@ Only for a player, console or streaming box. This menu is in Settings, outside P
 ## How to read this page
 
 - ❓ after a name: we have not confirmed that the setting has this name, or sits here, on this TV.
-- *Why and source* names where the **value** comes from. "This guide" means a general rule, explained behind the *Why* link, not a measurement of this TV.
-- White balance numbers are never listed: two TVs of the same model need different ones ([why](../wiki/03-color.md#why-identical-tvs-in-filmmaker-mode-dont-match)).
+- *Why and source* names where the **value** comes from. "Home Cinema" means a general rule, explained behind the *Why* link, not a measurement of this TV.
+- White balance numbers are never listed: two TVs of the same model need different ones ([why](../wiki/03-color.md#differences-between-identical-tvs)).
 - Something different on your TV? [Tell us](../CONTRIBUTING.md#add-or-correct-a-tv).

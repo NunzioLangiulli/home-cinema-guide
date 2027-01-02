@@ -20,8 +20,8 @@ The two Professional modes work as two memories: one for the evening, one for th
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
 | **Picture Mode**<br>RTINGS found Professional 1 the most accurate; it did not measure Professional 2. Panasonic describes FILMMAKER MODE as precise too, but it reacts to the light in the room. | Professional1 | Professional2 | [Why](../settings/settings-explained.md#picture-mode) · [RTINGS](https://www.rtings.com/tv/reviews/panasonic/z95a-oled/settings) |
-| **Ambient Sensor › Auto Brightness** | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · this guide |
-| **Ambient Sensor › Auto White Balance** | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · this guide |
+| **Ambient Sensor › Auto Brightness** | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · Home Cinema |
+| **Ambient Sensor › Auto White Balance** | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · Home Cinema |
 
 ### 2. Display & Sounds › Picture Settings › Brightness
 
@@ -35,11 +35,11 @@ The two Professional modes work as two memories: one for the evening, one for th
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
 | **Peak Luminance** | Leave the mode's own value | High | [Why](../settings/settings-explained.md#panel-brightness) · [RTINGS](https://www.rtings.com/tv/reviews/panasonic/z95a-oled/settings) |
-| **Gamma**<br>RTINGS used 2.2, for a room with some light. The manual does not list the options. | 2.4 | 2.2 | [Why](../settings/settings-explained.md#gamma) · this guide |
-| **Adaptive Gamma Control**<br>It makes the picture brighter by changing the gamma you have just chosen. | Off or 0 | Off or 0 | [Why](../settings/settings-explained.md#picture-enhancements) · this guide |
-| **Black Level**<br>Change it only with a [test pattern](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness). | Leave the mode's own value | Leave the mode's own value | [Why](../settings/settings-explained.md#brightness-black-point) · this guide |
-| **Black Expander** | Off or 0 | Off or 0 | [Why](../settings/settings-explained.md#picture-enhancements) · this guide |
-| **Dark Visibility** | Leave the mode's own value | Raise it a little if dark scenes are hard to see | [Why](../settings/settings-explained.md#brightness-black-point) · this guide |
+| **Gamma**<br>RTINGS used 2.2, for a room with some light. The manual does not list the options. | 2.4 | 2.2 | [Why](../settings/settings-explained.md#gamma) · Home Cinema |
+| **Adaptive Gamma Control**<br>It makes the picture brighter by changing the gamma you have just chosen. | Off or 0 | Off or 0 | [Why](../settings/settings-explained.md#picture-enhancements) · Home Cinema |
+| **Black Level**<br>Change it only with a [test pattern](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness). | Leave the mode's own value | Leave the mode's own value | [Why](../settings/settings-explained.md#brightness-black-point) · Home Cinema |
+| **Black Expander** | Off or 0 | Off or 0 | [Why](../settings/settings-explained.md#picture-enhancements) · Home Cinema |
+| **Dark Visibility** | Leave the mode's own value | Raise it a little if dark scenes are hard to see | [Why](../settings/settings-explained.md#brightness-black-point) · Home Cinema |
 
 ### 4. Display & Sounds › Picture Settings › Color
 
@@ -64,22 +64,22 @@ The two Professional modes work as two memories: one for the evening, one for th
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Intelligent Frame Creation**<br>If the slight jerkiness of films bothers you, choose Custom and raise Film Smooth a little: it does invent frames. For sport use what you like. | Off | Off | [Why](../settings/settings-explained.md#motion-interpolation) · this guide |
+| **Intelligent Frame Creation**<br>If the slight jerkiness of films bothers you, choose Custom and raise Film Smooth a little: it does invent frames. For sport use what you like. | Off | Off | [Why](../settings/settings-explained.md#motion-smoothing) · Home Cinema |
 | **Accurate IFC**<br>Films at 24 frames are already shown evenly without it. RTINGS found it is needed for signals at 60 Hz, such as some decoders. | On | On | [Why](../settings/settings-explained.md#match-frame-rate-and-dynamic-range) · [RTINGS](https://www.rtings.com/tv/reviews/panasonic/z95a-oled/settings) |
-| **Clear Motion** | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · this guide |
+| **Clear Motion** | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · Home Cinema |
 
 ### 7. Display & Sounds › Picture Settings › Color Management Settings
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Color Gamut**<br>Native makes every color more vivid than the film. | Auto | Auto | [Why](../settings/settings-explained.md#picture-enhancements) · this guide |
-| **White Balance Adjustment**<br>Change it only if you measure the screen, for example with a phone app. Never copy another TV's numbers: every panel is different. | Leave as it is | Leave as it is | [Why](../settings/settings-explained.md#color-temperature) · this guide |
+| **Color Gamut**<br>Native makes every color more vivid than the film. | Auto | Auto | [Why](../settings/settings-explained.md#picture-enhancements) · Home Cinema |
+| **White Balance Adjustment**<br>Change it only if you measure the screen, for example with a phone app. Never copy another TV's numbers: every panel is different. | Leave as it is | Leave as it is | [Why](../settings/settings-explained.md#color-temperature) · Home Cinema |
 
 ### 8. Display & Sounds › Screen Settings
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **16:9 Overscan**<br>Shows the whole picture, without cutting the edges. | Off | Off | [Why](../settings/settings-explained.md#overscan-and-aspect) · this guide |
+| **16:9 Overscan**<br>Shows the whole picture, without cutting the edges. | Off | Off | [Why](../settings/settings-explained.md#overscan-and-aspect) · Home Cinema |
 
 ### 9. Preferences › Power saving mode
 
@@ -100,7 +100,7 @@ Start an HDR film first: the TV keeps separate values for HDR and changes some o
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
 | **Picture Mode**<br>With Dolby Vision the modes are different: choose Dolby Vision Dark in the dark and Dolby Vision IQ, which follows the light in the room, by day. | Professional1 | Professional1 | [Why](../settings/settings-explained.md#picture-mode) · [RTINGS](https://www.rtings.com/tv/reviews/panasonic/z95a-oled/settings) |
-| **Ambient Sensor** | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · this guide |
+| **Ambient Sensor** | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · Home Cinema |
 
 ### 2. Display & Sounds › Picture Settings › Brightness
 
@@ -115,7 +115,7 @@ Start an HDR film first: the TV keeps separate values for HDR and changes some o
 |---|---|---|---|
 | **Peak Luminance** | Leave the mode's own value | Leave the mode's own value | [Why](../settings/settings-explained.md#hdr-tone-mapping) · [RTINGS](https://www.rtings.com/tv/reviews/panasonic/z95a-oled/settings) |
 | **HDR Settings › EOTF Type** | Auto | Auto | [Why](../settings/settings-explained.md#hdr-tone-mapping) · [Panasonic eHELP](https://help.na.panasonic.com/wp-content/uploads/2024/08/eHELP_US_EN-Z95_Z85_W95-series.pdf) |
-| **HDR Settings › HDR Tonemap**<br>Dynamic follows the picture scene by scene: often brighter, but it changes the film. | Leave the mode's own value | Dynamic if the film looks too dark | [Why](../settings/settings-explained.md#hdr-tone-mapping) · this guide |
+| **HDR Settings › HDR Tonemap**<br>Dynamic follows the picture scene by scene: often brighter, but it changes the film. | Leave the mode's own value | Dynamic if the film looks too dark | [Why](../settings/settings-explained.md#hdr-tone-mapping) · Home Cinema |
 
 ### 4. Display & Sounds › Picture Settings › Color
 
@@ -128,21 +128,21 @@ Start an HDR film first: the TV keeps separate values for HDR and changes some o
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Intelligent Frame Creation** | Off | Off | [Why](../settings/settings-explained.md#motion-interpolation) · this guide |
+| **Intelligent Frame Creation** | Off | Off | [Why](../settings/settings-explained.md#motion-smoothing) · Home Cinema |
 
 ### 6. Display & Sounds › Picture Settings › HDMI Settings
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **HDMI Auto Setting**<br>Mode3 is for consoles and PCs at 120 Hz or more. If an old device shows no picture, choose Mode1 for that port. | Mode2 for the port of your player | Mode2 for the port of your player | [Why](../settings/settings-explained.md#enhanced-hdmi-format) · [Panasonic eHELP](https://help.na.panasonic.com/wp-content/uploads/2024/08/eHELP_US_EN-Z95_Z85_W95-series.pdf) |
+| **HDMI Auto Setting**<br>Mode3 is for consoles and PCs at 120 Hz or more. If an old player shows no picture, choose Mode1 for that port. | Mode2 for the port of your player | Mode2 for the port of your player | [Why](../settings/settings-explained.md#enhanced-hdmi-format) · [Panasonic eHELP](https://help.na.panasonic.com/wp-content/uploads/2024/08/eHELP_US_EN-Z95_Z85_W95-series.pdf) |
 
 </div>
 
 ## Good to know
 
 - **Use the same values everywhere.** *All Inputs Picture Settings Sync*, in Option Settings, copies them to every input.
-- **American values, European TV.** RTINGS tested the American version. We assume the values suit the European one too. Check black level and sharpness with [test patterns](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).
-- **Dialogue hard to hear?** Try *Dialogue enhancement* in the sound settings ([more](../wiki/06-audio.md#why-dialogue-is-hard-to-understand)).
+- **American values, European TV.** RTINGS tested the American version. We assume the values suit the European one too. Check black level and sharpness with [test patterns](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness).
+- **Dialogue hard to hear?** Try *Dialogue enhancement* in the sound settings ([more](../wiki/06-audio.md#unclear-dialogue)).
 
 ## About this TV
 
@@ -160,6 +160,6 @@ Start an HDR film first: the TV keeps separate values for HDR and changes some o
 ## How to read this page
 
 - ❓ after a name: we have not confirmed that the setting has this name, or sits here, on this TV.
-- *Why and source* names where the **value** comes from. "This guide" means a general rule, explained behind the *Why* link, not a measurement of this TV.
-- White balance numbers are never listed: two TVs of the same model need different ones ([why](../wiki/03-color.md#why-identical-tvs-in-filmmaker-mode-dont-match)).
+- *Why and source* names where the **value** comes from. "Home Cinema" means a general rule, explained behind the *Why* link, not a measurement of this TV.
+- White balance numbers are never listed: two TVs of the same model need different ones ([why](../wiki/03-color.md#differences-between-identical-tvs)).
 - Something different on your TV? [Tell us](../CONTRIBUTING.md#add-or-correct-a-tv).

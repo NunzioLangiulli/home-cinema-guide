@@ -1,26 +1,26 @@
-# I pannelli delle TV: LCD, Mini-LED, OLED
+# Pannelli TV
 
-> Che cosa fa bene il pannello della tua TV, che cosa fa male e quali impostazioni aiutano. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#come-leggere-le-etichette-di-affidabilità).
+> Che cosa fa bene il pannello della tua TV, che cosa fa male e quali impostazioni aiutano. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#etichette-di-affidabilità).
 
 ## Che cosa fare
 
-Cerca il tuo pannello nella prima colonna. Se non sai quale sia, [ecco come scoprirlo](#quale-pannello-ho).
+Cerca il tuo pannello nella prima colonna. Se non sai quale sia, [ecco come scoprirlo](#scopri-che-pannello-hai).
 
 | Il tuo pannello | Che cosa aspettarti | Che cosa impostare |
 |---|---|---|
-| **LCD senza local dimming** | Di notte i neri sono grigi, soprattutto sui pannelli IPS e ADS | Di sera abbassa la [luminosità del pannello](../settings/settings-explained.md#luminosità-del-pannello) e metti una [luce debole dietro la TV](10-room-and-distance.md#una-luce-dietro-la-tv). Dall'HDR non aspettarti molto |
+| **LCD senza local dimming** | Di notte i neri sono grigi, soprattutto sui pannelli IPS e ADS | Di sera abbassa la [luminosità del pannello](../settings/settings-explained.md#luminosità-del-pannello) e metti una [luce debole dietro la TV](10-room-and-distance.md#luce-dietro-la-tv). Dall'HDR non aspettarti molto |
 | **Mini-LED**, o qualsiasi LCD con zone | Neri profondi e molta luce; aloni intorno a sottotitoli e lampade | [Local dimming](../settings/settings-explained.md#local-dimming) al livello più alto, uno in meno se gli aloni ti disturbano. Siediti di fronte alla TV |
 | **Mini-LED RGB**, venduto anche come Micro RGB o True RGB | Come sopra, con colori più intensi; gli aloni possono essere colorati | Come sopra. Lascia lo spazio colore su *Auto* e tieni i sottotitoli bianchi |
-| **WOLED** (la maggior parte degli OLED LG, Philips e Panasonic) | Nero perfetto al buio, buono con un po' di luce. Nelle panoramiche i film possono sembrare a scatti | Il local dimming non c'è, quindi niente da regolare. Se le panoramiche ti disturbano, il livello più basso di [de-judder](../settings/settings-explained.md#motion-smoothing-fluidità-artificiale) |
+| **WOLED** (la maggior parte degli OLED LG, Philips e Panasonic) | Nero perfetto al buio, buono con un po' di luce. Nelle panoramiche i film possono sembrare a scatti | Il local dimming non c'è, quindi niente da regolare. Se le panoramiche ti disturbano, il livello più basso di [de-judder](../settings/settings-explained.md#motion-smoothing) |
 | **QD-OLED** (molti OLED Samsung e alcuni Sony) | Al buio come il WOLED, con colori più intensi. Con la luce accesa i neri diventano grigi | Come per il WOLED, e tieni la luce lontana dallo schermo |
 | **Qualsiasi OLED** | Si consuma lentamente dove un'immagine luminosa resta ferma per migliaia di ore | Varia quello che guardi, lascia attive le funzioni di cura del pannello, usa solo la [luminosità](../settings/settings-explained.md#luminosità-del-pannello) che ti serve |
 | **Proiettore o laser TV** | Un'immagine enorme, ma il nero è scuro solo quanto la stanza | Prima il buio, poi le impostazioni |
 
 In HDR lascia la luminosità del pannello al massimo, con qualsiasi tipo di TV, e scegli piuttosto il [tone mapping](../settings/settings-explained.md#tone-mapping-hdr), cioè il modo in cui la TV adatta le luci del film alle proprie. Conta soprattutto sulle TV meno luminose.
 
-**Devi scegliere una TV per i film?** 💬 In una stanza buia, qualsiasi buon OLED. In una stanza luminosa, un Mini-LED con molte zone o un WOLED con un buono schermo antiriflesso. Se qualcuno siede molto di lato, un OLED. Più sotto trovi la [risposta completa](#quale-scegliere-per-i-film).
+**Devi scegliere una TV per i film?** 💬 In una stanza buia, qualsiasi buon OLED. In una stanza luminosa, un Mini-LED con molte zone o un WOLED con un buono schermo antiriflesso. Se qualcuno siede molto di lato, un OLED. Più sotto trovi la [risposta completa](#scegliere-una-tv-per-i-film).
 
-## Due modi di creare un'immagine
+## LCD e OLED
 
 Un **LCD** ha una lampada dietro lo schermo, sempre al lavoro. Ogni pixel è una piccola persiana che lascia passare la luce o la blocca. Nessuna persiana chiude del tutto, quindi il nero è un grigio molto scuro.
 
@@ -32,7 +32,7 @@ Disegno nostro, semplificato e non in scala, basato su [Huang e altri, 2020](htt
 
 "TV LED" e "QLED" sono entrambi LCD. LED è la lampada; QLED di solito indica uno strato che migliora i colori ([RTINGS](https://www.rtings.com/tv/learn/panel-overview)). ❌ "Il QLED è un tipo di OLED" è un errore comune.
 
-## In breve
+## Confronto
 
 | | LCD senza zone | Mini-LED | Mini-LED RGB | WOLED | QD-OLED |
 |---|---|---|---|---|---|
@@ -56,15 +56,15 @@ Esistono due famiglie di LCD. I pannelli **VA** bloccano meglio la luce. I panne
 
 Il **contrasto** dice quante volte il bianco è più luminoso del nero. Un tipico pannello VA arriva a circa 5.000:1, uno di tipo IPS a circa 2.000:1 ([Huang e altri, 2020](https://doi.org/10.1038/s41377-020-0341-9)). ✅ Tre TV VA del 2026, con il local dimming disattivato, hanno misurato 2.917:1, 4.540:1 e 4.894:1 (FlatpanelsHD: [Sony Bravia 9 II](https://www.flatpanelshd.com/review.php?subaction=showfull&id=1791437146), [Hisense UR9S](https://www.flatpanelshd.com/review.php?subaction=showfull&id=1794468664), [TCL C8L](https://www.flatpanelshd.com/review.php?subaction=showfull&id=1788246667)).
 
-### Dove stanno le lampade
+### Tipi di retroilluminazione
 
-- **Edge LED:** una fila di LED lungo un bordo. Schermo sottile, luce poco uniforme e la [durata più breve](#quanto-durano).
+- **Edge LED:** una fila di LED lungo un bordo. Schermo sottile, luce poco uniforme e la [durata più breve](#durata).
 - **Direct LED:** LED dietro tutto lo schermo, che lavorano tutti insieme.
 - **Local dimming (full array):** LED dietro lo schermo, divisi in zone che abbassano la luce ognuna per conto proprio. Il **Mini-LED** è la stessa idea con tanti LED piccoli, quindi le zone possono essere migliaia.
 
 ⚠️ La scritta "Mini-LED" sulla scatola non garantisce nulla. RTINGS ha trovato una TV venduta come Mini-LED, con i LED sul bordo, il cui local dimming "non fa quasi niente" ([RTINGS](https://www.rtings.com/tv/learn/panel-overview)).
 
-### Perché le cose luminose hanno un alone
+### Aloni
 
 Uno schermo 4K ha 8,3 milioni di pixel. Un buon Mini-LED ha una o duemila zone, quindi una sola zona serve migliaia di pixel. Per mostrare una stella si deve accendere tutta la zona, e i pixel neri intorno alla stella lasciano passare un po' di quella luce. È l'**alone**, in inglese **blooming**.
 
@@ -89,7 +89,7 @@ Calcolo nostro, con un modello basato su [Tan e altri, 2018](https://doi.org/10.
 
 </details>
 
-## Che cosa fa al nero una stanza illuminata
+## Il nero in una stanza illuminata
 
 Al buio tutti gli OLED hanno lo stesso nero perfetto. Con le luci accese, lo schermo riflette una parte della luce della stanza, e quella luce si aggiunge al nero.
 
@@ -121,7 +121,7 @@ Calcolo nostro, a partire dai livelli del nero che [RTINGS](https://www.rtings.c
 
 </details>
 
-## Luminosità: una piccola lampada o un campo di neve
+## Luminosità
 
 Ogni TV luminosa ha due valori di luminosità. Una piccola area bianca può essere molto luminosa. Quando tutto lo schermo è bianco, consumo e calore diventano un limite e la TV si abbassa da sola. Sugli OLED questa funzione si chiama **ABL** (*automatic brightness limiter*).
 
@@ -135,7 +135,7 @@ Ogni TV luminosa ha due valori di luminosità. Una piccola area bianca può esse
 
 ## Colore
 
-Oggi tutte le buone TV coprono quasi per intero il [P3](03-color.md#gamut-quali-colori), la gamma di colori usata dai film. Le differenze stanno nei colori molto luminosi e molto intensi.
+Oggi tutte le buone TV coprono quasi per intero il [P3](03-color.md#gamut), la gamma di colori usata dai film. Le differenze stanno nei colori molto luminosi e molto intensi.
 
 - **LCD:** il colore dipende dalla retroilluminazione, non dal fatto che il pannello sia VA o IPS. I LED bianchi con fosfori comuni coprono circa il 50 % dell'ampia gamma BT.2020, quelli con un fosforo rosso migliore, il **KSF**, il 70–80 %, e i **punti quantici** l'80–90 % ([Huang e altri, 2020](https://doi.org/10.1038/s41377-020-0341-9)). I punti quantici sono cristalli minuscoli che trasformano la luce blu in rosso e verde puri.
 - **WOLED:** i filtri tolgono una parte della luce bianca, quindi un quarto subpixel, bianco, aggiunge luminosità. I colori molto luminosi risultano più pallidi.
@@ -175,11 +175,11 @@ Queste TV sostituiscono le lampade blu con lampade rosse, verdi e blu. **Restano
 
 </details>
 
-## Movimento: nitido o fluido
+## Movimento
 
 Un pixel OLED cambia quasi all'istante, mentre ai cristalli liquidi servono alcuni millisecondi. Per questo sport e giochi sono più nitidi su un OLED.
 
-Con i film la stessa velocità è uno svantaggio. A 24 fotogrammi al secondo ogni immagine resta ferma per 42 ms, poi salta. Un LCD sfuma un po' il salto, un OLED lo mostra. È lo [stutter](02-frame-rate-and-motion.md#judder-stutter-e-che-cosa-puoi-fare), e ✅ RTINGS lo trova su ogni OLED ([RTINGS](https://www.rtings.com/tv/learn/rgb-mini-led-vs-oled)). Non è un difetto, e si nota di più nelle immagini luminose.
+Con i film la stessa velocità è uno svantaggio. A 24 fotogrammi al secondo ogni immagine resta ferma per 42 ms, poi salta. Un LCD sfuma un po' il salto, un OLED lo mostra. È lo [stutter](02-frame-rate-and-motion.md#judder-e-stutter), e ✅ RTINGS lo trova su ogni OLED ([RTINGS](https://www.rtings.com/tv/learn/rgb-mini-led-vs-oled)). Non è un difetto, e si nota di più nelle immagini luminose.
 
 I pannelli VA hanno un problema tutto loro: i toni scuri cambiano lentamente e possono lasciare una scia ([RTINGS](https://www.rtings.com/tv/tests/motion/motion-blur-and-response-time)).
 
@@ -190,19 +190,19 @@ Ogni TV moderna tiene ferma un'immagine fino alla successiva, mentre il tuo occh
 
 </details>
 
-## La TV vista di lato
+## Angolo di visione
 
 I pannelli VA perdono contrasto e colore man mano che ti sposti di lato. IPS e ADS reggono meglio, gli OLED meglio di tutti, con il QD-OLED appena avanti ([RTINGS sugli angoli](https://www.rtings.com/tv/tests/picture-quality/viewing-angle), [sul QD-OLED](https://www.rtings.com/tv/learn/what-is-qd-oled)). Nessuna impostazione risolve il problema. Con una TV VA, metti i posti per il film di fronte e gira lo schermo verso di te.
 
-## Schermi non uniformi e bande
+## Uniformità dello schermo
 
 - **Effetto schermo sporco** (*dirty screen effect*): macchie leggere su un colore uniforme, visibili quando l'inquadratura scorre su un campo da calcio o sul cielo. È più comune sugli LCD. Cambia da un esemplare all'altro e [nessuna impostazione lo corregge](https://www.rtings.com/tv/tests/picture-quality/gray-uniformity-dirty-screen-effect-dse).
 - **Righe nel quasi nero** su alcuni OLED: guarda un'immagine grigio molto scuro in una stanza buia, finché puoi ancora restituire la TV.
 - **Banding nelle sfumature scure** su alcuni WOLED con il pannello a quattro strati. FlatpanelsHD l'ha trovato sui modelli del 2025, e molto meno sulla [LG G6](https://www.flatpanelshd.com/review.php?subaction=showfull&id=1777546841) con *Gradazione cromatica* (*Smooth Gradation*) al livello più basso. È una delle [eccezioni giustificate](../settings/settings-explained.md#miglioramenti-dellimmagine) alla regola "disattiva tutto".
 
-Gran parte del banding che vedi è già nel film, non nel pannello ([perché](01-image-pipeline.md#il-banding-non-dipende-dal-gamut)).
+Gran parte del banding che vedi è già nel film, non nel pannello ([perché](01-image-pipeline.md#banding)).
 
-## Il burn-in, senza panico
+## Burn-in
 
 Il **burn-in** è un'usura non uniforme. Dove un logo luminoso resta per migliaia di ore, quei pixel invecchiano di più e ne rimane il fantasma.
 
@@ -218,7 +218,7 @@ Il **burn-in** è un'usura non uniforme. Dove un logo luminoso resta per migliai
 
 Non staccare la corrente a un OLED ogni notte. Il ciclo di pulizia parte in standby: le TV Sony lo avviano solo dopo quattro ore da spente ([RTINGS](https://www.rtings.com/tv/tests/longevity)).
 
-## Quanto durano
+## Durata
 
 ✅ Nella stessa prova 20 TV si sono guastate del tutto e 24 in parte ([RTINGS, 2025](https://www.rtings.com/tv/learn/longevity-failures)).
 
@@ -254,7 +254,7 @@ Uno schermo 16:9 da 100 pollici misura 2,21 × 1,25 m, cioè 2,76 m². Per uno s
 
 </details>
 
-## Quale pannello ho?
+## Scopri che pannello hai
 
 1. **Cerca il modello esatto** in una recensione. Il pannello può cambiare con la dimensione. ✅ La Samsung S95H del 2026 è QD-OLED nelle versioni da 55, 65 e 77 pollici, ma WOLED in quelle da 48 e 83 ([FlatpanelsHD](https://www.flatpanelshd.com/review.php?subaction=showfull&id=1782798971)).
 2. **In Europa, inquadra il codice QR** dell'etichetta energetica. La banca dati pubblica che si apre indica anche la tecnologia del pannello ([Commissione europea](https://energy-efficient-products.ec.europa.eu/product-list/electronic-displays_en)).
@@ -262,7 +262,7 @@ Uno schermo 16:9 da 100 pollici misura 2,21 × 1,25 m, cioè 2,76 m². Per uno s
 4. **VA o IPS?** Spostati di lato. Se i colori sbiadiscono in fretta, probabilmente è VA.
 5. **WOLED o QD-OLED?** Fotografa un'area bianca da molto vicino. Subpixel a triangolo: QD-OLED. Subpixel in fila: WOLED ([RTINGS](https://www.rtings.com/tv/learn/what-is-qd-oled)).
 
-## Quale scegliere per i film
+## Scegliere una TV per i film
 
 💬 Il nostro consiglio, in base alle misure qui sopra:
 
@@ -275,6 +275,6 @@ Uno schermo 16:9 da 100 pollici misura 2,21 × 1,25 m, cioè 2,76 m². Per uno s
 | Notizie o computer sullo schermo tutto il giorno | Mini-LED o un altro LCD con zone | OLED |
 | Spesa contenuta | Un LCD con vero local dimming (full array) | TV edge LED; "HDR" e "Mini-LED" come semplici scritte |
 
-**Poi controlla quattro misure** in una recensione del modello esatto: contrasto con il local dimming attivo, luminosità sul 10 % e sul 100 % dello schermo, livello del nero in una stanza illuminata, copertura del P3. La [scritta HDR sulla scatola](04-hdr.md#la-scritta-hdr-sulla-scatola) non te ne dice nessuna.
+**Poi controlla quattro misure** in una recensione del modello esatto: contrasto con il local dimming attivo, luminosità sul 10 % e sul 100 % dello schermo, livello del nero in una stanza illuminata, copertura del P3. La [scritta HDR sulla scatola](04-hdr.md#le-scritte-hdr-sulle-tv) non te ne dice nessuna.
 
 Uno schermo più grande nel posto giusto può contare più del tipo di pannello, e anche il pannello migliore ha bisogno della [modalità immagine giusta](../settings/settings-explained.md#modalità-immagine).

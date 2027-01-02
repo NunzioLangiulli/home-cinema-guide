@@ -11,8 +11,8 @@ The aim of this project is **accurate, verifiable** information. Every contribut
 
 ## 2. Use the labels
 
-✅ verified · 🎬 reported · ⚠️ simplified · ❌ incorrect · ❓ unverified · 💬 opinion · ⏳ pending ([meaning](README.md#how-to-read-the-reliability-labels)).
-When you correct a claim made in a video, **don't delete it**: keep it with ❌ and the correct version next to it. The comparison is part of what makes the guide useful.
+✅ verified · 🎬 reported · ⚠️ simplified · ❌ incorrect · ❓ unverified · 💬 opinion · ⏳ pending ([meaning](README.md#reliability-labels)).
+When you correct a claim made in a video, **don't delete it**: keep it with the ❌ label and the correct version next to it. The comparison is part of what makes the site useful.
 
 ## 3. Keep facts and preferences apart
 
@@ -42,8 +42,8 @@ Each TV has one small file in [`tvs/data/`](https://github.com/NunzioLangiulli/h
 | `path`, `name` | Menu screens and setting names, spelled as on the TV |
 | `dark`, `bright` | The value for a dark and for a bright room |
 | `menu` | Where the **name** comes from: see below |
-| `source` | Where the **value** comes from: a key from `sources`, or `guide` for a general rule of this guide |
-| `why` | The heading in *Settings explained* that gives the reason |
+| `source` | Where the **value** comes from: a key from `sources`, or `guide` for a general rule of Home Cinema |
+| `why` | The heading in *TV settings* that gives the reason |
 
 **Two languages.** Every text can be one string, when it is the same in both languages, or a pair: `{"en": "Sharpness", "it": "Nitidezza"}`. `menu` works the same way, because we may have the English manual and not the Italian one: `{"en": "official", "it": "unconfirmed"}`.
 
@@ -64,7 +64,7 @@ If you change the finder itself, in `assets/javascripts/tv.js`, run `node tools/
 
 ## The Italian pages
 
-The guide is in English and in Italian. The English page is the original. Its Italian version has the same path inside `it/`, and the same headings, tables, pictures and labels in the same order.
+The site is in English and in Italian. The English page is the original. Its Italian version has the same path inside `it/`, and the same headings, tables, pictures and labels in the same order.
 
 - **Change both.** If you don't write Italian, change the English page and say so in the pull request: someone will translate it.
 - `python tools/translations.py` compares the two versions and lists what is missing or different.
@@ -87,6 +87,8 @@ The patterns in `assets/patterns/` are ours too. `python tools/build_patterns.py
 
 The clips in `assets/test-pack/` are drawn by `python tools/build_test_pack.py --make`, which needs numpy, ffmpeg, [dovi_tool](https://github.com/quietvoid/dovi_tool) and, for DTS-HD, [dcaxll](https://github.com/tinof/NuvioTV-Fork). Add part of a name, such as `hlg`, to make only that clip. `--zip` packs them; the site does this by itself, so the ZIP is not in the repository. Then run `python tools/test_build_test_pack.py` with ffmpeg installed: without it, the checks on formats and rhythm are skipped.
 
+The words on the screen are in `tools/test_pack_texts.py`, in English only. The explanations are in `wiki/tests/`, one page per folder, with one entry per clip. The QR code of each clip, drawn by `tools/qr.py`, opens `t/index.html`, which sends the phone to that entry. So the number of a clip never changes, and a new clip goes at the end of its folder. `python tools/build_test_stills.py` takes the pictures of those pages from the finished clips.
+
 `tv/index.html` shows them in a TV's browser. TVs keep old browsers for years, so the page uses only what a 2018 browser knows; `node tools/test_tv_page.mjs` checks it. The rest of the site has a *TV view* for the same browsers, in `assets/javascripts/tvmode.js`; `viewer.js`, beside it, opens the pictures full screen.
 
 ## Structure
@@ -94,11 +96,12 @@ The clips in `assets/test-pack/` are drawn by `python tools/build_test_pack.py -
 ```
 README.md                 index and principles
 QUICK-START.md            what to do, in order
-settings/                 every setting explained, names by brand, players, decision tree
-wiki/                     concepts (one page per topic)
+settings/                 every setting explained, TV or box, names by brand, boxes and players, your setup
+wiki/                     concepts (one page per topic); wiki/tests/ explains the test files
 tvs/                      one page per TV, made from tvs/data/
 sources/                  bibliography, with an assessment of every source
 tv/                       test patterns for the TV's own browser
+t/                        where the QR codes of the test files arrive
 it/                       the same pages in Italian
 assets/                   charts, test patterns and clips, styles and scripts of the site
 overrides/                one small change to the site's template, for the TV view

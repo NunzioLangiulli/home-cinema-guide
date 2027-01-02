@@ -1,6 +1,6 @@
-# The image pipeline: from set to living room
+# Film quality and resolution
 
-> How a film gets to your TV, what is lost on the way, and how to pick the best version. Every source is assessed in the [bibliography](../sources/bibliography.md); the labels are explained in the [README](../README.md#how-to-read-the-reliability-labels).
+> How a film gets to your TV, what is lost on the way, and how to pick the best version. Every source is assessed in the [bibliography](../sources/bibliography.md); the labels are explained in the [README](../README.md#reliability-labels).
 
 ## What to do
 
@@ -12,17 +12,17 @@
 
 | Your situation | Best choice |
 |---|---|
-| You love the film and its 4K disc is well reviewed | **4K Blu-ray.** It carries [3 to 6 times the picture data](#compression-the-real-bottleneck) of a 4K stream |
+| You love the film and its 4K disc is well reviewed | **4K Blu-ray.** It carries [3 to 6 times the picture data](#compression) of a 4K stream |
 | The 4K disc is "upscaled from a 2K master" | Often still the best version, thanks to HDR and more data. Expect better color and contrast, and only a little more detail |
 | Reviews complain about waxy faces, missing grain or AI processing | Compare with the older HD Blu-ray before you pay. [Newer is not always better](#remasters-grain-and-ai) |
 | There is no 4K disc | HD Blu-ray or a 4K stream. Take the stream if it has HDR 💬 |
-| You will watch it once | Streaming, on [the plan that includes 4K](../settings/players.md#which-plan-gives-4k-hdr-and-atmos). The sofa and the [picture mode](../settings/settings-explained.md#picture-mode) matter more than the service 💬 |
+| You will watch it once | Streaming, on [the plan that includes 4K](../settings/players.md#plans-with-4k-hdr-and-atmos). The sofa and the [picture mode](../settings/settings-explained.md#picture-mode) matter more than the service 💬 |
 
 A 4K disc needs a [4K Blu-ray player](../settings/players.md#4k-blu-ray-players): ordinary Blu-ray players cannot read it. 4K discs have no region lock, so one bought abroad works too ([High-Def Digest](https://bluray.highdefdigest.com/news/show/everything-we-know-about-ultra-hd-bluray/26595)). The HD Blu-ray in the same box can have one.
 
-**Three words on the box that do not tell you enough:** "4K" is the size of the picture on the disc, whatever the film was made in. "Remastered" says that work was done, not that it was done well. "HDR" says [nothing about how bright it gets](04-hdr.md#the-hdr-label-on-the-box).
+**Three words on the box that do not tell you enough:** "4K" is the size of the picture on the disc, whatever the film was made in. "Remastered" says that work was done, not that it was done well. "HDR" says [nothing about how bright it gets](04-hdr.md#hdr-labels-on-tvs).
 
-## The journey of a film
+## From the camera to your TV
 
 | Step | What happens | What changes |
 |---|---|---|
@@ -34,15 +34,15 @@ A 4K disc needs a [4K Blu-ray player](../settings/players.md#4k-blu-ray-players)
 
 ![Bars to scale for the picture data of a 4K film per second. The uncompressed film needs 7,644 megabits per second, the cinema file up to 250, a 4K Blu-ray up to 100, a 4K stream 12 to 26](../assets/charts/film-path.svg)
 
-✅ The first bar is our calculation: 4096 × 2160 pixels, three 12-bit values each, 24 times a second. The cinema limit is in the [DCI specification](https://documents.dcimovies.com/DCSS/release/1.5.1/), the disc limit in a [Dolby guide](https://professional.dolby.com/siteassets/pdfs/dolby_vision_uhd_bluray_authoring_workflow.pdf) that quotes the Blu-ray specification, the stream figures are [measured medians](#compression-the-real-bottleneck).
+✅ The first bar is our calculation: 4096 × 2160 pixels, three 12-bit values each, 24 times a second. The cinema limit is in the [DCI specification](https://documents.dcimovies.com/DCSS/release/1.5.1/), the disc limit in a [Dolby guide](https://professional.dolby.com/siteassets/pdfs/dolby_vision_uhd_bluray_authoring_workflow.pdf) that quotes the Blu-ray specification, the stream figures are [measured medians](#compression).
 
 A stream keeps less than 1 % of that data, a disc about 1 %. That does not mean 1 % of the quality. Compression throws away first what the eye notices least, and it does this very well. The differences show in hard scenes: grain, smoke, rain, dark skies.
 
-### Before computers: film from start to finish
+### Film before computers
 
 For most of the last century no computer was involved. The editor cut a cheap copy, the *workprint*. The lab then cut the original negative to match and set the color of each scene with the strength of the red, green and blue light in the printer. Cinemas received copies of copies ([the process, step by step](https://www.dehancer.com/learn/articles/the-classic-color-film-production-process)).
 
-This is good news today. The original negative holds [more detail than the prints](#how-much-resolution-does-film-have) people saw, so a new scan of an old film can look sharper at home than it did in many cinemas. 💬
+This is good news today. The original negative holds [more detail than the prints](#resolution-of-film) people saw, so a new scan of an old film can look sharper at home than it did in many cinemas. 💬
 
 ### The digital intermediate
 
@@ -61,7 +61,7 @@ Around 2000 the finishing moved to computers. The negative is scanned, then edit
 
 </details>
 
-## Native 4K or upscaled 2K?
+## Native 4K and upscaled 2K
 
 If the master is 2K, a "4K" version is an **upscale**: a computer enlarges the picture and no new detail appears. The only way to get more is to go back to the negative, scan it again and rebuild the film. For a film shot digitally, the studio must rebuild it from the camera files, if they hold more than 2K.
 
@@ -95,7 +95,7 @@ Checked 2026-12-30.
 
 </details>
 
-### How much resolution does film have?
+### Resolution of film
 
 About 4K for a good 35 mm negative; much less for the copies shown in cinemas.
 
@@ -116,7 +116,7 @@ About 4K for a good 35 mm negative; much less for the copies shown in cinemas.
 
 ### IMAX 70 mm
 
-An IMAX negative has about **ten times** the area of a classic 35 mm frame, and three times that of ordinary 65 mm film ([drawn to scale](05-aspect-ratios.md#a-short-history-of-aspect-ratios)). More area means more detail and finer grain.
+An IMAX negative has about **ten times** the area of a classic 35 mm frame, and three times that of ordinary 65 mm film ([drawn to scale](05-aspect-ratios.md#history-of-aspect-ratios)). More area means more detail and finer grain.
 
 At home you see it scanned and reduced to 4K, like everything else. What remains is a very clean picture with little grain, and sometimes scenes that [fill the whole screen](05-aspect-ratios.md#imax-and-films-that-change-shape). 💬
 
@@ -128,11 +128,11 @@ At home you see it scanned and reduced to 4K, like everything else. What remains
 
 </details>
 
-## When 4K is actually visible
+## When 4K is visible
 
 It depends on the size of the screen and on where you sit. On a 65" TV, 4K starts to show more detail than HD somewhere between **4.0 and 2.6 m**, and more the closer you sit. Farther away you still get the other benefits of a 4K version: HDR and more data.
 
-The table for every size, the formula and the studies are in [Room, distance and light](10-room-and-distance.md#when-4k-is-actually-visible).
+The table for every size, the formula and the studies are in [Room, distance and light](10-room-and-distance.md#distance-and-4k).
 
 ## Remasters, grain and AI
 
@@ -168,7 +168,7 @@ So AI is a tool, and the result depends on how it is used. 4KFilmDb keeps a [lis
 
 </details>
 
-## Compression: the real bottleneck
+## Compression
 
 **Bitrate** is the amount of data per second, in megabits (Mbps). With the same kind of compression, more data means finer texture and fewer errors.
 
@@ -231,7 +231,7 @@ Your eye sees fine detail in brightness much better than in color. Video uses th
 
 </details>
 
-## Banding is not a gamut problem
+## Banding
 
 **Banding** is what you see when a smooth sky breaks into stripes. There are two causes:
 
@@ -249,7 +249,7 @@ Your eye sees fine detail in brightness much better than in color. Video uses th
 
 **What to do:** choose the HDR or 4K version, on disc if you can. If stripes still bother you, set the TV's [banding reduction](../settings/settings-explained.md#picture-enhancements) to its lowest level.
 
-❌ A video blames the stripes in the orange scenes of *Blade Runner 2049* on the Rec.709 color range: the oranges in between "don't exist" ([video 18:31](https://youtu.be/yN0H_WfWOp4?t=1111)). The [gamut](03-color.md#gamut-which-colors) decides *which* colors are possible; bits and compression decide *how many steps* lie between two of them.
+❌ A video blames the stripes in the orange scenes of *Blade Runner 2049* on the Rec.709 color range: the oranges in between "don't exist" ([video 18:31](https://youtu.be/yN0H_WfWOp4?t=1111)). The [gamut](03-color.md#gamut) decides *which* colors are possible; bits and compression decide *how many steps* lie between two of them.
 
 <details markdown="1">
 <summary>For experts: steps, tests and two more corrections</summary>
@@ -258,7 +258,7 @@ Your eye sees fine detail in brightness much better than in color. Video uses th
 - Dark scenes are the worst case. At 5 % of the signal, one 8-bit step is 23 % more light, one 10-bit step 6 % (our calculation, gamma 2.4).
 - HDR spreads its codes over a much larger range of light, so it *needs* 10 bits. It is not automatically four times smoother than SDR.
 - ✅ Banding escapes the usual quality measures. In a Netflix study, viewers found annoying stripes in videos that scored well on standard metrics; fine noise added on purpose (*dithering*) hides them ([Tandon and others, 2021](https://arxiv.org/abs/2102.00079)).
-- ⚠️ The same video gives Rec.709 as 35 % of visible colors and DCI-P3 as 53 %. These figures are often repeated, but the areas on the usual CIE 1931 diagram do not give them: we calculate 33.5 % and 45.5 %, and 63.4 % for Rec.2020. The method is in [Color](03-color.md#gamut-which-colors). It also calls P3 a compression standard; it is a set of colors.
+- ⚠️ The same video gives Rec.709 as 35 % of visible colors and DCI-P3 as 53 %. These figures are often repeated, but the areas on the usual CIE 1931 diagram do not give them: we calculate 33.5 % and 45.5 %, and 63.4 % for Rec.2020. The method is in [Color](03-color.md#gamut). It also calls P3 a compression standard; it is a set of colors.
 - 🎬 A film mastered in P3 and stored in a Rec.2020 file does not gain colors ([video 24:34](https://youtu.be/yN0H_WfWOp4?t=1474)). The same video says that *Spider-Man: Into the Spider-Verse* does use colors beyond P3 ([video 25:07](https://youtu.be/yN0H_WfWOp4?t=1507)).
 
 </details>

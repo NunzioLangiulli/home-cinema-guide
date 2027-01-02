@@ -7,10 +7,9 @@
   15 and 30 deg    limits for the viewer in SMPTE ST 2080-3, section 5.3
   median seat      2.63 m, BBC R&D White Paper 287
 """
-from html import escape
 from math import atan, degrees, hypot, pi, radians, tan
 
-from .kit import T, chart, dot, num, path, text
+from .kit import SCENE_STYLE, T, chart, dot, num, path, rect, sofa, text, tip, viewer
 
 SIZES = (43, 48, 50, 55, 65, 75, 77, 83, 85, 98, 100)
 USUAL_PPD, STUDY_PPD = 60, 94
@@ -62,30 +61,12 @@ def wall_lux(nits, reflectance):
     return nits * pi / reflectance
 
 
-def tip(content, body):
-    return f"<g><title>{escape(content)}</title>{body}</g>"
-
-
-def rect(x, y, w, h, cls, rx=0):
-    return f'<rect class="{cls}" x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" rx="{rx}"/>'
-
-
 def scale_bar(x, y, px):
     return path([(x, y - 4), (x, y), (x + px, y), (x + px, y - 4)], "outline") + text(x + px + 8, y + 1, "1 m")
 
 
 def meters(value, spec=".1f"):
     return f"{num(value, spec)} m"
-
-
-def sofa(cx, eyes, w):
-    """A sofa seen from above, 90 cm deep at 100 pixels per meter, with the eyes 50 cm behind its front edge."""
-    front = eyes - 50
-    return "".join((rect(cx - w / 2 + 14, front, w - 28, 62, "room-seat", 5), rect(cx - w / 2, front + 58, w, 32, "panel", 8),
-                    rect(cx - w / 2, front + 4, 18, 80, "panel", 8), rect(cx + w / 2 - 18, front + 4, 18, 80, "panel", 8)))
-
-
-SOFA_STYLE = ".hc-chart .room-seat{fill:var(--c-grid);opacity:.55}"
 
 
 def distance_chart():
@@ -140,7 +121,7 @@ def plan_chart():
     b.append(text(cx + side * px + 6, y30 - 46, T("the side", "di lato"), anchor="middle"))
     b.append(path([(20, y30 + 34), (20, y30 + 38), (120, y30 + 38), (120, y30 + 34)], "outline") + text(70, y30 + 28, "1 m", anchor="middle"))
     return chart(T(f'For a 65" TV, sit {near:.1f} to {far:.1f} m away', f'Con una TV da 65", siediti a {num(near, ".1f")}–{num(far, ".1f")} m'),
-                 T("Seen from above, to scale. Dashed: limit for side seats", "Vista dall'alto, in scala. Tratteggio: limite per i posti laterali"), round(y30 + 60), b, SOFA_STYLE)
+                 T("Seen from above, to scale. Dashed: limit for side seats", "Vista dall'alto, in scala. Tratteggio: limite per i posti laterali"), round(y30 + 60), b, SCENE_STYLE)
 
 
 def height_chart():
@@ -158,19 +139,14 @@ def height_chart():
     b.append(tip(T(f'65" TV with its center at eye height, {EYE} m', f'TV da 65" con il centro all\'altezza degli occhi, {num(EYE)} m'),
                  rect(wall + 9, y(EYE + h / 2), 7, h * px, "f3", 1.5)))
     b += [rect(wall, y(0.5), 38, 50, "panel", 3)]
-    # sofa and viewer
-    b += [rect(eye_x - 34, y(0.42), 92, 42, "panel", 6), rect(eye_x + 32, y(0.88), 26, 88, "panel", 8)]
-    b.append(path([(eye_x + 16, y(0.98)), (eye_x + 22, y(0.5)), (eye_x - 28, y(0.5)), (eye_x - 30, y(0.03))], "hvh-body"))
-    b.append(f'<circle class="hvh-head" cx="{eye_x + 11:.1f}" cy="{y(EYE):.1f}" r="12"/>')
+    b.append(viewer(eye_x, floor, EYE, px))
     b.append(dot(eye_x, y(EYE), "f3", T(f"Eyes {EYE} m from the floor", f"Occhi a {num(EYE)} m da terra")))
     b.append(text(wall + 24, y(2.16), T(f"Above a fireplace: {up:.0f}° up", f"Sopra un camino: {up:.0f}° in su"), "ink"))
     b.append(text(wall + 26, y(EYE) - 9, T("Center at eye height", "Centro all'altezza degli occhi"), "ink"))
     b.append(text(wall + 26, y(0.9), T("Within 15° up or down", "Entro 15° in su o in giù"), "ink"))
     b.append(text(eye_x + 28, y(EYE) - 4, T("Eyes at ", "Occhi a ") + meters(EYE, ".2f"), "ink"))
     b.append(scale_bar(wall + 80, floor + 24, px))
-    style = (".hc-chart .hvh-high{fill:var(--c-2)}"
-             ".hc-chart .hvh-body{fill:none;stroke:var(--c-mute);stroke-width:13;stroke-linecap:round;stroke-linejoin:round}"
-             ".hc-chart .hvh-head{fill:var(--c-mute)}")
+    style = SCENE_STYLE + ".hc-chart .hvh-high{fill:var(--c-2)}"
     return chart(T("Put the center of the screen at eye height", "Il centro dello schermo va all'altezza degli occhi"),
                  T(f'65" TV seen from the side, seat at {SEAT} m, to scale', f'TV da 65" vista di lato, posto a {num(SEAT)} m, in scala'), 364, b, style)
 
@@ -213,7 +189,7 @@ def light_chart():
     b.append(text(at(*LAMP)[0] - 14, at(*LAMP)[1] + 5, T("Lamp: move it", "Lampada: spostala"), "ink", "end"))
     b.append(text(wx, wy - 9, T("Window: mirrored", "Finestra: si specchia"), "ink"))
     b.append(text(18, wy + 28, T("Orange area: everything in it can appear in the screen.", "Zona arancione: ciò che contiene può apparire nello schermo.")))
-    style = SOFA_STYLE + ".hc-chart .hrl-window{fill:var(--c-mute)}"
+    style = SCENE_STYLE + ".hc-chart .hrl-window{fill:var(--c-mute)}"
     return chart(T("Lights behind you end up in the picture", "Le luci alle tue spalle finiscono nell'immagine"),
                  T('Seen from above, to scale: 65" TV, seat at 2.7 m', 'Vista dall\'alto, in scala: TV da 65", posto a 2,7 m'), wy + 44, b, style)
 

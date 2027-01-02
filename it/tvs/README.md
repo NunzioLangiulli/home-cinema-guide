@@ -6,7 +6,7 @@
 
 <div data-tv-picker></div>
 
-## TV con una pagina propria
+## TV nell'elenco
 
 | Marca | Serie | Modelli |
 |---|---|---|
@@ -50,8 +50,8 @@
 | TCL | [C855 (2024)](tcl-c855-2024.md) | 65C855, 75C855, 85C855, 98C855 |
 | Xiaomi | [TV S Mini LED (2025)](xiaomi-tv-s-mini-led-2025.md) | TV S Mini LED 55 2025, TV S Mini LED 65 2025, TV S Mini LED 75 2025, L75MA-SPLEU |
 
-## La tua TV non c'è ancora
+## Se la tua TV non c'è
 
-1. Segui la [guida rapida](../QUICK-START.md): i passaggi sono gli stessi su ogni TV.
-2. Cerca i nomi dei menu in [Nomi per marca](../settings/names-by-brand.md).
+1. Segui l'[avvio rapido](../QUICK-START.md): i passaggi sono gli stessi su ogni TV.
+2. Cerca i nomi dei menu in [Nomi dei menu per marca](../settings/names-by-brand.md).
 3. Se puoi, [mandaci i menu della tua TV](../CONTRIBUTING.md#aggiungere-o-correggere-una-tv).

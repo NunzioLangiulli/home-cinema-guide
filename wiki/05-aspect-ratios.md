@@ -1,6 +1,6 @@
 # Aspect ratios and black bars
 
-> Why films leave black bars on your TV, what to do about them, and how cinema ended up with so many shapes. Every source is assessed in the [bibliography](../sources/bibliography.md); the labels are explained in the [README](../README.md#how-to-read-the-reliability-labels).
+> Why films leave black bars on your TV, what to do about them, and how cinema ended up with so many shapes. Every source is assessed in the [bibliography](../sources/bibliography.md); the labels are explained in the [README](../README.md#reliability-labels).
 
 ## What to do
 
@@ -12,7 +12,7 @@
 | An old 4:3 series looks fat | Something is stretching it. Choose *Original*, *Auto* or *4:3* on the TV, then check the player |
 | The bars come and go during the film | Nothing. The film [changes shape on purpose](#imax-and-films-that-change-shape) |
 | Subtitles appear inside the bar | Good: they do not cover the picture. Another reason not to zoom |
-| You fear the bars will mark an OLED | Watch films normally and vary what you watch ([details](#can-the-bars-damage-an-oled)) |
+| You fear the bars will mark an OLED | Watch films normally and vary what you watch ([details](#bars-and-oled-burn-in)) |
 | A projector with an ultra-wide screen | This is the one place where enlarging makes sense ([details](#ultra-wide-projector-screens)) |
 
 **Bars at the top, the bottom *and* both sides** are different. The picture has been shrunk twice, once by the video file and once by the player or the TV. Check the picture size on both. If the frame is part of the file itself, zooming is a fair repair.
@@ -39,7 +39,7 @@ You can remove the bars only by losing something else:
 
 💬 The director and the cinematographer chose that rectangle and placed things inside it. If the picture feels small, a bigger screen or a closer seat helps more than a zoom.
 
-## How much of the screen the bars take
+## Size of the bars
 
 | Film shape | Black part of a 16:9 TV | Where you find it |
 |---|---|---|
@@ -70,7 +70,7 @@ A side effect: a 4:3 series and a 2.39 film use almost the same share of the scr
 
 </details>
 
-## Can the bars damage an OLED?
+## Bars and OLED burn-in
 
 An OLED pixel ages as it lights up. Under a black bar the pixels rest, so after thousands of hours that area could end up slightly brighter than the rest.
 
@@ -135,12 +135,12 @@ Even the disc does not show the whole IMAX film frame: cutting 1.43 to 1.78 remo
 - ✅ The IMAX film camera exposes 70.41 × 51.61 mm on 65 mm film ([SMPTE 417M](https://pub.smpte.org/latest/st417/st0417-2005_stable2015.pdf)). At most 69.60 × 48.56 mm is projected, a ratio of 1.435 ([SMPTE 419M](https://pub.smpte.org/pub/st419/st0419-2005_stable2016.pdf)).
 - ⚠️ Many sites, and the [Film Atlas](https://mail.filmatlas.com/entry/288), give the camera height as 52.63 mm. The Film Atlas itself adds 2.032 inches, which is 51.61 mm, so we follow the standard.
 - "15/70" means 15 perforations per frame, on 70 mm film for projection. The film runs sideways.
-- ⚠️ "IMAX can't be edited digitally" ([video 32:52](https://youtu.be/JYg0rBfAz6U?t=1972)): IMAX negatives are routinely scanned, in 8K for *Oppenheimer* (see [image pipeline](01-image-pipeline.md#imax-70-mm)). Cutting the negative by hand is for the film prints.
+- ⚠️ "IMAX can't be edited digitally" ([video 32:52](https://youtu.be/JYg0rBfAz6U?t=1972)): IMAX negatives are routinely scanned, in 8K for *Oppenheimer* (see [film quality](01-image-pipeline.md#imax-70-mm)). Cutting the negative by hand is for the film prints.
 - 1.90 is close to the full chip of a digital cinema projector: 4096 ÷ 2160 = 1.896.
 
 </details>
 
-## A short history of aspect ratios
+## History of aspect ratios
 
 | Year | Format | Shape | What was new |
 |---|---|---|---|
@@ -164,7 +164,7 @@ Even the disc does not show the whole IMAX film frame: cutting 1.43 to 1.78 remo
 
 ✅ Our calculation from [SMPTE 59](https://pub.smpte.org/latest/st59/st0059-1998_stable2015.pdf), [SMPTE 215](https://pub.smpte.org/latest/st215/st0215-1995_stable2015.pdf), [SMPTE 417M](https://pub.smpte.org/latest/st417/st0417-2005_stable2015.pdf) and, for VistaVision, the [Film Atlas](https://www.filmatlas.com/entry/163). A larger negative means finer grain and more detail.
 
-### How a wide film fits on narrow film
+### Wide pictures on narrow film
 
 An **anamorphic** lens squeezes the picture sideways while filming. In the cinema a second lens widens it again.
 
@@ -227,7 +227,7 @@ For *House of the Dragon* the makers wanted 2.4, and HBO refused. They settled o
 
 A video adds other reasons why streaming services accept bars ([video 35:35](https://youtu.be/JYg0rBfAz6U?t=2135)): fewer pixels to draw in visual effects 🎬, black areas that need almost no data ⚠️ (true, but a small gain), and bars that simply "feel like cinema" 💬.
 
-## When the TV version shows more, or less
+## TV versions that show more or less
 
 Older tapes, DVDs and TV broadcasts often filled the 4:3 screen. There were two ways to do it:
 

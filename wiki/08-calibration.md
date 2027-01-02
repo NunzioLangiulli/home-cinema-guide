@@ -1,6 +1,6 @@
 # Calibration
 
-> How to bring a TV closer to the reference: first by eye with test patterns, then with a phone, then with a meter. Every source is assessed in the [bibliography](../sources/bibliography.md); the labels are explained in the [README](../README.md#how-to-read-the-reliability-labels).
+> How to bring a TV closer to the reference: first by eye with test patterns, then with a phone, then with a meter. Every source is assessed in the [bibliography](../sources/bibliography.md); the labels are explained in the [README](../README.md#reliability-labels).
 
 ## In short
 
@@ -9,9 +9,9 @@ Start at the top and stop when you are happy. Most of the improvement comes from
 | Level | You need | What it fixes | What it cannot do |
 |---|---|---|---|
 | 0. **Menus** | The [quick start](../QUICK-START.md): 15 min, free | Most of the picture: mode, motion, color temperature | White stays as the factory left it |
-| 1. **Patterns and your eyes** | [Our test patterns](#by-eye-patterns-for-black-level-and-sharpness) on a USB stick: 30 min, free | Black, white level, sharpness, cut-off edges | The color of white: [your eyes cannot judge it](03-color.md#why-the-eye-cant-judge-white) |
+| 1. **Patterns and your eyes** | [Our test patterns](#test-patterns-for-black-and-sharpness) on a USB stick: 30 min, free | Black, white level, sharpness, cut-off edges | The color of white: [your eyes cannot judge it](03-color.md#why-the-eye-cant-judge-white) |
 | 2. **Phone camera** (our advice for most people) | [An iPhone app](#the-tv-calibrator-app-iphone) or [the maker's tool](#other-phone-based-options): one evening, free | White balance, step by step | Lab precision. Check the result, and undo it if it looks worse |
-| 3. **Colorimeter** | [A meter](#for-enthusiasts-who-want-to-measure), from about $260, and free software: several evenings | White balance, gamma and colors, with numbers | It takes practice |
+| 3. **Colorimeter** | [A meter](#calibration-with-a-meter), from about $260, and free software: several evenings | White balance, gamma and colors, with numbers | It takes practice |
 | 4. **Professional** | [A calibrator](#professional-calibration) with reference instruments: prices vary a lot | Everything your TV allows | The limits of the panel |
 
 Three rules hold at every level:
@@ -26,9 +26,9 @@ You show the TV a signal you know, such as a mid gray. You measure the light tha
 
 | What is adjusted | Target | Where in the menu |
 |---|---|---|
-| **White balance** (grayscale): every gray must be neutral | [D65](03-color.md#white-why-d65) | *Gain* and *offset* (2 points), then 10 or 20 points |
+| **White balance** (grayscale): every gray must be neutral | [D65](03-color.md#white-point-d65) | *Gain* and *offset* (2 points), then 10 or 20 points |
 | **Gamma**: how fast grays climb from black to white | BT.1886 or 2.2 for normal video, [PQ](04-hdr.md#the-curves) for HDR | Gamma, sometimes 10 or 20 points |
-| **Colors**: red, green, blue, cyan, magenta, yellow | [The film's gamut](03-color.md#gamut-which-colors) | Color management (CMS): hue, saturation, luminance |
+| **Colors**: red, green, blue, cyan, magenta, yellow | [The film's gamut](03-color.md#gamut) | Color management (CMS): hue, saturation, luminance |
 
 Start with the 2-point controls. **Offset** (also *bias* or *cut*) acts mostly on dark grays. **Gain** changes all grays by the same share, so you use it for the bright ones. There is one of each for red, green and blue.
 
@@ -38,7 +38,7 @@ Start with the 2-point controls. **Offset** (also *bias* or *cut*) acts mostly o
 
 🎬 An explainer video shows the 2-point controls ([video 24:57](https://youtu.be/Ki1QMLMkt0A?t=1497)) and the logic of calibration ([video 27:36](https://youtu.be/Ki1QMLMkt0A?t=1656)).
 
-### How big an error can you see
+### Visible errors
 
 Color errors are given in **ΔE** ("delta E"): the distance between the color you should get and the one you do. Zero is perfect.
 
@@ -70,13 +70,13 @@ And this is how a wrong white translates into ΔE:
 
 </details>
 
-## By-eye patterns for black level and sharpness
+## Test patterns for black and sharpness
 
 Black level, white level and sharpness can be set by eye. You only have to say whether you see a bar or not. We made five patterns for this, free to use and share (CC BY-SA 4.0).
 
 **[Download all the patterns (ZIP)](../assets/patterns/home-cinema-patterns.zip)**, or one at a time. Use the video, and the picture only if the video does not play.
 
-They are also in the larger **[test pack](https://nunziolangiulli.github.io/home-cinema-guide/assets/test-pack/home-cinema-test-pack.zip)**, together with files for HDR, codecs, motion and sound ([what is in it](16-test-files.md)).
+They are also in the larger **[test pack](https://nunziolangiulli.github.io/home-cinema-guide/assets/test-pack/home-cinema-test-pack.zip)**, together with files for HDR, codecs, motion and sound ([what is in it](16-test-files.md)). What to look for in each one, with a remedy for every fault, is in [Black, white and sharpness](tests/1-basics.md): the QR code on the screen opens it. The videos are in English only.
 
 | Pattern | What it sets | Video | Picture |
 |---|---|---|---|
@@ -86,9 +86,9 @@ They are also in the larger **[test pack](https://nunziolangiulli.github.io/home
 | 4. Gray steps | A check of everything | [MP4](../assets/patterns/4-gray-steps.mp4) | [PNG](../assets/patterns/4-gray-steps.png) |
 | 5. Shape | Aspect ratio | [MP4](../assets/patterns/5-shape.mp4) | [PNG](../assets/patterns/5-shape.png) |
 
-### Put them on your TV
+### Copying the patterns to the TV
 
-1. Copy the files to a USB stick, plug it into the TV and open the TV's media player. On an Android TV or box you can also [send them to its memory over Wi-Fi](16-test-files.md#put-the-files-on-the-tv-or-box).
+1. Copy the files to a USB stick, plug it into the TV and open the TV's media player. On an Android TV or box you can also [send them to its memory over Wi-Fi](tests/get-the-files.md#copying-the-files).
 2. Play the video. It lasts three minutes: set the player to repeat if you need longer.
 3. **Check the picture mode.** The player may use its own one. Pick the mode you use for films.
 4. Set the room as you watch films: lights low or off.
@@ -206,7 +206,7 @@ Set the quality to **2160p (4K)** first. The patterns stay for a few seconds onl
 
 ⚠️ Two limits. YouTube compresses the picture, which softens the finest lines, so the sharpness you find may be slightly too high. The black pattern has no bars below black, so hiding the 1 % square loses the very first shadow step. Both are small errors, fine for a quick check. If 0 % and 1 % never separate, check the [HDMI black level](../settings/settings-explained.md#hdmi-black-level-range). On an LCD the background stays slightly gray at every setting: that is the backlight.
 
-## Why a phone camera is the right idea
+## Calibration with a phone
 
 Your eyes adapt to any white, so they cannot tell you whether the TV is at D65. Something has to measure it. Most people will never buy a colorimeter, but they already own a phone.
 
@@ -251,20 +251,20 @@ From the [app's page](https://slidebean.com/tv-calibrator#tvc-patterns), links c
 | HDR10+ | [ZIP, about 62 MB](https://pub-ab81a5ce91624340aceebc8f8f644e48.r2.dev/TV-Calibrator-HDR10plus-Patterns.zip) | For Samsung and other HDR10+ TVs, from USB or a media player |
 | Dolby Vision | [ZIP, about 68 MB](https://pub-ab81a5ce91624340aceebc8f8f644e48.r2.dev/TV-Calibrator-Dolby-Vision-Patterns.zip) | For LG, Sony and other Dolby Vision TVs, from USB or a media player |
 
-These are for the app: grays and colors to measure. For black level, white level and sharpness use [the patterns above](#by-eye-patterns-for-black-level-and-sharpness).
+These are for the app: grays and colors to measure. For black level, white level and sharpness use [the patterns above](#test-patterns-for-black-and-sharpness).
 
-### Getting the most out of it
+### Tips for the app
 
 1. Do the [quick start](../QUICK-START.md) and the by-eye patterns first.
 2. Let the TV run for an hour, and make the room dark.
 3. Put the phone on a stand, **15 to 30 cm** from the screen, pointed straight at the center. Start each video from the beginning.
-4. **Choose the right panel type** in the app. This matters more than anything else ([why](#what-the-source-code-tells-us)).
+4. **Choose the right panel type** in the app. This matters more than anything else ([why](#source-code)).
 5. Write down your values, then do the **2-point white balance**. Go on to 10 or 20 points and colors only if the app shows clear errors.
 6. Measure again at the end. If the numbers jump around, stop and restore the old values.
 7. Watch a film you know, with skin and gray clouds or concrete. Give your eyes a few minutes. If it looks tinted after that, go back.
 8. SDR, HDR10 and Dolby Vision have separate settings on most TVs: repeat for the ones you use.
 
-### What the source code tells us
+### Source code
 
 We read version 1.1 on 2026-12-30 and did not run it. The App Store already had version 1.2, whose code was not public that day.
 
@@ -278,7 +278,7 @@ We read version 1.1 on 2026-12-30 and did not run it. The App Store already had 
 
 ### Known limits
 
-- **Camera and panel.** The correction works best on panels like those it was made on. The same is true of [professional colorimeters](#for-enthusiasts-who-want-to-measure), which also need one correction per technology.
+- **Camera and panel.** The correction works best on panels like those it was made on. The same is true of [professional colorimeters](#calibration-with-a-meter), which also need one correction per technology.
 - **YouTube patterns.** Compression can shift levels and colors slightly. That is fine for white balance, and the downloadable files avoid it.
 - **Android.** The app is for iPhone only. ❓ We found no equivalent for Android with a published method. On Samsung TVs there is the maker's own tool, below.
 
@@ -296,7 +296,7 @@ We read version 1.1 on 2026-12-30 and did not run it. The App Store already had 
 - Do not use it on a TV that is already calibrated. An accurate mode on the TV is a better fix than a correction in the box.
 - ❓ Apple's [current guide](https://support.apple.com/guide/tv/calibrate-video-and-audio-atvb228b7711/tvos) describes only *Zoom and Overscan* and *Color Bars*. We could not check on a device whether Color Balance is still there.
 
-## For enthusiasts who want to measure
+## Calibration with a meter
 
 A **colorimeter** is a small sensor you hang on the screen. Software shows a series of patterns, reads the sensor and draws the errors. You correct them in the TV's menu.
 
@@ -329,7 +329,7 @@ A **colorimeter** is a small sensor you hang on the screen. Software shows a ser
 
 </details>
 
-### HDR: what you can and cannot calibrate
+### HDR calibration
 
 Do SDR first. In HDR you usually correct white balance and stop there.
 
@@ -352,7 +352,7 @@ A professional brings a reference colorimeter, a spectrometer to correct it, and
 
 💬 It makes sense for an expensive TV in a dark room. On an entry-level TV the money is better spent on the next TV or on sound. Recent high-end TVs are often already accurate in their best mode ([Tom's Guide](https://www.tomsguide.com/tvs/is-a-professional-tv-calibration-worth-it-read-this-first)).
 
-## How often to repeat it
+## How often
 
 - **A new TV:** use it for a few weeks before you measure, so that it settles 💬 ([Sound & Vision](https://www.soundandvision.com/content/calibrate-your-tv)).
 - **By eye (level 1):** repeat after a firmware update, a reset, or if something looks wrong. Updates can change a picture mode. 💬
@@ -364,7 +364,7 @@ A professional brings a reference colorimeter, a spectrometer to correct it, and
 ## Recommended order
 
 1. Basic settings ([quick start](../QUICK-START.md)).
-2. [Black, white and sharpness](#by-eye-patterns-for-black-level-and-sharpness) with the patterns.
+2. [Black, white and sharpness](#test-patterns-for-black-and-sharpness) with the patterns.
 3. 2-point white balance, with a phone or a meter.
 4. 10 or 20 points and gamma, if the readings show errors.
 5. Colors (CMS), only with readings, and only if the errors are obvious.

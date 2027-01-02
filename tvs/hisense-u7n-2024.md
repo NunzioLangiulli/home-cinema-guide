@@ -24,8 +24,8 @@ Play something that is **not** HDR, press the settings button on the remote and 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
 | **Backlight**<br>RTINGS measured about 100 nits, the level of a film studio, at 35 on the American version. | Lower it until white is comfortable | Raise it as the room needs | [Why](../settings/settings-explained.md#panel-brightness) · [RTINGS](https://www.rtings.com/tv/reviews/hisense/u7n-u7-u75n/settings) |
-| **Brightness**<br>This is the black level, not the light of the screen. Check it with a [test pattern](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness). | Leave the Filmmaker value | Leave the Filmmaker value | [Why](../settings/settings-explained.md#brightness-black-point) · this guide |
-| **Contrast, Colour Saturation** | Leave the Filmmaker values | Leave the Filmmaker values | [Why](../settings/settings-explained.md#contrast) · this guide |
+| **Brightness**<br>This is the black level, not the light of the screen. Check it with a [test pattern](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness). | Leave the Filmmaker value | Leave the Filmmaker value | [Why](../settings/settings-explained.md#brightness-black-point) · Home Cinema |
+| **Contrast, Colour Saturation** | Leave the Filmmaker values | Leave the Filmmaker values | [Why](../settings/settings-explained.md#contrast) · Home Cinema |
 | **Sharpness** | 0 | 0 | [Why](../settings/settings-explained.md#sharpness) · [RTINGS](https://www.rtings.com/tv/reviews/hisense/u7n-u7-u75n/settings) |
 
 ### 3. Picture › Picture Mode Settings › Advanced Settings › Brightness
@@ -33,21 +33,21 @@ Play something that is **not** HDR, press the settings button on the remote and 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
 | **Local Dimming**<br>Both RTINGS and What Hi-Fi? use High. Lower it if you see the light change around bright objects. | High | High | [Why](../settings/settings-explained.md#local-dimming) · [RTINGS](https://www.rtings.com/tv/reviews/hisense/u7n-u7-u75n/settings) |
-| **Automatic Light Sensor**<br>It is inside *Light Sensor settings*. It follows the light in the room. Keep *Automatic Colour Temperature* off too. | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · this guide |
+| **Automatic Light Sensor**<br>It is inside *Light Sensor settings*. It follows the light in the room. Keep *Automatic Colour Temperature* off too. | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · Home Cinema |
 | **Adaptive Contrast**<br>What Hi-Fi? preferred High in Filmmaker. It gives more punch, but changes the film. | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · [RTINGS](https://www.rtings.com/tv/reviews/hisense/u7n-u7-u75n/settings) |
-| **HDMI Dynamic Range** | Auto | Auto | [Why](../settings/settings-explained.md#hdmi-black-level-range) · this guide |
+| **HDMI Dynamic Range** | Auto | Auto | [Why](../settings/settings-explained.md#hdmi-black-level-range) · Home Cinema |
 | **Dark Detail** | Off | Off | [Why](../settings/settings-explained.md#brightness-black-point) · [RTINGS](https://www.rtings.com/tv/reviews/hisense/u7n-u7-u75n/settings) |
 | **HDR Enhancer**<br>It makes SDR films look like HDR, which nobody approved. | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · [RTINGS](https://www.rtings.com/tv/reviews/hisense/u7n-u7-u75n/settings) |
-| **Gamma Adjustment**<br>RTINGS used 2.2 on the American version. | BT.1886; 2.2 if shadows disappear | 2.2 | [Why](../settings/settings-explained.md#gamma) · this guide |
+| **Gamma Adjustment**<br>RTINGS used 2.2 on the American version. | BT.1886; 2.2 if shadows disappear | 2.2 | [Why](../settings/settings-explained.md#gamma) · Home Cinema |
 
 ### 4. Picture › Picture Mode Settings › Advanced Settings › Colour
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
 | **Colour Temperature**<br>The tests disagree. RTINGS measured Warm 1 closest to the standard white on the American version. What Hi-Fi? saw gray blacks with Warm 1 on the British one and chose Warm 2. Try both with a dark scene. | Warm 1 or Warm 2: see the note | Warm 1 or Warm 2: see the note | [Why](../settings/settings-explained.md#color-temperature) · [What Hi-Fi?](https://www.whathifi.com/reviews/hisense-u7n-65u7n) |
-| **Colour Gamut** | Leave the Filmmaker value | Leave the Filmmaker value | [Why](../settings/settings-explained.md#picture-enhancements) · this guide |
-| **White Balance, Colour Tuner**<br>Never copy another TV's numbers: every panel is different. Change them only if you measure the screen. | Leave as it is | Leave as it is | [Why](../settings/settings-explained.md#color-temperature) · this guide |
-| **Low Blue Light**<br>It tints the whole picture towards yellow. | Off | Off | [Why](../settings/settings-explained.md#color-temperature) · this guide |
+| **Colour Gamut** | Leave the Filmmaker value | Leave the Filmmaker value | [Why](../settings/settings-explained.md#picture-enhancements) · Home Cinema |
+| **White Balance, Colour Tuner**<br>Never copy another TV's numbers: every panel is different. Change them only if you measure the screen. | Leave as it is | Leave as it is | [Why](../settings/settings-explained.md#color-temperature) · Home Cinema |
+| **Low Blue Light**<br>It tints the whole picture towards yellow. | Off | Off | [Why](../settings/settings-explained.md#color-temperature) · Home Cinema |
 
 ### 5. Picture › Picture Mode Settings › Advanced Settings › Clarity
 
@@ -55,34 +55,34 @@ Play something that is **not** HDR, press the settings button on the remote and 
 |---|---|---|---|
 | **Noise Reduction**<br>The lowest level can help with old or poor recordings. | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · [RTINGS](https://www.rtings.com/tv/reviews/hisense/u7n-u7-u75n/settings) |
 | **Digital Noise Reduction** | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · [RTINGS](https://www.rtings.com/tv/reviews/hisense/u7n-u7-u75n/settings) |
-| **Gradient**<br>Use the lowest level if you see steps in skies and fog. | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · this guide |
+| **Gradient**<br>Use the lowest level if you see steps in skies and fog. | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · Home Cinema |
 | **Super Resolution** | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · [RTINGS](https://www.rtings.com/tv/reviews/hisense/u7n-u7-u75n/settings) |
 
 ### 6. Picture › Picture Mode Settings › Advanced Settings › Motion
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Ultra Smooth Motion**<br>What Hi-Fi? liked *Film*, a light smoothing. Films play evenly with Off too, according to RTINGS. Sport: raise it to taste. | Off | Off | [Why](../settings/settings-explained.md#motion-interpolation) · this guide |
-| **Clear Motion** | Off | Off | [Why](../settings/settings-explained.md#motion-interpolation) · this guide |
+| **Ultra Smooth Motion**<br>What Hi-Fi? liked *Film*, a light smoothing. Films play evenly with Off too, according to RTINGS. Sport: raise it to taste. | Off | Off | [Why](../settings/settings-explained.md#motion-smoothing) · Home Cinema |
+| **Clear Motion** | Off | Off | [Why](../settings/settings-explained.md#motion-smoothing) · Home Cinema |
 
 ### 7. Picture › Picture Mode Settings › Advanced Settings
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Overscan** | Off | Off | [Why](../settings/settings-explained.md#overscan-and-aspect) · this guide |
+| **Overscan** | Off | Off | [Why](../settings/settings-explained.md#overscan-and-aspect) · Home Cinema |
 
 ### 8. Picture › Intelligent Mode Settings
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **AI Picture Optimisation** | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · this guide |
-| **Content Type Auto Detection**<br>Off keeps you in the mode you have just set. On lets the TV switch to Filmmaker by itself. | Off | Off | [Why](../settings/settings-explained.md#picture-mode) · this guide |
+| **AI Picture Optimisation** | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · Home Cinema |
+| **Content Type Auto Detection**<br>Off keeps you in the mode you have just set. On lets the TV switch to Filmmaker by itself. | Off | Off | [Why](../settings/settings-explained.md#picture-mode) · Home Cinema |
 
 ### 9. Picture
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Aspect Ratio** | Auto | Auto | [Why](../settings/settings-explained.md#overscan-and-aspect) · this guide |
+| **Aspect Ratio** | Auto | Auto | [Why](../settings/settings-explained.md#overscan-and-aspect) · Home Cinema |
 
 </div>
 
@@ -110,7 +110,7 @@ Start an HDR film first: the TV keeps separate values for HDR and changes some o
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
 | **Local Dimming** | High | High | [Why](../settings/settings-explained.md#local-dimming) · [RTINGS](https://www.rtings.com/tv/reviews/hisense/u7n-u7-u75n/settings) |
-| **Dynamic Tone Mapping**<br>It brightens the whole scene, not only the shadows. | Off | On if the film looks too dark | [Why](../settings/settings-explained.md#hdr-tone-mapping) · this guide |
+| **Dynamic Tone Mapping**<br>It brightens the whole scene, not only the shadows. | Off | On if the film looks too dark | [Why](../settings/settings-explained.md#hdr-tone-mapping) · Home Cinema |
 
 ### 4. Connection › HDMI & CEC
 
@@ -118,7 +118,7 @@ Only for a player, console or streaming box. This menu is in Settings, outside P
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **HDMI Format**<br>If an old device shows no picture, choose Standard Format. | Enhanced Format, or Auto | Enhanced Format, or Auto | [Why](../settings/settings-explained.md#enhanced-hdmi-format) · [Hisense manual](https://fullspecs.net/manuals/9133_hisense-75u6n-pro-3a995f86f992716636b9ee9f807f9f0b.pdf) |
+| **HDMI Format**<br>If an old player shows no picture, choose Standard Format. | Enhanced Format, or Auto | Enhanced Format, or Auto | [Why](../settings/settings-explained.md#enhanced-hdmi-format) · [Hisense manual](https://fullspecs.net/manuals/9133_hisense-75u6n-pro-3a995f86f992716636b9ee9f807f9f0b.pdf) |
 
 </div>
 
@@ -127,7 +127,7 @@ Only for a player, console or streaming box. This menu is in Settings, outside P
 - **Where the names come from.** They come from Hisense's English manual for VIDAA U7.6, the 2024 menus ([copy on fullspecs.net](https://fullspecs.net/manuals/9133_hisense-75u6n-pro-3a995f86f992716636b9ee9f807f9f0b.pdf)). That copy was published for another 2024 TV, the U6N Pro. What Hi-Fi? confirms that the U7N runs VIDAA, but we have not seen its menus. The TV has its own manual: **Settings › Support › E-Manual**.
 - **Use the same values everywhere.** *Apply Picture Settings*, at the top of Picture Mode Settings, copies them to all sources. *Reset Current Mode* brings the picture mode back to its factory values.
 - **American reviews use other names.** In the United States this TV runs Google TV, with modes such as *Theater Night*. The European one runs VIDAA. We use RTINGS, which tested the American version, only where the setting works the same way.
-- **Values are a starting point.** Two TVs of the same series differ a little. Check black level and sharpness with [test patterns](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).
+- **Values are a starting point.** Two TVs of the same series differ a little. Check black level and sharpness with [test patterns](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness).
 
 ## About this TV
 
@@ -144,6 +144,6 @@ Only for a player, console or streaming box. This menu is in Settings, outside P
 ## How to read this page
 
 - ❓ after a name: we have not confirmed that the setting has this name, or sits here, on this TV.
-- *Why and source* names where the **value** comes from. "This guide" means a general rule, explained behind the *Why* link, not a measurement of this TV.
-- White balance numbers are never listed: two TVs of the same model need different ones ([why](../wiki/03-color.md#why-identical-tvs-in-filmmaker-mode-dont-match)).
+- *Why and source* names where the **value** comes from. "Home Cinema" means a general rule, explained behind the *Why* link, not a measurement of this TV.
+- White balance numbers are never listed: two TVs of the same model need different ones ([why](../wiki/03-color.md#differences-between-identical-tvs)).
 - Something different on your TV? [Tell us](../CONTRIBUTING.md#add-or-correct-a-tv).

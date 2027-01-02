@@ -31,22 +31,24 @@ jobs:
           node tools/test_tv_finder.mjs
           node tools/test_tv_page.mjs
           node tools/test_site_scripts.mjs
+          node tools/test_planner.mjs
           python tools/build_charts.py
           python tools/test_build_charts.py
           python tools/build_patterns.py --check
           python tools/test_build_patterns.py
           python tools/test_build_test_pack.py
           python tools/test_translations.py
+          python tools/test_site_icons.py
           python tools/translations.py
       - name: Collect the Markdown pages
         # The pages live at the repository root so they also read well on GitHub.
         run: |
           mkdir site_src site_src_it
-          cp -r README.md QUICK-START.md CONTRIBUTING.md tvs settings wiki sources assets tv site_src/
+          cp -r README.md QUICK-START.md CONTRIBUTING.md tvs settings wiki sources assets tv t site_src/
           cp -r assets site_src_it/
           cp -r it/. site_src_it/      # Italian pages, charts and TV index go over the shared files
           # The test patterns exist once in the repository; the Italian site has its own copy.
-          find site_src_it -name "*.md" -exec sed -i 's#](\.\./\(\(\.\./\)*assets/patterns/\)#](\1#g' {} +
+          find site_src_it -name "*.md" -exec sed -i 's#](\.\./\(\(\.\./\)*assets/\(patterns\|test-stills\)/\)#](\1#g' {} +
           # The test clips are large, so only the English site holds them, with a ZIP of all of them.
           rm -r site_src_it/assets/test-pack
           find site_src_it -name "*.md" -exec sed -i 's#](\(\.\./\)*assets/test-pack/#](https://nunziolangiulli.github.io/home-cinema-guide/assets/test-pack/#g' {} +

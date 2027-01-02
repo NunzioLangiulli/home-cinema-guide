@@ -20,8 +20,8 @@ Le due modalità Professionale funzionano come due memorie: una per la sera, una
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
 | **Modalità immagine** (Picture Mode)<br>Per RTINGS Professionale1 è la più fedele; Professionale2 non è stata misurata. Panasonic descrive come precisa anche FILMMAKER MODE, che però reagisce alla luce della stanza. | Professionale1 | Professionale2 | [Perché](../settings/settings-explained.md#modalità-immagine) · [RTINGS](https://www.rtings.com/tv/reviews/panasonic/z95a-oled/settings) |
-| **Sensore ambientale › Luminosità automatica** (Ambient Sensor › Auto Brightness) | Off | Off | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · questa guida |
-| **Sensore ambientale › Bilanciamento del bianco automatico** (Ambient Sensor › Auto White Balance) | Off | Off | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · questa guida |
+| **Sensore ambientale › Luminosità automatica** (Ambient Sensor › Auto Brightness) | Off | Off | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · Home Cinema |
+| **Sensore ambientale › Bilanciamento del bianco automatico** (Ambient Sensor › Auto White Balance) | Off | Off | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · Home Cinema |
 
 ### 2. Suoni e schermo › Impostazioni immagine › Luminosità
 
@@ -35,11 +35,11 @@ Le due modalità Professionale funzionano come due memorie: una per la sera, una
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
 | **Picco di luminanza** (Peak Luminance) | Lascia il valore della modalità | Il livello più alto | [Perché](../settings/settings-explained.md#luminosità-del-pannello) · [RTINGS](https://www.rtings.com/tv/reviews/panasonic/z95a-oled/settings) |
-| **Gamma**<br>RTINGS ha usato 2.2, per una stanza con un po' di luce. Il manuale non elenca le opzioni. | 2.4 | 2.2 | [Perché](../settings/settings-explained.md#gamma) · questa guida |
-| **Adaptive Gamma Control**<br>Rende l'immagine più chiara cambiando il gamma che hai appena scelto. | Off o 0 | Off o 0 | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
-| **Livello del nero** (Black Level)<br>Cambialo solo con un'[immagine di prova](../wiki/08-calibration.md#immagini-di-prova-per-nero-e-nitidezza). | Lascia il valore della modalità | Lascia il valore della modalità | [Perché](../settings/settings-explained.md#luminosità-livello-del-nero) · questa guida |
-| **Espansore del nero** (Black Expander) | Off o 0 | Off o 0 | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
-| **Visibilità aree scure** (Dark Visibility) | Lascia il valore della modalità | Alzala un po' se le scene scure si vedono male | [Perché](../settings/settings-explained.md#luminosità-livello-del-nero) · questa guida |
+| **Gamma**<br>RTINGS ha usato 2.2, per una stanza con un po' di luce. Il manuale non elenca le opzioni. | 2.4 | 2.2 | [Perché](../settings/settings-explained.md#gamma) · Home Cinema |
+| **Adaptive Gamma Control**<br>Rende l'immagine più chiara cambiando il gamma che hai appena scelto. | Off o 0 | Off o 0 | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
+| **Livello del nero** (Black Level)<br>Cambialo solo con un'[immagine di prova](../wiki/08-calibration.md#immagini-di-prova-per-nero-e-nitidezza). | Lascia il valore della modalità | Lascia il valore della modalità | [Perché](../settings/settings-explained.md#luminosità-livello-del-nero) · Home Cinema |
+| **Espansore del nero** (Black Expander) | Off o 0 | Off o 0 | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
+| **Visibilità aree scure** (Dark Visibility) | Lascia il valore della modalità | Alzala un po' se le scene scure si vedono male | [Perché](../settings/settings-explained.md#luminosità-livello-del-nero) · Home Cinema |
 
 ### 4. Suoni e schermo › Impostazioni immagine › Colore
 
@@ -64,22 +64,22 @@ Le due modalità Professionale funzionano come due memorie: una per la sera, una
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Intelligent Frame Creation**<br>Se ti disturbano i leggeri scatti dei film, scegli Personalizzato e alza un po' Fluidità Film: inventa però dei fotogrammi. Per lo sport usa quello che preferisci. | Off | Off | [Perché](../settings/settings-explained.md#motion-smoothing-fluidità-artificiale) · questa guida |
-| **IFC accurata** (Accurate IFC)<br>I film a 24 fotogrammi hanno già un ritmo regolare anche senza. RTINGS ha visto che serve con i segnali a 60 Hz, per esempio di alcuni decoder. | On | On | [Perché](../settings/settings-explained.md#adattare-fotogrammi-e-intervallo-dinamico) · [RTINGS](https://www.rtings.com/tv/reviews/panasonic/z95a-oled/settings) |
-| **Clear Motion** | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
+| **Intelligent Frame Creation**<br>Se ti disturbano i leggeri scatti dei film, scegli Personalizzato e alza un po' Fluidità Film: inventa però dei fotogrammi. Per lo sport usa quello che preferisci. | Off | Off | [Perché](../settings/settings-explained.md#motion-smoothing) · Home Cinema |
+| **IFC accurata** (Accurate IFC)<br>I film a 24 fotogrammi hanno già un ritmo regolare anche senza. RTINGS ha visto che serve con i segnali a 60 Hz, per esempio di alcuni decoder. | On | On | [Perché](../settings/settings-explained.md#adattamento-di-frequenza-e-intervallo-dinamico) · [RTINGS](https://www.rtings.com/tv/reviews/panasonic/z95a-oled/settings) |
+| **Clear Motion** | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
 
 ### 7. Suoni e schermo › Impostazioni immagine › Gestione colore
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Gamma di colori** (Color Gamut)<br>Con Native tutti i colori diventano più vivaci di quelli del film. | Auto | Auto | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
-| **Bilanciamento del bianco** (White Balance Adjustment)<br>Cambialo solo se misuri lo schermo, per esempio con un'app per il telefono. Non copiare mai i numeri di un'altra TV: ogni pannello è diverso. | Non toccare | Non toccare | [Perché](../settings/settings-explained.md#temperatura-colore) · questa guida |
+| **Gamma di colori** (Color Gamut)<br>Con Native tutti i colori diventano più vivaci di quelli del film. | Auto | Auto | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
+| **Bilanciamento del bianco** (White Balance Adjustment)<br>Cambialo solo se misuri lo schermo, per esempio con un'app per il telefono. Non copiare mai i numeri di un'altra TV: ogni pannello è diverso. | Non toccare | Non toccare | [Perché](../settings/settings-explained.md#temperatura-colore) · Home Cinema |
 
 ### 8. Suoni e schermo › Impostazioni schermo
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Overscan 16:9** (16:9 Overscan)<br>Mostra tutta l'immagine, senza tagliare i bordi. | Off | Off | [Perché](../settings/settings-explained.md#overscan-e-formato) · questa guida |
+| **Overscan 16:9** (16:9 Overscan)<br>Mostra tutta l'immagine, senza tagliare i bordi. | Off | Off | [Perché](../settings/settings-explained.md#overscan-e-formato) · Home Cinema |
 
 ### 9. Preferenze › Modalità risparmio energetico
 
@@ -100,7 +100,7 @@ Avvia prima un film HDR: la TV tiene valori separati per l'HDR e ne cambia alcun
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
 | **Modalità immagine** (Picture Mode)<br>Con il Dolby Vision le modalità sono altre: scegli Dolby Vision Scuro al buio e Dolby Vision IQ, che segue la luce della stanza, di giorno. | Professionale1 | Professionale1 | [Perché](../settings/settings-explained.md#modalità-immagine) · [RTINGS](https://www.rtings.com/tv/reviews/panasonic/z95a-oled/settings) |
-| **Sensore ambientale** (Ambient Sensor) | Off | Off | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · questa guida |
+| **Sensore ambientale** (Ambient Sensor) | Off | Off | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · Home Cinema |
 
 ### 2. Suoni e schermo › Impostazioni immagine › Luminosità
 
@@ -115,7 +115,7 @@ Avvia prima un film HDR: la TV tiene valori separati per l'HDR e ne cambia alcun
 |---|---|---|---|
 | **Picco di luminanza** (Peak Luminance) | Lascia il valore della modalità | Lascia il valore della modalità | [Perché](../settings/settings-explained.md#tone-mapping-hdr) · [RTINGS](https://www.rtings.com/tv/reviews/panasonic/z95a-oled/settings) |
 | **Impostazioni HDR › Tipo EOTF** (HDR Settings › EOTF Type) | Auto | Auto | [Perché](../settings/settings-explained.md#tone-mapping-hdr) · [Panasonic eHELP](https://help.na.panasonic.com/wp-content/uploads/2024/08/eHELP_US_EN-Z95_Z85_W95-series.pdf) |
-| **Impostazioni HDR › Mappatura toni HDR** (HDR Settings › HDR Tonemap)<br>Dinamico segue l'immagine scena per scena: spesso è più luminoso, ma modifica il film. | Lascia il valore della modalità | Dinamico se il film sembra troppo scuro | [Perché](../settings/settings-explained.md#tone-mapping-hdr) · questa guida |
+| **Impostazioni HDR › Mappatura toni HDR** (HDR Settings › HDR Tonemap)<br>Dinamico segue l'immagine scena per scena: spesso è più luminoso, ma modifica il film. | Lascia il valore della modalità | Dinamico se il film sembra troppo scuro | [Perché](../settings/settings-explained.md#tone-mapping-hdr) · Home Cinema |
 
 ### 4. Suoni e schermo › Impostazioni immagine › Colore
 
@@ -128,13 +128,13 @@ Avvia prima un film HDR: la TV tiene valori separati per l'HDR e ne cambia alcun
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Intelligent Frame Creation** | Off | Off | [Perché](../settings/settings-explained.md#motion-smoothing-fluidità-artificiale) · questa guida |
+| **Intelligent Frame Creation** | Off | Off | [Perché](../settings/settings-explained.md#motion-smoothing) · Home Cinema |
 
 ### 6. Suoni e schermo › Impostazioni immagine › Impostazioni HDMI
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Impostazione auto HDMI** (HDMI Auto Setting)<br>Modalità3 serve a console e PC a 120 Hz o più. Se un vecchio apparecchio non mostra l'immagine, scegli Modalità1 per quella porta. | Modalità2 per la porta del lettore | Modalità2 per la porta del lettore | [Perché](../settings/settings-explained.md#formato-hdmi-avanzato) · [Panasonic eHELP](https://help.na.panasonic.com/wp-content/uploads/2024/08/eHELP_US_EN-Z95_Z85_W95-series.pdf) |
+| **Impostazione auto HDMI** (HDMI Auto Setting)<br>Modalità3 serve a console e PC a 120 Hz o più. Se un vecchio lettore non mostra l'immagine, scegli Modalità1 per quella porta. | Modalità2 per la porta del lettore | Modalità2 per la porta del lettore | [Perché](../settings/settings-explained.md#formato-hdmi-avanzato) · [Panasonic eHELP](https://help.na.panasonic.com/wp-content/uploads/2024/08/eHELP_US_EN-Z95_Z85_W95-series.pdf) |
 
 </div>
 
@@ -142,7 +142,7 @@ Avvia prima un film HDR: la TV tiene valori separati per l'HDR e ne cambia alcun
 
 - **Usa gli stessi valori ovunque.** In Opzioni cerca la voce che sincronizza le impostazioni immagine di tutti gli ingressi: nel menu inglese si chiama *All Inputs Picture Settings Sync*. Il nome italiano non è confermato. ❓
 - **Valori americani, TV europea.** RTINGS ha provato la versione americana. Pensiamo che i valori valgano anche per quella europea. Controlla livello del nero e nitidezza con le [immagini di prova](../wiki/08-calibration.md#immagini-di-prova-per-nero-e-nitidezza).
-- **Dialoghi difficili da capire?** Prova *Enfasi dei dialoghi* nelle impostazioni audio ([approfondisci](../wiki/06-audio.md#perché-i-dialoghi-si-capiscono-male)).
+- **Dialoghi difficili da capire?** Prova *Enfasi dei dialoghi* nelle impostazioni audio ([approfondisci](../wiki/06-audio.md#dialoghi-poco-chiari)).
 
 ## Questa TV
 
@@ -161,6 +161,6 @@ Avvia prima un film HDR: la TV tiene valori separati per l'HDR e ne cambia alcun
 
 - ❓ dopo un nome: non abbiamo confermato che su questa TV l'impostazione si chiami così o si trovi qui.
 - Tra parentesi trovi il nome inglese, utile se i menu della TV sono in inglese.
-- *Perché e fonte* dice da dove viene il **valore**. "Questa guida" indica una regola generale, spiegata nel link *Perché*, non una misura di questa TV.
-- I numeri del bilanciamento del bianco non ci sono mai: due TV dello stesso modello ne richiedono di diversi ([perché](../wiki/03-color.md#perché-due-tv-identiche-in-filmmaker-mode-non-sono-uguali)).
+- *Perché e fonte* dice da dove viene il **valore**. "Home Cinema" indica una regola generale, spiegata nel link *Perché*, non una misura di questa TV.
+- I numeri del bilanciamento del bianco non ci sono mai: due TV dello stesso modello ne richiedono di diversi ([perché](../wiki/03-color.md#differenze-fra-tv-identiche)).
 - Sulla tua TV è diverso? [Scrivici](../CONTRIBUTING.md#aggiungere-o-correggere-una-tv).

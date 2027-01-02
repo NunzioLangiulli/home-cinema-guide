@@ -11,8 +11,8 @@ L'obiettivo di questo progetto è dare informazioni **accurate e verificabili**.
 
 ## 2. Usa le etichette
 
-✅ verificato · 🎬 riportato · ⚠️ semplificato · ❌ errato · ❓ non verificato · 💬 opinione · ⏳ in attesa ([significato](README.md#come-leggere-le-etichette-di-affidabilità)).
-Quando correggi un'affermazione fatta in un video, **non cancellarla**: lasciala con ❌ e scrivi accanto la versione corretta. Il confronto è parte di ciò che rende utile la guida.
+✅ verificato · 🎬 riportato · ⚠️ semplificato · ❌ errato · ❓ non verificato · 💬 opinione · ⏳ in attesa ([significato](README.md#etichette-di-affidabilità)).
+Quando correggi un'affermazione fatta in un video, **non cancellarla**: lasciala con l'etichetta ❌ e scrivi accanto la versione corretta. Il confronto è parte di ciò che rende utile il sito.
 
 ## 3. Tieni separati i fatti e i gusti
 
@@ -42,8 +42,8 @@ Ogni TV ha un piccolo file in [`tvs/data/`](https://github.com/NunzioLangiulli/h
 | `path`, `name` | Schermate dei menu e nomi delle impostazioni, scritti come sulla TV |
 | `dark`, `bright` | Il valore per una stanza buia e per una luminosa |
 | `menu` | Da dove viene il **nome**: vedi sotto |
-| `source` | Da dove viene il **valore**: una chiave di `sources`, oppure `guide` per una regola generale di questa guida |
-| `why` | Il titolo della sezione di *Le impostazioni spiegate* che dà il motivo |
+| `source` | Da dove viene il **valore**: una chiave di `sources`, oppure `guide` per una regola generale di Home Cinema |
+| `why` | Il titolo della sezione di *Impostazioni TV* che dà il motivo |
 
 **Due lingue.** Ogni testo può essere una stringa sola, se è uguale nelle due lingue, oppure una coppia: `{"en": "Sharpness", "it": "Nitidezza"}`. `menu` funziona allo stesso modo, perché a volte abbiamo il manuale inglese e non quello italiano: `{"en": "official", "it": "unconfirmed"}`.
 
@@ -64,7 +64,7 @@ Se modifichi la ricerca, in `assets/javascripts/tv.js`, esegui anche `node tools
 
 ## Le pagine in italiano
 
-La guida è in inglese e in italiano. La pagina inglese è l'originale. La versione italiana ha lo stesso percorso dentro `it/`, con gli stessi titoli, tabelle, immagini ed etichette, nello stesso ordine.
+Il sito è in inglese e in italiano. La pagina inglese è l'originale. La versione italiana ha lo stesso percorso dentro `it/`, con gli stessi titoli, tabelle, immagini ed etichette, nello stesso ordine.
 
 - **Modificale tutte e due.** Se non te la senti di scrivere in italiano, modifica la pagina inglese e dillo nella pull request: qualcuno la tradurrà.
 - `python tools/translations.py` confronta le due versioni ed elenca ciò che manca o è diverso.
@@ -87,6 +87,8 @@ Anche le immagini in `assets/patterns/` sono nostre. `python tools/build_pattern
 
 I filmati in `assets/test-pack/` li crea `python tools/build_test_pack.py --make`, che richiede numpy, ffmpeg, [dovi_tool](https://github.com/quietvoid/dovi_tool) e, per il DTS-HD, [dcaxll](https://github.com/tinof/NuvioTV-Fork). Aggiungi una parte del nome, per esempio `hlg`, per creare solo quel filmato. `--zip` li raccoglie in uno ZIP; lo fa da solo il sito, quindi lo ZIP non è nel repository. Poi esegui `python tools/test_build_test_pack.py` con ffmpeg installato: senza, i controlli su formati e ritmo vengono saltati.
 
+Le scritte sullo schermo sono in `tools/test_pack_texts.py`, solo in inglese. Le spiegazioni sono in `wiki/tests/`, una pagina per cartella, con una voce per ogni filmato. Il codice QR di ogni filmato, disegnato da `tools/qr.py`, apre `t/index.html`, che manda il telefono a quella voce. Per questo il numero di un filmato non cambia mai, e un filmato nuovo va in fondo alla sua cartella. `python tools/build_test_stills.py` ricava le immagini di quelle pagine dai filmati finiti.
+
 `tv/index.html` le mostra nel browser di una TV. Le TV tengono browser vecchi per anni, quindi la pagina usa solo quello che un browser del 2018 conosce; `node tools/test_tv_page.mjs` lo controlla. Il resto del sito ha una *Vista TV* per gli stessi browser, in `assets/javascripts/tvmode.js`; `viewer.js`, accanto, apre le immagini a schermo intero.
 
 ## Struttura
@@ -94,11 +96,12 @@ I filmati in `assets/test-pack/` li crea `python tools/build_test_pack.py --make
 ```
 README.md                 indice e principi
 QUICK-START.md            che cosa fare, in ordine
-settings/                 ogni impostazione spiegata, nomi per marca, lettori, domande per scegliere i passaggi
-wiki/                     concetti (una pagina per argomento)
+settings/                 ogni impostazione spiegata, TV o box, nomi per marca, box e lettori, la tua situazione
+wiki/                     concetti (una pagina per argomento); wiki/tests/ spiega i file di prova
 tvs/                      una pagina per TV, creata da tvs/data/
 sources/                  bibliografia, con una valutazione di ogni fonte
 tv/                       immagini di prova per il browser della TV
+t/                        dove arrivano i codici QR dei file di prova
 it/                       le stesse pagine in italiano
 assets/                   grafici, immagini e filmati di prova, stili e script del sito
 overrides/                una piccola modifica al modello del sito, per la Vista TV

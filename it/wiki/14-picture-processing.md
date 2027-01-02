@@ -1,6 +1,6 @@
-# L'elaborazione dell'immagine: super risoluzione, IA e movimento
+# Elaborazione dell'immagine
 
-> SR, AI-SR, AI-PQ e MEMC non sono formati. Sono cose che una TV o un box fa all'immagine dopo averla decodificata. Questa pagina spiega che cosa fa ognuna, quando aiuta e quando rovina. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#come-leggere-le-etichette-di-affidabilità).
+> SR, AI-SR, AI-PQ e MEMC non sono formati. Sono cose che una TV o un box fa all'immagine dopo averla decodificata. Questa pagina spiega che cosa fa ognuna, quando aiuta e quando rovina. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#etichette-di-affidabilità).
 
 ## Che cosa fare
 
@@ -13,12 +13,12 @@
 
 Due regole evitano molti guai:
 
-1. **Deve elaborare un solo apparecchio.** Se il box ingrandisce con l'IA e la TV aumenta la nitidezza, ottieni due strati di aloni. Scegli il migliore e spegni l'altro.
+1. **L'elaborazione la fa uno solo: la TV o il box.** Se il box ingrandisce con l'IA e la TV aumenta la nitidezza, ottieni due strati di aloni. Scegli il migliore e spegni l'altro.
 2. **La Filmmaker Mode spegne quasi tutto questo** sulla TV, ma non sul box. Guarda anche nel menu immagine del box.
 
-I valori consigliati sono in [Miglioramenti dell'immagine](../settings/settings-explained.md#miglioramenti-dellimmagine) e [Motion smoothing](../settings/settings-explained.md#motion-smoothing-fluidità-artificiale).
+I valori consigliati sono in [Miglioramenti dell'immagine](../settings/settings-explained.md#miglioramenti-dellimmagine) e [Motion smoothing](../settings/settings-explained.md#motion-smoothing).
 
-## Ogni schermo deve ingrandire
+## Upscaling
 
 Uno schermo 4K ha 8,3 milioni di pixel, un film in HD 2,1. Qualcosa deve riempire gli altri tre su quattro, qualunque impostazione tu scelga. Cambia il modo:
 
@@ -44,7 +44,7 @@ Uno schermo 4K ha 8,3 milioni di pixel, un film in HD 2,1. Qualcosa deve riempir
 | Streaming morbidi a 720p | Volti lontani, capelli, erba: trame inventate |
 | | Immagini già nitide |
 
-**Prova tu:** i nostri [file del dettaglio](16-test-files.md#file-dellelaborazione) mostrano lo stesso disegno a 540p, 720p, 1080p e 2160p. Con l'AI-SR acceso, confronta quelli piccoli con quello a 2160p, che è la verità.
+**Prova tu:** i nostri [file del dettaglio](tests/5-processing.md) mostrano lo stesso disegno a 540p, 720p, 1080p e 2160p. Con l'AI-SR acceso, confronta quelli piccoli con quello a 2160p, che è la verità.
 
 ## AI-PQ
 
@@ -60,11 +60,11 @@ Uno schermo 4K ha 8,3 milioni di pixel, un film in HD 2,1. Qualcosa deve riempir
 
 Con il Dolby Vision può essere già spento. ✅ Un'analisi di una Hisense U75 ha trovato nel registro di sistema che in Dolby Vision l'immagine con IA è bloccata su spento ([CleanYourTV](https://github.com/Gathin23/cleanyourtv/blob/main/examples/hisense-u75-hengshan/README.md)). È un solo modello; altri possono comportarsi diversamente.
 
-**Prova tu:** nel nostro file *constant-center* il centro non cambia mai e cambia solo il contorno: notte, cielo, erba, neve. Se cambia il centro, sono al lavoro l'AI-PQ o il contrasto dinamico.
+**Prova tu:** nel nostro file [0.8](tests/0-start-here.md#t0-8) il centro non cambia mai e cambia solo il contorno: notte, cielo, erba, neve. Se cambia il centro, sono al lavoro l'AI-PQ o il contrasto dinamico.
 
 💬 Per i film lo teniamo spento. Quel lavoro l'ha già fatto il colorist, scena per scena, sapendo a che cosa serviva ogni scena.
 
-## MEMC: il motion smoothing
+## MEMC (motion smoothing)
 
 **In breve:** è il nome tecnico di quello che le TV vendono come *TruMotion*, *Motionflow* o *Auto Motion Plus*. Sta per *motion estimation, motion compensation*, cioè stima e compensazione del movimento.
 
@@ -83,22 +83,22 @@ Da 24 immagini al secondo ne ottieni 60 o 120, e quasi tutte non sono mai esisti
 | Meno stutter sugli schermi veloci come gli OLED | Aloni e strappi intorno a ciò che si muove |
 | Meno scie sugli LCD | Ritardo: inadatto ai videogiochi |
 
-**Prova tu:** nei nostri [file del movimento](16-test-files.md#file-del-movimento) un'immagine scorre dietro una staccionata. I bordi rotti intorno ai pali sono il segno del MEMC. Se il file a 24 scorre fluido come quello a 60, è acceso. La panoramica lenta *pan-24* lo mostra ancora meglio: deve avanzare a piccoli passi, tutti uguali.
+**Prova tu:** nei nostri [file del movimento](tests/4-motion.md) un'immagine scorre dietro una staccionata. I bordi rotti intorno ai pali sono il segno del MEMC. Se il file a 24 scorre fluido come quello a 60, è acceso. La panoramica lenta di [0.6a](tests/0-start-here.md#t0-6a) lo mostra ancora meglio: deve avanzare a piccoli passi, tutti uguali.
 
 Perché i film stanno bene a 24 è spiegato in [Fotogrammi e movimento](02-frame-rate-and-motion.md#interpolazione-ed-effetto-telenovela).
 
-## Altri nomi che puoi trovare
+## Altri nomi nei menu
 
 | Nome | Che cos'è | Per i film |
 |---|---|---|
-| **Riduzione del rumore (NR, DNR, MPEG NR)** | Sfoca quello che scambia per rumore | Spenta: toglie grana e dettaglio. [Controllala](16-test-files.md#file-delle-impostazioni) con *noise-reduction-24* |
+| **Riduzione del rumore (NR, DNR, MPEG NR)** | Sfoca quello che scambia per rumore | Spenta: toglie grana e dettaglio. [Controllala](tests/0-start-here.md#t0-7) con la prova 0.7 |
 | **De-contour, smooth gradation** | Nasconde le strisce nei cieli | Spenta, o al minimo |
 | **Da SDR a HDR, HDR enhancer, AI-HDR** | Stira il video normale per farlo sembrare HDR | Spenta |
 | **Contrasto locale, tone mapping dinamico** | Cambia la luminosità zona per zona o scena per scena | Vedi [Tone mapping HDR](../settings/settings-explained.md#tone-mapping-hdr) |
 | **MJC, FRC** | Altri nomi del MEMC | Spento |
-| **Black frame insertion (BFI)** | Oscura lo schermo tra un'immagine e l'altra | Spento: l'immagine diventa scura, e [i bordi si sdoppiano](02-frame-rate-and-motion.md#i-metodi-uno-per-uno) |
+| **Black frame insertion (BFI)** | Oscura lo schermo tra un'immagine e l'altra | Spento: l'immagine diventa scura, e [i bordi si sdoppiano](02-frame-rate-and-motion.md#i-metodi) |
 
-Su un box, imposta l'uscita in modo che *non* trasformi tutto in HDR o Dolby Vision. I film in SDR devono uscire dal box in SDR ([perché](../settings/settings-explained.md#adattare-fotogrammi-e-intervallo-dinamico)).
+Su un box, imposta l'uscita in modo che *non* trasformi tutto in HDR o Dolby Vision. I film in SDR devono uscire dal box in SDR ([perché](../settings/settings-explained.md#adattamento-di-frequenza-e-intervallo-dinamico)).
 
 <details markdown="1">
 <summary>Per esperti: come provare bene una funzione di elaborazione</summary>

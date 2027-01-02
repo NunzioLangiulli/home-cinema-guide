@@ -1,7 +1,7 @@
 # Site build for GitHub Pages.
 # The Markdown files live at the repository root so they read well on GitHub;
 # the build copies them into site_src/ (see .github/workflows/pages.yml).
-site_name: Home Cinema Guide
+site_name: Home Cinema
 site_description: TV picture and sound settings for watching films at home, with every claim sourced.
 site_url: https://nunziolangiulli.github.io/home-cinema-guide/
 repo_url: https://github.com/NunzioLangiulli/home-cinema-guide
@@ -46,19 +46,23 @@ theme:
   favicon: assets/favicon.svg
 
 extra_css:
-  - assets/stylesheets/extra.css?v=6  # bump v= when the stylesheet changes (browser cache)
+  - assets/stylesheets/extra.css?v=7  # bump v= when the stylesheet changes (browser cache)
 
 extra_javascript:
-  - assets/javascripts/tv.js?v=3  # bump v= when a script changes
+  - assets/javascripts/tv.js?v=4  # bump v= when a script changes
   - assets/javascripts/charts.js?v=2
+  - assets/javascripts/planner.js?v=1
   - assets/javascripts/language.js?v=1
   - assets/javascripts/viewer.js?v=1  # pictures full size; tvmode.js needs it
-  - assets/javascripts/tvmode.js?v=1
+  - assets/javascripts/tvmode.js?v=2
 
 extra:
   alternate:  # the language menu; the Italian site is built by mkdocs.it.yml into it/
     - {name: English, link: ./, lang: en}
     - {name: Italiano, link: ./it/, lang: it}
+
+hooks:
+  - tools/site_icons.py  # icons on the site; the Markdown files stay plain
 
 plugins:
   - search
@@ -84,31 +88,45 @@ validation:
 
 nav:
   - Home: README.md
-  - Find your TV: tvs/README.md
-  - Quick start (any TV): QUICK-START.md
-  - Which steps apply to you: settings/decision-tree.md
+  - Start here:
+      - Find your TV: tvs/README.md
+      - Quick start: QUICK-START.md
+      - Your setup: settings/decision-tree.md
+      - TV or box: settings/tv-or-box.md
   - Settings:
-      - Settings explained: settings/settings-explained.md
-      - Names by brand: settings/names-by-brand.md
-      - Players and streaming boxes: settings/players.md
-  - Wiki:
-      - Glossary: wiki/00-glossary.md
-      - The image pipeline: wiki/01-image-pipeline.md
+      - TV settings: settings/settings-explained.md
+      - Menu names by brand: settings/names-by-brand.md
+      - Streaming boxes and players: settings/players.md
+      - Privacy and ACR: wiki/07-privacy-acr.md
+  - Video:
+      - Film quality and resolution: wiki/01-image-pipeline.md
       - Frame rate and motion: wiki/02-frame-rate-and-motion.md
       - Color: wiki/03-color.md
       - HDR: wiki/04-hdr.md
+      - HDR formats: wiki/12-hdr-formats.md
       - Aspect ratios: wiki/05-aspect-ratios.md
-      - Audio: wiki/06-audio.md
-      - Privacy and ACR: wiki/07-privacy-acr.md
-      - Calibration: wiki/08-calibration.md
-      - TV panels: wiki/09-tv-panels.md
-      - Room and distance: wiki/10-room-and-distance.md
-      - Popular claims, checked: wiki/11-popular-claims.md
-      - HDR formats, one by one: wiki/12-hdr-formats.md
-      - Video codecs, one by one: wiki/13-video-codecs.md
       - Picture processing: wiki/14-picture-processing.md
-      - Audio formats, one by one: wiki/15-audio-formats.md
+      - Video codecs: wiki/13-video-codecs.md
+      - TV panels: wiki/09-tv-panels.md
+  - Audio and room:
+      - Audio basics: wiki/06-audio.md
+      - Speaker layouts: wiki/17-speaker-layouts.md
+      - Audio formats: wiki/15-audio-formats.md
+      - Room and distance: wiki/10-room-and-distance.md
+  - Calibration and tests:
+      - Calibration: wiki/08-calibration.md
       - Test files: wiki/16-test-files.md
-  - Sources:
+      - 0 · Settings in ten steps: wiki/tests/0-start-here.md
+      - 1 · Black, white and sharpness: wiki/tests/1-basics.md
+      - 2 · HDR tests: wiki/tests/2-hdr.md
+      - 3 · Codec tests: wiki/tests/3-codecs.md
+      - 4 · Motion tests: wiki/tests/4-motion.md
+      - 5 · Processing tests: wiki/tests/5-processing.md
+      - 6 · Sound tests: wiki/tests/6-sound.md
+      - Copying and playing the files: wiki/tests/get-the-files.md
+      - Atmos and other clips: wiki/tests/other-clips.md
+  - Reference:
+      - Popular claims: wiki/11-popular-claims.md
+      - Glossary: wiki/00-glossary.md
       - Bibliography: sources/bibliography.md
-  - Contributing: CONTRIBUTING.md
+      - Contributing: CONTRIBUTING.md

@@ -1,4 +1,4 @@
-# Nomi delle impostazioni per marca
+# Nomi dei menu per marca
 
 > Ogni marca chiama la stessa funzione con un nome diverso. Trova la tua marca, poi la funzione che cerchi: accanto hai il nome nei menu in italiano e in quelli in inglese, e il valore da scegliere per un film.
 
@@ -13,9 +13,9 @@
 - I nomi vengono dai manuali dei produttori, elencati sotto ogni tabella con modelli e anni. Un manuale copre un'intera gamma: sulla tua TV una voce può mancare, e i menu cambiano ogni anno.
 - *(prova)* dopo un nome: l'abbiamo letto in una prova pubblicata della TV, non nel manuale.
 - ❓ Non abbiamo trovato il nome in nessun documento ufficiale.
-- I valori sono le regole generali di questa guida, le stesse di [Le impostazioni spiegate](settings-explained.md#che-cosa-fare), se la riga non dice altro. "Buio" vuol dire luci spente o quasi. "Luce" vuol dire luce del giorno o lampade accese.
+- I valori sono le regole generali di Home Cinema, le stesse di [Impostazioni TV](settings-explained.md#che-cosa-fare), se la riga non dice altro. "Buio" vuol dire luci spente o quasi. "Luce" vuol dire luce del giorno o lampade accese.
 
-Sulla tua TV un nome è diverso? [Scrivici](../CONTRIBUTING.md#aggiungere-o-correggere-una-tv), con il numero di modello e una foto del menu. È il contributo più utile che puoi dare a questa guida.
+Sulla tua TV un nome è diverso? [Scrivici](../CONTRIBUTING.md#aggiungere-o-correggere-una-tv), con il numero di modello e una foto del menu. È il contributo più utile che puoi dare a Home Cinema.
 
 ## Impostazioni dell'immagine
 
@@ -24,11 +24,11 @@ Sulla tua TV un nome è diverso? [Scrivici](../CONTRIBUTING.md#aggiungere-o-corr
 | Che cosa fa | Menu in italiano | Menu in inglese | Che cosa scegliere |
 |---|---|---|---|
 | [Modalità immagine](settings-explained.md#modalità-immagine) | Modalità | Select Mode | FILMMAKER MODE, oppure Esperto (ambiente scuro, notte) |
-| [Motion smoothing](settings-explained.md#motion-smoothing-fluidità-artificiale) | TruMotion | TruMotion | Disattiva |
-| [24p regolare](settings-explained.md#adattare-fotogrammi-e-intervallo-dinamico) | Real Cinema | Real Cinema | Attiva |
-| [Dimensione dell'immagine](settings-explained.md#overscan-e-formato) | Rapporto d'aspetto › Adatta allo schermo | Aspect Ratio › Just Scan | Attiva |
-| [Risparmio energetico, sensore di luce](settings-explained.md#risparmio-energetico-e-sensore-di-luce) | Passaggio Risparmio Energetico | Energy Saving Step | Disattiva |
-| [Luce del pannello](settings-explained.md#luminosità-del-pannello) | Luminosità Pixel OLED; sugli LCD, Luminosità Pannello | OLED Pixel Brightness; sugli LCD, Panel Brightness | Buio: bassa. Luce: più alta. HDR: massimo |
+| [Motion smoothing](settings-explained.md#motion-smoothing) | TruMotion | TruMotion | Disattiva |
+| [24p regolare](settings-explained.md#adattamento-di-frequenza-e-intervallo-dinamico) | Real Cinema | Real Cinema | Attiva |
+| [Overscan e formato](settings-explained.md#overscan-e-formato) | Rapporto d'aspetto › Adatta allo schermo | Aspect Ratio › Just Scan | Attiva |
+| [Risparmio energetico e sensore di luce](settings-explained.md#risparmio-energetico-e-sensore-di-luce) | Passaggio Risparmio Energetico | Energy Saving Step | Disattiva |
+| [Luminosità del pannello](settings-explained.md#luminosità-del-pannello) | Luminosità Pixel OLED; sugli LCD, Luminosità Pannello | OLED Pixel Brightness; sugli LCD, Panel Brightness | Buio: bassa. Luce: più alta. HDR: massimo |
 | [Livello del nero](settings-explained.md#luminosità-livello-del-nero) | Livello del nero | Black Level | 50, controllato con un'immagine di prova |
 | [Livello del nero HDMI](settings-explained.md#livello-del-nero-hdmi-range) | Gamma Video | Video Range | Auto |
 | [Nitidezza](settings-explained.md#nitidezza) | Regola Nitidezza | Adjust Sharpness | 0 |
@@ -53,11 +53,11 @@ Fonte: guide utente LG per webOS 24 e 25, cioè per le TV del 2024 e del 2025: [
 | Che cosa fa | Menu in italiano | Menu in inglese | Che cosa scegliere |
 |---|---|---|---|
 | [Modalità immagine](settings-explained.md#modalità-immagine) | Modalità immagine | Picture Mode | FILMMAKER MODE, oppure Film (Movie) |
-| [Motion smoothing](settings-explained.md#motion-smoothing-fluidità-artificiale) | Impostazioni nitidezza schermo | Picture Clarity Settings | Disattiva |
-| [24p regolare](settings-explained.md#adattare-fotogrammi-e-intervallo-dinamico) | Niente da regolare per il 24p. *Modalità Film* serve solo per i canali TV e il 1080i | Niente da regolare. *Film Mode* serve solo per i canali TV e il 1080i | Lascia com'è |
-| [Dimensione dell'immagine](settings-explained.md#overscan-e-formato) | Impostazioni dimensione immagine | Picture Size Settings | 16:9 standard |
-| [Risparmio energetico, sensore di luce](settings-explained.md#risparmio-energetico-e-sensore-di-luce) | Ottimizzazione della luminosità, Illuminazione moto, Soluzione per il risparmio energetico, Immagine adattiva | Brightness Optimisation, Motion Lighting, Energy Saving Solution, Adaptive Picture | Disattivale tutte e quattro |
-| [Luce del pannello](settings-explained.md#luminosità-del-pannello) | Luminosità | Brightness | Buio: bassa. Luce: più alta. HDR: massimo |
+| [Motion smoothing](settings-explained.md#motion-smoothing) | Impostazioni nitidezza schermo | Picture Clarity Settings | Disattiva |
+| [24p regolare](settings-explained.md#adattamento-di-frequenza-e-intervallo-dinamico) | Niente da regolare per il 24p. *Modalità Film* serve solo per i canali TV e il 1080i | Niente da regolare. *Film Mode* serve solo per i canali TV e il 1080i | Lascia com'è |
+| [Overscan e formato](settings-explained.md#overscan-e-formato) | Impostazioni dimensione immagine | Picture Size Settings | 16:9 standard |
+| [Risparmio energetico e sensore di luce](settings-explained.md#risparmio-energetico-e-sensore-di-luce) | Ottimizzazione della luminosità, Illuminazione moto, Soluzione per il risparmio energetico, Immagine adattiva | Brightness Optimisation, Motion Lighting, Energy Saving Solution, Adaptive Picture | Disattivale tutte e quattro |
+| [Luminosità del pannello](settings-explained.md#luminosità-del-pannello) | Luminosità | Brightness | Buio: bassa. Luce: più alta. HDR: massimo |
 | [Livello del nero](settings-explained.md#luminosità-livello-del-nero) | Dettagli ombre | Shadow Detail | 0, controllato con un'immagine di prova |
 | [Livello del nero HDMI](settings-explained.md#livello-del-nero-hdmi-range) | Livello di nero HDMI | HDMI Black Level | Auto |
 | [Nitidezza](settings-explained.md#nitidezza) | Nitidezza | Sharpness | 0; 5 su alcuni modelli del 2024 *(prova)* |
@@ -79,11 +79,11 @@ Fonte: e-manual Samsung di agosto 2025 per le TV del 2024 e del 2025 (S95D, S90D
 | Che cosa fa | Menu in italiano | Menu in inglese | Che cosa scegliere |
 |---|---|---|---|
 | [Modalità immagine](settings-explained.md#modalità-immagine) | Modalità Immagine | Picture mode | Professional *(prova)* |
-| [Motion smoothing](settings-explained.md#motion-smoothing-fluidità-artificiale) | Motionflow | Motionflow | Disattiva, oppure Personale (Custom) con tutti i cursori al minimo |
-| [24p regolare](settings-explained.md#adattare-fotogrammi-e-intervallo-dinamico) | Modalità Film | Film mode; CineMotion in America | Alto |
-| [Dimensione dell'immagine](settings-explained.md#overscan-e-formato) | Formato Immagine; Area Schermo | Wide mode; Display area | Immagine intera, senza tagli |
-| [Risparmio energetico, sensore di luce](settings-explained.md#risparmio-energetico-e-sensore-di-luce) | Risparmio Energia; Sens. Luce Amb., oppure Regolazione automatica in base alla luce ambientale | Power saving; Light sensor, oppure Auto adjust according to ambient light | Disattiva |
-| [Luce del pannello](settings-explained.md#luminosità-del-pannello) | Luminosità | Brightness | Buio: bassa. Luce: più alta. HDR: massimo |
+| [Motion smoothing](settings-explained.md#motion-smoothing) | Motionflow | Motionflow | Disattiva, oppure Personale (Custom) con tutti i cursori al minimo |
+| [24p regolare](settings-explained.md#adattamento-di-frequenza-e-intervallo-dinamico) | Modalità Film | Film mode; CineMotion in America | Alto |
+| [Overscan e formato](settings-explained.md#overscan-e-formato) | Formato Immagine; Area Schermo | Wide mode; Display area | Immagine intera, senza tagli |
+| [Risparmio energetico e sensore di luce](settings-explained.md#risparmio-energetico-e-sensore-di-luce) | Risparmio Energia; Sens. Luce Amb., oppure Regolazione automatica in base alla luce ambientale | Power saving; Light sensor, oppure Auto adjust according to ambient light | Disattiva |
+| [Luminosità del pannello](settings-explained.md#luminosità-del-pannello) | Luminosità | Brightness | Buio: bassa. Luce: più alta. HDR: massimo |
 | [Livello del nero](settings-explained.md#luminosità-livello-del-nero) | Intensità del nero | Black level | 50, controllato con un'immagine di prova |
 | [Livello del nero HDMI](settings-explained.md#livello-del-nero-hdmi-range) | Gamma video HDMI | HDMI video range | Auto |
 | [Nitidezza](settings-explained.md#nitidezza) | Nitidezza | Sharpness | 50; 60 sulla BRAVIA 7 e sulla A95L *(prova)* |
@@ -105,11 +105,11 @@ Fonte: guide Sony per le Google TV, in inglese e in italiano: [BRAVIA 3 II, 2026
 | Che cosa fa | Menu in italiano | Menu in inglese | Che cosa scegliere |
 |---|---|---|---|
 | [Modalità immagine](settings-explained.md#modalità-immagine) | Modalità immagine | Picture Mode | FILMMAKER MODE, True Cinema o Professionale1 (Professional1) |
-| [Motion smoothing](settings-explained.md#motion-smoothing-fluidità-artificiale) | Intelligent Frame Creation | Intelligent Frame Creation | Off |
-| [24p regolare](settings-explained.md#adattare-fotogrammi-e-intervallo-dinamico) | IFC accurata | Accurate IFC | On. Secondo RTINGS conta solo con le sorgenti a 60 Hz |
-| [Dimensione dell'immagine](settings-explained.md#overscan-e-formato) | Overscan 16:9 | 16:9 Overscan | Off |
-| [Risparmio energetico, sensore di luce](settings-explained.md#risparmio-energetico-e-sensore-di-luce) | Sensore ambientale; Risparmio energia | Ambient Sensor; Power saving ❓ | Off |
-| [Luce del pannello](settings-explained.md#luminosità-del-pannello) | Livello di illuminazione | Luminance Level | Buio: basso. Luce: più alto |
+| [Motion smoothing](settings-explained.md#motion-smoothing) | Intelligent Frame Creation | Intelligent Frame Creation | Off |
+| [24p regolare](settings-explained.md#adattamento-di-frequenza-e-intervallo-dinamico) | IFC accurata | Accurate IFC | On. Secondo RTINGS conta solo con le sorgenti a 60 Hz |
+| [Overscan e formato](settings-explained.md#overscan-e-formato) | Overscan 16:9 | 16:9 Overscan | Off |
+| [Risparmio energetico e sensore di luce](settings-explained.md#risparmio-energetico-e-sensore-di-luce) | Sensore ambientale; Risparmio energia | Ambient Sensor; Power saving ❓ | Off |
+| [Luminosità del pannello](settings-explained.md#luminosità-del-pannello) | Livello di illuminazione | Luminance Level | Buio: basso. Luce: più alto |
 | [Livello del nero](settings-explained.md#luminosità-livello-del-nero) | Livello del nero | Black Level | Il valore della modalità, controllato con un'immagine di prova |
 | [Livello del nero HDMI](settings-explained.md#livello-del-nero-hdmi-range) | Non è nel capitolo sull'immagine | Non è nel capitolo sull'immagine | – |
 | [Nitidezza](settings-explained.md#nitidezza) | Nitidezza | Sharpness | 0 |
@@ -129,11 +129,11 @@ Fonte: eHELP Panasonic per i modelli con Fire TV: [2025, americano](https://help
 | Che cosa fa | Menu in italiano | Menu in inglese | Che cosa scegliere |
 |---|---|---|---|
 | [Modalità immagine](settings-explained.md#modalità-immagine) | Stile immagine AI | AI Picture style | Filmmaker Mode |
-| [Motion smoothing](settings-explained.md#motion-smoothing-fluidità-artificiale) | Stili movimento | Motion styles | Off |
-| [24p regolare](settings-explained.md#adattare-fotogrammi-e-intervallo-dinamico) | Non è nel manuale | Non è nel manuale | – |
-| [Dimensione dell'immagine](settings-explained.md#overscan-e-formato) | Formato immagine | Picture format | Originale (Original). *Fit to screen* e *Fill screen* ingrandiscono l'immagine |
-| [Risparmio energetico, sensore di luce](settings-explained.md#risparmio-energetico-e-sensore-di-luce) | Ottimizzazione livello di illuminazione; Impostazioni Eco › Risparmio energetico | Light level optimisation; Eco settings › Energy saving | Off; non applicare il risparmio predefinito |
-| [Luce del pannello](settings-explained.md#luminosità-del-pannello) | Contrasto OLED | OLED contrast | Buio: basso. Luce: più alto. HDR: il valore della modalità |
+| [Motion smoothing](settings-explained.md#motion-smoothing) | Stili movimento | Motion styles | Off |
+| [24p regolare](settings-explained.md#adattamento-di-frequenza-e-intervallo-dinamico) | Non è nel manuale | Non è nel manuale | – |
+| [Overscan e formato](settings-explained.md#overscan-e-formato) | Formato immagine | Picture format | Originale (Original). *Fit to screen* e *Fill screen* ingrandiscono l'immagine |
+| [Risparmio energetico e sensore di luce](settings-explained.md#risparmio-energetico-e-sensore-di-luce) | Ottimizzazione livello di illuminazione; Impostazioni Eco › Risparmio energetico | Light level optimisation; Eco settings › Energy saving | Off; non applicare il risparmio predefinito |
+| [Luminosità del pannello](settings-explained.md#luminosità-del-pannello) | Contrasto OLED | OLED contrast | Buio: basso. Luce: più alto. HDR: il valore della modalità |
 | [Livello del nero](settings-explained.md#luminosità-livello-del-nero) | Livello del nero | Black level | 50, il riferimento indicato nel manuale |
 | [Livello del nero HDMI](settings-explained.md#livello-del-nero-hdmi-range) | Non è nel capitolo sull'immagine | Non è nel capitolo sull'immagine | – |
 | [Nitidezza](settings-explained.md#nitidezza) | Nitidezza › Ottimizzazione | Sharpness › Enhancement | 0. ❓ Non abbiamo trovato misure del valore neutro |
@@ -153,11 +153,11 @@ Fonte: manuale Philips per OLED810 e OLED820 (2025), in [inglese](https://tpvpxm
 | Che cosa fa | Menu in italiano | Menu in inglese | Che cosa scegliere |
 |---|---|---|---|
 | [Modalità immagine](settings-explained.md#modalità-immagine) | ❓ | Picture Mode | FILMMAKER MODE, oppure Movie |
-| [Motion smoothing](settings-explained.md#motion-smoothing-fluidità-artificiale) | ❓ | Motion Clarity | Off |
-| [24p regolare](settings-explained.md#adattare-fotogrammi-e-intervallo-dinamico) | ❓ | Non è nella guida | – |
-| [Dimensione dell'immagine](settings-explained.md#overscan-e-formato) | ❓ | Screen Settings › Overscan; Aspect Ratio | Off; 16:9 |
-| [Risparmio energetico, sensore di luce](settings-explained.md#risparmio-energetico-e-sensore-di-luce) | Protezione della salute degli occhi › ❓ | Eye Health Protection › Adaptive Brightness | Off |
-| [Luce del pannello](settings-explained.md#luminosità-del-pannello) | ❓ | Brightness | Buio: bassa. Luce: più alta. HDR: massimo |
+| [Motion smoothing](settings-explained.md#motion-smoothing) | ❓ | Motion Clarity | Off |
+| [24p regolare](settings-explained.md#adattamento-di-frequenza-e-intervallo-dinamico) | ❓ | Non è nella guida | – |
+| [Overscan e formato](settings-explained.md#overscan-e-formato) | ❓ | Screen Settings › Overscan; Aspect Ratio | Off; 16:9 |
+| [Risparmio energetico e sensore di luce](settings-explained.md#risparmio-energetico-e-sensore-di-luce) | Protezione della salute degli occhi › ❓ | Eye Health Protection › Adaptive Brightness | Off |
+| [Luminosità del pannello](settings-explained.md#luminosità-del-pannello) | ❓ | Brightness | Buio: bassa. Luce: più alta. HDR: massimo |
 | [Livello del nero](settings-explained.md#luminosità-livello-del-nero) | ❓ | Black Level | 50, controllato con un'immagine di prova |
 | [Livello del nero HDMI](settings-explained.md#livello-del-nero-hdmi-range) | ❓ | Non è nella guida | – |
 | [Nitidezza](settings-explained.md#nitidezza) | ❓ | Sharpness | 0 |
@@ -177,11 +177,11 @@ Fonte: la [guida TCL alle impostazioni di Google TV](https://support.tcl.com/en_
 | Che cosa fa | Menu in italiano | Menu in inglese | Che cosa scegliere |
 |---|---|---|---|
 | [Modalità immagine](settings-explained.md#modalità-immagine) | ❓ | Picture Mode | FILMMAKER, oppure Cinema |
-| [Motion smoothing](settings-explained.md#motion-smoothing-fluidità-artificiale) | ❓ | Ultra Smooth Motion | Off |
-| [24p regolare](settings-explained.md#adattare-fotogrammi-e-intervallo-dinamico) | ❓ | Non è nel manuale | – |
-| [Dimensione dell'immagine](settings-explained.md#overscan-e-formato) | ❓ | Overscan; Aspect Ratio | Off; Auto |
-| [Risparmio energetico, sensore di luce](settings-explained.md#risparmio-energetico-e-sensore-di-luce) | ❓ | Automatic Light Sensor | Off |
-| [Luce del pannello](settings-explained.md#luminosità-del-pannello) | ❓ | Backlight | Buio: bassa. Luce: più alta. HDR: massimo |
+| [Motion smoothing](settings-explained.md#motion-smoothing) | ❓ | Ultra Smooth Motion | Off |
+| [24p regolare](settings-explained.md#adattamento-di-frequenza-e-intervallo-dinamico) | ❓ | Non è nel manuale | – |
+| [Overscan e formato](settings-explained.md#overscan-e-formato) | ❓ | Overscan; Aspect Ratio | Off; Auto |
+| [Risparmio energetico e sensore di luce](settings-explained.md#risparmio-energetico-e-sensore-di-luce) | ❓ | Automatic Light Sensor | Off |
+| [Luminosità del pannello](settings-explained.md#luminosità-del-pannello) | ❓ | Backlight | Buio: bassa. Luce: più alta. HDR: massimo |
 | [Livello del nero](settings-explained.md#luminosità-livello-del-nero) | ❓ | Brightness | Il valore della modalità, controllato con un'immagine di prova |
 | [Livello del nero HDMI](settings-explained.md#livello-del-nero-hdmi-range) | ❓ | HDMI Dynamic Range | Auto |
 | [Nitidezza](settings-explained.md#nitidezza) | ❓ | Sharpness | 0 |
@@ -198,7 +198,7 @@ Fonte: [E-Manual Hisense per VIDAA U9](https://www.hisense.com.my/wp-content/upl
 
 ### Altre marche
 
-Non abbiamo controllato i menu di altre marche. Per una TV Xiaomi c'è [una pagina](../tvs/xiaomi-tv-s-mini-led-2025.md), con quasi tutti i nomi ancora da confermare ❓. Le funzioni sono le stesse: cercale in base a quello che fanno, con l'aiuto di [Le impostazioni spiegate](settings-explained.md). Di solito il manuale descrive il menu dell'immagine in un capitolo intitolato *Immagine* o *Impostazioni*.
+Non abbiamo controllato i menu di altre marche. Per una TV Xiaomi c'è [una pagina](../tvs/xiaomi-tv-s-mini-led-2025.md), con quasi tutti i nomi ancora da confermare ❓. Le funzioni sono le stesse: cercale in base a quello che fanno, con l'aiuto di [Impostazioni TV](settings-explained.md). Di solito il manuale descrive il menu dell'immagine in un capitolo intitolato *Immagine* o *Impostazioni*.
 
 ## Manuali ufficiali
 
@@ -235,7 +235,7 @@ L'*ACR* è la funzione che riconosce che cosa c'è sullo schermo e lo comunica. 
 | Vizio | All Settings › Privacy & Legal › **Viewing Data**. TV più vecchie: Admin & Privacy, oppure Reset & Admin | – | ❓ [Vizio](https://vizio.com/en/terms/privacy-policy/viewing-data-privacy-policy): letto solo nell'estratto di un motore di ricerca |
 | Apple TV (il box) | Settings › General › Privacy & Security › Tracking › **Allow Apps to Ask to Track**: Off | ❓ | ❓ [Apple](https://support.apple.com/guide/tv/adjust-privacy-settings-atvb66239fa1/tvos): letto solo nell'estratto di un motore di ricerca |
 
-⚠️ Su Samsung, Vizio e Roku uno studio del 2026 ha trovato ancora traffico di tracciamento dopo che gli utenti avevano negato il consenso ([dettagli](../wiki/07-privacy-acr.md#disattivarlo-funziona)).
+⚠️ Su Samsung, Vizio e Roku uno studio del 2026 ha trovato ancora traffico di tracciamento dopo che gli utenti avevano negato il consenso ([dettagli](../wiki/07-privacy-acr.md#effetto-della-disattivazione)).
 
 I percorsi cambiano con gli aggiornamenti. Se non trovi la voce, cerca nelle impostazioni "ACR", "Viewing information", "Live Plus", "Samba" o "Enhanced viewing". Le istruzioni più aggiornate, curate da volontari, sono su [CleanYourTV](https://cleanyour.tv/not-android).
 

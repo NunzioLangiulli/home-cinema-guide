@@ -28,47 +28,47 @@ In Filmmaker Mode quasi tutti questi valori sono già giusti. Scorri la lista un
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Contrasto OLED** (OLED contrast)<br>Nonostante il nome, è la regolazione della luce da cambiare con la stanza. Filmmaker Mode parte ben sopra i 100 nit di uno studio di cinema. | Abbassalo finché il bianco è comodo da guardare | Alzalo quanto serve alla stanza | [Perché](../settings/settings-explained.md#luminosità-del-pannello) · questa guida |
-| **Luminosità massima** (Peak light) | Lascia il valore della modalità | Lascia il valore della modalità | [Perché](../settings/settings-explained.md#luminosità-del-pannello) · questa guida |
-| **Ottimizzazione livello di luce ambiente** (Ambient light level optimisation) | Off | Off | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · questa guida |
-| **Livello video** (Video level) | Lascia il valore della modalità | Lascia il valore della modalità | [Perché](../settings/settings-explained.md#contrasto) · questa guida |
+| **Contrasto OLED** (OLED contrast)<br>Nonostante il nome, è la regolazione della luce da cambiare con la stanza. Filmmaker Mode parte ben sopra i 100 nit di uno studio di cinema. | Abbassalo finché il bianco è comodo da guardare | Alzalo quanto serve alla stanza | [Perché](../settings/settings-explained.md#luminosità-del-pannello) · Home Cinema |
+| **Luminosità massima** (Peak light) | Lascia il valore della modalità | Lascia il valore della modalità | [Perché](../settings/settings-explained.md#luminosità-del-pannello) · Home Cinema |
+| **Ottimizzazione livello di luce ambiente** (Ambient light level optimisation) | Off | Off | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · Home Cinema |
+| **Livello video** (Video level) | Lascia il valore della modalità | Lascia il valore della modalità | [Perché](../settings/settings-explained.md#contrasto) · Home Cinema |
 
 ### 3. Schermo e suono › Immagine › Contrasto › Dettagli scuri
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Ottimizzazione dettagli ambiente scuri** (Ambient dark detail optimisation)<br>Se è attiva, potresti non riuscire a cambiare Gamma. | Off | Off | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · questa guida |
-| **Gamma**<br>Il manuale non dice quale passo corrisponda a 2.2 o 2.4. Il valore di Filmmaker Mode è il miglior punto di partenza. | Lascia il valore della modalità | Un passo più chiaro se le scene scure si vedono male | [Perché](../settings/settings-explained.md#gamma) · questa guida |
+| **Ottimizzazione dettagli ambiente scuri** (Ambient dark detail optimisation)<br>Se è attiva, potresti non riuscire a cambiare Gamma. | Off | Off | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · Home Cinema |
+| **Gamma**<br>Il manuale non dice quale passo corrisponda a 2.2 o 2.4. Il valore di Filmmaker Mode è il miglior punto di partenza. | Lascia il valore della modalità | Un passo più chiaro se le scene scure si vedono male | [Perché](../settings/settings-explained.md#gamma) · Home Cinema |
 | **Livello del nero** (Black level)<br>50 è il valore di riferimento indicato da Philips. Cambialo solo con un'[immagine di prova](../wiki/08-calibration.md#immagini-di-prova-per-nero-e-nitidezza). | 50 | 50 | [Perché](../settings/settings-explained.md#luminosità-livello-del-nero) · [manuale utente Philips](https://tpvpxm.saas.contentserv.com/admin/rest/xcstream/stream/assets/HealthTech/TPV-TV/Consumer%20TV/OLED/800%20Series/2025_GTV_9972_U_EU_v8_250604_ENG_20250611_134406.pdf) |
 
 ### 4. Schermo e suono › Immagine › Contrasto › Miglioramento del contrasto
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Ottimizzatore di contrasto** (Contrast optimiser)<br>Secondo Philips fa sembrare HDR i film normali. Ma il film non è stato fatto così. | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
+| **Ottimizzatore di contrasto** (Contrast optimiser)<br>Secondo Philips fa sembrare HDR i film normali. Ma il film non è stato fatto così. | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
 
 ### 5. Schermo e suono › Immagine › Colore
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Saturazione** (Saturation) | Lascia il valore della modalità | Lascia il valore della modalità | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
-| **Ottimizzatore della gamma** (Gamut optimiser)<br>Le altre opzioni rendono i colori più vivaci di quelli del film. | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
-| **Controllo colore** (Colour control)<br>Cambialo solo se misuri lo schermo, per esempio con un'app per il telefono. Non copiare mai i numeri di un'altra TV: ogni pannello è diverso. | Non toccare | Non toccare | [Perché](../settings/settings-explained.md#temperatura-colore) · questa guida |
+| **Saturazione** (Saturation) | Lascia il valore della modalità | Lascia il valore della modalità | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
+| **Ottimizzatore della gamma** (Gamut optimiser)<br>Le altre opzioni rendono i colori più vivaci di quelli del film. | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
+| **Controllo colore** (Colour control)<br>Cambialo solo se misuri lo schermo, per esempio con un'app per il telefono. Non copiare mai i numeri di un'altra TV: ogni pannello è diverso. | Non toccare | Non toccare | [Perché](../settings/settings-explained.md#temperatura-colore) · Home Cinema |
 
 ### 6. Schermo e suono › Immagine › Colore › Temperatura del colore
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Ottimizzazione temperatura del colore dell'ambiente** (Ambient colour temperature optimisation) | Off | Off | [Perché](../settings/settings-explained.md#temperatura-colore) · questa guida |
-| **Punto bianco** (Whitepoint)<br>Se in Filmmaker Mode trovi un altro valore, lascia quello: è la modalità misurata da Expert Reviews. | Caldo | Caldo | [Perché](../settings/settings-explained.md#temperatura-colore) · questa guida |
-| **Allineamento punto bianco 2 / 20** (2 / 20 whitepoint alignment)<br>Cambialo solo se misuri lo schermo, per esempio con un'app per il telefono. Non copiare mai i numeri di un'altra TV: ogni pannello è diverso. | Non toccare | Non toccare | [Perché](../settings/settings-explained.md#temperatura-colore) · questa guida |
+| **Ottimizzazione temperatura del colore dell'ambiente** (Ambient colour temperature optimisation) | Off | Off | [Perché](../settings/settings-explained.md#temperatura-colore) · Home Cinema |
+| **Punto bianco** (Whitepoint)<br>Se in Filmmaker Mode trovi un altro valore, lascia quello: è la modalità misurata da Expert Reviews. | Caldo | Caldo | [Perché](../settings/settings-explained.md#temperatura-colore) · Home Cinema |
+| **Allineamento punto bianco 2 / 20** (2 / 20 whitepoint alignment)<br>Cambialo solo se misuri lo schermo, per esempio con un'app per il telefono. Non copiare mai i numeri di un'altra TV: ogni pannello è diverso. | Non toccare | Non toccare | [Perché](../settings/settings-explained.md#temperatura-colore) · Home Cinema |
 
 ### 7. Schermo e suono › Immagine › Nitidezza
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Ottimizzazione** (Enhancement)<br>Non abbiamo trovato una misura del valore neutro su questa TV ❓. Se a 0 l'immagine sembra sfocata, alzalo finché un'[immagine di prova](../wiki/08-calibration.md#immagini-di-prova-per-nero-e-nitidezza) è pulita, senza contorni aggiunti. | 0 | 0 | [Perché](../settings/settings-explained.md#nitidezza) · questa guida |
-| **Ottimizzazione della grafica** (Texture enhancement) | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
+| **Ottimizzazione** (Enhancement)<br>Non abbiamo trovato una misura del valore neutro su questa TV ❓. Se a 0 l'immagine sembra sfocata, alzalo finché un'[immagine di prova](../wiki/08-calibration.md#immagini-di-prova-per-nero-e-nitidezza) è pulita, senza contorni aggiunti. | 0 | 0 | [Perché](../settings/settings-explained.md#nitidezza) · Home Cinema |
+| **Ottimizzazione della grafica** (Texture enhancement) | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
 
 ### 8. Schermo e suono › Immagine › Rumore dell'immagine
 
@@ -81,13 +81,13 @@ In Filmmaker Mode quasi tutti questi valori sono già giusti. Scorri la lista un
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Stili movimento** (Motion styles)<br>Se ti disturbano i leggeri scatti dei film, prova Cinema o Film. Sulla OLED910 What Hi-Fi ha trovato Film già scelto in Filmmaker Mode e l'ha apprezzato. Tutti e due però inventano dei fotogrammi. | Off | Off | [Perché](../settings/settings-explained.md#motion-smoothing-fluidità-artificiale) · questa guida |
+| **Stili movimento** (Motion styles)<br>Se ti disturbano i leggeri scatti dei film, prova Cinema o Film. Sulla OLED910 What Hi-Fi ha trovato Film già scelto in Filmmaker Mode e l'ha apprezzato. Tutti e due però inventano dei fotogrammi. | Off | Off | [Perché](../settings/settings-explained.md#motion-smoothing) · Home Cinema |
 
 ### 10. Schermo e suono › Schermo
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Formato immagine** (Picture format)<br>Mostra l'immagine come arriva, bande nere comprese. | Originale | Originale | [Perché](../settings/settings-explained.md#overscan-e-formato) · questa guida |
+| **Formato immagine** (Picture format)<br>Mostra l'immagine come arriva, bande nere comprese. | Originale | Originale | [Perché](../settings/settings-explained.md#overscan-e-formato) · Home Cinema |
 
 ### 11. Impostazioni Eco
 
@@ -119,13 +119,13 @@ Avvia prima un film HDR: la TV ha stili immagine separati per l'HDR. La OLED810 
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Contrasto OLED** (OLED contrast)<br>In HDR è il film a decidere quanto è luminosa ogni scena. Non abbassarlo. | Lascia il valore della modalità | Lascia il valore della modalità | [Perché](../settings/settings-explained.md#tone-mapping-hdr) · questa guida |
+| **Contrasto OLED** (OLED contrast)<br>In HDR è il film a decidere quanto è luminosa ogni scena. Non abbassarlo. | Lascia il valore della modalità | Lascia il valore della modalità | [Perché](../settings/settings-explained.md#tone-mapping-hdr) · Home Cinema |
 
 ### 3. Schermo e suono › Immagine › Contrasto › Comando HDR
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Ottimizzazione ambiente HDR** (Ambient HDR optimisation)<br>Effetto HDR10 si può cambiare solo se questa voce è su Off. | Off | Off | [Perché](../settings/settings-explained.md#tone-mapping-hdr) · questa guida |
+| **Ottimizzazione ambiente HDR** (Ambient HDR optimisation)<br>Effetto HDR10 si può cambiare solo se questa voce è su Off. | Off | Off | [Perché](../settings/settings-explained.md#tone-mapping-hdr) · Home Cinema |
 | **Mappatura dei toni HDR** (HDR tone mapping)<br>È il valore trovato in HDR Filmmaker Mode. Per What Hi-Fi l'effetto è leggero e si può lasciare. | AI adattiva | AI adattiva | [Perché](../settings/settings-explained.md#tone-mapping-hdr) · [What Hi-Fi?, OLED910](https://www.whathifi.com/tv-home-cinema/philips-oled910) |
 | **Effetto HDR10** (HDR10 effect)<br>Le opzioni più luminose perdono dettagli nelle zone più chiare. | Ulteriori dettagli | Ulteriori dettagli, oppure Bilanciato se sembra troppo scuro | [Perché](../settings/settings-explained.md#tone-mapping-hdr) · [What Hi-Fi?, OLED910](https://www.whathifi.com/tv-home-cinema/philips-oled910) |
 
@@ -133,15 +133,15 @@ Avvia prima un film HDR: la TV ha stili immagine separati per l'HDR. La OLED810 
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Stili movimento** (Motion styles) | Off | Off | [Perché](../settings/settings-explained.md#motion-smoothing-fluidità-artificiale) · questa guida |
+| **Stili movimento** (Motion styles) | Off | Off | [Perché](../settings/settings-explained.md#motion-smoothing) · Home Cinema |
 
 ### 5. Canali e Ingressi › Ingressi esterni › HDMI (porta)
 
-Passa prima all'apparecchio HDMI, poi apri Impostazioni.
+Passa prima all'ingresso HDMI, poi apri Impostazioni.
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **HDMI Ultra HD**<br>Serve per il segnale migliore da un apparecchio esterno. Se un vecchio apparecchio non mostra l'immagine, scegli Standard per quella porta. | Ottimale | Ottimale | [Perché](../settings/settings-explained.md#formato-hdmi-avanzato) · [manuale utente Philips](https://tpvpxm.saas.contentserv.com/admin/rest/xcstream/stream/assets/HealthTech/TPV-TV/Consumer%20TV/OLED/800%20Series/2025_GTV_9972_U_EU_v8_250604_ENG_20250611_134406.pdf) |
+| **HDMI Ultra HD**<br>Serve per il segnale migliore da un box o da un lettore. Se un vecchio lettore non mostra l'immagine, scegli Standard per quella porta. | Ottimale | Ottimale | [Perché](../settings/settings-explained.md#formato-hdmi-avanzato) · [manuale utente Philips](https://tpvpxm.saas.contentserv.com/admin/rest/xcstream/stream/assets/HealthTech/TPV-TV/Consumer%20TV/OLED/800%20Series/2025_GTV_9972_U_EU_v8_250604_ENG_20250611_134406.pdf) |
 
 </div>
 
@@ -151,7 +151,7 @@ Passa prima all'apparecchio HDMI, poi apri Impostazioni.
 - **Lo stile che cambia da solo.** *Stile immagine film automatico* può cambiare stile quando la TV riconosce un film. Lascialo spento se vuoi tenere lo stile che hai scelto.
 - **Ricominciare da capo.** *Ripristinare stile immagine*, nel menu Immagine, riporta lo stile ai valori di fabbrica.
 - **Ambilight** non fa parte del film. Al buio usa un bianco neutro, debole e fisso, invece dei colori che seguono l'immagine ([perché](../wiki/03-color.md#lambiente-di-visione-di-riferimento)).
-- **Dialoghi difficili da capire?** Prova *Clear dialogue* in **Schermo e suono › Suono › Impostazioni personali**, oppure una soundbar ([approfondisci](../wiki/06-audio.md#perché-i-dialoghi-si-capiscono-male)).
+- **Dialoghi difficili da capire?** Prova *Clear dialogue* in **Schermo e suono › Suono › Impostazioni personali**, oppure una soundbar ([approfondisci](../wiki/06-audio.md#dialoghi-poco-chiari)).
 
 ## Questa TV
 
@@ -170,6 +170,6 @@ Passa prima all'apparecchio HDMI, poi apri Impostazioni.
 
 - ❓ dopo un nome: non abbiamo confermato che su questa TV l'impostazione si chiami così o si trovi qui.
 - Tra parentesi trovi il nome inglese, utile se i menu della TV sono in inglese.
-- *Perché e fonte* dice da dove viene il **valore**. "Questa guida" indica una regola generale, spiegata nel link *Perché*, non una misura di questa TV.
-- I numeri del bilanciamento del bianco non ci sono mai: due TV dello stesso modello ne richiedono di diversi ([perché](../wiki/03-color.md#perché-due-tv-identiche-in-filmmaker-mode-non-sono-uguali)).
+- *Perché e fonte* dice da dove viene il **valore**. "Home Cinema" indica una regola generale, spiegata nel link *Perché*, non una misura di questa TV.
+- I numeri del bilanciamento del bianco non ci sono mai: due TV dello stesso modello ne richiedono di diversi ([perché](../wiki/03-color.md#differenze-fra-tv-identiche)).
 - Sulla tua TV è diverso? [Scrivici](../CONTRIBUTING.md#aggiungere-o-correggere-una-tv).

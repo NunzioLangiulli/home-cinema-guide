@@ -187,8 +187,8 @@
               "source": "guide",
               "menu": "unconfirmed",
               "note": {
-                "en": "This is the black level. Check it with a [test pattern](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).",
-                "it": "È il livello del nero. Controllalo con un'[immagine di prova](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness)."
+                "en": "This is the black level. Check it with a [test pattern](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness).",
+                "it": "È il livello del nero. Controllalo con un'[immagine di prova](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness)."
               }
             },
             {
@@ -314,7 +314,7 @@
               "name": "Motion Smoothing",
               "dark": "Off",
               "bright": "Off",
-              "why": "motion-interpolation",
+              "why": "motion-smoothing",
               "source": "guide",
               "menu": "tested",
               "note": {

@@ -540,7 +540,7 @@
                 "en": "Custom, with all sliders at minimum",
                 "it": "Personale, con tutti i cursori al minimo"
               },
-              "why": "motion-interpolation",
+              "why": "motion-smoothing",
               "source": "guide",
               "menu": {
                 "en": "tested",
@@ -846,7 +846,7 @@
                 "en": "Custom, with all sliders at minimum",
                 "it": "Personale, con tutti i cursori al minimo"
               },
-              "why": "motion-interpolation",
+              "why": "motion-smoothing",
               "source": "guide",
               "menu": {
                 "en": "tested",
@@ -941,8 +941,8 @@
               "source": "guide",
               "menu": "unconfirmed",
               "note": {
-                "en": "Standard format is for old devices. If a device shows no picture, go back to Standard.",
-                "it": "Formato standard serve per i dispositivi vecchi. Se un dispositivo non dà immagine, torna a Standard."
+                "en": "Standard format is for old players. If there is no picture, go back to Standard.",
+                "it": "Formato standard serve per i lettori vecchi. Se non vedi l'immagine, torna a Standard."
               }
             }
           ]
@@ -956,12 +956,12 @@
       "it": "**Da dove vengono i nomi.** Da una [guida Sony](https://helpguide.sony.net/tv/maep2/v1/it/print.html) per TV Google della stessa generazione. Non dice per quali modelli vale: sulla tua i percorsi possono essere diversi. ❓"
     },
     {
-      "en": "**American values, European names.** The values come from the American version of this TV, tested by RTINGS. We assume they suit the European one too; check black level and sharpness with [test patterns](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).",
-      "it": "**Valori americani, nomi europei.** I valori vengono dalla versione americana di questa TV, provata da RTINGS. Pensiamo che valgano anche per quella europea; controlla livello del nero e nitidezza con le [immagini di prova](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness)."
+      "en": "**American values, European names.** The values come from the American version of this TV, tested by RTINGS. We assume they suit the European one too; check black level and sharpness with [test patterns](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness).",
+      "it": "**Valori americani, nomi europei.** I valori vengono dalla versione americana di questa TV, provata da RTINGS. Pensiamo che valgano anche per quella europea; controlla livello del nero e nitidezza con le [immagini di prova](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness)."
     },
     {
-      "en": "**Films at 24 frames per second** play evenly only from a player that sends 24p. RTINGS found uneven motion from 60 Hz devices and from the TV's apps, so an external player helps here ([why](../wiki/02-frame-rate-and-motion.md#judder-stutter-and-what-you-can-do)).",
-      "it": "**I film a 24 fotogrammi al secondo** scorrono regolari solo da un lettore che invia 24p. RTINGS ha visto movimenti irregolari dai dispositivi a 60 Hz e dalle app della TV: qui un lettore esterno aiuta ([perché](../wiki/02-frame-rate-and-motion.md#judder-stutter-and-what-you-can-do))."
+      "en": "**Films at 24 frames per second** play evenly only from a player that sends 24p. RTINGS found uneven motion from 60 Hz boxes and players and from the TV's apps, so a box or player helps here ([why](../wiki/02-frame-rate-and-motion.md#judder-and-stutter)).",
+      "it": "**I film a 24 fotogrammi al secondo** scorrono regolari solo da un lettore che invia 24p. RTINGS ha visto movimenti irregolari dai box e lettori a 60 Hz e dalle app della TV: qui un box o un lettore aiuta ([perché](../wiki/02-frame-rate-and-motion.md#judder-and-stutter))."
     },
     {
       "en": "**Gray blacks at night are the panel, not your settings.** A dim, neutral light behind the TV makes them less visible ([why](../wiki/03-color.md#the-reference-viewing-environment)).",
@@ -972,8 +972,8 @@
       "it": "**Bordi dell'immagine tagliati?** Controlla *Formato Immagine* e *Area Schermo* in Visualizzazione e suono › Controllo Schermo."
     },
     {
-      "en": "**Dialogue hard to hear?** Try *Dialogue enhancer* in the sound settings, or a soundbar ([more](../wiki/06-audio.md#why-dialogue-is-hard-to-understand)).",
-      "it": "**Dialoghi difficili da capire?** Prova *Ottimizzatore dialogo* nelle impostazioni del suono, oppure una soundbar ([di più](../wiki/06-audio.md#why-dialogue-is-hard-to-understand))."
+      "en": "**Dialogue hard to hear?** Try *Dialogue enhancer* in the sound settings, or a soundbar ([more](../wiki/06-audio.md#unclear-dialogue)).",
+      "it": "**Dialoghi difficili da capire?** Prova *Ottimizzatore dialogo* nelle impostazioni del suono, oppure una soundbar ([di più](../wiki/06-audio.md#unclear-dialogue))."
     }
   ]
 }

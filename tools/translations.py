@@ -19,7 +19,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 MARKS = Path("it/translated.json")
-FOLDERS = ("tvs", "settings", "wiki", "sources")
+FOLDERS = ("tvs", "settings", "wiki", "wiki/tests", "sources")
 PAGES = ("README.md", "QUICK-START.md", "CONTRIBUTING.md")
 LABELS = "✅🎬⚠❌❓💬⏳"
 LINK = re.compile(r"\]\(([^)\s]+)\)")
@@ -113,6 +113,13 @@ def compare(english, italian, generated=False):
     return found
 
 
+def save(path, text):
+    """Write a new file and put it in place of the old one: in a folder that is being synchronized, overwriting can fail."""
+    new = path.with_name(path.name + ".new")
+    new.write_text(text, encoding="utf-8", newline="\n")
+    new.replace(path)
+
+
 def digest(path):
     return hashlib.sha256(read(path).encode("utf-8")).hexdigest()[:16]
 
@@ -144,11 +151,11 @@ def main(argv):
                 old = read(target)
                 new = localize_links(old, page, cache=cache)
                 if new != old:
-                    target.write_text(new, encoding="utf-8", newline="\n")
+                    save(target, new)
                     print("links fixed in", target.relative_to(ROOT).as_posix())
     if "--mark" in argv:
         marks = {p.as_posix(): digest(ROOT / p) for p in pages()}
-        (ROOT / MARKS).write_text(json.dumps(marks, indent=1) + "\n", encoding="utf-8", newline="\n")
+        save(ROOT / MARKS, json.dumps(marks, indent=1) + "\n")
     problems, warnings = check()
     for w in warnings:
         print("warning:", w)

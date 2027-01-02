@@ -4,7 +4,7 @@ import unittest
 import xml.etree.ElementTree as ET
 
 import build_charts as c
-from charts import aspect, audio, calibration, formats, panels, pipeline, players, privacy, room
+from charts import aspect, audio, calibration, formats, panels, pipeline, players, privacy, room, speakers
 from charts import picture as p
 
 
@@ -78,9 +78,19 @@ class NumbersInTheFigures(unittest.TestCase):
         f = audio
         self.assertAlmostEqual(f.pcm_mbps(8, 24, 192000), 36.864)
         self.assertAlmostEqual(f.pcm_mbps(8, 24, 48000), 9.216)
-        self.assertEqual((round(f.bounce()[0]), round(f.bounce()[1], 1)), (41, 4.0))
         self.assertEqual(f.level_film(-23, f.FILM_OVERALL), (-23, -35))
         self.assertEqual(f.level_film(-27, f.FILM_DIALOGUE), (-15, -27))
+
+    def test_speakers(self):
+        f = speakers
+        self.assertEqual((round(f.bounce()[0]), round(f.bounce()[1], 1)), (41, 4.0))
+        for name in f.LAYOUTS:    # the name counts the speakers, and every speaker stands inside the example room
+            spots, parts = f.spots(name), [int(n) for n in name.split(".")]
+            self.assertEqual(sum(1 for s in spots if s[0]), parts[0], name)
+            self.assertEqual(sum(1 for s in spots if not s[0]), parts[2] if len(parts) > 2 else 0, name)
+            for label, x, y, z in spots:
+                self.assertLess(abs(x), f.ROOM[0] / 2, name)
+                self.assertTrue(0 < y + f.DISTANCE + .25 < f.ROOM[1], (name, label))
 
     def test_privacy(self):
         f = privacy

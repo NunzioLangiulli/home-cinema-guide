@@ -28,13 +28,22 @@
 
   function column(heading, links) {
     if (!links.length) return;
-    var list = document.createElement("div"), name = document.createElement("h2");
+    var list = document.createElement("div"), name = document.createElement("h2"), last = null;
     name.textContent = heading;
     list.appendChild(name);
     links.forEach(function (link) {
       var copy = document.createElement("a");
       copy.href = link.href;
+      var icon = heading === TEXT.pages && link.querySelector("svg"), group = icon && link.closest(".md-nav__item--section");
+      var title = group && group.querySelector("label.md-nav__link, .md-nav__link");
+      if (title && title !== link && title !== last) {      // a new group of the menu
+        var part = document.createElement("h3");
+        part.textContent = title.textContent.trim();
+        list.appendChild(part);
+        last = title;
+      }
       copy.textContent = link.textContent.trim();
+      if (icon) copy.insertBefore(icon.cloneNode(true), copy.firstChild);
       if (heading === TEXT.pages && link.classList.contains("md-nav__link--active")) copy.setAttribute("aria-current", "page");
       copy.onclick = function (event) {
         event.preventDefault();
@@ -56,12 +65,13 @@
       if (color) color.click();
     }));
     if (other) tools.appendChild(button(TEXT.other, "", function () { wanted = other; window.hcLayer.close(); }));
-    menu.appendChild(tools);
     test.href = patterns;
     test.textContent = TEXT.test;
+    tools.appendChild(test);
+    menu.appendChild(tools);
     column(TEXT.pages, links(".md-nav--primary > .md-nav__list a.md-nav__link").filter(function (link) {
       return !link.closest(".md-nav--secondary");
-    }).concat(test));
+    }));
     column(TEXT.here, links(".md-sidebar--secondary .md-nav--secondary > .md-nav__list > .md-nav__item > a"));
     window.hcLayer.open(function () {
       menu.hidden = false;
@@ -87,9 +97,14 @@
         (node.nodeName === "SUMMARY" || !node.closest("details:not([open])"));   // closed boxes: new browsers still give a size
     });
   }
+  function opensLine(node) {                           // the first thing in its line, apart from an icon
+    var before = node.previousSibling;
+    while (before && !before.textContent.trim()) before = before.previousSibling;
+    return !before;
+  }
   function inSentence(node) {                          // up and down skip the links inside a sentence, not the one that opens a line
     return menu.hidden && node.nodeName === "A" && !node.closest(".tv-answer") &&
-      !(node.parentNode.nodeName === "LI" && node.parentNode.firstChild === node) && node.parentNode.textContent.trim().length > node.textContent.length + 12;
+      !(node.parentNode.nodeName === "LI" && opensLine(node)) && node.parentNode.textContent.trim().length > node.textContent.length + 12;
   }
   function near(seen, from, key) {                     // the nearest item above or below; same column first
     var down = key === 40, best = null, cost = Infinity;
@@ -164,7 +179,9 @@
   }
   function start() {
     var heading = document.querySelector("article h1");
-    title.textContent = heading ? heading.firstChild.textContent : document.title;
+    title.textContent = heading ? [].filter.call(heading.childNodes, function (node) {
+      return !node.classList || !node.classList.contains("headerlink");
+    }).map(function (node) { return node.textContent; }).join("").trim() : document.title;
     refocus();
   }
   bar.className = "hc-tvbar";

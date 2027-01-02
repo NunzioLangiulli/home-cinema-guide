@@ -1,15 +1,15 @@
-# I formati HDR, uno per uno
+# Formati HDR
 
-> HDR10, HDR10+, HLG e Dolby Vision: da dove viene ognuno, come funziona, che cosa fa meglio e peggio degli altri. L'HDR in sé è spiegato nella pagina [HDR](04-hdr.md). Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#come-leggere-le-etichette-di-affidabilità).
+> HDR10, HDR10+, HLG e Dolby Vision: da dove viene ognuno, come funziona, che cosa fa meglio e peggio degli altri. L'HDR in sé è spiegato nella pagina [HDR](04-hdr.md). Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#etichette-di-affidabilità).
 
 ## Che cosa fare
 
 1. **Con le app della TV, niente.** App e TV scelgono il formato migliore che supportano entrambe.
-2. **Con un box o con file tuoi,** apri i [file di prova HDR](16-test-files.md#file-hdr). Mostrano quali formati funzionano davvero, non solo quale logo compare.
+2. **Con un box o con file tuoi,** apri i [file di prova HDR](tests/2-hdr.md). Mostrano quali formati funzionano davvero, non solo quale logo compare.
 3. **Non scegliere una TV per i suoi formati.** Luminosità, nero e local dimming contano di più. 💬
 4. Se di un film esistono due versioni, prendi quella che la tua TV supporta. Tra l'HDR10 e un formato *dinamico*, su una TV di fascia media, prendi quello dinamico.
 
-## Tutti i formati a colpo d'occhio
+## Confronto
 
 | | HDR10 | HDR10+ | Dolby Vision | HLG |
 |---|---|---|---|---|
@@ -17,7 +17,7 @@
 | Curva | PQ, assoluta | PQ, assoluta | PQ, assoluta | HLG, relativa |
 | Istruzioni per la TV | Un'etichetta per tutto il film | Nuove a ogni scena | Nuove a ogni scena, più le correzioni del colorist | Non servono |
 | Bit nel file | 10 | 10 o più | 10; fino a 12 con due strati | 10 |
-| Costo per chi lo usa nei prodotti | Nessuno | Quota annua, nessuna royalty per apparecchio | Licenza di Dolby | Nessuno |
+| Costo per chi lo usa nei prodotti | Nessuno | Quota annua, nessuna royalty per dispositivo | Licenza di Dolby | Nessuno |
 | Su una TV che non lo ha | Ce l'hanno tutte le TV HDR | Si vede come HDR10 | Dipende dal [profilo](#i-profili) | Una TV SDR mostra un'immagine accettabile, con dei limiti |
 | Dove lo trovi | Ovunque | Prime Video, Netflix, alcuni dischi | Netflix, Apple TV, molti dischi | TV in diretta, telefoni, videocamere |
 | TV | Tutte le TV HDR | Non LG, non Sony | Non Samsung | Quasi tutte le TV HDR |
@@ -51,7 +51,9 @@ Il vantaggio dipende dalla TV. ⚠️ Più la TV si avvicina alla luminosità de
 | Libero e aperto | Due TV possono mostrare lo stesso film in modo molto diverso |
 | È lo strato di base di quasi tutti gli altri formati | Le etichette possono mancare o essere sbagliate, e una TV può ignorarle |
 
-**Prova tu:** i due file *hdr10-says* del nostro [pacchetto di prova](16-test-files.md#file-hdr) contengono la stessa immagine con etichette diverse.
+**Prova tu:** i nostri file [2.3](tests/2-hdr.md#t2-3) e [2.4](tests/2-hdr.md#t2-4) contengono la stessa immagine con etichette diverse.
+
+<a id="hdr10plus"></a>
 
 ## HDR10+
 
@@ -59,13 +61,13 @@ Il vantaggio dipende dalla TV. ⚠️ Più la TV si avvicina alla luminosità de
 
 **Storia.** ✅ Annunciato nell'aprile 2017 come estensione dell'HDR10. Da giugno 2018 una società dei fondatori, HDR10+ Technologies, gestisce la licenza e le prove ([documento sull'ecosistema HDR10+](https://hdr10plus.org/wp-content/uploads/2025/12/HDR10_Ecosystem_updated_Dec2025.pdf), 2025). Prime Video lo usa da dicembre 2017. Netflix lo ha aggiunto a marzo 2025, solo in AV1 ([Netflix](https://netflixtechblog.com/av1-now-powering-30-of-netflix-streaming-02f592242d80), [FAQ HDR10+](https://hdr10plus.org/faq-category/hdr10/)).
 
-**Come funziona.** ✅ Ogni scena porta con sé un piccolo riassunto della sua luce: il massimo di ogni colore, la media e come è distribuita la luminosità. Può contenere anche una *curva guidata*, cioè un suggerimento per il tone mapping di uno schermo di una certa luminosità ([documento tecnico](https://hdr10plus.org/wp-content/uploads/2023/11/HDR10_WhitePaper.pdf), [SMPTE ST 2094-40](https://pub.smpte.org/latest/st2094-40/st2094-40-2020.pdf)). Gli apparecchi che non conoscono questi appunti li saltano e mostrano l'HDR10.
+**Come funziona.** ✅ Ogni scena porta con sé un piccolo riassunto della sua luce: il massimo di ogni colore, la media e come è distribuita la luminosità. Può contenere anche una *curva guidata*, cioè un suggerimento per il tone mapping di uno schermo di una certa luminosità ([documento tecnico](https://hdr10plus.org/wp-content/uploads/2023/11/HDR10_WhitePaper.pdf), [SMPTE ST 2094-40](https://pub.smpte.org/latest/st2094-40/st2094-40-2020.pdf)). I dispositivi che non conoscono questi appunti li saltano e mostrano l'HDR10.
 
 | Punti forti | Punti deboli |
 |---|---|
 | Scena per scena, come il Dolby Vision | Meno film del Dolby Vision, soprattutto su disco 💬 |
 | Ripiega sempre sull'HDR10 | Nessuna TV LG o Sony |
-| Nessuna royalty per apparecchio | Gli appunti di solito li calcola un programma, senza la mano del colorist 💬 |
+| Nessuna royalty per dispositivo | Gli appunti di solito li calcola un programma, senza la mano del colorist 💬 |
 | Una certificazione controlla il risultato | |
 
 <details markdown="1">
@@ -74,7 +76,7 @@ Il vantaggio dipende dalla TV. ⚠️ Più la TV si avvicina alla luminosità de
 - I file si descrivono come **profilo A** (solo le statistiche della scena) o **profilo B** (statistiche più la curva di Bézier). Lo strumento libero [hdr10plus_tool](https://github.com/quietvoid/hdr10plus_tool) lo verifica. ❓ I documenti pubblici descrivono tutti e due i tipi di dati, ma non usano le due lettere.
 - La curva ha un tratto dritto fino a un *punto di ginocchio*, poi una curva di Bézier con al massimo 15 ancore secondo lo standard. Il nostro file di prova ne usa nove.
 - Gli appunti viaggiano come messaggio dentro il video (SEI nell'HEVC, unità di metadati nell'AV1, ITU-T T.35 in tutti e due). Un programma che riscrive il file può perderli senza avvisare.
-- **HDR10+ Advanced** (2026) aggiunge dati sulla luce della stanza e sul motion smoothing: vedi [i nuovi formati](04-hdr.md#i-nuovi-formati-dolby-vision-2-e-hdr10-advanced).
+- **HDR10+ Advanced** (2026) aggiunge dati sulla luce della stanza e sul motion smoothing: vedi [i nuovi formati](04-hdr.md#dolby-vision-2-e-hdr10-advanced).
 
 </details>
 
@@ -141,7 +143,7 @@ Un profilo dice come è memorizzata l'immagine. Nello streaming non lo vedi mai.
 
 </details>
 
-## Qual è il migliore
+## Il formato migliore
 
 | Se… | Scelta migliore | Perché |
 |---|---|---|
@@ -158,4 +160,4 @@ Un profilo dice come è memorizzata l'immagine. Nello streaming non lo vedi mai.
 - ❌ "L'HDR10 ha 10 nit / l'HDR10+ arriva a 4.000 e l'HDR10 solo a 1.000." Il 10 indica i bit. Tutti e tre i formati PQ possono descrivere fino a 10.000 nit.
 - ⚠️ "Il Dolby Vision mostra più colori." Usano tutti lo stesso contenitore di colori, e i film sono fatti in P3. Le differenze vengono dal master e dalla TV.
 - ❌ "Per l'HDR10+ o il Dolby Vision serve l'HDMI 2.1." Tutti e due sono arrivati su TV e dischi con l'HDMI 2.0.
-- ⚠️ "Se compare il logo, funziona." Il logo prova che la TV ha riconosciuto l'etichetta. Le [scritte nascoste](16-test-files.md#le-scritte-che-danno-la-risposta) nei nostri file di prova compaiono solo se il formato viene decodificato davvero.
+- ⚠️ "Se compare il logo, funziona." Il logo prova che la TV ha riconosciuto l'etichetta. Le [scritte nascoste](16-test-files.md#scritte-nascoste) nei nostri file di prova compaiono solo se il formato viene decodificato davvero.

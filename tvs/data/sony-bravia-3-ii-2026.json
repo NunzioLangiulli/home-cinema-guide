@@ -507,7 +507,7 @@
                 "en": "Custom, with all sliders at minimum",
                 "it": "Personale, con tutti i cursori al minimo"
               },
-              "why": "motion-interpolation",
+              "why": "motion-smoothing",
               "source": "rtings",
               "menu": "official",
               "note": {
@@ -798,7 +798,7 @@
                 "en": "Custom, with all sliders at minimum",
                 "it": "Personale, con tutti i cursori al minimo"
               },
-              "why": "motion-interpolation",
+              "why": "motion-smoothing",
               "source": "guide",
               "menu": "official"
             },
@@ -887,8 +887,8 @@
               "source": "guide",
               "menu": "official",
               "note": {
-                "en": "Standard format is for old devices. Enhanced format (Advanced), where the port has it, is for consoles and PCs at 100 or 120 Hz. If a device shows no picture, go back to Standard.",
-                "it": "Formato standard serve per i dispositivi vecchi. Formato avanzato (superiore), se la porta ce l'ha, serve per console e PC a 100 o 120 Hz. Se un dispositivo non dà immagine, torna a Standard."
+                "en": "Standard format is for old players. Enhanced format (Advanced), where the port has it, is for consoles and PCs at 100 or 120 Hz. If there is no picture, go back to Standard.",
+                "it": "Formato standard serve per i lettori vecchi. Formato avanzato (superiore), se la porta ce l'ha, serve per console e PC a 100 o 120 Hz. Se non vedi l'immagine, torna a Standard."
               }
             }
           ]
@@ -902,8 +902,8 @@
       "it": "**Da dove vengono i nomi.** Dalla [guida Sony](https://helpguide.sony.net/tv/naep2/v1/it/print.html) di questa TV."
     },
     {
-      "en": "**American values, European names.** The values come from the American version of this TV, tested by RTINGS. We assume they suit the European one too; check black level and sharpness with [test patterns](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).",
-      "it": "**Valori americani, nomi europei.** I valori vengono dalla versione americana di questa TV, provata da RTINGS. Pensiamo che valgano anche per quella europea; controlla livello del nero e nitidezza con le [immagini di prova](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness)."
+      "en": "**American values, European names.** The values come from the American version of this TV, tested by RTINGS. We assume they suit the European one too; check black level and sharpness with [test patterns](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness).",
+      "it": "**Valori americani, nomi europei.** I valori vengono dalla versione americana di questa TV, provata da RTINGS. Pensiamo che valgano anche per quella europea; controlla livello del nero e nitidezza con le [immagini di prova](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness)."
     },
     {
       "en": "**Films at 24 frames per second** play evenly from a player that sends 24p. From the TV's apps and 60 Hz boxes they need the Motion settings above, according to RTINGS' tests.",
@@ -918,8 +918,8 @@
       "it": "**Bordi dell'immagine tagliati?** Controlla *Formato Immagine* e *Area Schermo* in Visualizzazione e suono › Controllo Schermo."
     },
     {
-      "en": "**Dialogue hard to hear?** Try *Dialogue enhancer* in the sound settings, or a soundbar ([more](../wiki/06-audio.md#why-dialogue-is-hard-to-understand)).",
-      "it": "**Dialoghi difficili da capire?** Prova *Ottimizzatore dialogo* nelle impostazioni del suono, oppure una soundbar ([di più](../wiki/06-audio.md#why-dialogue-is-hard-to-understand))."
+      "en": "**Dialogue hard to hear?** Try *Dialogue enhancer* in the sound settings, or a soundbar ([more](../wiki/06-audio.md#unclear-dialogue)).",
+      "it": "**Dialoghi difficili da capire?** Prova *Ottimizzatore dialogo* nelle impostazioni del suono, oppure una soundbar ([di più](../wiki/06-audio.md#unclear-dialogue))."
     }
   ]
 }

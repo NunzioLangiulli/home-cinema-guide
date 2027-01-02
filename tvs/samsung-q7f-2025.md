@@ -25,45 +25,45 @@ Play something that is **not** HDR, press the left button on the remote to open 
 |---|---|---|---|
 | **Brightness**<br>The light of the screen, from 0 to 50. RTINGS measured about 200 nits at 30: a starting point for a room with some light. | Lower it until white is comfortable | Raise it as the room needs | [Why](../settings/settings-explained.md#panel-brightness) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/q7f-2025/settings) |
 | **Contrast** | 45 | 45 | [Why](../settings/settings-explained.md#contrast) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/q7f-2025/settings) |
-| **Sharpness**<br>RTINGS uses 5 to sharpen low-resolution video a little. | 0 | 0 | [Why](../settings/settings-explained.md#sharpness) · this guide |
+| **Sharpness**<br>RTINGS uses 5 to sharpen low-resolution video a little. | 0 | 0 | [Why](../settings/settings-explained.md#sharpness) · Home Cinema |
 | **Colour** | 25 | 25 | [Why](../settings/settings-explained.md#picture-enhancements) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/q7f-2025/settings) |
-| **Tint (G/R)** | 0 | 0 | [Why](../settings/settings-explained.md#picture-enhancements) · this guide |
+| **Tint (G/R)** | 0 | 0 | [Why](../settings/settings-explained.md#picture-enhancements) · Home Cinema |
 | **Auto HDR Remastering**<br>It makes SDR look like HDR. Not every model has it. | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/q7f-2025/settings) |
 | **Contrast Enhancer** | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/q7f-2025/settings) |
 | **Shadow Detail**<br>This is Samsung's black level control: higher values lighten the dark parts. | 0 | 0 | [Why](../settings/settings-explained.md#brightness-black-point) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/q7f-2025/settings) |
-| **Gamma**<br>RTINGS used 2.2, for a room with some light. The manual does not list the options. | BT.1886 | 2.2 | [Why](../settings/settings-explained.md#gamma) · this guide |
+| **Gamma**<br>RTINGS used 2.2, for a room with some light. The manual does not list the options. | BT.1886 | 2.2 | [Why](../settings/settings-explained.md#gamma) · Home Cinema |
 | **Colour Space Settings** | Auto | Auto | [Why](../settings/settings-explained.md#picture-enhancements) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/q7f-2025/settings) |
 | **Colour Tone**<br>The manual does not list the options. Choose the warmest one. | Warm2 | Warm2 | [Why](../settings/settings-explained.md#color-temperature) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/q7f-2025/settings) |
-| **White Balance**<br>Change it only if you measure the screen. Never copy another TV's numbers. | Leave the default | Leave the default | [Why](../settings/settings-explained.md#color-temperature) · this guide |
-| **Picture Clarity Settings** | Off | Off | [Why](../settings/settings-explained.md#motion-interpolation) · this guide |
-| **Blue Light Reduction**<br>Not every model has it. | Off | Off | [Why](../settings/settings-explained.md#color-temperature) · this guide |
-| **Picture Size Settings** | 16:9 Standard | 16:9 Standard | [Why](../settings/settings-explained.md#overscan-and-aspect) · this guide |
+| **White Balance**<br>Change it only if you measure the screen. Never copy another TV's numbers. | Leave the default | Leave the default | [Why](../settings/settings-explained.md#color-temperature) · Home Cinema |
+| **Picture Clarity Settings** | Off | Off | [Why](../settings/settings-explained.md#motion-smoothing) · Home Cinema |
+| **Blue Light Reduction**<br>Not every model has it. | Off | Off | [Why](../settings/settings-explained.md#color-temperature) · Home Cinema |
+| **Picture Size Settings** | 16:9 Standard | 16:9 Standard | [Why](../settings/settings-explained.md#overscan-and-aspect) · Home Cinema |
 
 ### 3. All Settings › Picture › EyeComfort Mode Settings
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **EyeComfort Mode**<br>After sunset it makes the picture warmer and darker. | Off | Off | [Why](../settings/settings-explained.md#color-temperature) · this guide |
+| **EyeComfort Mode**<br>After sunset it makes the picture warmer and darker. | Off | Off | [Why](../settings/settings-explained.md#color-temperature) · Home Cinema |
 
 ### 4. All Settings › Advanced Features › AI Mode Settings
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Adaptive Picture**<br>It changes the picture by itself. While it is on, the settings of the next screen are not available. | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · this guide |
+| **Adaptive Picture**<br>It changes the picture by itself. While it is on, the settings of the next screen are not available. | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · Home Cinema |
 
 ### 5. All Settings › General & Privacy › Power and Energy Saving
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Energy Saving Solution** | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · this guide |
-| **Brightness Optimisation**<br>The light sensor. If you prefer it on, raise *Minimum Brightness* so that the picture never gets too dark. | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · this guide |
-| **Motion Lighting**<br>It changes the brightness when the picture moves. | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · this guide |
+| **Energy Saving Solution** | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · Home Cinema |
+| **Brightness Optimisation**<br>The light sensor. If you prefer it on, raise *Minimum Brightness* so that the picture never gets too dark. | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · Home Cinema |
+| **Motion Lighting**<br>It changes the brightness when the picture moves. | Off | Off | [Why](../settings/settings-explained.md#energy-saving-and-light-sensor) · Home Cinema |
 
 ### 6. All Settings › General & Privacy › External Device Manager
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **HDMI Black Level**<br>You can change it only when the device sends an RGB signal. If it is gray, there is nothing to do. | Auto | Auto | [Why](../settings/settings-explained.md#hdmi-black-level-range) · this guide |
+| **HDMI Black Level**<br>You can change it only when the box, player or computer sends an RGB signal. If it is gray, there is nothing to do. | Auto | Auto | [Why](../settings/settings-explained.md#hdmi-black-level-range) · Home Cinema |
 
 </div>
 
@@ -87,30 +87,30 @@ Start an HDR film first. The TV then changes some values by itself, so check the
 | **Contrast** | 50 (maximum) | 50 (maximum) | [Why](../settings/settings-explained.md#contrast) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/q7f-2025/settings) |
 | **HDR Tone Mapping**<br>Static follows the film. Active is brighter, but the TV changes the scenes. The manual does not list the options. | Static | Active if the film looks too dark | [Why](../settings/settings-explained.md#hdr-tone-mapping) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/q7f-2025/settings) |
 | **Contrast Enhancer** | Off | Off | [Why](../settings/settings-explained.md#picture-enhancements) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/q7f-2025/settings) |
-| **Gamma** | Leave the HDR default | Leave the HDR default | [Why](../settings/settings-explained.md#hdr-tone-mapping) · this guide |
+| **Gamma** | Leave the HDR default | Leave the HDR default | [Why](../settings/settings-explained.md#hdr-tone-mapping) · Home Cinema |
 | **Colour Space Settings** | Auto | Auto | [Why](../settings/settings-explained.md#picture-enhancements) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/q7f-2025/settings) |
 | **Colour Tone** | Warm2 | Warm2 | [Why](../settings/settings-explained.md#color-temperature) · [RTINGS](https://www.rtings.com/tv/reviews/samsung/q7f-2025/settings) |
-| **Picture Clarity Settings** | Off | Off | [Why](../settings/settings-explained.md#motion-interpolation) · this guide |
+| **Picture Clarity Settings** | Off | Off | [Why](../settings/settings-explained.md#motion-smoothing) · Home Cinema |
 
 ### 3. All Settings › General & Privacy › External Device Manager
 
 | Setting | Dark room | Bright room | Why and source |
 |---|---|---|---|
-| **Input Signal Plus**<br>Without it, the TV cannot receive HDR from an external device. If an old device shows no picture, turn it off for that port. | On for the HDMI port of your player or console | On for the HDMI port of your player or console | [Why](../settings/settings-explained.md#enhanced-hdmi-format) · [Samsung e-manual](https://www.samsung.com/uk/support/model/QE55Q7FAAUXXU/) |
+| **Input Signal Plus**<br>Without it, the TV cannot receive HDR from a box or player. If an old player shows no picture, turn it off for that port. | On for the HDMI port of your player or console | On for the HDMI port of your player or console | [Why](../settings/settings-explained.md#enhanced-hdmi-format) · [Samsung e-manual](https://www.samsung.com/uk/support/model/QE55Q7FAAUXXU/) |
 
 </div>
 
 ## Good to know
 
 - **Use the same values everywhere.** When you finish, open *Apply Picture Settings* in Expert Settings and choose all sources. *Reset Picture* brings the current mode back to its factory values.
-- **American values, European names.** The values come from the American version of this TV, tested by RTINGS. We assume they suit the European one too; check black level and sharpness with [test patterns](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).
+- **American values, European names.** The values come from the American version of this TV, tested by RTINGS. We assume they suit the European one too; check black level and sharpness with [test patterns](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness).
 - **Two TVs are called Q7F.** This page is for the 2025 one, whose number contains *Q7FAA* or *Q7F2A*. Samsung also sold a Q7F in 2017, which is not covered here.
 - **Where the names come from.** Samsung's e-manual of August 2025, linked on the [support page](https://www.samsung.com/uk/support/model/QE55Q7FAAUXXU/). It covers many models, so your TV may lack some of these settings.
 - **Films at 24 frames per second.** The American model, at 60 Hz, plays them evenly from players and apps. The European one is listed at 50 Hz and we have not confirmed that it does the same. ❓
 - **Gray blacks at night are the panel, not your settings.** A dim, neutral light behind the TV makes them less visible ([why](../wiki/03-color.md#the-reference-viewing-environment)).
 - **No Dolby Vision.** Discs and streams in Dolby Vision play in HDR10 or HDR10+ instead. There is nothing to set.
 - **A phone can calibrate it.** *Smart Calibration*, in the Picture menu, works with the SmartThings app ([more](../wiki/08-calibration.md#other-phone-based-options)). Set the picture mode first.
-- **Dialogue hard to hear?** Try *Active Voice Amplifier* in AI Mode Settings, or a soundbar ([more](../wiki/06-audio.md#why-dialogue-is-hard-to-understand)).
+- **Dialogue hard to hear?** Try *Active Voice Amplifier* in AI Mode Settings, or a soundbar ([more](../wiki/06-audio.md#unclear-dialogue)).
 
 ## About this TV
 
@@ -126,6 +126,6 @@ Start an HDR film first. The TV then changes some values by itself, so check the
 ## How to read this page
 
 - ❓ after a name: we have not confirmed that the setting has this name, or sits here, on this TV.
-- *Why and source* names where the **value** comes from. "This guide" means a general rule, explained behind the *Why* link, not a measurement of this TV.
-- White balance numbers are never listed: two TVs of the same model need different ones ([why](../wiki/03-color.md#why-identical-tvs-in-filmmaker-mode-dont-match)).
+- *Why and source* names where the **value** comes from. "Home Cinema" means a general rule, explained behind the *Why* link, not a measurement of this TV.
+- White balance numbers are never listed: two TVs of the same model need different ones ([why](../wiki/03-color.md#differences-between-identical-tvs)).
 - Something different on your TV? [Tell us](../CONTRIBUTING.md#add-or-correct-a-tv).

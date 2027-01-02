@@ -1,26 +1,26 @@
-# TV panels: LCD, Mini-LED, OLED
+# TV panels
 
-> What the panel in your TV does well, what it does badly, and which settings help. Every source is assessed in the [bibliography](../sources/bibliography.md); the labels are explained in the [README](../README.md#how-to-read-the-reliability-labels).
+> What the panel in your TV does well, what it does badly, and which settings help. Every source is assessed in the [bibliography](../sources/bibliography.md); the labels are explained in the [README](../README.md#reliability-labels).
 
 ## What to do
 
-Find your panel in the first column. If you don't know it, [this is how to find out](#which-panel-do-i-have).
+Find your panel in the first column. If you don't know it, [this is how to find out](#find-your-panel-type).
 
 | Your panel | What to expect | What to set |
 |---|---|---|
-| **LCD without local dimming** | Gray blacks at night, worst on IPS and ADS panels | Lower the [panel brightness](../settings/settings-explained.md#panel-brightness) at night and put a [dim light behind the TV](10-room-and-distance.md#a-light-behind-the-tv). Don't expect much from HDR |
+| **LCD without local dimming** | Gray blacks at night, worst on IPS and ADS panels | Lower the [panel brightness](../settings/settings-explained.md#panel-brightness) at night and put a [dim light behind the TV](10-room-and-distance.md#light-behind-the-tv). Don't expect much from HDR |
 | **Mini-LED**, or any LCD with zones | Deep blacks, very bright; halos around subtitles and lamps | [Local dimming](../settings/settings-explained.md#local-dimming) at the highest level, one step down if halos bother you. Sit in front of it |
 | **RGB Mini-LED**, also sold as Micro RGB or True RGB | The same, with stronger colors; halos can be tinted | As above. Leave the color space on *Auto*, and keep subtitles white |
-| **WOLED** (most LG, Philips and Panasonic OLEDs) | Perfect black in the dark, good black with some light. Films can look jerky in pans | No local dimming to set. If pans bother you, the lowest step of [de-judder](../settings/settings-explained.md#motion-interpolation) |
+| **WOLED** (most LG, Philips and Panasonic OLEDs) | Perfect black in the dark, good black with some light. Films can look jerky in pans | No local dimming to set. If pans bother you, the lowest step of [de-judder](../settings/settings-explained.md#motion-smoothing) |
 | **QD-OLED** (many Samsung and some Sony OLEDs) | The same in the dark, with stronger colors. Blacks turn gray when the room is lit | As for WOLED, and keep light off the screen |
 | **Any OLED** | Slow wear where a bright, still image stays for thousands of hours | Vary what you watch, leave the panel care functions on, use only the [brightness](../settings/settings-explained.md#panel-brightness) you need |
 | **Projector or laser TV** | A huge picture, but black is only as dark as the room | Darkness first, settings later |
 
 In HDR, leave panel brightness at its maximum on every type, and choose the [tone mapping](../settings/settings-explained.md#hdr-tone-mapping) instead. It matters most on the dimmer TVs.
 
-**Choosing a TV for films?** 💬 In a dark room, any good OLED. In a bright room, a Mini-LED with many zones, or a WOLED with a good anti-reflection screen. With seats far to the side, an OLED. The [longer answer](#choosing-one-for-films) is below.
+**Choosing a TV for films?** 💬 In a dark room, any good OLED. In a bright room, a Mini-LED with many zones, or a WOLED with a good anti-reflection screen. With seats far to the side, an OLED. The [longer answer](#choosing-a-tv-for-films) is below.
 
-## Two ways to make a picture
+## LCD and OLED
 
 An **LCD** has a lamp behind the screen, always at work. Each pixel is a shutter that lets the light through or blocks it. No shutter closes completely, so black is a very dark gray.
 
@@ -32,7 +32,7 @@ Our drawing, simplified and not to scale, based on [Huang and others, 2020](http
 
 "LED TV" and "QLED" are both LCDs. LED is the lamp; QLED usually means a layer that improves color ([RTINGS](https://www.rtings.com/tv/learn/panel-overview)). ❌ "QLED is a kind of OLED" is a common mistake.
 
-## At a glance
+## Comparison
 
 | | LCD, no zones | Mini-LED | RGB Mini-LED | WOLED | QD-OLED |
 |---|---|---|---|---|---|
@@ -56,15 +56,15 @@ Two families of LCD exist. **VA** panels block light better. **IPS** and the sim
 
 **Contrast** says how many times brighter white is than black. A typical VA panel reaches about 5,000:1, an IPS-type panel about 2,000:1 ([Huang and others, 2020](https://doi.org/10.1038/s41377-020-0341-9)). ✅ Three VA TVs of 2026 measured 2,917:1, 4,540:1 and 4,894:1 with local dimming off (FlatpanelsHD: [Sony Bravia 9 II](https://www.flatpanelshd.com/review.php?subaction=showfull&id=1791437146), [Hisense UR9S](https://www.flatpanelshd.com/review.php?subaction=showfull&id=1794468664), [TCL C8L](https://www.flatpanelshd.com/review.php?subaction=showfull&id=1788246667)).
 
-### Where the lamps are
+### Backlight types
 
-- **Edge-lit:** a row of LEDs along one side. Thin, uneven, and the [least durable](#how-long-they-last).
+- **Edge-lit:** a row of LEDs along one side. Thin, uneven, and the [least durable](#lifespan).
 - **Direct-lit:** LEDs behind the whole screen, all working together.
 - **Local dimming (full array):** LEDs behind the screen, divided into zones that dim separately. **Mini-LED** is the same idea with many small LEDs, so there can be thousands of zones.
 
 ⚠️ "Mini-LED" on the box promises nothing. RTINGS found a TV sold as Mini-LED whose edge-lit dimming "barely does anything" ([RTINGS](https://www.rtings.com/tv/learn/panel-overview)).
 
-### Why bright things have a halo
+### Halos
 
 A 4K screen has 8.3 million pixels. A good Mini-LED has one or two thousand zones, so one zone serves thousands of pixels. To show a star, the whole zone must light up, and the black pixels around the star leak a little of that light. This is a **halo**, or **blooming**.
 
@@ -89,7 +89,7 @@ Our calculation, with a model based on [Tan and others, 2018](https://doi.org/10
 
 </details>
 
-## What a lit room does to black
+## Black in a lit room
 
 In the dark, all OLEDs have the same perfect black. With the lights on, the screen reflects some of the light in the room, and that light is added to black.
 
@@ -121,7 +121,7 @@ Our calculation from the black levels that [RTINGS](https://www.rtings.com/tv/le
 
 </details>
 
-## Brightness: a small lamp or a snowy field
+## Brightness
 
 Every bright TV has two brightness figures. A small white area can be very bright. When the whole screen is white, power and heat become a limit and the TV dims itself. On OLEDs this is called **ABL** (automatic brightness limiter).
 
@@ -135,7 +135,7 @@ Every bright TV has two brightness figures. A small white area can be very brigh
 
 ## Color
 
-All good TVs of today cover nearly all of [P3](03-color.md#gamut-which-colors), the range films use. They differ in very bright, very strong colors.
+All good TVs of today cover nearly all of [P3](03-color.md#gamut), the range films use. They differ in very bright, very strong colors.
 
 - **LCD:** color depends on the backlight, not on VA or IPS. White LEDs with ordinary phosphors cover about 50 % of the wide BT.2020 range, those with a better red phosphor called **KSF** 70–80 %, and **quantum dots** 80–90 % ([Huang and others, 2020](https://doi.org/10.1038/s41377-020-0341-9)). Quantum dots are tiny crystals that turn blue light into pure red and green.
 - **WOLED:** filters remove part of the white light, so a fourth, white subpixel adds brightness. Very bright colors look paler.
@@ -175,11 +175,11 @@ These TVs replace the blue lamps with red, green and blue ones. They are **still
 
 </details>
 
-## Motion: sharp or smooth
+## Motion
 
 An OLED pixel changes almost instantly, while liquid crystal needs some milliseconds. So sport and games are sharper on an OLED.
 
-With films the same speed is a drawback. At 24 frames per second each picture stays still for 42 ms, then jumps. An LCD blurs the jump a little, an OLED shows it. This is [stutter](02-frame-rate-and-motion.md#judder-stutter-and-what-you-can-do), and ✅ RTINGS finds it on every OLED ([RTINGS](https://www.rtings.com/tv/learn/rgb-mini-led-vs-oled)). It is not a defect, and it is stronger on bright pictures.
+With films the same speed is a drawback. At 24 frames per second each picture stays still for 42 ms, then jumps. An LCD blurs the jump a little, an OLED shows it. This is [stutter](02-frame-rate-and-motion.md#judder-and-stutter), and ✅ RTINGS finds it on every OLED ([RTINGS](https://www.rtings.com/tv/learn/rgb-mini-led-vs-oled)). It is not a defect, and it is stronger on bright pictures.
 
 VA panels have their own problem: dark tones change slowly and can leave a smear ([RTINGS](https://www.rtings.com/tv/tests/motion/motion-blur-and-response-time)).
 
@@ -190,19 +190,19 @@ Every modern TV holds each picture until the next one, and your eye keeps moving
 
 </details>
 
-## Seen from the side
+## Viewing angle
 
 VA panels lose contrast and color as you move to the side. IPS and ADS hold up better, and OLEDs best of all, with QD-OLED slightly ahead ([RTINGS on angles](https://www.rtings.com/tv/tests/picture-quality/viewing-angle), [on QD-OLED](https://www.rtings.com/tv/learn/what-is-qd-oled)). No setting fixes this. With a VA TV, put the film seats in front and turn the screen toward you.
 
-## Uneven screens and bands
+## Screen uniformity
 
 - **Dirty screen effect:** faint patches on a plain color, visible when the camera pans over a pitch or a sky. More common on LCDs. It varies from unit to unit, and [no setting corrects it](https://www.rtings.com/tv/tests/picture-quality/gray-uniformity-dirty-screen-effect-dse).
 - **Lines in near-black** on some OLEDs: check a very dark gray picture in a dark room while you can still return the TV.
 - **Banding in dark gradients** on some WOLEDs with the four-layer panel. FlatpanelsHD found it on 2025 models, and much less on the [LG G6](https://www.flatpanelshd.com/review.php?subaction=showfull&id=1777546841) with *Smooth Gradation* at its lowest level. That is one of the [justified exceptions](../settings/settings-explained.md#picture-enhancements) to "everything off".
 
-Much of the banding you see is in the film itself, not in the panel ([why](01-image-pipeline.md#banding-is-not-a-gamut-problem)).
+Much of the banding you see is in the film itself, not in the panel ([why](01-image-pipeline.md#banding)).
 
-## Burn-in, without panic
+## Burn-in
 
 **Burn-in** is uneven wear. Where a bright logo stays for thousands of hours, those pixels age more and a ghost of it remains.
 
@@ -218,7 +218,7 @@ Much of the banding you see is in the film itself, not in the panel ([why](01-im
 
 Don't cut the power to an OLED every night. It runs its cleaning cycle in standby: Sony TVs start it only after four hours off ([RTINGS](https://www.rtings.com/tv/tests/longevity)).
 
-## How long they last
+## Lifespan
 
 ✅ In the same test 20 TVs failed completely and 24 partly ([RTINGS, 2025](https://www.rtings.com/tv/learn/longevity-failures)).
 
@@ -254,7 +254,7 @@ A 100-inch 16:9 screen measures 2.21 × 1.25 m, or 2.76 m². For a matte white s
 
 </details>
 
-## Which panel do I have?
+## Find your panel type
 
 1. **Look up the exact model** in a review. The panel can change with the size. ✅ The 2026 Samsung S95H is QD-OLED at 55, 65 and 77 inches, but WOLED at 48 and 83 ([FlatpanelsHD](https://www.flatpanelshd.com/review.php?subaction=showfull&id=1782798971)).
 2. **In Europe, scan the QR code** on the energy label. The public database it opens also lists the panel technology ([European Commission](https://energy-efficient-products.ec.europa.eu/product-list/electronic-displays_en)).
@@ -262,7 +262,7 @@ A 100-inch 16:9 screen measures 2.21 × 1.25 m, or 2.76 m². For a matte white s
 4. **VA or IPS?** Walk to the side. If colors fade quickly, it is probably VA.
 5. **WOLED or QD-OLED?** Photograph a white area from very close. Subpixels in a triangle mean QD-OLED, in a row WOLED ([RTINGS](https://www.rtings.com/tv/learn/what-is-qd-oled)).
 
-## Choosing one for films
+## Choosing a TV for films
 
 💬 Our advice, based on the measurements above:
 
@@ -275,6 +275,6 @@ A 100-inch 16:9 screen measures 2.21 × 1.25 m, or 2.76 m². For a matte white s
 | News or a computer on screen all day | Mini-LED or another LCD with zones | OLED |
 | A tight budget | An LCD with real local dimming (full array) | Edge-lit sets; "HDR" and "Mini-LED" as mere labels |
 
-**Then check four measurements** in a review of the exact model: contrast with local dimming on, brightness on 10 % and on 100 % of the screen, black level in a lit room, coverage of P3. The [HDR label on the box](04-hdr.md#the-hdr-label-on-the-box) tells you nothing about them.
+**Then check four measurements** in a review of the exact model: contrast with local dimming on, brightness on 10 % and on 100 % of the screen, black level in a lit room, coverage of P3. The [HDR labels on TVs](04-hdr.md#hdr-labels-on-tvs) tells you nothing about them.
 
 A larger screen in the right place can matter more than the type of panel, and even the best panel needs the [right picture mode](../settings/settings-explained.md#picture-mode).

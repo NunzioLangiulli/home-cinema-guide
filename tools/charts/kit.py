@@ -71,3 +71,38 @@ def chart(title, subtitle, height, body, style=""):
             f'<rect class="bg" width="{WIDTH}" height="{height}" rx="12"/>\n'
             + text(18, 28, title, "title") + text(18, 47, subtitle) + "\n"
             + "\n".join(body) + "\n</svg>\n")
+
+
+# ---- Room scenes: the same sofa, viewer and speakers in every figure ----
+
+SCENE_STYLE = (".hc-chart .scene-seat{fill:var(--c-grid);opacity:.55}"
+               ".hc-chart .scene-body{fill:none;stroke:var(--c-mute);stroke-linecap:round;stroke-linejoin:round}"
+               ".hc-chart .scene-head{fill:var(--c-mute)}")
+
+
+def rect(x, y, w, h, cls, rx=0):
+    return f'<rect class="{cls}" x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" rx="{rx:g}"/>'
+
+
+def tip(content, body):
+    return f"<g><title>{escape(content)}</title>{body}</g>"
+
+
+def sofa(cx, eyes, w, px=100):
+    """A sofa seen from above, 90 cm deep, with the eyes 50 cm behind its front edge. `px` is one meter; `w` is in pixels."""
+    k = px / 100
+    front = eyes - 50 * k
+    return "".join((rect(cx - w / 2 + 14 * k, front, w - 28 * k, 62 * k, "scene-seat", 5 * k),
+                    rect(cx - w / 2, front + 58 * k, w, 32 * k, "panel", 8 * k),
+                    rect(cx - w / 2, front + 4 * k, 18 * k, 80 * k, "panel", 8 * k),
+                    rect(cx + w / 2 - 18 * k, front + 4 * k, 18 * k, 80 * k, "panel", 8 * k)))
+
+
+def viewer(eye_x, floor, eye, px=100):
+    """A person on a sofa seen from the side, looking left. `eye` is the height of the eyes in meters."""
+    k = px / 100
+    y = lambda m: floor - m * px
+    return "".join((rect(eye_x - 34 * k, y(0.42), 92 * k, 42 * k, "panel", 6 * k), rect(eye_x + 32 * k, y(0.88), 26 * k, 88 * k, "panel", 8 * k),
+                    path([(eye_x + 16 * k, y(eye - 0.17)), (eye_x + 22 * k, y(0.5)), (eye_x - 28 * k, y(0.5)), (eye_x - 30 * k, y(0.03))], "scene-body")
+                    .replace("/>", f' stroke-width="{13 * k:.1f}"/>'),
+                    f'<circle class="scene-head" cx="{eye_x + 11 * k:.1f}" cy="{y(eye):.1f}" r="{12 * k:.1f}"/>'))

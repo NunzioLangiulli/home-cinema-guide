@@ -381,7 +381,7 @@
                 "en": "Off",
                 "it": "Disattiva"
               },
-              "why": "motion-interpolation",
+              "why": "motion-smoothing",
               "source": "rtings",
               "menu": "official",
               "note": {
@@ -611,8 +611,8 @@
               "source": "guide",
               "menu": "official",
               "note": {
-                "en": "You can change it only when the device sends an RGB signal. If it is gray, there is nothing to do.",
-                "it": "Puoi cambiarlo solo quando il dispositivo invia un segnale RGB. Se è grigio, non devi fare nulla."
+                "en": "You can change it only when the box, player or computer sends an RGB signal. If it is gray, there is nothing to do.",
+                "it": "Puoi cambiarlo solo quando il box, il lettore o il computer invia un segnale RGB. Se è grigio, non devi fare nulla."
               }
             }
           ]
@@ -825,7 +825,7 @@
                 "en": "Off",
                 "it": "Disattiva"
               },
-              "why": "motion-interpolation",
+              "why": "motion-smoothing",
               "source": "guide",
               "menu": "official"
             }
@@ -864,8 +864,8 @@
               "source": "manual",
               "menu": "official",
               "note": {
-                "en": "Without it, the TV cannot receive HDR from an external device. If an old device shows no picture, turn it off for that port.",
-                "it": "Senza, la TV non riceve l'HDR da un dispositivo esterno. Se un vecchio dispositivo non dà immagine, disattivalo per quella porta."
+                "en": "Without it, the TV cannot receive HDR from a box or player. If an old player shows no picture, turn it off for that port.",
+                "it": "Senza, la TV non riceve l'HDR da un box o da un lettore. Se un vecchio lettore non dà immagine, disattivalo per quella porta."
               }
             }
           ]
@@ -879,8 +879,8 @@
       "it": "**Usa gli stessi valori ovunque.** Alla fine apri *Applica impostaz. immagine* in Impostazioni avanzate e scegli tutte le sorgenti. *Reimposta immagine* riporta la modalità ai valori di fabbrica."
     },
     {
-      "en": "**American values, European names.** The values come from the American version of this TV, tested by RTINGS. We assume they suit the European one too; check black level and sharpness with [test patterns](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).",
-      "it": "**Valori americani, nomi europei.** I valori vengono dalla versione americana di questa TV, provata da RTINGS. Pensiamo che valgano anche per quella europea; controlla livello del nero e nitidezza con le [immagini di prova](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness)."
+      "en": "**American values, European names.** The values come from the American version of this TV, tested by RTINGS. We assume they suit the European one too; check black level and sharpness with [test patterns](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness).",
+      "it": "**Valori americani, nomi europei.** I valori vengono dalla versione americana di questa TV, provata da RTINGS. Pensiamo che valgano anche per quella europea; controlla livello del nero e nitidezza con le [immagini di prova](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness)."
     },
     {
       "en": "**Where the names come from.** Samsung's e-manual of August 2025, linked on the [support page](https://www.samsung.com/uk/support/model/QE55QN90DATXXU/). It covers many models, so your TV may lack some of these settings.",
@@ -899,8 +899,8 @@
       "it": "**Puoi calibrarla con il telefono.** *Calibrazione intelligente*, nel menu Immagine, funziona con l'app SmartThings ([di più](../wiki/08-calibration.md#other-phone-based-options)). Prima scegli la modalità immagine."
     },
     {
-      "en": "**Dialogue hard to hear?** Try *Active Voice Amplifier* in AI Mode Settings, or a soundbar ([more](../wiki/06-audio.md#why-dialogue-is-hard-to-understand)).",
-      "it": "**Dialoghi difficili da capire?** Prova *Amplificatore vocale attivo* in Impostazioni di Modalità AI, oppure una soundbar ([di più](../wiki/06-audio.md#why-dialogue-is-hard-to-understand))."
+      "en": "**Dialogue hard to hear?** Try *Active Voice Amplifier* in AI Mode Settings, or a soundbar ([more](../wiki/06-audio.md#unclear-dialogue)).",
+      "it": "**Dialoghi difficili da capire?** Prova *Amplificatore vocale attivo* in Impostazioni di Modalità AI, oppure una soundbar ([di più](../wiki/06-audio.md#unclear-dialogue))."
     }
   ]
 }

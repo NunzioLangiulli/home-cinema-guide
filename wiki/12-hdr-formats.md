@@ -1,15 +1,15 @@
-# HDR formats, one by one
+# HDR formats
 
-> HDR10, HDR10+, HLG and Dolby Vision: where each one comes from, how it works, what it does better and worse than the others. The page on [HDR](04-hdr.md) explains HDR itself. Every source is assessed in the [bibliography](../sources/bibliography.md); the labels are explained in the [README](../README.md#how-to-read-the-reliability-labels).
+> HDR10, HDR10+, HLG and Dolby Vision: where each one comes from, how it works, what it does better and worse than the others. The page on [HDR](04-hdr.md) explains HDR itself. Every source is assessed in the [bibliography](../sources/bibliography.md); the labels are explained in the [README](../README.md#reliability-labels).
 
 ## What to do
 
 1. **With the apps of the TV, nothing.** App and TV choose the best format that both support.
-2. **With a box or your own files,** play the [HDR test files](16-test-files.md#hdr-files). They show which formats really work, not only which logo appears.
+2. **With a box or your own files,** play the [HDR files](tests/2-hdr.md). They show which formats really work, not only which logo appears.
 3. **Don't choose a TV by its formats.** Brightness, black and local dimming count more. 💬
 4. If two versions of a film exist, take the one your TV supports. Between HDR10 and a *dynamic* format on a mid-range TV, take the dynamic one.
 
-## All the formats at a glance
+## Comparison
 
 | | HDR10 | HDR10+ | Dolby Vision | HLG |
 |---|---|---|---|---|
@@ -51,7 +51,9 @@ The gain depends on the TV. ⚠️ The closer your TV gets to the brightness of 
 | Free and open | Two TVs can show the same film very differently |
 | The base layer of most other formats | The labels can be missing or wrong, and a TV may ignore them |
 
-**Check it:** the two *hdr10-says* files in our [test pack](16-test-files.md#hdr-files) hold the same picture with different labels.
+**Check it:** our files [2.3](tests/2-hdr.md#t2-3) and [2.4](tests/2-hdr.md#t2-4) hold the same picture with different labels.
+
+<a id="hdr10plus"></a>
 
 ## HDR10+
 
@@ -74,7 +76,7 @@ The gain depends on the TV. ⚠️ The closer your TV gets to the brightness of 
 - Files are described as **profile A** (scene statistics only) or **profile B** (statistics plus the Bézier curve). The open tool [hdr10plus_tool](https://github.com/quietvoid/hdr10plus_tool) checks this. ❓ The public papers describe both kinds of data but don't use the two letters.
 - The curve has a straight part up to a *knee point*, then a Bézier curve with up to 15 anchors in the standard. Our test file uses nine.
 - The notes travel as a message inside the video (SEI in HEVC, metadata units in AV1, ITU-T T.35 in both). A program that rewrites the file can lose them without any warning.
-- **HDR10+ Advanced** (2026) adds data on room light and motion smoothing: see [the new formats](04-hdr.md#the-new-formats-dolby-vision-2-and-hdr10-advanced).
+- **HDR10+ Advanced** (2026) adds data on room light and motion smoothing: see [the new formats](04-hdr.md#dolby-vision-2-and-hdr10-advanced).
 
 </details>
 
@@ -141,7 +143,7 @@ A profile says how the picture is stored. For streaming you never see it. With y
 
 </details>
 
-## Which one is better
+## The best format
 
 | If you… | Best choice | Why |
 |---|---|---|
@@ -158,4 +160,4 @@ A profile says how the picture is stored. For streaming you never see it. With y
 - ❌ "HDR10 has 10 nits / HDR10+ goes up to 4,000 and HDR10 only to 1,000." The 10 is for the bits. All three PQ formats can describe up to 10,000 nits.
 - ⚠️ "Dolby Vision shows more colors." All use the same color container, and films are made in P3. Differences come from the master and from the TV.
 - ❌ "HDMI 2.1 is needed for HDR10+ or Dolby Vision." Both arrived on TVs and discs with HDMI 2.0.
-- ⚠️ "The badge proves it works." It proves that the TV recognized the label. The [hidden words](16-test-files.md#words-that-give-the-answer) in our test files appear only if the format is really decoded.
+- ⚠️ "The badge proves it works." It proves that the TV recognized the label. The [hidden words](16-test-files.md#hidden-words) in our test files appear only if the format is really decoded.

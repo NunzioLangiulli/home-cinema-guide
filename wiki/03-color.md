@@ -1,26 +1,26 @@
-# Color: white point, gamma, gamut
+# Color
 
-> What each color setting does, and why films expect certain values. Every source is assessed in the [bibliography](../sources/bibliography.md); the labels are explained in the [README](../README.md#how-to-read-the-reliability-labels).
+> What each color setting does, and why films expect certain values. Every source is assessed in the [bibliography](../sources/bibliography.md); the labels are explained in the [README](../README.md#reliability-labels).
 
 ## What to do
 
 | Setting | For films | Why |
 |---|---|---|
-| [Color temperature](../settings/settings-explained.md#color-temperature) | The warmest neutral option: *Warm 2*, *Warm 40* or *50* (LG), *Expert 1* (Sony) | Films are made for a white called [D65](#white-why-d65), which looks yellowish next to a TV in a shop |
-| [Gamma](../settings/settings-explained.md#gamma) | BT.1886 or 2.4 in a dark room, 2.2 with lights on | It decides [how bright the shadows are](#gamma-why-black-matters-more-than-white) |
-| [Color space](../settings/settings-explained.md#picture-enhancements), also called gamut | Auto | The TV then uses [the range of colors](#gamut-which-colors) the film was made in |
+| [Color temperature](../settings/settings-explained.md#color-temperature) | The warmest neutral option: *Warm 2*, *Warm 40* or *50* (LG), *Expert 1* (Sony) | Films are made for a white called [D65](#white-point-d65), which looks yellowish next to a TV in a shop |
+| [Gamma](../settings/settings-explained.md#gamma) | BT.1886 or 2.4 in a dark room, 2.2 with lights on | It decides [how bright the shadows are](#gamma) |
+| [Color space](../settings/settings-explained.md#picture-enhancements), also called gamut | Auto | The TV then uses [the range of colors](#gamut) the film was made in |
 
 Then watch for a few minutes before you judge: the picture will look too warm at first, and your eyes adapt.
 
-## Three things a screen must agree on
+## White, gamma and gamut
 
 A film is a list of numbers. To turn them back into the picture the director approved, your TV must use the same three rules as the studio:
 
 1. **which white**: D65, for all home video;
-2. **which red, green and blue**: the [gamut](#gamut-which-colors), such as Rec.709 or P3;
-3. **which curve** between the signal and the light: [gamma](#gamma-why-black-matters-more-than-white) for normal video (SDR), [PQ or HLG](04-hdr.md#the-curves) for HDR.
+2. **which red, green and blue**: the [gamut](#gamut), such as Rec.709 or P3;
+3. **which curve** between the signal and the light: [gamma](#gamma) for normal video (SDR), [PQ or HLG](04-hdr.md#the-curves) for HDR.
 
-## White: why D65
+## White point: D65
 
 Daylight changes with the hour, the season and the place, so the industry fixed one "average daylight": **D65**, about 6500 K. (*K*, kelvin, is the unit for the tint of white: a low number is yellowish, a high one bluish.) ✅ It is the white of HD video ([ITU-R BT.709](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.709-6-201506-I!!PDF-E.pdf)), of 4K ([ITU-R BT.2020](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2020-2-201510-I!!PDF-E.pdf)) and of HDR ([ITU-R BT.2100](https://www.itu.int/rec/R-REC-BT.2100)).
 
@@ -50,21 +50,21 @@ What follows from this:
 
 🎬 An explainer video shows the effect by shifting its own white slowly, without the viewer noticing ([video 09:14](https://youtu.be/Ki1QMLMkt0A?t=554)).
 
-## Why identical TVs in Filmmaker Mode don't match
+## Differences between identical TVs
 
 Filmmaker Mode *aims* at D65, but every panel leaves the factory slightly different 🎬 ([video 14:34](https://youtu.be/Ki1QMLMkt0A?t=874)). Closing that last gap is the job of [calibration](08-calibration.md). It is also why you should not copy white balance numbers from another TV, even one of the same model.
 
-The error is measured in **ΔE** ("delta E"), the distance between the color you should see and the one you get. ✅ The ITU's version is scaled so that **1 is the smallest difference that may be visible** in critical conditions ([ITU-R BT.2124](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2124-0-201901-I!!PDF-E.pdf)). 💬 Reviewers mostly use an older formula, ΔE 2000, and call an average below 3 good. [What the numbers mean](08-calibration.md#how-big-an-error-can-you-see).
+The error is measured in **ΔE** ("delta E"), the distance between the color you should see and the one you get. ✅ The ITU's version is scaled so that **1 is the smallest difference that may be visible** in critical conditions ([ITU-R BT.2124](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2124-0-201901-I!!PDF-E.pdf)). 💬 Reviewers mostly use an older formula, ΔE 2000, and call an average below 3 good. [What the numbers mean](08-calibration.md#visible-errors).
 
 <details markdown="1">
 <summary>For experts: two claims about these differences</summary>
 
 - ⚠️ A video attributes the variation to "LEDs and the crystals LCD panels are grown in". The explanation is loose. The differences are real, and come from the variation of LEDs, quantum dots, OLED materials and filters.
-- ⚠️ It also equates "ΔE 2" with "about 6200 K". ✅ By our calculation a white at 6200 K is at ΔE 2000 2.8 from D65, or ΔE ITP 3.0; ΔE 2 is about 6290 K ([table](08-calibration.md#how-big-an-error-can-you-see)). The video probably mixes an average error with a single point.
+- ⚠️ It also equates "ΔE 2" with "about 6200 K". ✅ By our calculation a white at 6200 K is at ΔE 2000 2.8 from D65, or ΔE ITP 3.0; ΔE 2 is about 6290 K ([table](08-calibration.md#visible-errors)). The video probably mixes an average error with a single point.
 
 </details>
 
-## Gamut: which colors
+## Gamut
 
 A screen mixes every color from one red, one green and one blue. The purer those three are, the more colors it can show. That range is the **gamut**.
 
@@ -88,7 +88,7 @@ A screen mixes every color from one red, one green and one blue. The purer those
 
 </details>
 
-## Gamma: why black matters more than white
+## Gamma
 
 Your eye notices small changes in dark tones far more than in bright ones. So video does not store light evenly: it gives more of its values to the shadows. The TV then applies the opposite curve, **gamma**, to turn the signal back into light.
 
@@ -130,16 +130,16 @@ Films are approved in a dim, controlled room. ✅ The ITU describes one in [BT.2
 |---|---|---|
 | Room light | 10 lux (*lux* measures the light that falls on a surface; in a study of 50 homes the average was [108](10-room-and-distance.md#light-in-the-room)) | Lights off or very low, nothing reflected on the screen |
 | White of the screen | 100 nits | [Panel brightness](../settings/settings-explained.md#panel-brightness) low enough to be comfortable in the dark |
-| Wall behind the screen | D65; 10 % as bright as white in BT.2035 (2013), a fixed 5 nits in the newer [SMPTE ST 2080-3](https://pub.smpte.org/doc/st2080-3/20170413-pub/st2080-3-2017.pdf) (2017) | A [very dim, neutral light](10-room-and-distance.md#a-light-behind-the-tv) behind the TV, about 5 nits |
+| Wall behind the screen | D65; 10 % as bright as white in BT.2035 (2013), a fixed 5 nits in the newer [SMPTE ST 2080-3](https://pub.smpte.org/doc/st2080-3/20170413-pub/st2080-3-2017.pdf) (2017) | A [very dim, neutral light](10-room-and-distance.md#light-behind-the-tv) behind the TV, about 5 nits |
 | Viewing distance (HD) | 3.2 times the picture height, a 31° angle | About 2.6 m for a 65" TV; [2.0 to 2.7 m](10-room-and-distance.md#what-to-do) is a good range |
 
-**A light behind the TV** makes gray blacks less visible and gives the eye a neutral reference. Choose one near 6500 K and keep it very dim. [How to choose and set it](10-room-and-distance.md#a-light-behind-the-tv).
+**A light behind the TV** makes gray blacks less visible and gives the eye a neutral reference. Choose one near 6500 K and keep it very dim. [How to choose and set it](10-room-and-distance.md#light-behind-the-tv).
 
 <details markdown="1">
 <summary>For experts: limits of this evidence</summary>
 
 - BT.2035 is for professional monitors. It says consumer screens should not be used for professional evaluation, so home viewing can only come close.
-- SMPTE ST 2080-3 (2017) sets 5 nits behind the screen instead of 10 % of white, and explains why ([Room](10-room-and-distance.md#a-light-behind-the-tv)).
+- SMPTE ST 2080-3 (2017) sets 5 nits behind the screen instead of 10 % of white, and explains why ([Room](10-room-and-distance.md#light-behind-the-tv)).
 - ❓ These lights are often sold as a cure for eye strain. The three studies we found are small and do not agree ([Tired eyes](10-room-and-distance.md#tired-eyes)).
 - 🎬 Studios go further: a colorist's grading room uses special neutral paint ([video 03:12](https://youtu.be/Ki1QMLMkt0A?t=192)).
 
@@ -174,11 +174,11 @@ So professionals approved a **gamma-only** correction for bright rooms. Going fr
 
 </details>
 
-## How we see color, in one paragraph
+## How we see color
 
-🎬 The eye has three kinds of cones with overlapping sensitivities, and every color we see is a ratio of their responses. Different mixtures of light can therefore look identical, and that is why three primaries are enough ([Captain Disillusion, *CD / Color*, 2020](https://youtu.be/FTKP0Y9MVus?t=64)). Video also stores color at a lower resolution than brightness (4:2:0), because we see color detail less sharply. ⚠️ How much less is debated: a [1985 experiment](https://pmc.ncbi.nlm.nih.gov/articles/PMC1193381) found that color detail disappears at 11 to 12 cycles per degree, about 23 pixels per degree, while a [2025 one](10-room-and-distance.md#when-4k-is-actually-visible) measured 89 pixels per degree for red and green, 53 for yellow and violet and 94 for black and white. ⚠️ The video says the reason is that rods outnumber cones; rods hardly work in daylight.
+🎬 The eye has three kinds of cones with overlapping sensitivities, and every color we see is a ratio of their responses. Different mixtures of light can therefore look identical, and that is why three primaries are enough ([Captain Disillusion, *CD / Color*, 2020](https://youtu.be/FTKP0Y9MVus?t=64)). Video also stores color at a lower resolution than brightness (4:2:0), because we see color detail less sharply. ⚠️ How much less is debated: a [1985 experiment](https://pmc.ncbi.nlm.nih.gov/articles/PMC1193381) found that color detail disappears at 11 to 12 cycles per degree, about 23 pixels per degree, while a [2025 one](10-room-and-distance.md#distance-and-4k) measured 89 pixels per degree for red and green, 53 for yellow and violet and 94 for black and white. ⚠️ The video says the reason is that rods outnumber cones; rods hardly work in daylight.
 
-## Why recent films "look dull"
+## Why recent films look dull
 
 A muted picture in Filmmaker Mode may be **intentional**. Before you "fix" it with saturation, watch the same scene in another version, or read what the cinematographer said.
 

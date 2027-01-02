@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="hc-chart" viewBox="0 0 480 710" width="480" height="710" role="img" aria-label="Il terzo numero conta i diffusori sopra di te. Vista dall&#x27;alto, stanza di esempio di 4,6 × 5,2 m">
+<style>
+.hc-chart{--c-bg:#ffffff;--c-ink:#17233a;--c-mute:#56627a;--c-grid:#dde3ec;--c-1:#2075d6;--c-2:#f47230;--c-3:#00b894;font-family:Inter,system-ui,"Segoe UI",Roboto,sans-serif}
+@media screen and (prefers-color-scheme:dark){.hc-chart{--c-bg:#10131b;--c-ink:#eceef5;--c-mute:#a3abbd;--c-grid:#2a3040;--c-1:#2675d8;--c-2:#e76624;--c-3:#00a888}}
+.hc-chart .bg{fill:var(--c-bg)}
+.hc-chart text{fill:var(--c-mute);font-size:12.5px}
+.hc-chart .title{fill:var(--c-ink);font-size:15px;font-weight:600}
+.hc-chart .ink{fill:var(--c-ink);font-weight:600}
+.hc-chart .clear{paint-order:stroke;stroke:var(--c-bg);stroke-width:4px;stroke-linejoin:round}
+.hc-chart .on1{fill:#ffffff;font-weight:600}
+.hc-chart .on2{fill:#1a1005;font-weight:600}
+.hc-chart .grid{stroke:var(--c-grid);stroke-width:1;fill:none}
+.hc-chart .line{stroke-width:2;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.hc-chart .hit{fill:transparent}
+.hc-chart .s1{stroke:var(--c-1)}.hc-chart .s2{stroke:var(--c-2)}.hc-chart .s3{stroke:var(--c-3)}
+.hc-chart .f1{fill:var(--c-1)}.hc-chart .f2{fill:var(--c-2)}.hc-chart .f3{fill:var(--c-3)}
+.hc-chart .outline{stroke:var(--c-mute);stroke-width:1.5;fill:none}
+.hc-chart .ink-dot{fill:var(--c-ink)}
+.hc-chart .soft1{fill:var(--c-1);opacity:.18}.hc-chart .soft2{fill:var(--c-2);opacity:.18}.hc-chart .soft3{fill:var(--c-3);opacity:.18}
+.hc-chart .panel{fill:var(--c-grid)}.hc-chart .black{fill:#000000}.hc-chart .white{fill:#ffffff}
+.hc-chart .dash{stroke-dasharray:5 4}
+.hc-chart .dot{stroke:var(--c-bg);stroke-width:2}
+.hc-chart .scene-seat{fill:var(--c-grid);opacity:.55}.hc-chart .scene-body{fill:none;stroke:var(--c-mute);stroke-linecap:round;stroke-linejoin:round}.hc-chart .scene-head{fill:var(--c-mute)}</style>
+<rect class="bg" width="480" height="710" rx="12"/>
+<text x="18.0" y="28.0" class="title" text-anchor="start">Il terzo numero conta i diffusori sopra di te</text><text x="18.0" y="47.0" text-anchor="start">Vista dall&#x27;alto, stanza di esempio di 4,6 × 5,2 m</text>
+<rect class="panel" x="21.8" y="83.0" width="212.4" height="5.0" rx="0"/>
+<rect class="panel" x="21.8" y="316.8" width="212.4" height="5.0" rx="0"/>
+<rect class="panel" x="21.8" y="88.0" width="5.0" height="228.8" rx="0"/>
+<rect class="panel" x="229.2" y="88.0" width="5.0" height="228.8" rx="0"/>
+<rect class="ink-dot" x="96.3" y="91.0" width="63.4" height="4.0" rx="1"/>
+<rect class="scene-seat" x="92.4" y="209.0" width="71.3" height="27.3" rx="2.2"/><rect class="panel" x="86.2" y="234.5" width="83.6" height="14.1" rx="3.52"/><rect class="panel" x="86.2" y="210.8" width="7.9" height="35.2" rx="3.52"/><rect class="panel" x="161.9" y="210.8" width="7.9" height="35.2" rx="3.52"/>
+<g><title>Subwoofer</title><rect class="scene-head" x="28.8" y="94.0" width="15.0" height="15.0" rx="3"/></g>
+<rect class="f1" x="116.0" y="97.4" width="24.0" height="18.0" rx="4"/><text x="128.0" y="110.9" class="on1" text-anchor="middle">C</text>
+<rect class="f1" x="51.0" y="94.4" width="24.0" height="18.0" rx="4"/><text x="63.0" y="107.9" class="on1" text-anchor="middle">L</text>
+<rect class="f1" x="181.0" y="94.4" width="24.0" height="18.0" rx="4"/><text x="193.0" y="107.9" class="on1" text-anchor="middle">R</text>
+<rect class="f2" x="34.4" y="251.3" width="26.0" height="18.0" rx="4"/><text x="47.4" y="264.8" class="on2" text-anchor="middle">Ls</text>
+<rect class="f2" x="195.6" y="251.3" width="26.0" height="18.0" rx="4"/><text x="208.6" y="264.8" class="on2" text-anchor="middle">Rs</text>
+<circle class="f3" cx="63.0" cy="220.9" r="5"/>
+<circle class="f3" cx="193.0" cy="220.9" r="5"/>
+<circle class="ink-dot" cx="128" cy="231.0" r="5"/>
+<text x="128.0" y="76.0" class="ink" text-anchor="middle">5.1.2</text>
+<rect class="panel" x="245.8" y="83.0" width="212.4" height="5.0" rx="0"/>
+<rect class="panel" x="245.8" y="316.8" width="212.4" height="5.0" rx="0"/>
+<rect class="panel" x="245.8" y="88.0" width="5.0" height="228.8" rx="0"/>
+<rect class="panel" x="453.2" y="88.0" width="5.0" height="228.8" rx="0"/>
+<rect class="ink-dot" x="320.3" y="91.0" width="63.4" height="4.0" rx="1"/>
+<rect class="scene-seat" x="316.4" y="209.0" width="71.3" height="27.3" rx="2.2"/><rect class="panel" x="310.2" y="234.5" width="83.6" height="14.1" rx="3.52"/><rect class="panel" x="310.2" y="210.8" width="7.9" height="35.2" rx="3.52"/><rect class="panel" x="385.9" y="210.8" width="7.9" height="35.2" rx="3.52"/>
+<g><title>Subwoofer</title><rect class="scene-head" x="252.8" y="94.0" width="15.0" height="15.0" rx="3"/></g>
+<rect class="f1" x="340.0" y="97.4" width="24.0" height="18.0" rx="4"/><text x="352.0" y="110.9" class="on1" text-anchor="middle">C</text>
+<rect class="f1" x="275.0" y="94.4" width="24.0" height="18.0" rx="4"/><text x="287.0" y="107.9" class="on1" text-anchor="middle">L</text>
+<rect class="f1" x="405.0" y="94.4" width="24.0" height="18.0" rx="4"/><text x="417.0" y="107.9" class="on1" text-anchor="middle">R</text>
+<rect class="f2" x="258.4" y="251.3" width="26.0" height="18.0" rx="4"/><text x="271.4" y="264.8" class="on2" text-anchor="middle">Ls</text>
+<rect class="f2" x="419.6" y="251.3" width="26.0" height="18.0" rx="4"/><text x="432.6" y="264.8" class="on2" text-anchor="middle">Rs</text>
+<circle class="f3" cx="287.0" cy="173.8" r="5"/>
+<circle class="f3" cx="417.0" cy="173.8" r="5"/>
+<circle class="f3" cx="287.0" cy="288.2" r="5"/>
+<circle class="f3" cx="417.0" cy="288.2" r="5"/>
+<circle class="ink-dot" cx="352" cy="231.0" r="5"/>
+<text x="352.0" y="76.0" class="ink" text-anchor="middle">5.1.4</text>
+<rect class="panel" x="21.8" y="355.8" width="212.4" height="5.0" rx="0"/>
+<rect class="panel" x="21.8" y="589.6" width="212.4" height="5.0" rx="0"/>
+<rect class="panel" x="21.8" y="360.8" width="5.0" height="228.8" rx="0"/>
+<rect class="panel" x="229.2" y="360.8" width="5.0" height="228.8" rx="0"/>
+<rect class="ink-dot" x="96.3" y="363.8" width="63.4" height="4.0" rx="1"/>
+<rect class="scene-seat" x="92.4" y="481.8" width="71.3" height="27.3" rx="2.2"/><rect class="panel" x="86.2" y="507.3" width="83.6" height="14.1" rx="3.52"/><rect class="panel" x="86.2" y="483.6" width="7.9" height="35.2" rx="3.52"/><rect class="panel" x="161.9" y="483.6" width="7.9" height="35.2" rx="3.52"/>
+<g><title>Subwoofer</title><rect class="scene-head" x="28.8" y="366.8" width="15.0" height="15.0" rx="3"/></g>
+<rect class="f1" x="116.0" y="370.2" width="24.0" height="18.0" rx="4"/><text x="128.0" y="383.7" class="on1" text-anchor="middle">C</text>
+<rect class="f1" x="51.0" y="367.2" width="24.0" height="18.0" rx="4"/><text x="63.0" y="380.7" class="on1" text-anchor="middle">L</text>
+<rect class="f1" x="181.0" y="367.2" width="24.0" height="18.0" rx="4"/><text x="193.0" y="380.7" class="on1" text-anchor="middle">R</text>
+<rect class="f2" x="30.5" y="509.7" width="26.0" height="18.0" rx="4"/><text x="43.5" y="523.2" class="on2" text-anchor="middle">Ls</text>
+<rect class="f2" x="199.5" y="509.7" width="26.0" height="18.0" rx="4"/><text x="212.5" y="523.2" class="on2" text-anchor="middle">Rs</text>
+<rect class="f2" x="58.1" y="567.6" width="26.0" height="18.0" rx="4"/><text x="71.1" y="581.1" class="on2" text-anchor="middle">Lb</text>
+<rect class="f2" x="171.9" y="567.6" width="26.0" height="18.0" rx="4"/><text x="184.9" y="581.1" class="on2" text-anchor="middle">Rb</text>
+<circle class="f3" cx="63.0" cy="446.6" r="5"/>
+<circle class="f3" cx="193.0" cy="446.6" r="5"/>
+<circle class="f3" cx="63.0" cy="561.0" r="5"/>
+<circle class="f3" cx="193.0" cy="561.0" r="5"/>
+<circle class="ink-dot" cx="128" cy="503.8" r="5"/>
+<text x="128.0" y="348.8" class="ink" text-anchor="middle">7.1.4</text>
+<rect class="panel" x="245.8" y="355.8" width="212.4" height="5.0" rx="0"/>
+<rect class="panel" x="245.8" y="589.6" width="212.4" height="5.0" rx="0"/>
+<rect class="panel" x="245.8" y="360.8" width="5.0" height="228.8" rx="0"/>
+<rect class="panel" x="453.2" y="360.8" width="5.0" height="228.8" rx="0"/>
+<rect class="ink-dot" x="320.3" y="363.8" width="63.4" height="4.0" rx="1"/>
+<rect class="scene-seat" x="316.4" y="481.8" width="71.3" height="27.3" rx="2.2"/><rect class="panel" x="310.2" y="507.3" width="83.6" height="14.1" rx="3.52"/><rect class="panel" x="310.2" y="483.6" width="7.9" height="35.2" rx="3.52"/><rect class="panel" x="385.9" y="483.6" width="7.9" height="35.2" rx="3.52"/>
+<g><title>Subwoofer</title><rect class="scene-head" x="252.8" y="366.8" width="15.0" height="15.0" rx="3"/></g>
+<rect class="f1" x="340.0" y="370.2" width="24.0" height="18.0" rx="4"/><text x="352.0" y="383.7" class="on1" text-anchor="middle">C</text>
+<rect class="f1" x="275.0" y="367.2" width="24.0" height="18.0" rx="4"/><text x="287.0" y="380.7" class="on1" text-anchor="middle">L</text>
+<rect class="f1" x="405.0" y="367.2" width="24.0" height="18.0" rx="4"/><text x="417.0" y="380.7" class="on1" text-anchor="middle">R</text>
+<rect class="f2" x="268.5" y="454.1" width="26.0" height="18.0" rx="4"/><text x="281.5" y="467.6" class="on2" text-anchor="middle">Lw</text>
+<rect class="f2" x="409.5" y="454.1" width="26.0" height="18.0" rx="4"/><text x="422.5" y="467.6" class="on2" text-anchor="middle">Rw</text>
+<rect class="f2" x="254.5" y="509.7" width="26.0" height="18.0" rx="4"/><text x="267.5" y="523.2" class="on2" text-anchor="middle">Ls</text>
+<rect class="f2" x="423.5" y="509.7" width="26.0" height="18.0" rx="4"/><text x="436.5" y="523.2" class="on2" text-anchor="middle">Rs</text>
+<rect class="f2" x="282.1" y="567.6" width="26.0" height="18.0" rx="4"/><text x="295.1" y="581.1" class="on2" text-anchor="middle">Lb</text>
+<rect class="f2" x="395.9" y="567.6" width="26.0" height="18.0" rx="4"/><text x="408.9" y="581.1" class="on2" text-anchor="middle">Rb</text>
+<circle class="f3" cx="287.0" cy="446.6" r="5"/>
+<circle class="f3" cx="417.0" cy="446.6" r="5"/>
+<circle class="f3" cx="287.0" cy="503.8" r="5"/>
+<circle class="f3" cx="417.0" cy="503.8" r="5"/>
+<circle class="f3" cx="287.0" cy="561.0" r="5"/>
+<circle class="f3" cx="417.0" cy="561.0" r="5"/>
+<circle class="ink-dot" cx="352" cy="503.8" r="5"/>
+<text x="352.0" y="348.8" class="ink" text-anchor="middle">9.1.6</text>
+<rect class="f1" x="18.0" y="616.6" width="14.0" height="14.0" rx="3"/>
+<text x="40.0" y="627.6" text-anchor="start">Davanti</text>
+<rect class="f2" x="18.0" y="637.6" width="14.0" height="14.0" rx="3"/>
+<text x="40.0" y="648.6" text-anchor="start">Intorno a te. Lw, Rw: wide, nel 9.1.6</text>
+<rect class="f3" x="18.0" y="658.6" width="14.0" height="14.0" rx="3"/>
+<text x="40.0" y="669.6" text-anchor="start">Sopra di te, in linea con L e R</text>
+<rect class="scene-head" x="18.0" y="679.6" width="14.0" height="14.0" rx="3"/>
+<text x="40.0" y="690.6" text-anchor="start">Subwoofer, il “.1”</text>
+</svg>

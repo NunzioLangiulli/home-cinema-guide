@@ -68,7 +68,7 @@
         {
           "path": [{"en": "Picture", "it": "Immagine"}, "Advanced Settings", "Motion"],
           "settings": [
-            {"name": "Motion Clarity", "dark": "Off", "bright": "Off", "why": "motion-interpolation", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "FlatpanelsHD saw too many visible errors with it on. For sport, try it and judge.", "it": "Con la funzione accesa FlatpanelsHD ha visto troppi difetti. Per lo sport provala e giudica tu."}}
+            {"name": "Motion Clarity", "dark": "Off", "bright": "Off", "why": "motion-smoothing", "source": "fp_settings", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "FlatpanelsHD saw too many visible errors with it on. For sport, try it and judge.", "it": "Con la funzione accesa FlatpanelsHD ha visto troppi difetti. Per lo sport provala e giudica tu."}}
           ]
         },
         {
@@ -121,6 +121,6 @@
     {"en": "**Where the names come from.** The names without ❓ come from [TCL's older guide to its Google TV menus](https://support.tcl.com/us-googletv-setup-configuration/tcl-google-tv-video-settings). The others come from FlatpanelsHD's list, made on a C855.", "it": "**Da dove vengono i nomi.** In inglese, i nomi confermati vengono dalla [vecchia guida di TCL ai menu dei suoi Google TV](https://support.tcl.com/us-googletv-setup-configuration/tcl-google-tv-video-settings). Gli altri vengono dalla lista di FlatpanelsHD, fatta su una C855."},
     {"en": "**Dolby Vision Dark or Filmmaker?** A TCL update of 2026 (v643) replaces *Dolby Vision Dark* with *Dolby Vision Filmmaker Mode* ([FlatpanelsHD](https://flatpanelshd.com/news.php?id=1779170232&subaction=showfull)). Use the one your TV shows.", "it": "**Dolby Vision Dark o Filmmaker?** Un aggiornamento TCL del 2026 (v643) sostituisce *Dolby Vision Dark* con *Dolby Vision Filmmaker Mode* ([FlatpanelsHD](https://flatpanelshd.com/news.php?id=1779170232&subaction=showfull)). Usa quella che trovi sulla tua TV."},
     {"en": "**HDR highlights change by themselves.** For short moments this TV raises its brightness above what it can hold. FlatpanelsHD found no way to turn this off when it tested the TV.", "it": "**In HDR le luci cambiano da sole.** Per brevi momenti la TV supera la luminosità che riesce a mantenere. Durante la prova FlatpanelsHD non ha trovato un modo per disattivarlo."},
-    {"en": "**Values are a starting point.** Two TVs of the same series differ a little. Check black level and sharpness with [test patterns](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).", "it": "**I valori sono un punto di partenza.** Due TV della stessa serie sono un po' diverse. Controlla nero e nitidezza con le [immagini di prova](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness)."}
+    {"en": "**Values are a starting point.** Two TVs of the same series differ a little. Check black level and sharpness with [test patterns](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness).", "it": "**I valori sono un punto di partenza.** Due TV della stessa serie sono un po' diverse. Controlla nero e nitidezza con le [immagini di prova](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness)."}
   ]
 }

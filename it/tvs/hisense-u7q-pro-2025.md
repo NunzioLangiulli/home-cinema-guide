@@ -24,66 +24,66 @@ Fai partire qualcosa che **non** sia in HDR, premi il tasto delle impostazioni s
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
 | **Backlight** ❓<br>AVPasión suggerisce 120–150 nit, che tengono bassi anche gli aloni. | Abbassala finché il bianco è comodo per gli occhi | Alzala quanto serve alla stanza | [Perché](../settings/settings-explained.md#luminosità-del-pannello) · [Recensione di AVPasión](https://www.avpasion.com/hisense-u7q-pro-review-televisor-miniled-hdr/) |
-| **Brightness** ❓<br>È il livello del nero, non la luce dello schermo. Controllalo con un'[immagine di prova](../wiki/08-calibration.md#immagini-di-prova-per-nero-e-nitidezza): questa TV tende a nascondere le ombre. | Lascia il valore di Filmmaker | Lascia il valore di Filmmaker | [Perché](../settings/settings-explained.md#luminosità-livello-del-nero) · questa guida |
-| **Contrast, Colour Saturation** ❓ | Lascia i valori di Filmmaker | Lascia i valori di Filmmaker | [Perché](../settings/settings-explained.md#contrasto) · questa guida |
-| **Sharpness** ❓ | 0 | 0 | [Perché](../settings/settings-explained.md#nitidezza) · questa guida |
+| **Brightness** ❓<br>È il livello del nero, non la luce dello schermo. Controllalo con un'[immagine di prova](../wiki/08-calibration.md#immagini-di-prova-per-nero-e-nitidezza): questa TV tende a nascondere le ombre. | Lascia il valore di Filmmaker | Lascia il valore di Filmmaker | [Perché](../settings/settings-explained.md#luminosità-livello-del-nero) · Home Cinema |
+| **Contrast, Colour Saturation** ❓ | Lascia i valori di Filmmaker | Lascia i valori di Filmmaker | [Perché](../settings/settings-explained.md#contrasto) · Home Cinema |
+| **Sharpness** ❓ | 0 | 0 | [Perché](../settings/settings-explained.md#nitidezza) · Home Cinema |
 
 ### 3. Picture › Picture Mode Settings › Advanced Settings › Brightness
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
 | **Local Dimming** ❓<br>I livelli più alti nascondono più dettagli nelle ombre. Alzalo di un livello solo se i neri sembrano grigi. | Low | Low | [Perché](../settings/settings-explained.md#local-dimming) · [Recensione di AVPasión](https://www.avpasion.com/hisense-u7q-pro-review-televisor-miniled-hdr/) |
-| **Automatic Light Sensor** ❓<br>È dentro *Light Sensor settings*. Segue la luce della stanza. Tieni spenta anche *Automatic Colour Temperature*. | Off | Off | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · questa guida |
-| **Adaptive Contrast** ❓ | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
-| **HDMI Dynamic Range** ❓ | Auto | Auto | [Perché](../settings/settings-explained.md#livello-del-nero-hdmi-range) · questa guida |
+| **Automatic Light Sensor** ❓<br>È dentro *Light Sensor settings*. Segue la luce della stanza. Tieni spenta anche *Automatic Colour Temperature*. | Off | Off | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · Home Cinema |
+| **Adaptive Contrast** ❓ | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
+| **HDMI Dynamic Range** ❓ | Auto | Auto | [Perché](../settings/settings-explained.md#livello-del-nero-hdmi-range) · Home Cinema |
 | **Dark Detail** ❓<br>Secondo What Hi-Fi? aiuta, ma non risolve del tutto. | Off; provalo se le ombre spariscono | Off; provalo se le ombre spariscono | [Perché](../settings/settings-explained.md#luminosità-livello-del-nero) · [Recensione di What Hi-Fi?](https://www.whathifi.com/tv-home-cinema/televisions/hisense-u7q-pro-65u7qtuk-pro) |
-| **HDR Enhancer** ❓<br>Fa sembrare HDR i film in SDR, ma nessuno li ha approvati così. | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
-| **Gamma Adjustment** ❓<br>Sulla [U8Q](hisense-u8q-2025.md), con gli stessi menu, BT.1886 è risultato troppo scuro. Per questa TV non abbiamo misure. | BT.1886; 2.2 se le ombre spariscono | 2.2 | [Perché](../settings/settings-explained.md#gamma) · questa guida |
+| **HDR Enhancer** ❓<br>Fa sembrare HDR i film in SDR, ma nessuno li ha approvati così. | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
+| **Gamma Adjustment** ❓<br>Sulla [U8Q](hisense-u8q-2025.md), con gli stessi menu, BT.1886 è risultato troppo scuro. Per questa TV non abbiamo misure. | BT.1886; 2.2 se le ombre spariscono | 2.2 | [Perché](../settings/settings-explained.md#gamma) · Home Cinema |
 
 ### 4. Picture › Picture Mode Settings › Advanced Settings › Colour
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Colour Temperature** ❓ | Lascia il valore di Filmmaker | Lascia il valore di Filmmaker | [Perché](../settings/settings-explained.md#temperatura-colore) · questa guida |
-| **Colour Gamut** ❓ | Lascia il valore di Filmmaker | Lascia il valore di Filmmaker | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
-| **Dynamic Colour Enhancer** ❓ | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
-| **White Balance, Colour Tuner** ❓<br>Non copiare mai i numeri di un'altra TV: ogni pannello è diverso. Cambiali solo se misuri lo schermo. | Lascia com'è | Lascia com'è | [Perché](../settings/settings-explained.md#temperatura-colore) · questa guida |
-| **Low Blue Light** ❓<br>Tinge di giallo tutta l'immagine. | Off | Off | [Perché](../settings/settings-explained.md#temperatura-colore) · questa guida |
+| **Colour Temperature** ❓ | Lascia il valore di Filmmaker | Lascia il valore di Filmmaker | [Perché](../settings/settings-explained.md#temperatura-colore) · Home Cinema |
+| **Colour Gamut** ❓ | Lascia il valore di Filmmaker | Lascia il valore di Filmmaker | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
+| **Dynamic Colour Enhancer** ❓ | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
+| **White Balance, Colour Tuner** ❓<br>Non copiare mai i numeri di un'altra TV: ogni pannello è diverso. Cambiali solo se misuri lo schermo. | Lascia com'è | Lascia com'è | [Perché](../settings/settings-explained.md#temperatura-colore) · Home Cinema |
+| **Low Blue Light** ❓<br>Tinge di giallo tutta l'immagine. | Off | Off | [Perché](../settings/settings-explained.md#temperatura-colore) · Home Cinema |
 
 ### 5. Picture › Picture Mode Settings › Advanced Settings › Clarity
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Noise Reduction** ❓<br>Il livello più basso può aiutare con registrazioni vecchie o rovinate. | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
-| **Digital Noise Reduction** ❓ | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
-| **Gradient** ❓<br>Usa il livello più basso se vedi gradini di colore nei cieli e nella nebbia. | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
-| **Super Resolution** ❓ | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
+| **Noise Reduction** ❓<br>Il livello più basso può aiutare con registrazioni vecchie o rovinate. | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
+| **Digital Noise Reduction** ❓ | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
+| **Gradient** ❓<br>Usa il livello più basso se vedi gradini di colore nei cieli e nella nebbia. | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
+| **Super Resolution** ❓ | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
 
 ### 6. Picture › Picture Mode Settings › Advanced Settings › Motion
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Ultra Smooth Motion** ❓<br>A What Hi-Fi? è piaciuta *Film* per i film a 24 fotogrammi: resta un effetto cinema, un po' più nitido. Per lo sport alzala a piacere. | Off | Off | [Perché](../settings/settings-explained.md#motion-smoothing-fluidità-artificiale) · questa guida |
-| **Clear Motion** ❓ | Off | Off | [Perché](../settings/settings-explained.md#motion-smoothing-fluidità-artificiale) · questa guida |
+| **Ultra Smooth Motion** ❓<br>A What Hi-Fi? è piaciuta *Film* per i film a 24 fotogrammi: resta un effetto cinema, un po' più nitido. Per lo sport alzala a piacere. | Off | Off | [Perché](../settings/settings-explained.md#motion-smoothing) · Home Cinema |
+| **Clear Motion** ❓ | Off | Off | [Perché](../settings/settings-explained.md#motion-smoothing) · Home Cinema |
 
 ### 7. Picture › Picture Mode Settings › Advanced Settings
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Overscan** ❓ | Off | Off | [Perché](../settings/settings-explained.md#overscan-e-formato) · questa guida |
+| **Overscan** ❓ | Off | Off | [Perché](../settings/settings-explained.md#overscan-e-formato) · Home Cinema |
 
 ### 8. Picture › Intelligent Mode Settings
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **AI Picture Optimisation** ❓ | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
-| **Content Type Auto Detection** ❓<br>Con Off resti nella modalità che hai appena regolato. Con On la TV passa da sola a Filmmaker. | Off | Off | [Perché](../settings/settings-explained.md#modalità-immagine) · questa guida |
+| **AI Picture Optimisation** ❓ | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
+| **Content Type Auto Detection** ❓<br>Con Off resti nella modalità che hai appena regolato. Con On la TV passa da sola a Filmmaker. | Off | Off | [Perché](../settings/settings-explained.md#modalità-immagine) · Home Cinema |
 
 ### 9. Picture
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Aspect Ratio** ❓ | Auto | Auto | [Perché](../settings/settings-explained.md#overscan-e-formato) · questa guida |
+| **Aspect Ratio** ❓ | Auto | Auto | [Perché](../settings/settings-explained.md#overscan-e-formato) · Home Cinema |
 
 </div>
 
@@ -97,14 +97,14 @@ Fai partire prima un film in HDR: la TV tiene valori separati per l'HDR e ne cam
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Picture Mode (HDR10, HDR10+)** ❓<br>AVPasión ha misurato in questa modalità un HDR più scuro del riferimento. Di giorno Standard mostra di più nelle ombre, con più aloni (What Hi-Fi?). | FILMMAKER | FILMMAKER | [Perché](../settings/settings-explained.md#modalità-immagine) · questa guida |
+| **Picture Mode (HDR10, HDR10+)** ❓<br>AVPasión ha misurato in questa modalità un HDR più scuro del riferimento. Di giorno Standard mostra di più nelle ombre, con più aloni (What Hi-Fi?). | FILMMAKER | FILMMAKER | [Perché](../settings/settings-explained.md#modalità-immagine) · Home Cinema |
 | **Picture Mode (Dolby Vision)** ❓<br>Qui le ombre erano migliori che in HDR10. | Dolby Vision Dark | Dolby Vision Dark | [Perché](../settings/settings-explained.md#modalità-immagine) · [Recensione di AVPasión](https://www.avpasion.com/hisense-u7q-pro-review-televisor-miniled-hdr/) |
 
 ### 2. Picture › Picture Mode Settings
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Backlight, Brightness, Contrast** ❓ | Lascia i valori HDR di fabbrica | Lascia i valori HDR di fabbrica | [Perché](../settings/settings-explained.md#tone-mapping-hdr) · questa guida |
+| **Backlight, Brightness, Contrast** ❓ | Lascia i valori HDR di fabbrica | Lascia i valori HDR di fabbrica | [Perché](../settings/settings-explained.md#tone-mapping-hdr) · Home Cinema |
 
 ### 3. Picture › Picture Mode Settings › Advanced Settings › Brightness
 
@@ -120,7 +120,7 @@ Serve solo per lettori, console o box per lo streaming. Questo menu è in Settin
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **HDMI Format** ❓<br>Se un vecchio apparecchio non mostra l'immagine, scegli Standard Format. | Enhanced Format, oppure Auto | Enhanced Format, oppure Auto | [Perché](../settings/settings-explained.md#formato-hdmi-avanzato) · [Manuale Hisense](https://www.hisense.com.my/wp-content/uploads/2025/08/93041_9603VIDAA_U9_EUEMCO_E-Manual_eng_202502%E5%AE%8C%E6%95%B4%E6%9F%A5%E7%9C%8B%E7%89%88.pdf) |
+| **HDMI Format** ❓<br>Se un vecchio lettore non mostra l'immagine, scegli Standard Format. | Enhanced Format, oppure Auto | Enhanced Format, oppure Auto | [Perché](../settings/settings-explained.md#formato-hdmi-avanzato) · [Manuale Hisense](https://www.hisense.com.my/wp-content/uploads/2025/08/93041_9603VIDAA_U9_EUEMCO_E-Manual_eng_202502%E5%AE%8C%E6%95%B4%E6%9F%A5%E7%9C%8B%E7%89%88.pdf) |
 
 </div>
 
@@ -147,6 +147,6 @@ Serve solo per lettori, console o box per lo streaming. Questo menu è in Settin
 
 - ❓ dopo un nome: non abbiamo confermato che su questa TV l'impostazione si chiami così o si trovi qui.
 - Tra parentesi trovi il nome inglese, utile se i menu della TV sono in inglese.
-- *Perché e fonte* dice da dove viene il **valore**. "Questa guida" indica una regola generale, spiegata nel link *Perché*, non una misura di questa TV.
-- I numeri del bilanciamento del bianco non ci sono mai: due TV dello stesso modello ne richiedono di diversi ([perché](../wiki/03-color.md#perché-due-tv-identiche-in-filmmaker-mode-non-sono-uguali)).
+- *Perché e fonte* dice da dove viene il **valore**. "Home Cinema" indica una regola generale, spiegata nel link *Perché*, non una misura di questa TV.
+- I numeri del bilanciamento del bianco non ci sono mai: due TV dello stesso modello ne richiedono di diversi ([perché](../wiki/03-color.md#differenze-fra-tv-identiche)).
 - Sulla tua TV è diverso? [Scrivici](../CONTRIBUTING.md#aggiungere-o-correggere-una-tv).

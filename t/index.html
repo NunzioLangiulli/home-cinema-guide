@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex">
+<title>Home Cinema – test files</title>
+<link rel="icon" href="../assets/favicon.svg">
+<!-- The QR code on each test video opens this page with the number of the test, such as t/#2-1, and it goes on to the place
+     where that test is explained. The videos can't be changed once people have copied them: if pages move, change PAGES here. -->
+<style>
+  body { max-width: 34rem; margin: 3rem auto; padding: 0 1.2rem; font: 1.1rem/1.5 system-ui, "Segoe UI", Arial, sans-serif; }
+  @media (prefers-color-scheme: dark) { body { background: #0b0d12; color: #eef1f6; } a { color: #8fc1ff; } }
+</style>
+</head>
+<body>
+<h1>Home Cinema</h1>
+<p><a href="../wiki/16-test-files/">The test files, explained</a></p>
+<p lang="it"><a href="../it/wiki/16-test-files/">I file di prova, spiegati</a></p>
+<script>
+(function () {
+  var PAGES = ["0-start-here", "1-basics", "2-hdr", "3-codecs", "4-motion", "5-processing", "6-sound"];
+  function go() {
+    var wanted = (navigator.languages && navigator.languages[0]) || navigator.language || "en";
+    var base = "../" + (/^it/i.test(wanted) ? "it/" : "") + "wiki/";
+    var test = /^#(\d)-(\d+[ab]?)$/.exec(location.hash);
+    location.replace(test && PAGES[test[1]] ? base + "tests/" + PAGES[test[1]] + "/#t" + test[1] + "-" + test[2] : base + "16-test-files/");
+  }
+  window.addEventListener("hashchange", go);
+  go();
+})();
+</script>
+</body>
+</html>

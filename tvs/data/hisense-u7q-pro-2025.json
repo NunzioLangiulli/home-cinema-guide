@@ -37,7 +37,7 @@
           "path": ["Picture", "Picture Mode Settings"],
           "settings": [
             {"name": "Backlight", "dark": {"en": "Lower it until white is comfortable", "it": "Abbassala finché il bianco è comodo per gli occhi"}, "bright": {"en": "Raise it as the room needs", "it": "Alzala quanto serve alla stanza"}, "why": "panel-brightness", "source": "avpasion", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "AVPasión suggests 120 to 150 nits, which also keeps halos low.", "it": "AVPasión suggerisce 120–150 nit, che tengono bassi anche gli aloni."}},
-            {"name": "Brightness", "dark": {"en": "Leave the Filmmaker value", "it": "Lascia il valore di Filmmaker"}, "bright": {"en": "Leave the Filmmaker value", "it": "Lascia il valore di Filmmaker"}, "why": "brightness-black-point", "source": "guide", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "This is the black level, not the light of the screen. Check it with a [test pattern](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness): this TV tends to hide shadows.", "it": "È il livello del nero, non la luce dello schermo. Controllalo con un'[immagine di prova](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness): questa TV tende a nascondere le ombre."}},
+            {"name": "Brightness", "dark": {"en": "Leave the Filmmaker value", "it": "Lascia il valore di Filmmaker"}, "bright": {"en": "Leave the Filmmaker value", "it": "Lascia il valore di Filmmaker"}, "why": "brightness-black-point", "source": "guide", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "This is the black level, not the light of the screen. Check it with a [test pattern](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness): this TV tends to hide shadows.", "it": "È il livello del nero, non la luce dello schermo. Controllalo con un'[immagine di prova](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness): questa TV tende a nascondere le ombre."}},
             {"name": "Contrast, Colour Saturation", "dark": {"en": "Leave the Filmmaker values", "it": "Lascia i valori di Filmmaker"}, "bright": {"en": "Leave the Filmmaker values", "it": "Lascia i valori di Filmmaker"}, "why": "contrast", "source": "guide", "menu": {"en": "official", "it": "unconfirmed"}},
             {"name": "Sharpness", "dark": "0", "bright": "0", "why": "sharpness", "source": "guide", "menu": {"en": "official", "it": "unconfirmed"}}
           ]
@@ -76,8 +76,8 @@
         {
           "path": ["Picture", "Picture Mode Settings", "Advanced Settings", "Motion"],
           "settings": [
-            {"name": "Ultra Smooth Motion", "dark": "Off", "bright": "Off", "why": "motion-interpolation", "source": "guide", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "What Hi-Fi? liked *Film* for 24-frame films: still like cinema, slightly crisper. Sport: raise it to taste.", "it": "A What Hi-Fi? è piaciuta *Film* per i film a 24 fotogrammi: resta un effetto cinema, un po' più nitido. Per lo sport alzala a piacere."}},
-            {"name": "Clear Motion", "dark": "Off", "bright": "Off", "why": "motion-interpolation", "source": "guide", "menu": {"en": "official", "it": "unconfirmed"}}
+            {"name": "Ultra Smooth Motion", "dark": "Off", "bright": "Off", "why": "motion-smoothing", "source": "guide", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "What Hi-Fi? liked *Film* for 24-frame films: still like cinema, slightly crisper. Sport: raise it to taste.", "it": "A What Hi-Fi? è piaciuta *Film* per i film a 24 fotogrammi: resta un effetto cinema, un po' più nitido. Per lo sport alzala a piacere."}},
+            {"name": "Clear Motion", "dark": "Off", "bright": "Off", "why": "motion-smoothing", "source": "guide", "menu": {"en": "official", "it": "unconfirmed"}}
           ]
         },
         {
@@ -131,7 +131,7 @@
           "path": ["Connection", "HDMI & CEC"],
           "intro": {"en": "Only for a player, console or streaming box. This menu is in Settings, outside Picture.", "it": "Serve solo per lettori, console o box per lo streaming. Questo menu è in Settings, fuori da Picture."},
           "settings": [
-            {"name": "HDMI Format", "dark": {"en": "Enhanced Format, or Auto", "it": "Enhanced Format, oppure Auto"}, "bright": {"en": "Enhanced Format, or Auto", "it": "Enhanced Format, oppure Auto"}, "why": "enhanced-hdmi-format", "source": "hisense", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "If an old device shows no picture, choose Standard Format.", "it": "Se un vecchio apparecchio non mostra l'immagine, scegli Standard Format."}}
+            {"name": "HDMI Format", "dark": {"en": "Enhanced Format, or Auto", "it": "Enhanced Format, oppure Auto"}, "bright": {"en": "Enhanced Format, or Auto", "it": "Enhanced Format, oppure Auto"}, "why": "enhanced-hdmi-format", "source": "hisense", "menu": {"en": "official", "it": "unconfirmed"}, "note": {"en": "If an old player shows no picture, choose Standard Format.", "it": "Se un vecchio lettore non mostra l'immagine, scegli Standard Format."}}
           ]
         }
       ]

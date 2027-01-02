@@ -1,4 +1,4 @@
-"""Draw the guide's test patterns: 4K pictures and short 4K videos for a USB stick.
+"""Draw the test patterns of Home Cinema: 4K pictures and short 4K videos for a USB stick.
 
 The pictures need only Python. The videos also need ffmpeg with libx265; without it they are left as they are.
 
@@ -23,6 +23,8 @@ import zipfile
 import zlib
 from functools import lru_cache
 from pathlib import Path
+
+import qr
 
 ROOT = Path(__file__).resolve().parent.parent
 FOLDER = ROOT / "assets/patterns"
@@ -82,7 +84,7 @@ for letter, base, middle in (("\u00e0", "a", 3), ("\u00e8", "e", 3), ("\u00ec", 
 GLYPHS["\u00e9"] = GLYPHS["e"] + "|L 4.4 10.4 2.5 8.9"
 GLYPHS["\u00c8"] = GLYPHS["E"] + "|L 1.6 13.2 3.5 11.7"
 GLYPHS["?"] = "A 2.6 7.6 2.5 2.4 165 -60|L 3.85 5.52 2.6 4.3 2.6 2.9|L 2.6 .1 2.6 0"
-GAP, SPACE, STROKE = 2.0, 3.2, 1.05  # between letters, width of a space, thickness of the strokes
+GAP, SPACE, STROKE = 2.0, 3.8, 1.05  # between letters, width of a space, thickness of the strokes
 
 
 def strokes(char):
@@ -220,12 +222,37 @@ def signed(percent):
     return f"\u2212{-percent} %" if percent < 0 else f"{percent} %"
 
 
-def words(c, number, title, lines, level, y=1764):
-    """Name of the pattern at the top, instructions at the bottom: English, then Italian."""
-    c.text(EDGE, 236, f"{number}  {title}", 40, level)
-    c.text(W - EDGE, 236, "Home Cinema Guide", 30, level, "end")
-    for i, line in enumerate(lines):
-        c.text(EDGE, y + 84 * i + (28 if i >= len(lines) / 2 else 0), line, 42, level)
+TITLES = {"1-black-level": "Black level", "2-white-level": "White level", "3-sharpness": "Sharpness and edges", "4-gray-steps": "Gray steps", "5-shape": "Shape"}
+ROWS_TOP, ROW, ROWS_LEFT = 1668, 118, 550          # rows of text at the bottom: first baseline, distance, start after the label
+MODULE, QR_SIDE, QR_TOP = 12, 12 * (qr.SIDE + 8), 1592  # the QR code in the bottom right corner, with its light border of four modules
+
+
+def address(name):
+    return f"https://nunziolangiulli.github.io/home-cinema-guide/t/#1-{name[0]}"
+
+
+def words(c, name, rows, level):
+    """Number and name of the pattern at the top; at the bottom up to four rows, each with a label, and the QR code of its explanation."""
+    title(c, name, level)
+    for i, (label, row) in enumerate(rows):
+        assert text_width(row, 62) <= W - EDGE - QR_SIDE - 60 - ROWS_LEFT, ("too long for the screen", row)
+        c.text(EDGE, ROWS_TOP + i * ROW, label, 48, level)
+        c.text(ROWS_LEFT, ROWS_TOP + i * ROW, row, 62, level)
+    code_at(c, address(name), W - EDGE - QR_SIDE, QR_TOP, MODULE, level)
+
+
+def title(c, name, level):
+    c.text(EDGE, 240, f"1.{name[0]}", 76, level)
+    c.text(EDGE + text_width(f"1.{name[0]}", 76) + 60, 240, TITLES[name], 56, level)
+    c.text(W - EDGE, 240, "Home Cinema", 42, level, "end")
+
+
+def code_at(c, text, x, y, module, level, dark=0):
+    c.rect(x, y, module * (qr.SIDE + 8), module * (qr.SIDE + 8), level)
+    for r, row in enumerate(qr.code(text)):
+        for k, on in enumerate(row):
+            if on:
+                c.rect(x + (4 + k) * module, y + (4 + r) * module, module, module, dark)
 
 
 def bars(c, levels, y, h, width, gap, show, label_level, label=str):
@@ -248,17 +275,17 @@ def black_level(code, show=True):
     c = Canvas(code)
     if code is limited:
         bars(c, BELOW_BLACK + BLACK_BARS, 576, 864, 320, 128, show, 32, signed)
-        lines = ("Adjust Black level (or Brightness) until the bars below 0 just disappear. 2 % must stay visible.",
-                 "1 % is very faint: in a dark room you may see it, in a lit one you will not.",
-                 "Regola Livello del nero (o Luminosit\u00e0) finch\u00e9 le barre sotto lo 0 spariscono appena. 2 % deve vedersi.",
-                 "1 % \u00e8 debolissima: al buio forse la vedi, con la luce accesa no.")
+        rows = (("LOOK", "In a dark room, at the bars. They go out every four seconds."),
+                ("GOOD", "You see 2 % and every bar to its right. \u22122 and \u22121 never show."),
+                ("IF NOT", "\u22122 or \u22121 show: lower Brightness (or Black level)."),
+                ("", "2 % is missing: raise it. 1 % may stay invisible."))
     else:
         bars(c, BLACK_BARS, 576, 864, 384, 160, show, 32, signed)
-        lines = ("Lower Black level (or Brightness) until 2 % disappears, then raise it until you can just see it.",
-                 "1 % may stay invisible. From 3 % up, every bar must be visible.",
-                 "Abbassa Livello del nero (o Luminosit\u00e0) finch\u00e9 2 % sparisce, poi alza finch\u00e9 la vedi appena.",
-                 "1 % pu\u00f2 restare invisibile. Da 3 % in su le barre devono vedersi tutte.")
-    words(c, 1, "Black level \u00b7 Livello del nero", lines, 32)
+        rows = (("LOOK", "In a dark room, at the bars."),
+                ("GOOD", "You can just see 2 %, and every bar to its right."),
+                ("IF NOT", "Lower Brightness (or Black level) until 2 % goes out,"),
+                ("", "then raise it until it just shows. 1 % may stay invisible."))
+    words(c, "1-black-level", rows, 32)
     return c
 
 
@@ -266,11 +293,10 @@ def white_level(code, show=True):
     c = Canvas(code)
     c.rect(768, 416, 2304, 1088, 100)
     bars(c, WHITE_BARS, 576, 704, 320, 96, show, 40, signed)
-    words(c, 2, "White level \u00b7 Livello del bianco",
-          ("Every bar up to 98 % must be visible. If one melts into the white, lower Contrast.",
-           "99 % is hard to see even on a good TV.",
-           "Le barre fino a 98 % devono vedersi tutte. Se una si confonde col bianco, abbassa Contrasto.",
-           "99 % si vede a fatica anche su una buona TV."), 45)
+    words(c, "2-white-level", (("LOOK", "At the bars in the white box."),
+                               ("GOOD", "You see every bar up to 98 %."),
+                               ("IF NOT", "One melts into the white: lower Contrast."),
+                               ("NORMAL", "99 % is hard to see, even on a good TV.")), 45)
     return c
 
 
@@ -305,13 +331,12 @@ def sharpness(code, show=True):
         for n in (2, 4, 8):
             c.rect(x1 + 2 * step, y, size, n, level)
             y += n + 52
-    c.text(x0, y0 - 40, "Detail \u00b7 Dettaglio", 36, 95)
-    c.text(x1, y0 - 40, "Halos \u00b7 Aloni", 36, 95)
-    words(c, 3, "Sharpness \u00b7 Nitidezza",
-          ("Lower Sharpness until no light or dark outline follows the edges. Stop before the 1 px lines turn soft.",
-           "Outermost white line on all four sides: nothing is cut off. If it is missing, set Picture size to Just Scan or Fit.",
-           "Abbassa Nitidezza finch\u00e9 i bordi non hanno pi\u00f9 aloni. Fermati prima che le righe da 1 px si impastino.",
-           "Riga bianca pi\u00f9 esterna su tutti e quattro i lati: niente \u00e8 tagliato. Se manca, cambia Dimensioni immagine."), 95, 1690)
+    c.text(x0, y0 - 40, "Detail", 36, 95)
+    c.text(x1, y0 - 40, "Halos", 36, 95)
+    words(c, "3-sharpness", (("LOOK", "Go close. At the edges of the shapes, then of the screen."),
+                             ("GOOD", "No halos. The 1 px lines are separate lines."),
+                             ("IF NOT", "Halos: lower Sharpness. Stop before the 1 px lines turn gray."),
+                             ("", "A white line is missing on a side: picture size on Just Scan.")), 95)
     return c
 
 
@@ -320,21 +345,20 @@ def gray_steps(code, show=True):
     width = W - 2 * EDGE
     edges = [EDGE + round(width * i / 11) for i in range(12)]
     for i in range(11):
-        c.rect(edges[i], 380, edges[i + 1] - edges[i], 440, 10 * i)
-        c.text((edges[i] + edges[i + 1]) // 2, 880, f"{10 * i}", 32, 45, "middle")
-    for y, top in ((960, 100), (1300, 25)):
+        c.rect(edges[i], 380, edges[i + 1] - edges[i], 400, 10 * i)
+        c.text((edges[i] + edges[i + 1]) // 2, 836, f"{10 * i}", 32, 45, "middle")
+    for y, top in ((920, 100), (1240, 25)):
         line = bytes(c.code(top * x / (width - 1)) for x in range(width))
-        for row in c.rows[y:y + 220]:
+        for row in c.rows[y:y + 210]:
             row[EDGE:EDGE + width] = line
         for i in range(6):
             x = EDGE + round((width - 1) * i / 5)
-            c.rect(min(x, EDGE + width - 3), y + 232, 3, 16, 45)
-            c.text(x, y + 296, f"{top * i // 5} %", 32, 45, {0: "start", 5: "end"}.get(i, "middle"))
-    words(c, 4, "Gray steps \u00b7 Scala di grigi",
-          ("Every step must be different, and gray: no pink, green or blue. The ramps must climb without jumps.",
-           "Lower ramp: note where you first see light, then turn the picture enhancers on and off.",
-           "I gradini devono essere tutti diversi e grigi: niente rosa, verde o blu. Le sfumature salgono senza salti.",
-           "Sfumatura in basso: segna dove inizi a vedere luce, poi accendi e spegni i miglioramenti immagine."), 45, 1740)
+            c.rect(min(x, EDGE + width - 3), y + 218, 3, 14, 45)
+            c.text(x, y + 276, f"{top * i // 5} %", 32, 45, {0: "start", 5: "end"}.get(i, "middle"))
+    words(c, "4-gray-steps", (("LOOK", "At the eleven steps, then at the two ramps."),
+                              ("GOOD", "No two steps are alike, and all are gray, without any color."),
+                              ("IF NOT", "A tint: set the color temperature to Warm."),
+                              ("", "Jumps in the ramps: turn off the picture enhancers.")), 45)
     return c
 
 
@@ -358,9 +382,10 @@ def aspect_ratio(code, show=True):
     c.text(520, 281 + 56, "2.39:1", 36, 80)  # each name under its line, clear of the grid
     c.text(520, 30 + 72, "1.85:1", 36, 80)
     c.text(W - 520, 281 + 56, "4:3", 36, 80, "end")
-    c.text(W // 2, 760, "5  Shape \u00b7 Proporzioni", 40, 80, "middle")
-    for i, line in enumerate(("The circle must be round:", "as tall as it is wide.", "Il cerchio deve essere rotondo:", "alto quanto \u00e8 largo.")):
-        c.text(W // 2, 1290 + 76 * i + (26 if i > 1 else 0), line, 40, 80, "middle")
+    c.text(W // 2, 560, "1.5   Shape", 60, 80, "middle")
+    for i, line in enumerate(("The circle must be round:", "as tall as it is wide.", "If not, change the picture size", "(Just Scan, Original or 16:9).")):
+        c.text(W // 2, 690 + 84 * i, line, 54, 80, "middle")
+    code_at(c, address("5-shape"), W // 2 - 5 * (qr.SIDE + 8), 1290, 10, 80, 12)
     return c
 
 
@@ -368,7 +393,7 @@ PATTERNS = {"1-black-level": black_level, "2-white-level": white_level, "3-sharp
             "4-gray-steps": gray_steps, "5-shape": aspect_ratio}
 BLINK = {"1-black-level", "2-white-level"}  # in the videos their bars show for three seconds and hide for one
 
-READ_ME = """HOME CINEMA GUIDE - TEST PATTERNS
+READ_ME = """HOME CINEMA - TEST PATTERNS
 https://nunziolangiulli.github.io/home-cinema-guide/
 
 ENGLISH
@@ -376,14 +401,14 @@ Copy the files to a USB stick (FAT32 or exFAT), plug it into the TV and open its
 Use the .mp4 videos first. Use the .png pictures only if the TV does not play the videos.
 Set the picture mode first (Filmmaker Mode or Cinema) and adjust while a pattern is on the screen.
 Order: 1 black level, 2 white level, 3 sharpness, then 4 and 5 to check.
-How to read them: Calibration page of the guide.
+How to read them: scan the QR code on the screen, or open the page Test files of the site.
 
 ITALIANO
 Copia i file su una chiavetta USB (FAT32 o exFAT), inseriscila nella TV e apri il lettore multimediale.
 Usa prima i video .mp4. Usa le immagini .png solo se la TV non riproduce i video.
 Scegli prima la modalita' immagine (Filmmaker Mode o Cinema) e regola con il pattern sullo schermo.
 Ordine: 1 livello del nero, 2 livello del bianco, 3 nitidezza, poi 4 e 5 per controllare.
-Come leggerli: pagina Calibrazione della guida.
+Come leggerli: inquadra il codice QR sullo schermo, o apri la pagina File di prova del sito.
 
 License / Licenza: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
 """

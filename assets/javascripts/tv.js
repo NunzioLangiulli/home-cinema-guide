@@ -8,14 +8,14 @@
       example: "for example 43UN73006LC", choose: "Choose from the list",
       none: "We don't have this TV yet. ", quick: "Use the quick start", with: " with the ", names: "menu names for your brand",
       setup: "Set up your ", close: ["Not an exact match: we have checked ", ", from the same series. Some names may differ."],
-      model: "Model number", list: "TVs with their own page", done: "Done", tick: " done", of: " of ", count: " done",
+      model: "Model number", list: "TVs in the list", done: "Done", tick: " done", of: " of ", count: " done",
       room: "Your room", dark: "Dark", bright: "Bright", watching: "You are watching", print: "Print"
     },
     it: {
       example: "per esempio 43UN73006LC", choose: "Scegli dalla lista",
-      none: "Questa TV non c'è ancora. ", quick: "Usa la guida rapida", with: " con i ", names: "nomi dei menu della tua marca",
+      none: "Questa TV non c'è ancora. ", quick: "Usa l'avvio rapido", with: " con i ", names: "nomi dei menu della tua marca",
       setup: "Regola la tua ", close: ["Non è lo stesso modello: abbiamo controllato ", ", della stessa serie. Qualche nome può cambiare."],
-      model: "Modello", list: "TV con una pagina propria", done: "Fatto", tick: " fatto", of: " di ", count: " fatti",
+      model: "Modello", list: "TV nell'elenco", done: "Fatto", tick: " fatto", of: " di ", count: " fatti",
       room: "La stanza", dark: "Buia", bright: "Luminosa", watching: "Stai guardando", print: "Stampa"
     }
   };

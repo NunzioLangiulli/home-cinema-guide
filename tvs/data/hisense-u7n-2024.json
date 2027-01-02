@@ -134,8 +134,8 @@
       "it": "**Le recensioni americane usano altri nomi.** Negli Stati Uniti questa TV ha Google TV, con modalità come *Theater Night*. Quella europea ha VIDAA. Usiamo RTINGS, che ha provato la versione americana, solo dove l'impostazione funziona allo stesso modo."
     },
     {
-      "en": "**Values are a starting point.** Two TVs of the same series differ a little. Check black level and sharpness with [test patterns](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).",
-      "it": "**I valori sono un punto di partenza.** Due TV della stessa serie sono un po' diverse. Controlla nero e nitidezza con le [immagini di prova](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness)."
+      "en": "**Values are a starting point.** Two TVs of the same series differ a little. Check black level and sharpness with [test patterns](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness).",
+      "it": "**I valori sono un punto di partenza.** Due TV della stessa serie sono un po' diverse. Controlla nero e nitidezza con le [immagini di prova](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness)."
     }
   ],
   "sections": [
@@ -216,8 +216,8 @@
                 "it": "unconfirmed"
               },
               "note": {
-                "en": "This is the black level, not the light of the screen. Check it with a [test pattern](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness).",
-                "it": "È il livello del nero, non la luce dello schermo. Controllalo con un'[immagine di prova](../wiki/08-calibration.md#by-eye-patterns-for-black-level-and-sharpness)."
+                "en": "This is the black level, not the light of the screen. Check it with a [test pattern](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness).",
+                "it": "È il livello del nero, non la luce dello schermo. Controllalo con un'[immagine di prova](../wiki/08-calibration.md#test-patterns-for-black-and-sharpness)."
               }
             },
             {
@@ -518,7 +518,7 @@
               "name": "Ultra Smooth Motion",
               "dark": "Off",
               "bright": "Off",
-              "why": "motion-interpolation",
+              "why": "motion-smoothing",
               "source": "guide",
               "menu": {
                 "en": "official",
@@ -533,7 +533,7 @@
               "name": "Clear Motion",
               "dark": "Off",
               "bright": "Off",
-              "why": "motion-interpolation",
+              "why": "motion-smoothing",
               "source": "guide",
               "menu": {
                 "en": "official",
@@ -752,8 +752,8 @@
                 "it": "unconfirmed"
               },
               "note": {
-                "en": "If an old device shows no picture, choose Standard Format.",
-                "it": "Se un vecchio apparecchio non mostra l'immagine, scegli Standard Format."
+                "en": "If an old player shows no picture, choose Standard Format.",
+                "it": "Se un vecchio lettore non mostra l'immagine, scegli Standard Format."
               }
             }
           ]

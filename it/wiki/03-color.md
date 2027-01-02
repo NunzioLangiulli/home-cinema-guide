@@ -1,26 +1,26 @@
-# Colore: punto di bianco, gamma, gamut
+# Colore
 
-> Che cosa fa ogni impostazione del colore e perché i film richiedono certi valori. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#come-leggere-le-etichette-di-affidabilità).
+> Che cosa fa ogni impostazione del colore e perché i film richiedono certi valori. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#etichette-di-affidabilità).
 
 ## Che cosa fare
 
 | Impostazione | Per i film | Perché |
 |---|---|---|
-| [Temperatura colore](../settings/settings-explained.md#temperatura-colore) | L'opzione neutra più calda: *Caldo 2* (Warm 2), *Caldo 40* o *50* (LG), *Esperto 1* (Sony) | I film sono fatti per un bianco chiamato [D65](#bianco-perché-d65), che accanto a una TV esposta in negozio sembra giallino |
-| [Gamma](../settings/settings-explained.md#gamma) | BT.1886 o 2.4 in una stanza buia, 2.2 con le luci accese | Decide [quanto sono luminose le ombre](#gamma-perché-il-nero-conta-più-del-bianco) |
-| [Spazio colore](../settings/settings-explained.md#miglioramenti-dellimmagine), detto anche gamut | Auto | Così la TV usa [i colori](#gamut-quali-colori) con cui il film è stato fatto |
+| [Temperatura colore](../settings/settings-explained.md#temperatura-colore) | L'opzione neutra più calda: *Caldo 2* (Warm 2), *Caldo 40* o *50* (LG), *Esperto 1* (Sony) | I film sono fatti per un bianco chiamato [D65](#punto-di-bianco-d65), che accanto a una TV esposta in negozio sembra giallino |
+| [Gamma](../settings/settings-explained.md#gamma) | BT.1886 o 2.4 in una stanza buia, 2.2 con le luci accese | Decide [quanto sono luminose le ombre](#gamma) |
+| [Spazio colore](../settings/settings-explained.md#miglioramenti-dellimmagine), detto anche gamut | Auto | Così la TV usa [i colori](#gamut) con cui il film è stato fatto |
 
 Poi guarda qualche minuto di film prima di giudicare: all'inizio l'immagine ti sembrerà troppo calda, ma gli occhi si adattano.
 
-## Tre regole che lo schermo deve rispettare
+## Bianco, gamma e gamut
 
 Un film è una lista di numeri. Per ritrasformarli nell'immagine approvata dal regista, la TV deve usare le stesse tre regole dello studio:
 
 1. **quale bianco**: D65, per tutti i video destinati alla casa;
-2. **quali rosso, verde e blu**: il [gamut](#gamut-quali-colori), per esempio Rec.709 o P3;
-3. **quale curva** tra il segnale e la luce: il [gamma](#gamma-perché-il-nero-conta-più-del-bianco) per il video normale (SDR), [PQ o HLG](04-hdr.md#le-curve) per l'HDR.
+2. **quali rosso, verde e blu**: il [gamut](#gamut), per esempio Rec.709 o P3;
+3. **quale curva** tra il segnale e la luce: il [gamma](#gamma) per il video normale (SDR), [PQ o HLG](04-hdr.md#le-curve) per l'HDR.
 
-## Bianco: perché D65
+## Punto di bianco: D65
 
 La luce del giorno cambia con l'ora, la stagione e il luogo. Per questo l'industria ha scelto una "luce diurna media" uguale per tutti: il **D65**, circa 6500 K. (*K*, kelvin, è l'unità che descrive la tinta del bianco: un numero basso è giallino, uno alto tende al blu.) ✅ È il bianco del video HD ([ITU-R BT.709](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.709-6-201506-I!!PDF-E.pdf)), del 4K ([ITU-R BT.2020](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2020-2-201510-I!!PDF-E.pdf)) e dell'HDR ([ITU-R BT.2100](https://www.itu.int/rec/R-REC-BT.2100)).
 
@@ -50,23 +50,23 @@ Ne seguono tre consigli:
 
 🎬 Un video divulgativo mostra l'effetto dal vivo: cambia pian piano il proprio bianco, e chi guarda non se ne accorge ([video 09:14](https://youtu.be/Ki1QMLMkt0A?t=554)).
 
-## Perché due TV identiche in Filmmaker Mode non sono uguali
+## Differenze fra TV identiche
 
 La Filmmaker Mode *punta* al D65, ma ogni pannello esce dalla fabbrica un po' diverso dagli altri 🎬 ([video 14:34](https://youtu.be/Ki1QMLMkt0A?t=874)). Colmare quest'ultima distanza è il compito della [calibrazione](08-calibration.md). È anche il motivo per non copiare i numeri del bilanciamento del bianco da un'altra TV, nemmeno dello stesso modello.
 
-L'errore si misura in **ΔE** ("delta E"): la distanza tra il colore che dovresti vedere e quello che vedi. ✅ La versione dell'ITU è costruita in modo che **1 sia la più piccola differenza che può essere visibile** in condizioni critiche ([ITU-R BT.2124](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2124-0-201901-I!!PDF-E.pdf)). 💬 Chi recensisce le TV usa quasi sempre una formula più vecchia, ΔE 2000, e considera buona una media sotto 3. [Che cosa significano i numeri](08-calibration.md#quanto-errore-riesci-a-vedere).
+L'errore si misura in **ΔE** ("delta E"): la distanza tra il colore che dovresti vedere e quello che vedi. ✅ La versione dell'ITU è costruita in modo che **1 sia la più piccola differenza che può essere visibile** in condizioni critiche ([ITU-R BT.2124](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2124-0-201901-I!!PDF-E.pdf)). 💬 Chi recensisce le TV usa quasi sempre una formula più vecchia, ΔE 2000, e considera buona una media sotto 3. [Che cosa significano i numeri](08-calibration.md#errori-visibili).
 
 <details markdown="1">
 <summary>Per esperti: due affermazioni su queste differenze</summary>
 
 - ⚠️ Un video attribuisce le differenze ai "LED e ai cristalli in cui crescono i pannelli LCD". La spiegazione è approssimativa. Le differenze esistono, ma nascono dalle variazioni di LED, quantum dot, materiali OLED e filtri.
-- ⚠️ Lo stesso video fa corrispondere "ΔE 2" a "circa 6200 K". ✅ Secondo i nostri calcoli un bianco a 6200 K dista dal D65 2,8 in ΔE 2000, o 3,0 in ΔE ITP; ΔE 2 corrisponde a circa 6290 K ([tabella](08-calibration.md#quanto-errore-riesci-a-vedere)). Probabilmente il video confonde un errore medio con quello di un singolo punto.
+- ⚠️ Lo stesso video fa corrispondere "ΔE 2" a "circa 6200 K". ✅ Secondo i nostri calcoli un bianco a 6200 K dista dal D65 2,8 in ΔE 2000, o 3,0 in ΔE ITP; ΔE 2 corrisponde a circa 6290 K ([tabella](08-calibration.md#errori-visibili)). Probabilmente il video confonde un errore medio con quello di un singolo punto.
 
 </details>
 
-## Gamut: quali colori
+## Gamut
 
-Uno schermo ottiene ogni colore mescolando un rosso, un verde e un blu. Più questi tre sono puri, più colori può mostrare. L'insieme di quei colori è il **gamut**. Attenzione ai menu in italiano: sulle TV LG il gamut si chiama *Gamma colore*, ma non ha niente a che fare con il [gamma](#gamma-perché-il-nero-conta-più-del-bianco).
+Uno schermo ottiene ogni colore mescolando un rosso, un verde e un blu. Più questi tre sono puri, più colori può mostrare. L'insieme di quei colori è il **gamut**. Attenzione ai menu in italiano: sulle TV LG il gamut si chiama *Gamma colore*, ma non ha niente a che fare con il [gamma](#gamma).
 
 ![Grafico di tre gamut dentro l'insieme dei colori visibili. Rec.709 copre il 34 per cento del diagramma, P3 il 45 per cento, Rec.2020 il 63 per cento](../assets/charts/gamut.svg)
 
@@ -88,7 +88,7 @@ Uno schermo ottiene ogni colore mescolando un rosso, un verde e un blu. Più que
 
 </details>
 
-## Gamma: perché il nero conta più del bianco
+## Gamma
 
 L'occhio nota le piccole differenze nei toni scuri molto più che in quelli chiari. Per questo il video non distribuisce la luce in modo uniforme: riserva più valori alle ombre. La TV poi applica la curva opposta, il **gamma**, per trasformare di nuovo il segnale in luce.
 
@@ -130,16 +130,16 @@ I film vengono approvati in una stanza poco illuminata e controllata. ✅ L'ITU 
 |---|---|---|
 | Luce nella stanza | 10 lux (il *lux* misura la luce che cade su una superficie; in uno studio su 50 case la media era [108](10-room-and-distance.md#la-luce-nella-stanza)) | Luci spente o molto basse, nessun riflesso sullo schermo |
 | Bianco dello schermo | 100 nit | [Luminosità del pannello](../settings/settings-explained.md#luminosità-del-pannello) abbastanza bassa da non dare fastidio al buio |
-| Parete dietro lo schermo | D65; in BT.2035 (2013) ha il 10 % della luminosità del bianco, 5 nit fissi nel più recente [SMPTE ST 2080-3](https://pub.smpte.org/doc/st2080-3/20170413-pub/st2080-3-2017.pdf) (2017) | Una [luce neutra e molto debole](10-room-and-distance.md#una-luce-dietro-la-tv) dietro la TV, circa 5 nit |
+| Parete dietro lo schermo | D65; in BT.2035 (2013) ha il 10 % della luminosità del bianco, 5 nit fissi nel più recente [SMPTE ST 2080-3](https://pub.smpte.org/doc/st2080-3/20170413-pub/st2080-3-2017.pdf) (2017) | Una [luce neutra e molto debole](10-room-and-distance.md#luce-dietro-la-tv) dietro la TV, circa 5 nit |
 | Distanza di visione (HD) | 3,2 volte l'altezza dell'immagine, un angolo di 31° | Circa 2,6 m per una TV da 65"; [da 2,0 a 2,7 m](10-room-and-distance.md#che-cosa-fare) va bene |
 
-**Una luce dietro la TV** rende meno visibili i neri grigi e dà all'occhio un riferimento neutro. Sceglila vicina a 6500 K e tienila molto bassa. [Come sceglierla e regolarla](10-room-and-distance.md#una-luce-dietro-la-tv).
+**Una luce dietro la TV** rende meno visibili i neri grigi e dà all'occhio un riferimento neutro. Sceglila vicina a 6500 K e tienila molto bassa. [Come sceglierla e regolarla](10-room-and-distance.md#luce-dietro-la-tv).
 
 <details markdown="1">
 <summary>Per esperti: i limiti di queste prove</summary>
 
 - BT.2035 riguarda i monitor professionali. Dice che gli schermi per il pubblico non vanno usati per valutazioni professionali: a casa ci si può solo avvicinare.
-- SMPTE ST 2080-3 (2017) prevede dietro lo schermo 5 nit invece del 10 % del bianco, e spiega perché ([Stanza](10-room-and-distance.md#una-luce-dietro-la-tv)).
+- SMPTE ST 2080-3 (2017) prevede dietro lo schermo 5 nit invece del 10 % del bianco, e spiega perché ([Stanza](10-room-and-distance.md#luce-dietro-la-tv)).
 - ❓ Queste luci vengono spesso vendute come rimedio per gli occhi stanchi. I tre studi che abbiamo trovato sono piccoli e non concordano ([Occhi stanchi](10-room-and-distance.md#occhi-stanchi)).
 - 🎬 Gli studi vanno oltre: la sala di un colorist ha le pareti dipinte con una speciale vernice neutra ([video 03:12](https://youtu.be/Ki1QMLMkt0A?t=192)).
 
@@ -174,11 +174,11 @@ Quindi per le stanze luminose i professionisti hanno approvato una correzione **
 
 </details>
 
-## Come vediamo i colori, in un paragrafo
+## Come vediamo i colori
 
-🎬 L'occhio ha tre tipi di coni, con sensibilità che si sovrappongono. Ogni colore che vediamo è un rapporto tra le loro risposte. Per questo miscele di luce diverse possono sembrare identiche, e per questo bastano tre primari ([Captain Disillusion, *CD / Color*, 2020](https://youtu.be/FTKP0Y9MVus?t=64)). Anche nei file dei film il colore ha una risoluzione più bassa della luminosità (4:2:0), perché i dettagli di colore li vediamo meno nitidi. ⚠️ Di quanto, è ancora discusso: in un [esperimento del 1985](https://pmc.ncbi.nlm.nih.gov/articles/PMC1193381) il dettaglio di colore spariva a 11-12 cicli per grado, circa 23 pixel per grado; uno [del 2025](10-room-and-distance.md#quando-il-4k-si-vede-davvero) ha misurato 89 pixel per grado per rosso e verde, 53 per giallo e viola e 94 per bianco e nero. ⚠️ Secondo Captain Disillusion il motivo è che i bastoncelli sono più numerosi dei coni, ma alla luce del giorno i bastoncelli non lavorano quasi.
+🎬 L'occhio ha tre tipi di coni, con sensibilità che si sovrappongono. Ogni colore che vediamo è un rapporto tra le loro risposte. Per questo miscele di luce diverse possono sembrare identiche, e per questo bastano tre primari ([Captain Disillusion, *CD / Color*, 2020](https://youtu.be/FTKP0Y9MVus?t=64)). Anche nei file dei film il colore ha una risoluzione più bassa della luminosità (4:2:0), perché i dettagli di colore li vediamo meno nitidi. ⚠️ Di quanto, è ancora discusso: in un [esperimento del 1985](https://pmc.ncbi.nlm.nih.gov/articles/PMC1193381) il dettaglio di colore spariva a 11-12 cicli per grado, circa 23 pixel per grado; uno [del 2025](10-room-and-distance.md#distanza-e-4k) ha misurato 89 pixel per grado per rosso e verde, 53 per giallo e viola e 94 per bianco e nero. ⚠️ Secondo Captain Disillusion il motivo è che i bastoncelli sono più numerosi dei coni, ma alla luce del giorno i bastoncelli non lavorano quasi.
 
-## Perché i film recenti "sembrano spenti"
+## Perché i film recenti sembrano spenti
 
 Un'immagine poco satura in Filmmaker Mode può essere **voluta**. Prima di "aggiustarla" con la saturazione, guarda la stessa scena in un'altra versione, oppure leggi che cosa ha detto il direttore della fotografia.
 

@@ -1,6 +1,6 @@
-# Picture processing: super resolution, AI and motion
+# Picture processing
 
-> SR, AI-SR, AI-PQ and MEMC are not formats. They are things that a TV or a box does to the picture after decoding it. This page explains what each one does, when it helps and when it harms. Every source is assessed in the [bibliography](../sources/bibliography.md); the labels are explained in the [README](../README.md#how-to-read-the-reliability-labels).
+> SR, AI-SR, AI-PQ and MEMC are not formats. They are things that a TV or a box does to the picture after decoding it. This page explains what each one does, when it helps and when it harms. Every source is assessed in the [bibliography](../sources/bibliography.md); the labels are explained in the [README](../README.md#reliability-labels).
 
 ## What to do
 
@@ -13,12 +13,12 @@
 
 Two rules save a lot of trouble:
 
-1. **Only one device should process.** If the box upscales with AI and the TV sharpens as well, you get two layers of outlines. Choose the better one and switch the other off.
+1. **Only one should process: the TV or the box.** If the box upscales with AI and the TV sharpens as well, you get two layers of outlines. Choose the better one and switch the other off.
 2. **Filmmaker Mode switches most of this off** on the TV, but not on the box. Look in the box's own picture menu too.
 
-Recommended values are in [Picture enhancements](../settings/settings-explained.md#picture-enhancements) and [Motion interpolation](../settings/settings-explained.md#motion-interpolation).
+Recommended values are in [Picture enhancements](../settings/settings-explained.md#picture-enhancements) and [Motion smoothing](../settings/settings-explained.md#motion-smoothing).
 
-## Every screen has to upscale
+## Upscaling
 
 A 4K screen has 8.3 million pixels, an HD film 2.1. Something must fill in the other three out of four, whatever your settings. What differs is how:
 
@@ -44,7 +44,7 @@ A 4K screen has 8.3 million pixels, an HD film 2.1. Something must fill in the o
 | Soft streams at 720p | Faces far away, hair, grass: invented texture |
 | | Pictures that are already sharp |
 
-**Check it:** our [detail files](16-test-files.md#processing-files) show the same drawing at 540p, 720p, 1080p and 2160p. With AI-SR on, compare the small ones with the 2160p one, which is the truth.
+**Check it:** our [detail files](tests/5-processing.md) show the same drawing at 540p, 720p, 1080p and 2160p. With AI-SR on, compare the small ones with the 2160p one, which is the truth.
 
 ## AI-PQ
 
@@ -60,11 +60,11 @@ A 4K screen has 8.3 million pixels, an HD film 2.1. Something must fill in the o
 
 With Dolby Vision it may already be off. ✅ A report on a Hisense U75 found in its system log that the AI picture is locked off in Dolby Vision ([CleanYourTV](https://github.com/Gathin23/cleanyourtv/blob/main/examples/hisense-u75-hengshan/README.md)). That is one model; others may differ.
 
-**Check it:** in our *constant-center* file the center never changes and only the surroundings do: night, sky, grass, snow. If the center changes, AI-PQ or dynamic contrast is working.
+**Check it:** in our file [0.8](tests/0-start-here.md#t0-8) the center never changes and only the surroundings do: night, sky, grass, snow. If the center changes, AI-PQ or dynamic contrast is working.
 
 💬 For films we keep it off. The colorist has already done this job, scene by scene, and knew what the scene was for.
 
-## MEMC: motion smoothing
+## MEMC (motion smoothing)
 
 **In short:** the technical name of what TVs sell as *TruMotion*, *Motionflow* or *Auto Motion Plus*. It stands for *motion estimation, motion compensation*.
 
@@ -83,20 +83,20 @@ From 24 pictures per second you get 60 or 120, and most of them never existed.
 | Less stutter on fast screens such as OLED | Halos and tears around moving things |
 | Less blur on LCD | Delay: wrong for video games |
 
-**Check it:** our [motion files](16-test-files.md#motion-files) have a picture that slides behind a fence. Broken edges around the posts are the mark of MEMC. If the 24 file moves as smoothly as the 60 one, it is on. The slow pan *pan-24* shows it even better: it must advance in small steps, all equal.
+**Check it:** our [motion files](tests/4-motion.md) have a picture that slides behind a fence. Broken edges around the posts are the mark of MEMC. If the 24 file moves as smoothly as the 60 one, it is on. The slow pan of [0.6a](tests/0-start-here.md#t0-6a) shows it even better: it must advance in small steps, all equal.
 
 Why films look right at 24 is explained in [Frame rate and motion](02-frame-rate-and-motion.md#interpolation-and-the-soap-opera-effect).
 
-## Other names you may find
+## Other names in the menus
 
 | Name | What it is | For films |
 |---|---|---|
-| **Noise reduction (NR, DNR, MPEG NR)** | Blurs what it takes for noise | Off: it removes grain and detail. [Check it](16-test-files.md#settings-files) with *noise-reduction-24* |
+| **Noise reduction (NR, DNR, MPEG NR)** | Blurs what it takes for noise | Off: it removes grain and detail. [Check it](tests/0-start-here.md#t0-7) with test 0.7 |
 | **De-contour, smooth gradation** | Hides stripes in skies | Off, or lowest step |
 | **SDR to HDR, HDR enhancer, AI-HDR** | Stretches normal video to look like HDR | Off |
 | **Local contrast, dynamic tone mapping** | Changes brightness area by area or scene by scene | See [HDR tone mapping](../settings/settings-explained.md#hdr-tone-mapping) |
 | **MJC, FRC** | Other names for MEMC | Off |
-| **Black frame insertion (BFI)** | Darkens the screen between pictures | Off: the picture gets dark, and [edges double](02-frame-rate-and-motion.md#the-methods-one-by-one) |
+| **Black frame insertion (BFI)** | Darkens the screen between pictures | Off: the picture gets dark, and [edges double](02-frame-rate-and-motion.md#the-methods) |
 
 On a box, set the output so that it does *not* turn everything into HDR or Dolby Vision. SDR films should leave the box as SDR ([why](../settings/settings-explained.md#match-frame-rate-and-dynamic-range)).
 

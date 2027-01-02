@@ -1,6 +1,6 @@
-# Audio
+# Audio basics
 
-> How to hear the words, how to connect things, and what the format names mean. Every source is assessed in the [bibliography](../sources/bibliography.md); the labels are explained in the [README](../README.md#how-to-read-the-reliability-labels).
+> How to hear the words, how to connect things, and what the format names mean. Every source is assessed in the [bibliography](../sources/bibliography.md); the labels are explained in the [README](../README.md#reliability-labels).
 
 ## What to do
 
@@ -8,8 +8,8 @@
 |---|---|---|
 | **The TV's own speakers** | Turn on the TV's voice enhancement | Night mode; then think about a [soundbar](#soundbars) |
 | **A soundbar** | Connect it to the HDMI port marked **ARC or eARC** and set the TV's sound output to pass the original signal ([settings](#practical-settings)) | Raise the center or voice level |
-| **A receiver with speakers** | [Place the speakers](#where-the-speakers-go), then run the [microphone calibration](#microphone-calibration) | Raise the center, starting with 2 or 3 dB |
-| **Headphones** | Use them for late evenings; keep the [level safe](#how-loud-is-safe) | Try spatial audio and keep it if you like it |
+| **A receiver with speakers** | [Place the speakers](17-speaker-layouts.md#angles-and-positions), then run the [microphone calibration](17-speaker-layouts.md#microphone-calibration) | Raise the center, starting with 2 or 3 dB |
+| **Headphones** | Use them for late evenings; keep the [level safe](#safe-volume) | Try spatial audio and keep it if you like it |
 
 Three things that cost nothing:
 
@@ -19,7 +19,7 @@ Three things that cost nothing:
 
 💬 If you want to spend money, a separate speaker for the voices is worth more than a longer list of formats.
 
-## Why dialogue is hard to understand
+## Unclear dialogue
 
 You are not alone. In a German online survey of 2,126 people, 68 % said they often or very often had trouble understanding speech on TV. Among those over 60 it was 90 % ([Torcoli and others, 2021](https://arxiv.org/abs/2112.09494)). ⚠️ People chose to take part, so those with the problem may be over-represented.
 
@@ -56,7 +56,7 @@ There is no single cause. ✅ A 2024 review sorts the causes into six groups, fr
 
 </details>
 
-## Loudness: why the volume jumps
+## Volume jumps and loudness
 
 Loudness is how loud a program feels on average. It is measured in **LUFS** (also written LKFS; the two are the same). The scale is negative: −23 is louder than −27.
 
@@ -163,114 +163,13 @@ A third number counts the speakers above you: **5.1.4** means five around you, o
 - Dolby's documentation asks for at least 384 kbps with 12 elements and 448 with 16. One element is the bass channel, so 16 really means 15.1.
 - ❓ A setting of 14 elements also exists according to a page by Avid that we could not open.
 - ✅ **DTS:X** is not tied to a speaker layout either and can let you raise the dialogue on its own, when the film and the device support it ([HDTVTest](https://www.hdtvtest.co.uk/news/lg-quitely-drops-support-for-dts-sound-on-its-2025-t-vs)).
-- ⚠️ An explainer video says the calibration microphone adapts Atmos to your room ([video 06:06](https://youtu.be/SNwoI6531us?t=366)). Two separate things are at work: the Atmos decoder uses the speaker layout you declare, and the [microphone](#microphone-calibration) corrects distances, levels and tone, with or without Atmos.
+- ⚠️ An explainer video says the calibration microphone adapts Atmos to your room ([video 06:06](https://youtu.be/SNwoI6531us?t=366)). Two separate things are at work: the Atmos decoder uses the speaker layout you declare, and the [microphone](17-speaker-layouts.md#microphone-calibration) corrects distances, levels and tone, with or without Atmos.
 
 </details>
 
-## Atmos in practice
+## Speakers and room
 
-Without speakers above you, or something that imitates them, Atmos plays as normal surround. There are three ways to get height:
-
-![Side view of a room with a 2.5 meter ceiling. Ceiling speakers send sound directly from 45 degrees, with 30 to 55 allowed. An upfiring speaker bounces it off the ceiling: it arrives from 41 degrees after 4.0 meters instead of 3](../assets/charts/height-speakers.svg)
-
-To scale, our geometry. Angles for ceiling speakers from [Dolby's installation guidelines](https://displaydaily.com/wp-content/uploads/2014/10/dolby-atmos-home-theater-installation-guidelines.pdf).
-
-1. **Ceiling speakers.** The most precise. Aim for 45° above your ears, in front and behind.
-2. **Upfiring speakers** on top of the front or rear ones. They use the ceiling as a mirror.
-3. **An Atmos soundbar.** The same idea in one box. Models with separate rear speakers have an easier job. 💬
-
-✅ RTINGS finds that upfiring and virtual height cannot place sounds as clearly as real ceiling speakers ([test method](https://www.rtings.com/soundbar/tests/sound/height-channel-sound)). ❌ So "an Atmos soundbar is the same as ceiling speakers" is wrong. ⚠️ Dolby's guidelines say that upfiring speakers can even be preferable; Dolby sells the format.
-
-| Item | Dolby's guideline |
-|---|---|
-| Main speakers | At the height of your ears, about 1.2 m; the rear ones no more than 1.25 times the height of the front ones |
-| Ceiling speakers | 45° above you (30 to 55° is fine), in line with left and right, 2 to 3 times ear height |
-| Upfiring speakers | At ear height or slightly above, never above half the wall; at least 0.9 m from the listeners, better 1.5 |
-| Ceiling for upfiring | Flat, hard, 2.3 to 4.3 m high; ideally no more than 3.66 m |
-| Soundbar | Nothing between it and the ceiling; not inside a cabinet ([Dolby](https://professional.dolby.com/siteassets/tv/home/dolby-atmos/dolby-atmos-for-sound-bar-applications.pdf)) |
-| Avoid | All speakers in the ceiling; surrounds that fire in two directions (dipoles) |
-
-**Speakers without fixed places.** With **Dolby Atmos FlexConnect**, some TVs use wireless speakers wherever you put them and adapt the sound to their positions. It is on some [TCL TVs from 2025](https://news.dolby.com/en-WW/250332-tcl-brings-dolby-atmos-flexconnect-to-2025-qd-mini-led-tvs/) and some [LG TVs from 2025 and 2026](https://www.whathifi.com/tv-home-cinema/surround-sound-systems/a-big-dolby-atmos-feature-is-being-added-to-some-lg-oled-tvs-but-not-all-models). Check which speakers your TV accepts: LG's work only with LG's own. ❓ We found no measurements that compare it with speakers in the standard places.
-
-If your ceiling is sloped, very high or covered with acoustic tiles, upfiring speakers have little to bounce on. Good 5.1 is then the better buy. 💬
-
-After placing the speakers, tell the receiver which layout you have and run the [microphone calibration](#microphone-calibration).
-
-<details markdown="1">
-<summary>For experts: levels, delays and the bounce</summary>
-
-- Dolby asks for the same level from each speaker at the main seat: 79 to 82 dB SPL, C-weighted, with pink noise at −20 dBFS.
-- For upfiring speakers, the distance in the receiver must include the path up to the ceiling and down. In the figure that is 4.0 m, not 3. Dolby warns that automatic calibration can get it wrong, and also asks you to check the subwoofer level.
-- The bounce: with the ceiling at height *C*, and speaker and ears at height *e*, the sound seems to come from a mirror image at 2*C* − *e*. The angle is atan(2(*C* − *e*) / distance): atan(2.6 / 3) = 41°.
-- ✅ The ITU's 5.1.4 layout also puts the height speakers 30 to 55° above the listener ([ITU-R BS.2051-3](https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.2051-3-202205-I!!PDF-E.pdf), system D).
-- ❓ We found no published listening test that compares Atmos upfiring speakers with ceiling speakers directly.
-
-</details>
-
-## Where the speakers go
-
-![Plan of the speaker angles seen from above. Left and right at 22 to 30 degrees from the center; surrounds at 100 to 120 degrees in 5.1; in 7.1.4 sides at 90 to 110, rears at 135 to 150, and four height speakers on the ceiling, in line with left and right. The subwoofer is not drawn](../assets/charts/speaker-angles.svg)
-
-Angles measured from the center of the screen, as seen from your seat. Fronts and 7.1 from Dolby's guidelines, 5.1 surrounds from the ITU.
-
-- **Left and right:** 22 to 30° to each side. At 30°, the two speakers and your seat form a triangle with equal sides.
-- **Center:** directly below or above the screen, pointed at your ears.
-- **Surrounds:** beside you and slightly behind, not in the far corners.
-- **Distance:** if one speaker is closer than the others, the receiver can delay it. Calibration does this for you.
-
-💬 Don't worry about a few degrees. Equal levels and a clear path to your ears matter more.
-
-⚠️ The documents don't fully agree on the surrounds in 5.1. All of them put them beside or slightly behind you:
-
-| Document | Surrounds in 5.1 |
-|---|---|
-| [ITU-R BS.775-4](https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.775-4-202212-I!!PDF-E.pdf) | 100 to 120°, "Precise location is not necessary" |
-| [Dolby, 5.1 guide](https://www.dolby.com/siteassets/about/support/guide/setup-guides/5.1-virtual-speakers-setup/5_1_virtual_speaker_setup.pdf) | 110 to 120° |
-| [Dolby, Atmos guidelines](https://displaydaily.com/wp-content/uploads/2014/10/dolby-atmos-home-theater-installation-guidelines.pdf), 5.1.2 and 5.1.4 | 90 to 110° |
-
-The ITU standard places left and right at exactly 30°. More layouts: [Dolby's speaker guides](https://www.dolby.com/about/support/guide/speaker-setup-guides/).
-
-## The subwoofer
-
-A subwoofer plays the deep bass that small speakers can't.
-
-1. **Set the speakers to "small"** in the receiver, unless they are large floor-standing ones. 💬 This sends their deep bass to the subwoofer.
-2. **Start with a crossover of 80 Hz.** That is the frequency below which the subwoofer takes over. Very small speakers may need a higher value.
-3. **Try different places.** Bass changes a lot from spot to spot. A corner is loudest, not always most even. 💬
-4. **Turn it down** if you can hear where it is. 💬
-
-Why 80 Hz? It is a THX choice from the 1980s, and below it the ear can hardly tell where a sound comes from ([KEF](https://us.kef.com/blogs/news/theres-more-to-home-theater-than-the-80-hz-crossover), a speaker maker).
-
-<details markdown="1">
-<summary>For experts: LFE, bass management and two subwoofers</summary>
-
-- ✅ The ".1" channel (**LFE**, low-frequency effects) covers 20 to 120 Hz. It is recorded 10 dB lower and played back 10 dB higher, because those effects would overload a normal channel ([ITU-R BS.775-4](https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.775-4-202212-I!!PDF-E.pdf)). The receiver does this; don't add 10 dB yourself.
-- ✅ LFE is an extra. The main channels have bass of their own, so with small speakers the subwoofer must get both. The ITU calls it wrong to feed it the LFE channel alone. Stereo downmixes often drop LFE.
-- ✅ A study by Harman's Todd Welti, in a rectangular room, found that two subwoofers at the middle of opposite walls are nearly as good as four, and that more than four bring no benefit ([PDF](https://www.harman.com/Documents/multsubs.pdf)). The goal was even bass across several seats. Harman sells subwoofers.
-
-</details>
-
-## Microphone calibration
-
-Most receivers and some soundbars come with a microphone or use your phone's. The names differ (Audyssey, Dirac, YPAO, Room EQ), but the job is the same: measure the distance and level of each speaker, then correct the tone for the room.
-
-1. Make the room quiet and put the microphone at ear height, where you sit.
-2. Measure all the positions the program asks for.
-3. **Check the result:** number of speakers, plausible distances, crossover, subwoofer level.
-4. Listen with correction on and off. Keep what you prefer.
-
-✅ Correction is not always an improvement. In a double-blind test with 8 trained listeners, three of five systems were clearly preferred to no correction, one scored the same and one much worse ([Olive and others, 2009](https://seanolive.blogspot.com/2009/11/subjective-and-objective-evaluation-of.html)). ⚠️ The author worked for Harman, and two of the five systems were Harman prototypes. Today's systems are different.
-
-**The room comes first.** Software can't remove an echo. Dolby's guidelines ask for absorption where the sound bounces off walls and floor: a rug between you and the speakers, curtains over glass, books on the walls.
-
-<details markdown="1">
-<summary>For experts: what correction can and can't do</summary>
-
-- ✅ The same author reports that the room can change the level by more than 18 dB below 300 to 500 Hz. That is where correction helps most.
-- ✅ The preferred result was not flat. Listeners liked a response that falls gently from bass to treble.
-- ✅ For critical listening rooms the ITU gives a reverberation time of 0.25 × (V / 100)^(1/3) seconds, with V in cubic meters, and early reflections at least 10 dB below the direct sound ([ITU-R BS.1116-3](https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1116-3-201502-I!!PDF-E.pdf)). For a 50 m³ living room that is 0.2 s, which few homes reach. 💬
-
-</details>
+Layouts, angles, height speakers, subwoofer and microphone calibration have [their own page](17-speaker-layouts.md), with a planner for your room.
 
 ## Soundbars
 
@@ -335,7 +234,7 @@ Can you hear the difference? ❓ We found no published blind test of TrueHD agai
 
 **Atmos and DTS:X are not codecs.** They are extra information that travels inside one of the formats above.
 
-**More:** history, strong and weak points of each one, and what to do when a format does not arrive, are in [Audio formats, one by one](15-audio-formats.md). To find out what your TV, box and soundbar really play, use the [sound test files](16-test-files.md#sound-files).
+**More:** history, strong and weak points of each one, and what to do when a format does not arrive, are in [Audio formats](15-audio-formats.md). To find out what your TV, box and soundbar really play, use the [sound test files](tests/6-sound.md).
 
 **Eclipsa Audio** is a newer, open rival made by Google and Samsung. It works on [Samsung TVs from 2025](https://news.samsung.com/uk/samsung-brings-eclipsa-audio-3d-technology-developed-with-google-to-2025-tvs-and-soundbars), and LG's 2026 TVs can play the format behind it ([What Hi-Fi](https://www.whathifi.com/tv-home-cinema/televisions/lgs-latest-oled-tvs-include-an-alternative-to-dolby-atmos-made-by-its-biggest-rival)). You meet it mostly on YouTube, so for films it changes nothing yet. 💬
 
@@ -352,7 +251,7 @@ DTS:X is rarer in streaming. Disney+ has used it since May 2024 for its IMAX Enh
 
 </details>
 
-## A short history
+## History
 
 | Year | What | First film or use |
 |---|---|---|
@@ -378,7 +277,7 @@ DTS:X is rarer in streaming. Disney+ has used it since May 2024 for its IMAX Enh
 
 </details>
 
-## How loud is safe
+## Safe volume
 
 ✅ The World Health Organization gives a weekly allowance: 80 dB for up to 40 hours, or 90 dB for 4 hours. A normal conversation is about 60 dB ([WHO](https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening)).
 

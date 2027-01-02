@@ -1,12 +1,12 @@
-# I codec video, uno per uno
+# Codec video
 
-> Un codec rimpicciolisce il film perché entri in un disco o passi dalla tua connessione. Questa pagina parla di MPEG-2, H.264, HEVC, VP9, AV1, VVC e AV2: storia, metodo, punti forti e deboli. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#come-leggere-le-etichette-di-affidabilità).
+> Un codec rimpicciolisce il film perché entri in un disco o passi dalla tua connessione. Questa pagina parla di MPEG-2, H.264, HEVC, VP9, AV1, VVC e AV2: storia, metodo, punti forti e deboli. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#etichette-di-affidabilità).
 
 ## Che cosa fare
 
 1. **Guardi streaming o dischi: niente.** Il servizio manda il codec che la tua TV sa leggere.
 2. **Compri oggi una TV o un box:** deve leggere HEVC a 10 bit e AV1 a 10 bit, in 4K a 60 immagini al secondo. Il VVC per ora non serve.
-3. **Guardi file tuoi:** con i [file di prova dei codec](16-test-files.md#file-dei-codec) scopri che cosa il tuo apparecchio riproduce senza scatti.
+3. **Guardi file tuoi:** con i [file di prova dei codec](tests/3-codecs.md) scopri che cosa la tua TV o il tuo box riproduce senza scatti.
 4. **Non giudicare la qualità dal nome del codec.** Un disco in H.264 con molti dati si vede meglio di uno streaming in AV1 con pochi.
 
 ## Perché serve la compressione
@@ -19,7 +19,7 @@
 
 Ogni generazione usa blocchi più grandi e flessibili e più modi di prevedere. Risparmia dati e chiede più potenza di calcolo: per questo le TV hanno un chip dedicato e **non possono imparare un codec nuovo con un aggiornamento**.
 
-## Tutti i codec a colpo d'occhio
+## Confronto
 
 | Codec | Anno | Dove lo trovi | Bit | HDR | Chi lo legge |
 |---|---|---|---|---|---|
@@ -33,7 +33,7 @@ Ogni generazione usa blocchi più grandi e flessibili e più modi di prevedere. 
 
 ✅ Gli anni sono quelli della prima edizione di ogni standard: [H.262](https://www.itu.int/rec/T-REC-H.262/en) (luglio 1995), [H.264](https://www.itu.int/rec/T-REC-H.264/en) (maggio 2003), [H.265](https://www.itu.int/rec/T-REC-H.265/en) (aprile 2013), [VP9](https://www.webmproject.org/vp9/) (giugno 2013), [AV1](https://aomedia.org/press%20releases/the-alliance-for-open-media-kickstarts-video-innovation-era-with-av1-release/) (marzo 2018), [H.266](https://www.itu.int/rec/T-REC-H.266/en) (agosto 2020), [AV2](https://www.techspot.com/news/112690-av2-promises-30-better-compression-than-av1-costs.html) (giugno 2026).
 
-## Quanto fa risparmiare ognuno
+## Dati risparmiati da ogni codec
 
 ![Dati necessari a pari qualità in 4K, con H.264 uguale a 100: HEVC circa 41, AV1 circa 34, VVC circa 24](../assets/charts/codec-savings.svg)
 
@@ -49,7 +49,7 @@ Ogni generazione usa blocchi più grandi e flessibili e più modi di prevedere. 
 
 | Punti forti | Punti deboli |
 |---|---|
-| Si legge su tutto, anche su apparecchi molto vecchi | Richiede diverse volte i dati dei codec moderni |
+| Si legge su tutto, anche su dispositivi molto vecchi | Richiede diverse volte i dati dei codec moderni |
 | Robusto e semplice | 8 bit, niente HDR |
 | | Quadretti e "zanzare" intorno alle lettere quando i dati sono pochi |
 
@@ -92,7 +92,7 @@ Ogni generazione usa blocchi più grandi e flessibili e più modi di prevedere. 
 
 ## AV1
 
-**Storia.** ✅ Nel settembre 2015 Google, Netflix, Amazon, Microsoft, Mozilla, Intel e Cisco [fondarono l'Alliance for Open Media](https://aomedia.org/press%20releases/alliance-to-deliver-next-generation-open-media-formats/). L'AV1 uscì nel marzo 2018, costruito sul VP9 ([Library of Congress](https://www.loc.gov/preservation/digital/formats/fdd/fdd000541.shtml)). Secondo la stampa, Google lo richiede sui nuovi apparecchi Android TV dal 31 marzo 2021 ([9to5Google](https://9to5google.com/2021/01/16/google-android-tv-av1-codec-requirement/)).
+**Storia.** ✅ Nel settembre 2015 Google, Netflix, Amazon, Microsoft, Mozilla, Intel e Cisco [fondarono l'Alliance for Open Media](https://aomedia.org/press%20releases/alliance-to-deliver-next-generation-open-media-formats/). L'AV1 uscì nel marzo 2018, costruito sul VP9 ([Library of Congress](https://www.loc.gov/preservation/digital/formats/fdd/fdd000541.shtml)). Secondo la stampa, Google lo richiede sui nuovi dispositivi Android TV dal 31 marzo 2021 ([9to5Google](https://9to5google.com/2021/01/16/google-android-tv-av1-codec-requirement/)).
 
 | Punti forti | Punti deboli |
 |---|---|
@@ -101,7 +101,7 @@ Ogni generazione usa blocchi più grandi e flessibili e più modi di prevedere. 
 | 10 bit già nel profilo di base, quindi l'HDR è sempre possibile | Lento da codificare bene |
 | **Sintesi della grana** | Il Dolby Vision in AV1 è ancora raro 💬 |
 
-**La sintesi della grana** è il suo strumento più interessante per i film. Il servizio toglie la grana, ne manda una descrizione, e la TV ne disegna una simile. ✅ Netflix parla di un grande risparmio sui film con molta grana ([dettagli](01-image-pipeline.md#rimasterizzazioni-grana-e-ia)). ⚠️ La grana che vedi è quindi *simile* a quella del film, non la stessa. **Controllala:** nel nostro [file della grana](16-test-files.md#file-dei-codec) due parole compaiono solo se il lettore la disegna.
+**La sintesi della grana** è il suo strumento più interessante per i film. Il servizio toglie la grana, ne manda una descrizione, e la TV ne disegna una simile. ✅ Netflix parla di un grande risparmio sui film con molta grana ([dettagli](01-image-pipeline.md#rimasterizzazioni-grana-e-ia)). ⚠️ La grana che vedi è quindi *simile* a quella del film, non la stessa. **Controllala:** nel nostro [file della grana](tests/3-codecs.md#t3-11) due parole compaiono solo se il lettore la disegna.
 
 ⚠️ **"Senza royalty" è una definizione contestata.** I membri concedono gratis i loro brevetti, ma altre aziende dicono di possedere brevetti usati dall'AV1, e ne vendono le licenze ([Streaming Media](https://www.streamingmedia.com/articles/editorial/featured-articles/decoding-the-landscape-recent-developments-in-video-codec-licensing-163913.aspx)). Per te che guardi non cambia niente.
 

@@ -1,14 +1,14 @@
-# Guida rapida: regola qualsiasi TV per i film
+# Avvio rapido
 
 > Che cosa fare, e in che ordine. Per il livello 1 non devi sapere nulla e non ti serve nulla: bastano il telecomando e 15 minuti. Se [la tua TV è nell'elenco](tvs/README.md), usa la sua pagina: lì trovi i nomi esatti dei menu.
 
 | Livello | Tempo | Ti serve | Che cosa ottieni |
 |---|---|---|---|
-| [**1**](#livello-1-le-cinque-cose-che-contano-di-più-15-min) | 15 minuti | Il telecomando | Gran parte del miglioramento 💬 |
-| [**1b**](#livello-1b-la-sorgente-conta-quanto-la-tv) | 10 minuti | Il telecomando del lettore o del box | 4K vero, e film che si muovono come devono |
+| [**1**](#livello-1-cinque-impostazioni-di-base-15-min) | 15 minuti | Il telecomando | Gran parte del miglioramento 💬 |
+| [**1b**](#livello-1b-la-sorgente-app-box-o-lettore) | 10 minuti | Il telecomando del lettore o del box | 4K vero, e film che si muovono come devono |
 | [**2**](#livello-2-regolazioni-con-le-immagini-di-prova-45-min) | 45 minuti | Una chiavetta USB | Ombre, bianchi e nitidezza regolati con precisione |
-| [**Da 2b a 2e**](#livello-2b-il-movimento-se-il-24p-scatta) | Pochi minuti ciascuno | Niente di particolare | Movimento, stanza, audio, privacy |
-| [**3**](#livello-3-calibrare-il-bianco-con-il-telefono-una-serata) | Una serata | Un telefono | Colori più precisi |
+| [**Da 2b a 2e**](#livello-2b-il-movimento) | Pochi minuti ciascuno | Niente di particolare | Movimento, stanza, audio, privacy |
+| [**3**](#livello-3-bilanciamento-del-bianco-con-il-telefono-una-serata) | Una serata | Un telefono | Colori più precisi |
 
 Fermati appena il risultato ti piace. Non sai che cosa ti serve? Rispondi a [sette domande brevi](settings/decision-tree.md).
 
@@ -21,11 +21,13 @@ Fermati appena il risultato ti piace. Non sai che cosa ti serve? Rispondi a [set
 3. **Avvia un film o una serie, poi apri il menu.** Molte TV mostrano le impostazioni giuste solo mentre c'è un video in corso. Lascialo andare.
 4. **Aggiorna la TV** se c'è un aggiornamento: cerca l'aggiornamento software nelle impostazioni, di solito sotto l'assistenza o il sistema.
 
+**Da dove guardi i film?** Con le app della TV, tutto è nel menu della TV. Con un box, un lettore o una console, avvia lì il film e poi apri il menu della **TV** con il telecomando della **TV**: il Livello 1 è sempre sulla TV, il [Livello 1b](#livello-1b-la-sorgente-app-box-o-lettore) riguarda il box. Altro in [TV o box](settings/tv-or-box.md).
+
 **Come si apre il menu:** premi il tasto con un piccolo ingranaggio, *Impostazioni* o *Menu* sul telecomando. Se compaiono solo poche icone, scegli *Tutte le impostazioni*. Poi cerca **Immagine**.
 
 ---
 
-## Livello 1: le cinque cose che contano di più (15 min)
+## Livello 1: cinque impostazioni di base (15 min)
 
 Falle in quest'ordine. Se sulla tua TV un nome è diverso, cerca quello più simile o apri l'[elenco dei nomi per marca](settings/names-by-brand.md).
 
@@ -36,7 +38,7 @@ Falle in quest'ordine. Se sulla tua TV un nome è diverso, cerca quello più sim
 - **Che cosa vedrai:** un'immagine più calma, più calda, un po' giallina. È giusta così. Lascia agli occhi dieci minuti per abituarsi.
 - **Può comparire un avviso sui consumi più alti.** È normale, conferma.
 
-### Passo 2. Spegni l'effetto "movimento fluido"
+### Passo 2. Spegni il motion smoothing
 
 - **Dove:** in *Immagine*, spesso sotto *Avanzate*, *Impostazioni avanzate*, *Chiarezza* o *Movimento*.
 - **Cerca:** *TruMotion* (LG), *Impostazioni nitidezza schermo* (Samsung, in inglese *Picture Clarity*), *Motionflow* (Sony) o un nome che contiene "motion" o "movimento".
@@ -49,7 +51,7 @@ Falle in quest'ordine. Se sulla tua TV un nome è diverso, cerca quello più sim
 - **Scegli:** *Adatta allo schermo* (LG, in inglese *Just Scan*), *16:9 standard* o *Fit to Screen* (Samsung), *Originale* (Philips), oppure *Overscan* disattivato. Mai *Zoom* o *Wide*.
 - **Le bande nere sopra e sotto un film sono normali.** Il film è più largo dello schermo. [Ecco perché](wiki/05-aspect-ratios.md).
 
-### Passo 4. Impedisci alla TV di abbassare la luce da sola
+### Passo 4. Disattiva risparmio energetico e sensore di luce
 
 - **Dove:** *Generale*, *Alimentazione* o *Risparmio energetico*, spesso fuori dal menu Immagine.
 - **Disattiva:** risparmio energetico, luminosità automatica e sensore di luce. C'è un'eccezione: alcune TV hanno una correzione per la luce della stanza *dentro* la Filmmaker Mode. Quella puoi lasciarla attiva.
@@ -61,23 +63,23 @@ Falle in quest'ordine. Se sulla tua TV un nome è diverso, cerca quello più sim
 - **Scegli a occhio:** trova una scena con neve, nuvole o una parete bianca. Di sera abbassa finché il bianco è comodo da guardare. Di giorno alza finché l'immagine si vede bene.
 - **Controlla:** quando muovi questo comando le parti bianche devono cambiare molto. Se cambiano solo quelle scure, è il comando sbagliato: rimettilo com'era e cerca un altro nome.
 
-### Poi di nuovo, per l'HDR
+### Ripeti i passi 1 e 2 per l'HDR
 
 Molti film in 4K usano l'**HDR**, un formato con luci più intense e più colori. Quando ne parte uno, per un attimo compare una scritta come *HDR* o *Dolby Vision*. Per questi film la TV tiene **impostazioni separate**. La prima volta che vedi la scritta, ripeti i passi 1 e 2. **Salta il passo 5:** in HDR lascia la luminosità dov'è.
 
-**Tutto qui.** Hai sistemato le cose che contano di più. Se vuoi sapere perché, i motivi sono qui: [modalità immagine](settings/settings-explained.md#modalità-immagine), [movimento](settings/settings-explained.md#motion-smoothing-fluidità-artificiale), [dimensione dell'immagine](settings/settings-explained.md#overscan-e-formato), [risparmio energetico](settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce), [luminosità](settings/settings-explained.md#luminosità-del-pannello).
+**Tutto qui.** Hai sistemato le cose che contano di più. Se vuoi sapere perché, i motivi sono qui: [modalità immagine](settings/settings-explained.md#modalità-immagine), [movimento](settings/settings-explained.md#motion-smoothing), [dimensione dell'immagine](settings/settings-explained.md#overscan-e-formato), [risparmio energetico](settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce), [luminosità](settings/settings-explained.md#luminosità-del-pannello).
 
 **Con le luci accese è ancora troppo scuro?** C'è un'altra cosa che aiuta: il [gamma](#5-gamma), più sotto.
 
 ---
 
-## Livello 1b: la sorgente conta quanto la TV
+## Livello 1b: la sorgente (app, box o lettore)
 
 Nemmeno una TV perfetta può riparare un segnale scadente.
 
 | Controlla | Che cosa fare | Dettagli |
 |---|---|---|
-| **Il tuo abbonamento** | Molti piani economici si fermano all'HD. Controlla che il tuo comprenda 4K e HDR | [Tabella dei piani](settings/players.md#quale-piano-dà-4k-hdr-e-atmos) |
+| **Il tuo abbonamento** | Molti piani economici si fermano all'HD. Controlla che il tuo comprenda 4K e HDR | [Tabella dei piani](settings/players.md#abbonamenti-con-4k-hdr-e-atmos) |
 | **La tua connessione** | Per il 4K bastano circa 25 Mbps, misurati sulla TV | [Velocità](settings/players.md#velocità-di-internet) |
 | **La versione migliore del film** | Prima il disco 4K, poi lo streaming in 4K. Un buon disco HD vale più o meno lo streaming in 4K | [Come scegliere](wiki/01-image-pipeline.md#che-cosa-fare) |
 
@@ -86,12 +88,12 @@ Nemmeno una TV perfetta può riparare un segnale scadente.
 | Controlla | Che cosa fare | Dettagli |
 |---|---|---|
 | **La porta HDMI** | Attiva il formato più ricco per quella porta: *Segnale di ingresso Plus* (Samsung), *HDMI Deep Colour* (LG), *Formato avanzato* (Sony) | [Perché](settings/settings-explained.md#formato-hdmi-avanzato) |
-| **Adatta ai contenuti** | Sul box attiva tutte e due le voci "adatta" (*match*): frequenza dei fotogrammi e intervallo dinamico | [Perché](settings/settings-explained.md#adattare-fotogrammi-e-intervallo-dinamico) |
-| **Livello del nero HDMI** | Lascialo su *Auto*, su entrambi gli apparecchi. Se i neri sembrano grigi o le ombre spariscono, guarda qui | [Perché](settings/settings-explained.md#livello-del-nero-hdmi-range) |
+| **Adatta ai contenuti** | Sul box attiva tutte e due le voci "adatta" (*match*): frequenza dei fotogrammi e intervallo dinamico | [Perché](settings/settings-explained.md#adattamento-di-frequenza-e-intervallo-dinamico) |
+| **Livello del nero HDMI** | Lascialo su *Auto*, sia sulla TV sia sul box. Se i neri sembrano grigi o le ombre spariscono, guarda qui | [Perché](settings/settings-explained.md#livello-del-nero-hdmi-range) |
 
-I nomi dei menu di Apple TV, Google TV, Fire TV, lettori di dischi e console sono in [Lettori e box per lo streaming](settings/players.md).
+I nomi dei menu di Apple TV, Google TV, Fire TV, lettori di dischi e console sono in [Box e lettori](settings/players.md).
 
-**Per verificare:** avvia un film indicato come 4K HDR. Se sulla TV non compare la scritta HDR, scorri [questo elenco di cause](settings/players.md#perché-il-film-è-in-sdr-in-hd-o-in-stereo).
+**Per verificare:** avvia un film indicato come 4K HDR. Se sulla TV non compare la scritta HDR, scorri [questo elenco di cause](settings/players.md#film-in-sdr-hd-o-stereo-le-cause).
 
 ---
 
@@ -103,11 +105,11 @@ Un'**immagine di prova** è un'immagine semplice, fatta di barre e linee, che mo
 
 1. Da un computer scarica [le nostre immagini di prova](../assets/patterns/home-cinema-patterns.zip) ed estrai i file.
 2. Copia i video su una chiavetta USB e inseriscila nella TV.
-3. Aprili con il lettore multimediale della TV. **Controlla la modalità immagine:** deve essere quella scelta al livello 1. Poi fai gli altri tre dei [quattro controlli](wiki/08-calibration.md#come-portarle-sulla-tv).
+3. Aprili con il lettore multimediale della TV. **Controlla la modalità immagine:** deve essere quella scelta al livello 1. Poi fai gli altri tre dei [quattro controlli](wiki/08-calibration.md#copiare-le-immagini-sulla-tv).
 
 Non hai una chiavetta o un computer? Apri sulla TV [le nostre immagini per il browser della TV](https://nunziolangiulli.github.io/home-cinema-guide/tv/): i video sono gli stessi, ma vanno bene solo per un controllo veloce, perché il browser può cambiare l'immagine. Oppure usa due immagini simili [in un video di YouTube](wiki/08-calibration.md#le-stesse-prove-su-youtube) che puoi aprire sulla TV: sono un po' meno precise.
 
-Vuoi provare anche HDR, codec, movimento e audio? Scarica tutto il [pacchetto di prova](https://nunziolangiulli.github.io/home-cinema-guide/assets/test-pack/home-cinema-test-pack.zip) e segui [la sua pagina](wiki/16-test-files.md): dieci passi in ordine, ogni video con il rimedio sullo schermo.
+Vuoi provare anche HDR, codec, movimento e audio? Scarica tutto il [pacchetto di prova](https://nunziolangiulli.github.io/home-cinema-guide/assets/test-pack/home-cinema-test-pack.zip) e segui [la sua pagina](wiki/16-test-files.md): dieci passi in ordine. Ogni video ha un codice QR che apre la spiegazione sul telefono.
 
 Segui i passaggi **in quest'ordine**, con la luce che hai di solito. I primi tre usano le nostre immagini.
 
@@ -158,11 +160,11 @@ Il *gamma* decide quanto sono scure le ombre.
 
 - Se la tua TV ha questa impostazione (*Attenuazione locale* su Samsung, *Luminosità automatica per aree* su Sony), scegli *Alto*. Il nero diventa molto più profondo.
 - Guarda una scena notturna con i sottotitoli bianchi. Se ti dà fastidio l'alone intorno alle lettere, scendi di un livello.
-- Non la trovi? La tua TV è un OLED o un LCD più semplice. Non devi fare nulla. [Quale pannello ho?](wiki/09-tv-panels.md#quale-pannello-ho)
+- Non la trovi? La tua TV è un OLED o un LCD più semplice. Non devi fare nulla. [Quale pannello ho?](wiki/09-tv-panels.md#scopri-che-pannello-hai)
 
-[Perché](settings/settings-explained.md#local-dimming), e [da dove viene l'alone](wiki/09-tv-panels.md#perché-le-cose-luminose-hanno-un-alone)
+[Perché](settings/settings-explained.md#local-dimming), e [da dove viene l'alone](wiki/09-tv-panels.md#aloni)
 
-### 7. "Miglioramenti" dell'immagine: tutti spenti
+### 7. Miglioramenti dell'immagine
 
 Disattiva tutto ciò che promette un'immagine migliore: contrasto dinamico, colore dinamico o brillante, super risoluzione, riduzione del rumore, immagine con l'IA.
 
@@ -182,13 +184,13 @@ Se guardi anche film in Dolby Vision o HDR10+, controlla una volta la modalità 
 
 ---
 
-## Livello 2b: il movimento, se il 24p "scatta"
+## Livello 2b: il movimento
 
 I film per il cinema hanno solo 24 fotogrammi al secondo ("24p"). Su una TV, soprattutto OLED, i movimenti lenti della cinepresa possono sembrare un po' a scatti.
 
-1. **Prima controlla il lettore.** Deve [adattarsi alla frequenza del film](settings/settings-explained.md#adattare-fotogrammi-e-intervallo-dinamico). Sulla TV tieni attivo *Real Cinema* (LG) o *Modalità Film* / *CineMotion* (Sony).
+1. **Prima controlla il box o il lettore,** se ne usi uno. Deve [adattarsi alla frequenza del film](settings/settings-explained.md#adattamento-di-frequenza-e-intervallo-dinamico). Sulla TV tieni attivo *Real Cinema* (LG) o *Modalità Film* / *CineMotion* (Sony).
 2. **Abbassa un po' la luminosità** in una stanza buia (non con i film HDR). Un'immagine meno luminosa sembra più fluida.
-3. **Se ti dà ancora fastidio,** usa il livello **più basso** del motion smoothing, la fluidità artificiale: *Movimento Cinematico* (LG), *Judder Reduction* da 1 a 3 (Samsung), *Fluidità (Film)* (Sony). Inventa qualche fotogramma che nel film non c'è. [Che cosa fa](wiki/02-frame-rate-and-motion.md#judder-stutter-e-che-cosa-puoi-fare).
+3. **Se ti dà ancora fastidio,** usa il livello **più basso** del motion smoothing, la fluidità artificiale: *Movimento Cinematico* (LG), *Judder Reduction* da 1 a 3 (Samsung), *Fluidità (Film)* (Sony). Inventa qualche fotogramma che nel film non c'è. [Che cosa fa](wiki/02-frame-rate-and-motion.md#judder-e-stutter).
 4. **Per lo sport** usa un'altra modalità immagine e tutta la fluidità che vuoi.
 
 ---
@@ -200,7 +202,7 @@ I film per il cinema hanno solo 24 fotogrammi al secondo ("24p"). Su una TV, sop
 | **Riflessi** | Siediti e spegni la TV. Ogni lampada o finestra che vedi nello schermo nero la vedrai anche durante il film: spostala, coprila o spegnila |
 | **Distanza** | Per una TV da 65" siediti tra 2,0 e 2,7 m dallo schermo. [Altre misure](wiki/10-room-and-distance.md#che-cosa-fare) |
 | **Altezza** | Il centro dello schermo più o meno all'altezza degli occhi, da seduti |
-| **Una luce dietro la TV** | Facoltativa. Molto debole (circa 5 nit sulla parete), bianco neutro (6500 K), nascosta alla vista. I neri sembrano più profondi. [Come regolarla](wiki/10-room-and-distance.md#una-luce-dietro-la-tv) |
+| **Una luce dietro la TV** | Facoltativa. Molto debole (circa 5 nit sulla parete), bianco neutro (6500 K), nascosta alla vista. I neri sembrano più profondi. [Come regolarla](wiki/10-room-and-distance.md#luce-dietro-la-tv) |
 
 Una luce dietro la TV può anche dare un po' di sollievo agli occhi stanchi. Le prove sono [poche e discordanti](wiki/10-room-and-distance.md#occhi-stanchi).
 
@@ -210,35 +212,35 @@ Una luce dietro la TV può anche dare un po' di sollievo agli occhi stanchi. Le 
 
 | La tua situazione | Che cosa fare | Dettagli |
 |---|---|---|
-| **Non capisci i dialoghi** | Attiva *Clear Voice*, il miglioramento dei dialoghi o un'opzione simile. Con un sintoamplificatore (il ricevitore AV), o una soundbar con i livelli separati, alza il canale centrale: parti da 2 o 3 dB e regola a orecchio | [Perché](wiki/06-audio.md#perché-i-dialoghi-si-capiscono-male) |
-| **La sera tardi** | Attiva la *modalità notte*: riduce la differenza di volume tra le parti silenziose e le esplosioni | [Perché](wiki/06-audio.md#loudness-perché-il-volume-sale-e-scende) |
-| **Hai una soundbar o un sintoamplificatore** | Collega l'apparecchio alla porta HDMI con la scritta *ARC* o *eARC*. Nel menu audio della TV scegli *Passthrough*, *Bitstream* o *Auto*. Preferisci l'HDMI al cavo ottico, che non può trasportare l'Atmos | [Impostazioni](wiki/06-audio.md#impostazioni-pratiche) |
-| **Hai diffusori separati** | Esegui la calibrazione con il microfono del sintoamplificatore. Poi controlla il numero dei diffusori, le distanze e il livello del subwoofer | [Come](wiki/06-audio.md#calibrazione-con-il-microfono) |
+| **Non capisci i dialoghi** | Attiva *Clear Voice*, il miglioramento dei dialoghi o un'opzione simile. Con un sintoamplificatore (il ricevitore AV), o una soundbar con i livelli separati, alza il canale centrale: parti da 2 o 3 dB e regola a orecchio | [Perché](wiki/06-audio.md#dialoghi-poco-chiari) |
+| **La sera tardi** | Attiva la *modalità notte*: riduce la differenza di volume tra le parti silenziose e le esplosioni | [Perché](wiki/06-audio.md#sbalzi-di-volume-e-loudness) |
+| **Hai una soundbar o un sintoamplificatore** | Usa la porta HDMI con la scritta *ARC* o *eARC*. Nel menu audio della TV scegli *Passthrough*, *Bitstream* o *Auto*. Preferisci l'HDMI al cavo ottico, che non può trasportare l'Atmos | [Impostazioni](wiki/06-audio.md#impostazioni-pratiche) |
+| **Hai diffusori separati** | Esegui la calibrazione con il microfono del sintoamplificatore. Poi controlla il numero dei diffusori, le distanze e il livello del subwoofer | [Come](wiki/17-speaker-layouts.md#calibrazione-con-il-microfono) |
 
 ---
 
 ## Livello 2e: la privacy (5 min, consigliato)
 
-Molte smart TV riconoscono quello che c'è sullo schermo e lo comunicano all'esterno, anche se arriva da un apparecchio collegato con l'HDMI. Questa funzione si chiama **ACR**. Nel menu della privacy o delle condizioni d'uso:
+Molte smart TV riconoscono quello che c'è sullo schermo e lo comunicano all'esterno, anche se arriva da un box o da un lettore collegato con l'HDMI. Questa funzione si chiama **ACR**. Nel menu della privacy o delle condizioni d'uso:
 
 1. **Disattiva il riconoscimento dei contenuti.** Si nasconde dietro nomi come *Viewing Information Services* (Samsung), *Live Plus* o *Viewing Information* (LG), *Samba Interactive TV* (Sony), *Enhanced Viewing Service* (Hisense). [Dove si trova](settings/names-by-brand.md#privacy-riconoscimento-dei-contenuti-acr).
 2. **Disattiva la pubblicità personalizzata.**
 3. **Disattiva il microfono** o la parola di attivazione, se non parli mai con la TV.
 4. **In Europa disattiva l'HbbTV**, il servizio dei canali TV che si apre con il "tasto rosso". Perdi i contenuti extra dei canali. [Perché](wiki/07-privacy-acr.md#hbbtv-il-tasto-rosso).
 
-⚠️ Su Samsung, Vizio e Roku l'interruttore potrebbe non fermare tutto ([i risultati di uno studio del 2026](wiki/07-privacy-acr.md#disattivarlo-funziona)). La scelta più sicura, con qualsiasi marca: tieni la TV scollegata da Internet e guarda tutto da un box esterno.
+⚠️ Su Samsung, Vizio e Roku l'interruttore potrebbe non fermare tutto ([i risultati di uno studio del 2026](wiki/07-privacy-acr.md#effetto-della-disattivazione)). La scelta più sicura, con qualsiasi marca: tieni la TV scollegata da Internet e guarda tutto da un box esterno.
 
 Il progetto collettivo [CleanYourTV](https://cleanyour.tv/) ha i passaggi aggiornati per ogni marca. [Altro sulla privacy](wiki/07-privacy-acr.md).
 
 ---
 
-## Livello 3: calibrare il bianco con il telefono (una serata)
+## Livello 3: bilanciamento del bianco con il telefono (una serata)
 
 Fallo per ultimo. Gli occhi non sanno giudicare il bianco, quindi serve qualcosa che lo misuri. Per quasi tutti è il telefono.
 
 1. **Con un iPhone:** l'app gratuita [*TV Calibrator*](wiki/08-calibration.md#lapp-tv-calibrator-iphone). Legge lo schermo con la fotocamera e ti dice quale comando spostare. Il risultato è vicino a quello giusto, ma non perfetto. ❓ Non abbiamo trovato nessuna prova indipendente.
 2. **Con una TV Samsung:** *Calibrazione intelligente* (*Smart Calibration*), nell'app Samsung per il telefono. ⚠️ Nell'unica prova indipendente il risultato era peggiore della Filmmaker Mode. Confronta i due e tienila solo se è [chiaramente migliore](wiki/08-calibration.md#altre-soluzioni-con-il-telefono).
-3. **Se vuoi vera precisione:** [una sonda e programmi gratuiti](wiki/08-calibration.md#per-appassionati-che-vogliono-misurare), oppure un [professionista](wiki/08-calibration.md#calibrazione-professionale).
+3. **Se vuoi vera precisione:** [una sonda e programmi gratuiti](wiki/08-calibration.md#calibrazione-con-una-sonda), oppure un [professionista](wiki/08-calibration.md#calibrazione-professionale).
 
 **Tre regole:**
 
@@ -264,7 +266,7 @@ LIVELLO 1b (la sorgente)
 [ ] Il piano di streaming comprende 4K e HDR
 [ ] Porta HDMI: formato avanzato attivo (box, lettore, console)
 [ ] Box: adattamento di fotogrammi e intervallo dinamico attivo
-[ ] Livello del nero HDMI: Auto su entrambi gli apparecchi
+[ ] Livello del nero HDMI: Auto su TV e box
 [ ] Con un film HDR compare la scritta HDR
 
 LIVELLO 2 (immagini di prova)

@@ -27,28 +27,28 @@ La modalità dipende dalla stanza: usa la prima la sera e la seconda con la luce
 |---|---|---|---|
 | **Luminosità Pannello** (Panel Brightness)<br>RTINGS ha misurato circa 200 nit a 54 sulla sua TV da 65 pollici. Uno studio di cinema lavora a circa 100. | Sotto 54: abbassala finché il bianco è comodo da guardare | 54 o più, quanto serve alla stanza | [Perché](../settings/settings-explained.md#luminosità-del-pannello) · [RTINGS](https://www.rtings.com/tv/reviews/lg/qned85t/settings) |
 | **Regola Contrasto** (Adjust Contrast) | 80 | 80 | [Perché](../settings/settings-explained.md#contrasto) · [RTINGS](https://www.rtings.com/tv/reviews/lg/qned85t/settings) |
-| **Livello del nero** (Black Level)<br>È il valore di fabbrica. Cambialo solo con un'[immagine di prova](../wiki/08-calibration.md#immagini-di-prova-per-nero-e-nitidezza). | 50 | 50 | [Perché](../settings/settings-explained.md#luminosità-livello-del-nero) · questa guida |
+| **Livello del nero** (Black Level)<br>È il valore di fabbrica. Cambialo solo con un'[immagine di prova](../wiki/08-calibration.md#immagini-di-prova-per-nero-e-nitidezza). | 50 | 50 | [Perché](../settings/settings-explained.md#luminosità-livello-del-nero) · Home Cinema |
 | **Contrasto Dinamico Automatico** (Auto Dynamic Contrast) | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · [RTINGS](https://www.rtings.com/tv/reviews/lg/qned85t/settings) |
-| **Gamma (Regolazione Luminosità)** (Gamma (Adjust Brightness))<br>RTINGS ha usato 2.2, per una stanza con un po' di luce. | BT.1886 | 2.2 | [Perché](../settings/settings-explained.md#gamma) · questa guida |
+| **Gamma (Regolazione Luminosità)** (Gamma (Adjust Brightness))<br>RTINGS ha usato 2.2, per una stanza con un po' di luce. | BT.1886 | 2.2 | [Perché](../settings/settings-explained.md#gamma) · Home Cinema |
 | **LED Local Dimming**<br>Scendi a Medio se ti disturbano gli aloni di luce intorno ai sottotitoli. | Alto | Alto | [Perché](../settings/settings-explained.md#local-dimming) · [RTINGS](https://www.rtings.com/tv/reviews/lg/qned85t/settings) |
-| **Gamma Video** (Video Range)<br>Solo per gli apparecchi collegati in HDMI. Il manuale non elenca le opzioni. | Auto | Auto | [Perché](../settings/settings-explained.md#livello-del-nero-hdmi-range) · questa guida |
-| **Motion Eye Care**<br>Cambia la luminosità da sola, seguendo l'immagine. La guida vale per tutta la gamma: la tua TV potrebbe non averla. | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · questa guida |
+| **Gamma Video** (Video Range)<br>Solo per box, lettori e console collegati in HDMI. Il manuale non elenca le opzioni. | Auto | Auto | [Perché](../settings/settings-explained.md#livello-del-nero-hdmi-range) · Home Cinema |
+| **Motion Eye Care**<br>Cambia la luminosità da sola, seguendo l'immagine. La guida vale per tutta la gamma: la tua TV potrebbe non averla. | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · Home Cinema |
 
 ### 3. Immagine › Impostazioni avanzate › Colore
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Profondità Colore** (Colour Depth) | Lascia il valore della modalità | Lascia il valore della modalità | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
-| **Tinta** (Tint) | 0 | 0 | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
+| **Profondità Colore** (Colour Depth) | Lascia il valore della modalità | Lascia il valore della modalità | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
+| **Tinta** (Tint) | 0 | 0 | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
 | **Gamma colore** (Colour Gamut)<br>Con Nativa tutti i colori diventano più vivaci di quelli del film. | Rileva Automaticamente | Rileva Automaticamente | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · [RTINGS](https://www.rtings.com/tv/reviews/lg/qned85t/settings) |
-| **Impostazioni avanzate** (Fine Tune)<br>Correzioni colore per colore, solo per chi misura lo schermo. | Non toccare | Non toccare | [Perché](../settings/settings-explained.md#temperatura-colore) · questa guida |
+| **Impostazioni avanzate** (Fine Tune)<br>Correzioni colore per colore, solo per chi misura lo schermo. | Non toccare | Non toccare | [Perché](../settings/settings-explained.md#temperatura-colore) · Home Cinema |
 
 ### 4. Immagine › Impostazioni avanzate › Colore › Bilanciamento del bianco
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
 | **Temperatura colore** (Colour Temperature)<br>Sulle TV LG del 2024 il bianco neutro è Caldo 50. Su quelle del 2025 è Caldo 40. La guida LG non elenca i valori: sulla TV potresti leggere Warm. | Caldo 50 | Caldo 50 | [Perché](../settings/settings-explained.md#temperatura-colore) · [RTINGS](https://www.rtings.com/tv/reviews/lg/qned85t/settings) |
-| **Rosso/Verde/Blu** (Red/Green/Blue)<br>Cambiali solo se misuri lo schermo, per esempio con un'app per il telefono. Non copiare mai i numeri di un'altra TV: ogni pannello è diverso. | Non toccare | Non toccare | [Perché](../settings/settings-explained.md#temperatura-colore) · questa guida |
+| **Rosso/Verde/Blu** (Red/Green/Blue)<br>Cambiali solo se misuri lo schermo, per esempio con un'app per il telefono. Non copiare mai i numeri di un'altra TV: ogni pannello è diverso. | Non toccare | Non toccare | [Perché](../settings/settings-explained.md#temperatura-colore) · Home Cinema |
 
 ### 5. Immagine › Impostazioni avanzate › Chiarezza
 
@@ -59,21 +59,21 @@ La modalità dipende dalla stanza: usa la prima la sera e la seconda con la luce
 | **Riduzione rumore** (Noise Reduction)<br>Il livello più basso può aiutare con registrazioni vecchie o rovinate. | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · [Filmmaker Mode FAQ](https://filmmakermode.com/faq/) |
 | **Riduzione rumore MPEG** (MPEG Noise Reduction) | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · [Filmmaker Mode FAQ](https://filmmakermode.com/faq/) |
 | **Gradazione cromatica** (Smooth Gradation)<br>Prova Basso se vedi dei gradini nel cielo e nella nebbia. | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · [RTINGS](https://www.rtings.com/tv/reviews/lg/qned85t/settings) |
-| **Real Cinema**<br>Mostra i film a 24 fotogrammi con un ritmo regolare, senza inventare fotogrammi. | Attiva | Attiva | [Perché](../settings/settings-explained.md#adattare-fotogrammi-e-intervallo-dinamico) · [RTINGS](https://www.rtings.com/tv/reviews/lg/qned85t/settings) |
-| **TruMotion**<br>Se ti disturbano i leggeri scatti dei film, prova Movimento Cinematico. Ammorbidisce un po', ma inventa dei fotogrammi. Per lo sport usa quello che preferisci. | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#motion-smoothing-fluidità-artificiale) · questa guida |
+| **Real Cinema**<br>Mostra i film a 24 fotogrammi con un ritmo regolare, senza inventare fotogrammi. | Attiva | Attiva | [Perché](../settings/settings-explained.md#adattamento-di-frequenza-e-intervallo-dinamico) · [RTINGS](https://www.rtings.com/tv/reviews/lg/qned85t/settings) |
+| **TruMotion**<br>Se ti disturbano i leggeri scatti dei film, prova Movimento Cinematico. Ammorbidisce un po', ma inventa dei fotogrammi. Per lo sport usa quello che preferisci. | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#motion-smoothing) · Home Cinema |
 
 ### 6. Immagine › Rapporto d'aspetto
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Adatta allo schermo** (Just Scan)<br>Mostra tutta l'immagine, senza tagliare i bordi. Le bande nere di un film ne fanno parte. | Attiva | Attiva | [Perché](../settings/settings-explained.md#overscan-e-formato) · questa guida |
+| **Adatta allo schermo** (Just Scan)<br>Mostra tutta l'immagine, senza tagliare i bordi. Le bande nere di un film ne fanno parte. | Attiva | Attiva | [Perché](../settings/settings-explained.md#overscan-e-formato) · Home Cinema |
 
 ### 7. Immagine › Impostazioni avanzate
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Avvio Automatico FILMMAKER MODE** (FILMMAKER MODE Auto Start)<br>Quando è attivo, la TV cambia modalità da sola se il film lo chiede. Se è disattivato, resta la modalità che hai scelto per la luce della stanza. | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#modalità-immagine) · questa guida |
-| **Riduci luce blu** (Reduce Blue Light)<br>Tinge di giallo tutta l'immagine. | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#temperatura-colore) · questa guida |
+| **Avvio Automatico FILMMAKER MODE** (FILMMAKER MODE Auto Start)<br>Quando è attivo, la TV cambia modalità da sola se il film lo chiede. Se è disattivato, resta la modalità che hai scelto per la luce della stanza. | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#modalità-immagine) · Home Cinema |
+| **Riduci luce blu** (Reduce Blue Light)<br>Tinge di giallo tutta l'immagine. | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#temperatura-colore) · Home Cinema |
 
 ### 8. Generale › Risparmio energetico
 
@@ -81,7 +81,7 @@ Controllalo alla fine: LG avverte che cambiare la modalità immagine può cambia
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **Passaggio Risparmio Energetico** (Energy Saving Step)<br>Con Auto la TV abbassa la luce dello schermo quando la stanza è buia. Con Auto o Massimo potresti non riuscire a regolare la luminosità. | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · questa guida |
+| **Passaggio Risparmio Energetico** (Energy Saving Step)<br>Con Auto la TV abbassa la luce dello schermo quando la stanza è buia. Con Auto o Massimo potresti non riuscire a regolare la luminosità. | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · Home Cinema |
 
 </div>
 
@@ -119,14 +119,14 @@ Avvia prima un film HDR: la TV tiene valori separati per l'HDR e ne cambia alcun
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
 | **Regola Nitidezza** (Adjust Sharpness) | 0 | 0 | [Perché](../settings/settings-explained.md#nitidezza) · [RTINGS](https://www.rtings.com/tv/reviews/lg/qned85t/settings) |
-| **Real Cinema** | Attiva | Attiva | [Perché](../settings/settings-explained.md#adattare-fotogrammi-e-intervallo-dinamico) · [RTINGS](https://www.rtings.com/tv/reviews/lg/qned85t/settings) |
-| **TruMotion** | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#motion-smoothing-fluidità-artificiale) · questa guida |
+| **Real Cinema** | Attiva | Attiva | [Perché](../settings/settings-explained.md#adattamento-di-frequenza-e-intervallo-dinamico) · [RTINGS](https://www.rtings.com/tv/reviews/lg/qned85t/settings) |
+| **TruMotion** | Disattiva | Disattiva | [Perché](../settings/settings-explained.md#motion-smoothing) · Home Cinema |
 
 ### 5. Generale › Dispositivi Esterni › Impostazioni HDMI
 
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
-| **HDMI Deep Colour**<br>Serve per l'HDR da un apparecchio esterno. Se un vecchio apparecchio non mostra l'immagine, scegli Disattiva per quella porta. | 4K per la porta del lettore o della console | 4K per la porta del lettore o della console | [Perché](../settings/settings-explained.md#formato-hdmi-avanzato) · [guida utente LG](https://www.lg.com/it/supporto/prodotto/lg-55QNED85T6C) |
+| **HDMI Deep Colour**<br>Serve per l'HDR da un box o da un lettore. Se un vecchio lettore non mostra l'immagine, scegli Disattiva per quella porta. | 4K per la porta del lettore o della console | 4K per la porta del lettore o della console | [Perché](../settings/settings-explained.md#formato-hdmi-avanzato) · [guida utente LG](https://www.lg.com/it/supporto/prodotto/lg-55QNED85T6C) |
 
 </div>
 
@@ -135,7 +135,7 @@ Avvia prima un film HDR: la TV tiene valori separati per l'HDR e ne cambia alcun
 - **Usa gli stessi valori ovunque.** Alla fine scegli *Applica a tutti gli ingressi* in Impostazioni avanzate. *Ripristina*, nello stesso menu, riporta la modalità ai valori di fabbrica.
 - **Valori americani, nomi europei.** RTINGS ha provato il 65 pollici americano; i nomi europei vengono dalla guida LG. Pensiamo che i valori valgano per tutte e due. Controlla livello del nero e nitidezza con le [immagini di prova](../wiki/08-calibration.md#immagini-di-prova-per-nero-e-nitidezza).
 - **I tuoi menu possono essere più nuovi.** Questi nomi vengono dalla guida LG per webOS 24. La guida per webOS 25 ha gli stessi menu immagine, con qualche voce in più.
-- **Dialoghi difficili da capire?** Prova *Clear Voice* in **Audio › Modalità**, oppure una soundbar ([approfondisci](../wiki/06-audio.md#perché-i-dialoghi-si-capiscono-male)).
+- **Dialoghi difficili da capire?** Prova *Clear Voice* in **Audio › Modalità**, oppure una soundbar ([approfondisci](../wiki/06-audio.md#dialoghi-poco-chiari)).
 
 ## Questa TV
 
@@ -152,6 +152,6 @@ Avvia prima un film HDR: la TV tiene valori separati per l'HDR e ne cambia alcun
 
 - ❓ dopo un nome: non abbiamo confermato che su questa TV l'impostazione si chiami così o si trovi qui.
 - Tra parentesi trovi il nome inglese, utile se i menu della TV sono in inglese.
-- *Perché e fonte* dice da dove viene il **valore**. "Questa guida" indica una regola generale, spiegata nel link *Perché*, non una misura di questa TV.
-- I numeri del bilanciamento del bianco non ci sono mai: due TV dello stesso modello ne richiedono di diversi ([perché](../wiki/03-color.md#perché-due-tv-identiche-in-filmmaker-mode-non-sono-uguali)).
+- *Perché e fonte* dice da dove viene il **valore**. "Home Cinema" indica una regola generale, spiegata nel link *Perché*, non una misura di questa TV.
+- I numeri del bilanciamento del bianco non ci sono mai: due TV dello stesso modello ne richiedono di diversi ([perché](../wiki/03-color.md#differenze-fra-tv-identiche)).
 - Sulla tua TV è diverso? [Scrivici](../CONTRIBUTING.md#aggiungere-o-correggere-una-tv).

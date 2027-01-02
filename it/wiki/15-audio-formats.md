@@ -1,11 +1,11 @@
-# I formati audio, uno per uno
+# Formati audio
 
-> Dolby Digital, Dolby Digital Plus, TrueHD, Atmos, DTS, DTS-HD, DTS:X e gli altri: storia, metodo, punti forti e deboli, e come sapere se arrivano intatti. La pagina sull'[audio](06-audio.md) parla di diffusori, impostazioni e dialoghi. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#come-leggere-le-etichette-di-affidabilità).
+> Dolby Digital, Dolby Digital Plus, TrueHD, Atmos, DTS, DTS-HD, DTS:X e gli altri: storia, metodo, punti forti e deboli, e come sapere se arrivano intatti. [Basi dell'audio](06-audio.md) parla di impostazioni e dialoghi, [Disposizione dei diffusori](17-speaker-layouts.md) dei diffusori. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#etichette-di-affidabilità).
 
 ## Che cosa fare
 
 1. **Altoparlanti della TV o stereo:** niente. La TV decodifica quello che può e riproduce due canali.
-2. **Soundbar o sintoamplificatore:** imposta la TV o il box su *passthrough*, *bitstream* o *automatico*, poi apri i [file di prova audio](16-test-files.md#file-audio). Il display della soundbar dovrebbe scrivere il nome del formato.
+2. **Soundbar o sintoamplificatore:** imposta la TV o il box su *passthrough*, *bitstream* o *automatico*, poi apri i [file di prova audio](tests/6-sound.md). Il display della soundbar dovrebbe scrivere il nome del formato.
 3. **Un film è muto?** Il formato è probabilmente DTS o TrueHD, e qualcosa nella catena non lo accetta. Scegli un'altra traccia audio, o fai decodificare al lettore in PCM.
 4. **Non scegliere un film per il logo dell'audio.** Missaggio, stanza e diffusori contano di più. 💬
 
@@ -27,7 +27,7 @@ L'audio codificato va decodificato una volta, da qualche parte. Ci sono due stra
 
 ⚠️ **La terza possibilità: la conversione.** Alcune TV e alcuni box decodificano l'audio e lo codificano di nuovo in Dolby Digital. Senti il 5.1, la soundbar mostra *Dolby Digital*, e hai perso un po' di qualità e i dati dell'Atmos. In Kodi si chiama *Dolby Digital transcoding* ([Kodi](https://kodi.wiki/view/Settings/System/Audio)).
 
-## Tutti i formati a colpo d'occhio
+## Confronto
 
 | Formato | Anno | Perdita | Canali | Bitrate massimo | Via ARC | Via eARC |
 |---|---|---|---|---|---|---|
@@ -65,7 +65,7 @@ Gli anni sono quelli del primo uso pubblico o dello standard; le fonti sono nell
 |---|---|
 | L'Atmos in meno di 800 kbps | Con perdita |
 | Passa dal normale ARC | Non passa dal cavo ottico |
-| Un apparecchio senza Atmos riproduce la parte 5.1 | Le soundbar più vecchie conoscono solo il Dolby Digital |
+| Un dispositivo senza Atmos riproduce la parte 5.1 | Le soundbar più vecchie conoscono solo il Dolby Digital |
 | Facile da convertire in Dolby Digital | |
 
 ## Dolby TrueHD
@@ -97,7 +97,7 @@ Gli anni sono quelli del primo uso pubblico o dello standard; le fonti sono nell
 |---|---|
 | Si adatta a 2 come a 20 diffusori | Per fare davvero la differenza servono diffusori in alto |
 | È di gran lunga il formato immersivo più diffuso | Sulle soundbar semplici è soprattutto un logo 💬 |
-| Ripiega sul surround normale | Per inoltrarlo devono andare d'accordo tutti gli apparecchi della catena |
+| Ripiega sul surround normale | Per inoltrarlo devono andare d'accordo tutti i dispositivi della catena |
 
 ## DTS
 
@@ -128,11 +128,11 @@ Gli anni sono quelli del primo uso pubblico o dello standard; le fonti sono nell
 | Fino a 7.1, 192 kHz | Molte TV e molti box inoltrano solo il nucleo |
 | | Le TV senza DTS lo rifiutano del tutto |
 
-**Guarda il display.** Se c'è scritto *DTS* e non *DTS-HD MA*, stai ascoltando il nucleo: 1,5 Mbps, con perdita. Tra i nostri [file audio](16-test-files.md#file-audio) ce n'è uno in DTS-HD MA.
+**Guarda il display.** Se c'è scritto *DTS* e non *DTS-HD MA*, stai ascoltando il nucleo: 1,5 Mbps, con perdita. Tra i nostri [file audio](tests/6-sound.md#t6-9) ce n'è uno in DTS-HD MA.
 
 ## DTS:X
 
-**Storia.** ✅ DTS lo presentò il 9 aprile 2015 come risposta all'Atmos ([DTS](https://dts.com/insights/welcome-to-dtsx-open-immersive-and-flexible-object-based-audio-coming-to-cinema-and-home/)). Disney+ lo usa da maggio 2024 per i suoi film IMAX Enhanced, sugli apparecchi compatibili ([ecoustics](https://www.ecoustics.com/news/dtsx-imax-enhanced-disney-plus)).
+**Storia.** ✅ DTS lo presentò il 9 aprile 2015 come risposta all'Atmos ([DTS](https://dts.com/insights/welcome-to-dtsx-open-immersive-and-flexible-object-based-audio-coming-to-cinema-and-home/)). Disney+ lo usa da maggio 2024 per i suoi film IMAX Enhanced, sui dispositivi compatibili ([ecoustics](https://www.ecoustics.com/news/dtsx-imax-enhanced-disney-plus)).
 
 **Metodo.** Su disco è un'altra estensione dentro il DTS-HD Master Audio. Un sintoamplificatore più vecchio riproduce il normale Master Audio.
 
@@ -140,21 +140,21 @@ Gli anni sono quelli del primo uso pubblico o dello standard; le fonti sono nell
 |---|---|
 | Nessuna disposizione fissa dei diffusori | Molti meno film dell'Atmos |
 | Tre gradini di compatibilità: DTS, DTS-HD MA, DTS:X | Le TV senza DTS non possono inoltrarlo |
-| Può farti alzare solo i dialoghi, se il film lo permette | La versione per lo streaming è diversa e richiede apparecchi più recenti |
+| Può farti alzare solo i dialoghi, se il film lo permette | La versione per lo streaming è diversa e richiede dispositivi più recenti |
 
-## PCM, AAC, FLAC, AC-4 e gli altri
+## PCM, AAC, FLAC e AC-4
 
 | Formato | In breve | Punto forte | Punto debole |
 |---|---|---|---|
 | **PCM** | Il suono scritto come semplici numeri | Niente da decodificare, niente di perso | Grande; con più canali servono eARC o HDMI |
 | **AAC** | Il suono dei video sul web, dei telefoni e di molti canali TV | Buono con pochi dati | Quasi mai inoltrato: lo decodifica il lettore |
 | **FLAC** | Formato libero senza perdita, standard di Internet dal 2024 ([RFC 9639](https://www.rfc-editor.org/rfc/rfc9639.html)) | Identico all'originale, nessuna licenza | È per la musica; i sintoamplificatori non lo accettano via HDMI |
-| **AC-4** | Il successore Dolby del Dolby Digital Plus; usato nelle trasmissioni americane ATSC 3.0 | Fino a metà dei dati, dice [Dolby](https://professional.dolby.com/technologies/ac-4/) | Pochi apparecchi; per ora nessun ruolo nei film |
+| **AC-4** | Il successore Dolby del Dolby Digital Plus; usato nelle trasmissioni americane ATSC 3.0 | Fino a metà dei dati, dice [Dolby](https://professional.dolby.com/technologies/ac-4/) | Pochi dispositivi; per ora nessun ruolo nei film |
 | **MPEG-H Audio** | Rivale dell'AC-4, di Fraunhofer | Ti lascia cambiare il livello delle voci | Pochi paesi |
 | **Opus** | Il suono di YouTube | Ottimo con pochi dati, gratuito | Lo decodifica sempre il lettore |
 | **Eclipsa Audio** | Rivale aperto dell'Atmos, di Google e Samsung | Gratuito | [Pochissimi contenuti](06-audio.md#i-formati) |
 
-## Qual è il migliore
+## Il formato migliore
 
 | Confronto | Che cosa possiamo dire |
 |---|---|
@@ -166,7 +166,7 @@ Gli anni sono quelli del primo uso pubblico o dello standard; le fonti sono nell
 
 In ordine di importanza: il missaggio, i diffusori e la loro posizione, la stanza, le impostazioni e solo alla fine il formato. 💬
 
-## Quando il formato non arriva
+## Se il formato non arriva
 
 | Che cosa vedi | Causa probabile | Prova |
 |---|---|---|
@@ -184,11 +184,11 @@ In ordine di importanza: il missaggio, i diffusori e la loro posizione, la stanz
 <details markdown="1">
 <summary>Per esperti: che cosa viaggia nel cavo</summary>
 
-- L'audio codificato è impacchettato negli stessi blocchi del PCM (standard IEC 61937). Il sintoamplificatore trova un'intestazione e decodifica. Se non la capisce ottieni silenzio oppure, con apparecchi vecchi, rumore a tutto volume: **tieni il volume basso quando provi un formato nuovo**.
+- L'audio codificato è impacchettato negli stessi blocchi del PCM (standard IEC 61937). Il sintoamplificatore trova un'intestazione e decodifica. Se non la capisce ottieni silenzio oppure, con dispositivi vecchi, rumore a tutto volume: **tieni il volume basso quando provi un formato nuovo**.
 - **Ottico e ARC** hanno spazio per due canali di PCM. Ci stanno Dolby Digital, DTS e, via ARC, Dolby Digital Plus. TrueHD e DTS-HD MA hanno bisogno della modalità *high bit rate*, che hanno solo l'HDMI dalla versione 1.3 in poi e l'eARC. ✅ Quella modalità comincia sopra i 6,1 Mbps ([sviluppatori di FFmpeg](https://lists.ffmpeg.org/pipermail/ffmpeg-devel/2010-December/084195.html)).
 - **Dolby MAT** è l'involucro che porta il TrueHD sull'HDMI; la versione più recente porta anche il PCM con le posizioni dell'Atmos. È così che un'Apple TV o una console manda l'Atmos dopo averlo decodificato, e ci mescola i propri suoni.
 - **Android** offre alle app due modi: inoltrare il suono già impacchettato (lo fa Kodi) o consegnarlo grezzo e lasciare che lo impacchetti il sistema. Alcuni box accettano solo uno dei due: ecco perché Kodi ha due opzioni e i racconti si contraddicono.
-- **Dialnorm.** Le tracce Dolby suonano spesso qualche dB più piano di quelle DTS, perché il decoder segue il [livello dei dialoghi](06-audio.md#loudness-perché-il-volume-sale-e-scende). Pareggia i volumi prima di confrontare.
+- **Dialnorm.** Le tracce Dolby suonano spesso qualche dB più piano di quelle DTS, perché il decoder segue il [livello dei dialoghi](06-audio.md#sbalzi-di-volume-e-loudness). Pareggia i volumi prima di confrontare.
 - **Il costo del senza perdita.** TrueHD e DTS-HD MA hanno un bitrate variabile. Il massimo si raggiunge di rado; per i film sono tipici da 2 a 6 Mbps. 💬
 
 </details>

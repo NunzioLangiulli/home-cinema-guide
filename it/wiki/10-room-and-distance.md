@@ -1,13 +1,21 @@
 # Stanza, distanza e luce
 
-> Dove mettere la TV, il divano e le lampade, e perché spesso conta più di una voce del menu. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#come-leggere-le-etichette-di-affidabilità).
+> Dove mettere la TV, il divano e le lampade, e perché spesso conta più di una voce del menu. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#etichette-di-affidabilità).
+
+## Progetta la tua stanza
+
+Scegli la TV e la distanza. Vedi quanta parte della tua vista occupa lo schermo, se da lì il 4K si distingue, a che altezza mettere la TV e dove andrebbero i diffusori.
+
+<div data-room-planner>Lo strumento interattivo funziona sul <a href="https://nunziolangiulli.github.io/home-cinema-guide/it/wiki/10-room-and-distance/">sito</a>. La tabella qui sotto ha i numeri principali.</div>
+
+I giudizi seguono le regole spiegate in questa pagina. I diffusori hanno [una pagina propria](17-speaker-layouts.md).
 
 ## Che cosa fare
 
-1. **Siediti più vicino, o compra una TV più grande.** Usa la tabella qui sotto. Molti si siedono [troppo lontano](#a-che-distanza-sedersi) per la TV che hanno.
+1. **Siediti più vicino, o compra una TV più grande.** Usa lo strumento qui sopra o la tabella qui sotto. Molti si siedono [troppo lontano](#distanza-di-visione) per la TV che hanno.
 2. **Metti il centro dello schermo all'altezza degli occhi**, misurata da seduto. Un po' più in alto o più in basso va bene; sopra un camino di solito è troppo in alto.
 3. **Elimina ogni luce che vedi nello schermo spento.** Siediti, spegni la TV e guardala: quello che vedi lì lo vedrai anche nel film.
-4. **Chiudi le tende e abbassa le luci.** Tieni al massimo una luce debole e neutra [dietro la TV](#una-luce-dietro-la-tv).
+4. **Chiudi le tende e abbassa le luci.** Tieni al massimo una luce debole e neutra [dietro la TV](#luce-dietro-la-tv).
 5. **Tieni i posti di fronte allo schermo**, non di lato, soprattutto con una TV LCD.
 
 | Schermo | Per i film, siediti | Il 4K si distingue dall'HD se sei più vicino di: regola comune | Stesso limite, studio del 2025 |
@@ -28,7 +36,7 @@
 
 **Parti dal divano?** Moltiplica la distanza in metri per 24 e hai lo schermo più piccolo in pollici; per 33 e hai il più grande. A 2,6 m vengono da 62 a 86 pollici, cioè una TV da 65", 75" o 85".
 
-## A che distanza sedersi
+## Distanza di visione
 
 Conta quanta parte della tua vista riempie lo schermo. È un angolo: uno schermo piccolo visto da vicino e uno grande visto da lontano possono fare lo stesso effetto.
 
@@ -42,7 +50,7 @@ Conta quanta parte della tua vista riempie lo schermo. È un angolo: uno schermo
 
 ![Pianta di una stanza, in scala. Lo schermo di una TV da 65 pollici è largo 1,44 metri. Il posto a 40 gradi è a 2,0 metri e quello a 30 gradi a 2,7 metri. Le linee tratteggiate mostrano il limite per i posti laterali, a 30 gradi dal centro](../assets/charts/sofa-plan.svg)
 
-✅ Disegno nostro, dalla stessa formula. Il limite per i posti laterali viene dallo standard per gli studi citato [più sotto](#i-posti-laterali).
+✅ Disegno nostro, dalla stessa formula. Il limite per i posti laterali viene dallo standard per gli studi citato [più sotto](#posti-laterali).
 
 **Non sono regole sulla comodità.** In un esperimento giapponese, chi guardava una TV da 65" preferiva circa 3,1 m, un po' oltre la nostra zona ([Kubota e altri, 2011](https://doi.org/10.3169/itej.65.1215), riassunto). Se al cinema non ameresti la prima fila, scegli la distanza maggiore. Per notizie e serie va bene qualsiasi distanza. 💬
 
@@ -60,7 +68,7 @@ Conta quanta parte della tua vista riempie lo schermo. È un angolo: uno schermo
 
 </details>
 
-## Quando il 4K si vede davvero
+## Distanza e 4K
 
 Il 4K ha quattro volte i pixel dell'HD (1080p), ma da lontano l'occhio non riesce a separarli. Il limite si misura in **pixel per grado**: quanti pixel stanno in un grado della tua vista, più o meno la larghezza del mignolo a braccio teso.
 
@@ -69,7 +77,7 @@ Le ultime due colonne della [tabella](#che-cosa-fare) nascono da due valori:
 - **60 pixel per grado, la regola comune.** Viene da una vista di "10/10" (20/20 per gli americani), la riga di riferimento della tabella dell'oculista. Gli standard ITU la usano per fissare le distanze di visione.
 - **94 pixel per grado, misurati nel 2025.** ✅ È la media per i dettagli in bianco e nero, in uno studio con 18 persone ([Ashraf, Chapiro e Mantiuk, *Nature Communications*](https://doi.org/10.1038/s41467-025-64679-2)). Molte persone vedono meglio di 10/10.
 
-I film sono più morbidi delle immagini di prova dello studio. Aspettati quindi un vantaggio netto dal 4K entro la distanza più corta, e poco o niente oltre quella più lunga. L'HDR e un [bitrate più alto](01-image-pipeline.md#la-compressione-il-vero-collo-di-bottiglia) si vedono da qualsiasi posto.
+I film sono più morbidi delle immagini di prova dello studio. Aspettati quindi un vantaggio netto dal 4K entro la distanza più corta, e poco o niente oltre quella più lunga. L'HDR e un [bitrate più alto](01-image-pipeline.md#compressione) si vedono da qualsiasi posto.
 
 **E l'8K?** Dovresti sederti vicinissimo. Su una TV da 65", dal posto a 40° il 4K dà già 92 pixel per grado, quasi tutto quello che l'occhio medio dello studio riusciva a vedere. ✅ In una prova alla cieca su una TV 8K da 88", con 139 persone, passare dal 4K all'8K non ha migliorato l'esperienza in modo significativo ([Smith, Zink e Malik, 2020](https://doi.org/10.5594/JMI.2020.2999946)).
 
@@ -96,32 +104,32 @@ Siediti e fatti misurare l'altezza degli occhi: su un divano di solito è tra 1,
 
 - **Quanto in alto è troppo?** Ogni metro di distanza ti concede 27 cm. A 2,7 m il centro può stare fino a 72 cm sopra gli occhi; cerca di restare molto più in basso. 💬
 - **"Occhi al terzo inferiore dello schermo"** è una regola diffusa tra gli installatori. 💬 Con una TV da 65" significa appenderla 13 cm più in alto che con il centro all'altezza degli occhi: sei ancora ben dentro la zona.
-- **Se la TV deve stare in alto**, inclinala in basso finché non guarda i tuoi occhi. Nell'esempio qui sopra l'angolo è di 16°. L'immagine ci guadagna, perché gli schermi LCD perdono contrasto visti dal basso o dall'alto ([pannelli](09-tv-panels.md#la-tv-vista-di-lato)). Il collo no.
+- **Se la TV deve stare in alto**, inclinala in basso finché non guarda i tuoi occhi. Nell'esempio qui sopra l'angolo è di 16°. L'immagine ci guadagna, perché gli schermi LCD perdono contrasto visti dal basso o dall'alto ([pannelli](09-tv-panels.md#angolo-di-visione)). Il collo no.
 - **Più in basso è meglio che più in alto.** Uno schermo all'altezza degli occhi riflette anche meno: da 2,7 m, una TV da 65" riflette solo ciò che, dove sei seduto, sta tra 0,3 e 2,0 m da terra. Appesa con il centro a 1,9 m, riflette anche il lampadario.
 
 <details markdown="1">
 <summary>Per esperti: che cosa coprono le prove</summary>
 
 - ✅ La EG 18 (ritirata, per i cinema) riporta un disagio per la maggior parte degli spettatori quando il bordo *superiore* dell'immagine è più di 35° sopra l'orizzontale, e preferisce 15° per il centro. Anche THX indica 15° per le TV ([THX](https://www.thx.com/faq/), solo estratto da un motore di ricerca).
-- Altezza degli occhi: la EG 18 usa 3 piedi e 8 pollici (1,12 m) per un tipico spettatore seduto; Dolby mette i diffusori all'altezza delle orecchie a circa 1,2 m ([audio](06-audio.md#latmos-in-pratica)).
+- Altezza degli occhi: la EG 18 usa 3 piedi e 8 pollici (1,12 m) per un tipico spettatore seduto; Dolby mette i diffusori all'altezza delle orecchie a circa 1,2 m ([audio](17-speaker-layouts.md#diffusori-daltezza-e-atmos)).
 - ⚠️ Gli studi di ergonomia preferiscono guardare *sotto* il livello degli occhi: almeno 15° più in basso in [Burgess-Limerick e altri, 2000](https://doi.org/10.1518/001872000779656598) (riassunto). Hanno provato 12 persone con un piccolo monitor a 65 cm. Una TV a 2 o 3 m affatica meno gli occhi, quindi il risultato non si applica direttamente.
 - ❓ Non abbiamo trovato studi pubblicati sul rapporto tra dolore al collo e altezza della TV in soggiorno.
 - Altezze riflesse: con lo schermo verticale, un punto alla stessa distanza dei tuoi occhi si vede riflesso se la sua altezza è tra 2 × bordo inferiore − occhi e 2 × bordo superiore − occhi. Con il centro a 1,9 m il limite superiore è 3,5 m, più in alto di quasi tutti i soffitti.
 
 </details>
 
-## I posti laterali
+## Posti laterali
 
 Siediti entro **30°** dalla linea centrale. A 2,7 m sono 1,6 m per lato, abbastanza per un divano a tre posti. ✅ È il limite per gli spettatori nello standard per gli studi ([SMPTE ST 2080-3](https://pub.smpte.org/doc/st2080-3/20170413-pub/st2080-3-2017.pdf)).
 
-Oltre, succedono due cose. L'immagine si schiaccia: a 45° sembra più stretta del 29 %. E su molte TV LCD i neri diventano grigi e i colori sbiadiscono, mentre un OLED cambia poco ([pannelli](09-tv-panels.md#la-tv-vista-di-lato)). Se hai un divano ad angolo, gira la TV verso il posto più importante, o pensa al tipo di pannello prima di comprare.
+Oltre, succedono due cose. L'immagine si schiaccia: a 45° sembra più stretta del 29 %. E su molte TV LCD i neri diventano grigi e i colori sbiadiscono, mentre un OLED cambia poco ([pannelli](09-tv-panels.md#angolo-di-visione)). Se hai un divano ad angolo, gira la TV verso il posto più importante, o pensa al tipo di pannello prima di comprare.
 
 ## La luce nella stanza
 
 La luce della stanza fa due danni diversi:
 
 1. **Riflessi a specchio.** Una lampada o una finestra che si vede nello schermo, nitida o sfocata.
-2. **Un velo grigio.** La luce che cade sullo schermo, da qualsiasi direzione, schiarisce i neri dappertutto, anche se non vedi da dove arriva. [Quanto contrasto si perde](09-tv-panels.md#che-cosa-fa-al-nero-una-stanza-illuminata) dipende dallo schermo.
+2. **Un velo grigio.** La luce che cade sullo schermo, da qualsiasi direzione, schiarisce i neri dappertutto, anche se non vedi da dove arriva. [Quanto contrasto si perde](09-tv-panels.md#il-nero-in-una-stanza-illuminata) dipende dallo schermo.
 
 ![Pianta di una stanza, in scala, con una TV da 65 pollici e una persona a 2,7 metri. Una lampada dietro il divano e una finestra sulla parete di fondo stanno nella zona che si specchia nello schermo. Una lampada accanto alla TV e una finestra laterale ne stanno fuori. Una striscia luminosa dietro la TV illumina la parete](../assets/charts/room-light.svg)
 
@@ -142,13 +150,13 @@ La luce della stanza fa due danni diversi:
 
 **Se non puoi fare buio**, usa un'immagine più luminosa e gamma 2.2: vedi [perché la Filmmaker Mode sembra scura](03-color.md#perché-la-filmmaker-mode-sembra-scura). Di giorno, in una stanza luminosa, guarda qualcosa di adatto e tieni il film scuro per la sera. 💬
 
-## Una luce dietro la TV
+## Luce dietro la TV
 
 Una luce debole sulla parete dietro la TV, in inglese *bias light*, fa sembrare più profondi i neri. La TV non cambia: è l'occhio che giudica il nero confrontandolo con ciò che ha intorno. Rende anche meno brusco il salto tra una scena luminosa e la stanza buia.
 
 | | Scegli | Perché |
 |---|---|---|
-| Colore | Bianco neutro, 6500 K (D65) | È lo stesso [bianco](03-color.md#bianco-perché-d65) del film; una luce calda fa sembrare l'immagine più blu |
+| Colore | Bianco neutro, 6500 K (D65) | È lo stesso [bianco](03-color.md#punto-di-bianco-d65) del film; una luce calda fa sembrare l'immagine più blu |
 | Luminosità | Molto bassa: **5 nit** sulla parete | È il valore attuale per gli studi |
 | Posizione | Dietro la TV, rivolta alla parete, invisibile dal divano | Deve illuminare la parete, non lo schermo o i tuoi occhi |
 | Effetti | Un solo colore fisso | Il riferimento deve restare fermo; le luci che seguono l'immagine sono decorazione 💬 |
@@ -204,11 +212,11 @@ Nessuno ha seguito gli spettatori per mesi, e nessuno ha provato le TV molto lum
 
 </details>
 
-## Il suono: le basi
+## I diffusori nella stanza
 
-La stanza influisce sul suono quanto sull'immagine. I dettagli sono nella [pagina sull'audio](06-audio.md); quando sistemi i mobili, tieni a mente questi punti:
+La stanza influisce sul suono quanto sull'immagine. I dettagli sono nella pagina sulla [disposizione dei diffusori](17-speaker-layouts.md); quando sistemi i mobili, tieni a mente questi punti:
 
 - **Lascia spazio ai diffusori.** Sinistro e destro vanno a 22–30° dal centro, quindi oltre i bordi della TV. Da 2,7 m, sono da 1,1 a 1,6 m per lato.
 - **Altezza delle orecchie**, circa 1,2 m, per i diffusori principali. Una TV all'altezza degli occhi lascia posto a una soundbar o a un diffusore centrale subito sotto.
 - **Non nascondere i diffusori** dietro i mobili o in un mobile chiuso.
-- **I diffusori Atmos rivolti in alto** hanno bisogno di un soffitto piatto e riflettente ([i numeri](06-audio.md#latmos-in-pratica)).
+- **I diffusori Atmos rivolti in alto** hanno bisogno di un soffitto piatto e riflettente ([i numeri](17-speaker-layouts.md#diffusori-daltezza-e-atmos)).

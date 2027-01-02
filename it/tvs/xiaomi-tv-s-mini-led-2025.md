@@ -18,19 +18,19 @@ Fai partire qualcosa che **non** sia in HDR, premi il tasto delle impostazioni s
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
 | **Picture Mode**<br>La modalità provata da ChooseTV. Punta allo standard, anche se questa TV non ci arriva. | Filmmaker | Filmmaker | [Perché](../settings/settings-explained.md#modalità-immagine) · [ChooseTV](https://www.choose.tv/uk/tv/reviews/xiaomi/xiaomi-s-mini-2025_AEH) |
-| **Backlight** ❓<br>È la luce dello schermo. Può chiamarsi Brightness. | Abbassala finché il bianco è comodo per gli occhi | Alzala quanto serve alla stanza | [Perché](../settings/settings-explained.md#luminosità-del-pannello) · questa guida |
-| **Brightness or Black Level** ❓<br>È il livello del nero. Controllalo con un'[immagine di prova](../wiki/08-calibration.md#immagini-di-prova-per-nero-e-nitidezza). | Lascia il valore di Filmmaker | Lascia il valore di Filmmaker | [Perché](../settings/settings-explained.md#luminosità-livello-del-nero) · questa guida |
-| **Contrast, Saturation** ❓ | Lascia i valori di Filmmaker | Lascia i valori di Filmmaker | [Perché](../settings/settings-explained.md#contrasto) · questa guida |
-| **Sharpness** ❓<br>Se a 0 l'immagine è sfocata, torna al valore di Filmmaker. | 0 | 0 | [Perché](../settings/settings-explained.md#nitidezza) · questa guida |
-| **Gamma** ❓<br>ChooseTV ha misurato un'immagine troppo chiara in Filmmaker: un numero più alto la scurisce. | 2.4 o BT.1886; 2.2 se le ombre spariscono | 2.2 | [Perché](../settings/settings-explained.md#gamma) · questa guida |
-| **Color Temperature** ❓<br>Se la pelle sembra troppo rossa, prova un livello meno caldo. | Warm, la più calda | Warm, la più calda | [Perché](../settings/settings-explained.md#temperatura-colore) · questa guida |
-| **White Balance** ❓<br>Non copiare mai i numeri di un'altra TV. Cambiali solo se misuri lo schermo. | Lascia com'è | Lascia com'è | [Perché](../settings/settings-explained.md#temperatura-colore) · questa guida |
-| **Local Dimming** ❓ | Parti dal valore di Filmmaker; abbassalo se vedi la luce cambiare | High | [Perché](../settings/settings-explained.md#local-dimming) · questa guida |
-| **Dynamic Contrast** ❓ | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
-| **Noise Reduction** ❓ | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
-| **Colour Contour Removal**<br>ChooseTV ha trovato utile Low con fonti scadenti, come YouTube e i canali TV. | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · questa guida |
-| **Motion Smoothing**<br>Per lo sport accendila e regolala a piacere. | Off | Off | [Perché](../settings/settings-explained.md#motion-smoothing-fluidità-artificiale) · questa guida |
-| **Light Sensor** ❓<br>Segue la luce della stanza. | Off | Off | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · questa guida |
+| **Backlight** ❓<br>È la luce dello schermo. Può chiamarsi Brightness. | Abbassala finché il bianco è comodo per gli occhi | Alzala quanto serve alla stanza | [Perché](../settings/settings-explained.md#luminosità-del-pannello) · Home Cinema |
+| **Brightness or Black Level** ❓<br>È il livello del nero. Controllalo con un'[immagine di prova](../wiki/08-calibration.md#immagini-di-prova-per-nero-e-nitidezza). | Lascia il valore di Filmmaker | Lascia il valore di Filmmaker | [Perché](../settings/settings-explained.md#luminosità-livello-del-nero) · Home Cinema |
+| **Contrast, Saturation** ❓ | Lascia i valori di Filmmaker | Lascia i valori di Filmmaker | [Perché](../settings/settings-explained.md#contrasto) · Home Cinema |
+| **Sharpness** ❓<br>Se a 0 l'immagine è sfocata, torna al valore di Filmmaker. | 0 | 0 | [Perché](../settings/settings-explained.md#nitidezza) · Home Cinema |
+| **Gamma** ❓<br>ChooseTV ha misurato un'immagine troppo chiara in Filmmaker: un numero più alto la scurisce. | 2.4 o BT.1886; 2.2 se le ombre spariscono | 2.2 | [Perché](../settings/settings-explained.md#gamma) · Home Cinema |
+| **Color Temperature** ❓<br>Se la pelle sembra troppo rossa, prova un livello meno caldo. | Warm, la più calda | Warm, la più calda | [Perché](../settings/settings-explained.md#temperatura-colore) · Home Cinema |
+| **White Balance** ❓<br>Non copiare mai i numeri di un'altra TV. Cambiali solo se misuri lo schermo. | Lascia com'è | Lascia com'è | [Perché](../settings/settings-explained.md#temperatura-colore) · Home Cinema |
+| **Local Dimming** ❓ | Parti dal valore di Filmmaker; abbassalo se vedi la luce cambiare | High | [Perché](../settings/settings-explained.md#local-dimming) · Home Cinema |
+| **Dynamic Contrast** ❓ | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
+| **Noise Reduction** ❓ | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
+| **Colour Contour Removal**<br>ChooseTV ha trovato utile Low con fonti scadenti, come YouTube e i canali TV. | Off | Off | [Perché](../settings/settings-explained.md#miglioramenti-dellimmagine) · Home Cinema |
+| **Motion Smoothing**<br>Per lo sport accendila e regolala a piacere. | Off | Off | [Perché](../settings/settings-explained.md#motion-smoothing) · Home Cinema |
+| **Light Sensor** ❓<br>Segue la luce della stanza. | Off | Off | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · Home Cinema |
 
 </div>
 
@@ -45,8 +45,8 @@ Fai partire prima un film in HDR: la TV tiene valori separati per l'HDR e ne cam
 | Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |
 |---|---|---|---|
 | **Picture Mode** | Filmmaker | Filmmaker | [Perché](../settings/settings-explained.md#modalità-immagine) · [ChooseTV](https://www.choose.tv/uk/tv/reviews/xiaomi/xiaomi-s-mini-2025_AEH) |
-| **Backlight, Contrast** ❓ | Lascia i valori HDR di fabbrica | Lascia i valori HDR di fabbrica | [Perché](../settings/settings-explained.md#tone-mapping-hdr) · questa guida |
-| **Dynamic Tone Mapping**<br>ChooseTV consiglia On per questa TV. Con On è più luminoso, ma la TV cambia il film scena per scena. | Off; On se il film sembra troppo scuro | On | [Perché](../settings/settings-explained.md#tone-mapping-hdr) · questa guida |
+| **Backlight, Contrast** ❓ | Lascia i valori HDR di fabbrica | Lascia i valori HDR di fabbrica | [Perché](../settings/settings-explained.md#tone-mapping-hdr) · Home Cinema |
+| **Dynamic Tone Mapping**<br>ChooseTV consiglia On per questa TV. Con On è più luminoso, ma la TV cambia il film scena per scena. | Off; On se il film sembra troppo scuro | On | [Perché](../settings/settings-explained.md#tone-mapping-hdr) · Home Cinema |
 | **Dolby Vision IQ**<br>Dovrebbe adattare il Dolby Vision alla luce della stanza. Su questa TV ChooseTV consiglia di spegnerlo. | Off | Off | [Perché](../settings/settings-explained.md#risparmio-energetico-e-sensore-di-luce) · [ChooseTV](https://www.choose.tv/uk/tv/reviews/xiaomi/xiaomi-s-mini-2025_AEH) |
 
 </div>
@@ -75,6 +75,6 @@ Fai partire prima un film in HDR: la TV tiene valori separati per l'HDR e ne cam
 - ❓ dopo un nome: non abbiamo confermato che su questa TV l'impostazione si chiami così o si trovi qui.
 - Questi nomi vengono da una prova pubblicata di questa TV, non dai documenti del produttore, quindi sulla tua possono essere scritti in modo un po' diverso: *Picture Mode*, *Colour Contour Removal*, *Motion Smoothing*, *Dynamic Tone Mapping*, *Dolby Vision IQ*.
 - Tra parentesi trovi il nome inglese, utile se i menu della TV sono in inglese.
-- *Perché e fonte* dice da dove viene il **valore**. "Questa guida" indica una regola generale, spiegata nel link *Perché*, non una misura di questa TV.
-- I numeri del bilanciamento del bianco non ci sono mai: due TV dello stesso modello ne richiedono di diversi ([perché](../wiki/03-color.md#perché-due-tv-identiche-in-filmmaker-mode-non-sono-uguali)).
+- *Perché e fonte* dice da dove viene il **valore**. "Home Cinema" indica una regola generale, spiegata nel link *Perché*, non una misura di questa TV.
+- I numeri del bilanciamento del bianco non ci sono mai: due TV dello stesso modello ne richiedono di diversi ([perché](../wiki/03-color.md#differenze-fra-tv-identiche)).
 - Sulla tua TV è diverso? [Scrivici](../CONTRIBUTING.md#aggiungere-o-correggere-una-tv).

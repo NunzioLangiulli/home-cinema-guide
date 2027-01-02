@@ -1,17 +1,17 @@
 # Fotogrammi e movimento
 
-> Perché i film si muovono in modo diverso dallo sport, da dove vengono gli scatti e quali impostazioni aiutano. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#come-leggere-le-etichette-di-affidabilità).
+> Perché i film si muovono in modo diverso dallo sport, da dove vengono gli scatti e quali impostazioni aiutano. Ogni fonte è valutata nella [bibliografia](../sources/bibliography.md); le etichette sono spiegate nella [pagina iniziale](../README.md#etichette-di-affidabilità).
 
 ## Che cosa fare
 
 | Che cosa guardi | Impostazione |
 |---|---|
-| Film e serie | [Motion smoothing](../settings/settings-explained.md#motion-smoothing-fluidità-artificiale) (fluidità artificiale) **disattivato**. Sul [box o sul lettore](../settings/players.md#che-cosa-fare) attiva la voce che adatta la frequenza dei fotogrammi al film (*match frame rate*). Sulla TV lascia attiva la voce che mostra i film con un ritmo regolare (*Real Cinema* su LG, *Modalità Film* su Sony, chiamata *CineMotion* in America) |
+| Film e serie | [Motion smoothing](../settings/settings-explained.md#motion-smoothing) (fluidità artificiale) **disattivato**. Sul [box o sul lettore](../settings/players.md#che-cosa-fare) attiva la voce che adatta la frequenza dei fotogrammi al film (*match frame rate*). Sulla TV lascia attiva la voce che mostra i film con un ritmo regolare (*Real Cinema* su LG, *Modalità Film* su Sony, chiamata *CineMotion* in America) |
 | Film che ti sembrano ancora troppo a scatti, spesso su un OLED | Il livello più basso del motion smoothing, spesso chiamato *de-judder*. Inventa qualche fotogramma, quindi decidi tu. Aiuta anche un'immagine meno luminosa in una stanza buia |
 | Sport ed eventi in diretta | Motion smoothing a piacere, salvato in un'altra modalità immagine |
 | Videogiochi | Modalità gioco, con il VRR (frequenza di aggiornamento variabile) attivo |
 
-## Il cinema va a 24, la TV a 50 o 60
+## 24, 50 e 60 Hz
 
 Il cinema mostra **24 fotogrammi al secondo** (fps). ✅ Il numero risale al 1927 e nasce da un compromesso tra il sonoro e il costo della pellicola ([RTINGS](https://www.rtings.com/tv/learn/research/motion-cadence)). La TV invece è nata seguendo la frequenza della rete elettrica: 60 al secondo in Nord America, 50 in Europa. Né 60 né 50 sono divisibili per 24, e i problemi cominciano da qui.
 
@@ -21,7 +21,7 @@ Il cinema mostra **24 fotogrammi al secondo** (fps). ✅ Il numero risale al 192
 
 ✅ A 60 Hz ogni fotogramma andrebbe mostrato 2,5 volte. Non si può, quindi la TV li mostra a turno 3 volte e 2 volte (**3:2 pulldown**). Uno resta per 50 ms, il successivo per 33. Così una panoramica lenta avanza a passi irregolari. A 120 Hz ogni fotogramma è mostrato 5 volte e i passi tornano tutti uguali.
 
-## Judder, stutter e che cosa puoi fare
+## Judder e stutter
 
 ✅ RTINGS distingue due effetti che spesso si confondono ([RTINGS](https://www.rtings.com/tv/learn/research/motion-cadence)):
 
@@ -30,7 +30,7 @@ Il cinema mostra **24 fotogrammi al secondo** (fps). ✅ Il numero risale al 192
 | Che cosa vedi | Passi irregolari | Passi regolari, ma li noti uno per uno |
 | Causa | Fotogrammi mostrati per tempi diversi (3:2) | Solo 24 fotogrammi al secondo, su uno schermo che cambia immagine molto in fretta |
 | Si può eliminare? | **Sì**: manda il film a 24 fotogrammi al secondo ("24p") a una TV che lo mostra con un ritmo regolare | **No**, puoi solo nasconderlo con il motion smoothing |
-| Dove si nota di più | Box per lo streaming bloccati a 60 Hz | [TV OLED](09-tv-panels.md#movimento-nitido-o-fluido), immagini luminose |
+| Dove si nota di più | Box per lo streaming bloccati a 60 Hz | [TV OLED](09-tv-panels.md#movimento), immagini luminose |
 
 Non sempre serve una TV a 120 Hz: molte TV a 60 Hz sanno scendere a 48 Hz per i film. ✅ In un gruppo di prove di RTINGS, 17 TV su 70 non riuscivano a eliminare il judder.
 
@@ -48,15 +48,15 @@ Non sempre serve una TV a 120 Hz: molte TV a 60 Hz sanno scendere a 48 Hz per i 
 
 </details>
 
-## Tutti i modi di far entrare 24 immagini in una TV
+## Come una TV mostra i 24 fps
 
 Qualcuno deve sempre adattare il film allo schermo: il servizio, il box o la TV. Ognuno ha il suo modo, e ogni modo lascia il suo segno.
 
 ![Grafico con nove linee del tempo dello stesso quinto di secondo. In un segnale a 60 Hz, e per i film anche a 50 Hz, alcune immagini restano più di altre; alla frequenza giusta durano tutte uguali; l'interpolazione riempie i vuoti con immagini inventate; la fusione mescola due immagini; i fotogrammi neri si alternano alle immagini; un'immagine persa lascia sullo schermo la precedente per il doppio del tempo](../assets/charts/motion-methods.svg)
 
-### Trova il tuo caso con due filmati
+### Prova con due filmati
 
-Apri [pan-24](../../assets/test-pack/0-start-here/06a-pan-24.mp4) dai nostri [file di prova](16-test-files.md#file-del-movimento), poi confrontalo con [faults-60](../../assets/test-pack/4-motion/faults-60.mp4), che mostra cinque difetti uno dopo l'altro.
+Apri [0.6a](tests/0-start-here.md#t0-6a) dei nostri [file di prova](16-test-files.md), poi confrontalo con [4.8](tests/4-motion.md#t4-8), che mostra cinque difetti uno dopo l'altro.
 
 | Che cosa vedi nella panoramica | Che cosa succede | Che cosa cambiare |
 |---|---|---|
@@ -69,7 +69,7 @@ Apri [pan-24](../../assets/test-pack/0-start-here/06a-pan-24.mp4) dai nostri [fi
 | Un salto improvviso ogni tanto, come il difetto 5 | Immagini perse | Memoria interna al posto di USB o Wi-Fi; un altro lettore; riavvia |
 | Un solo scatto ogni 40 secondi circa | Un film a 23,976 mandato a 24 | Niente: è innocuo |
 
-### I metodi, uno per uno
+### I metodi
 
 | Metodo | Chi lo fa | Come funziona | Giudizio per i film |
 |---|---|---|---|
@@ -83,9 +83,9 @@ Apri [pan-24](../../assets/test-pack/0-start-here/06a-pan-24.mp4) dai nostri [fi
 | **Modalità film** (*Cinema reale*, *CineMotion*) | TV | Su molte TV riconosce lo schema 3:2 e mostra i 24 originali a passo regolare. Altre, come la UN7300 di LG, lo fanno solo se ricevono 24 Hz ([RTINGS](https://www.rtings.com/tv/reviews/lg/un7300/settings)) | Accesa, ma prima cambia la frequenza |
 | **Cambio di velocità** | Servizio o canale TV, alcuni lettori | I 24 vanno a 25, il 4 % più veloci; o i 23,976 a 24, lo 0,1 % più veloci | Movimento regolare. Il primo accorcia il film e rende le voci più acute |
 | **Fusione** (blending) | Convertitori, alcune app | Due immagini vicine vengono mescolate in una | Bordi sfocati e doppi. Da evitare |
-| **Motion smoothing** (interpolazione, [MEMC](14-picture-processing.md#memc-il-motion-smoothing)) | TV, alcuni box | Fra un'immagine vera e l'altra ne vengono calcolate di nuove | Fluido, ma non è più il film. Spento |
+| **Motion smoothing** (interpolazione, [MEMC](14-picture-processing.md#memc-motion-smoothing)) | TV, alcuni box | Fra un'immagine vera e l'altra ne vengono calcolate di nuove | Fluido, ma non è più il film. Spento |
 | **Fotogrammi neri** (BFI, *LED Motion Clear*) | TV | La luce si spegne per un istante fra un'immagine e l'altra | Movimento più nitido, immagine più scura. Spenti |
-| **Immagini perse** | Nessuno di proposito | Un apparecchio lento salta un'immagine | Un difetto: elimina la causa |
+| **Immagini perse** | Nessuno di proposito | Una TV o un box lento salta un'immagine | Un difetto: elimina la causa |
 
 ✅ Le due condizioni del box: con il metodo abituale di Android, un cambio che passa per lo schermo nero richiede **la tua impostazione** e **la richiesta dell'app** ([Android per sviluppatori](https://developer.android.com/media/optimize/performance/frame-rate)). Quindi l'impostazione può essere giusta e un film può zoppicare lo stesso, per colpa dell'app. Alcuni lettori, come Kodi, hanno un'impostazione propria.
 
@@ -97,12 +97,12 @@ Apri [pan-24](../../assets/test-pack/0-start-here/06a-pan-24.mp4) dai nostri [fi
 - **3:2.** 60 ÷ 24 = 2,5. Le immagini restano a turno 50,0 e 33,3 ms: l'irregolarità si ripete 12 volte al secondo.
 - **25 in 60.** 60 ÷ 25 = 2,4. Lo schema 3, 2, 3, 2, 2 dura 200 ms, quindi una piccola scossa torna cinque volte al secondo. Un chip può riconoscere anche questo schema, ma nessuna delle TV confrontate da RTINGS ha eliminato del tutto il judder.
 - **24 in 50.** 50 − 2 × 24 = 2. Due volte al secondo un'immagine resta 60 ms invece di 40. L'altra via d'uscita è la velocità: 24 riprodotti a 25 sono il 4,2 % più veloci, e ogni immagine dura 40 ms. ✅ Kodi può farlo con *Sync playback to display*, che però disattiva il passthrough dell'audio ([Kodi](https://kodi.wiki/view/Settings/Player/Videos)).
-- **23,976 e 24.** Molti film in streaming vanno a 24.000 ÷ 1.001 immagini al secondo. Se il box manda esattamente 24 Hz, un'immagine viene mostrata due volte ogni 1.001 ÷ 24 = 41,7 secondi. Il nostro [pan-23.976-long](../../assets/test-pack/4-motion/pan-23.976-long.mp4) dura tre minuti, abbastanza per vederlo quattro volte.
-- **60 e 50.** Un filmato a 60 mandato in un segnale a 50 Hz perde dieci immagini al secondo. Prima di fidarti di *faults-60*, controlla che alla TV arrivino 60 Hz.
+- **23,976 e 24.** Molti film in streaming vanno a 24.000 ÷ 1.001 immagini al secondo. Se il box manda esattamente 24 Hz, un'immagine viene mostrata due volte ogni 1.001 ÷ 24 = 41,7 secondi. Il nostro file [4.7](tests/4-motion.md#t4-7) dura tre minuti, abbastanza per vederlo quattro volte.
+- **60 e 50.** Un filmato a 60 mandato in un segnale a 50 Hz perde dieci immagini al secondo. Prima di fidarti di [4.8](tests/4-motion.md#t4-8), controlla che alla TV arrivino 60 Hz.
 - **La modalità film** confronta le immagini vicine e cerca la traccia regolare delle copie ([brevetto US 8,619,187](https://patents.google.com/patent/US8619187B2/en)). Può perdere il ritmo per un momento, quindi viene dopo il cambio di frequenza.
 - **Interpolazione, quanto è inventato.** A 60 Hz solo un'immagine su cinque viene dal film: le posizioni 0, 2, 4… del film cadono sulle posizioni 0, 5, 10… dello schermo. A 120 Hz quelle vere sono ancora una su cinque.
 - **Fotogrammi neri e 24.** Con 60 lampi al secondo ogni immagine del film lampeggia due o tre volte. L'occhio segue il movimento e continua a muoversi fra un lampo e l'altro, quindi la stessa immagine cade su due o tre punti della retina: bordi doppi o tripli. 💬 Con un lampo per immagine i bordi sarebbero singoli, ma 24 lampi al secondo sfarfallerebbero in modo insopportabile. ✅ Il guadagno di nitidezza e la perdita di luce sono descritti da [TV Technology](https://www.tvtechnology.com/opinions/hd-monitors). ✅ Sugli OLED di LG e Samsung, con questa funzione accesa, la TV non elimina più il judder, a meno di aggiungere l'interpolazione ([RTINGS](https://www.rtings.com/tv/tests/motion/24p)).
-- **Misuralo con un telefono.** Nei filmati *pan* si accende una casella per ogni immagine. Riprendile al rallentatore e conta per quanti fotogrammi del telefono resta accesa ognuna. Oppure scatta una foto con un tempo di posa di un secondo, con il telefono appoggiato: caselle uguali vogliono dire movimento regolare; caselle a turno più chiare e più scure vogliono dire 3:2.
+- **Misuralo con un telefono.** Nei filmati [0.6a e 0.6b](tests/0-start-here.md#t0-6a) si accende una casella per ogni immagine. Riprendile al rallentatore e conta per quanti fotogrammi del telefono resta accesa ognuna. Oppure scatta una foto con un tempo di posa di un secondo, con il telefono appoggiato: caselle uguali vogliono dire movimento regolare; caselle a turno più chiare e più scure vogliono dire 3:2.
 
 </details>
 
@@ -114,9 +114,9 @@ Il motion smoothing immagina fotogrammi che nessuno ha mai girato e li infila tr
 
 Può anche cancellare una scelta artistica. 🎬 In *Spider-Man - Un nuovo universo*, all'inizio Miles è animato a 12 pose al secondo, per far vedere che è ancora impacciato ([video 14:29](https://youtu.be/CFol4HFxVec?t=869)). Il motion smoothing riempie i vuoti.
 
-**Novità del 2026:** con [Dolby Vision 2 e HDR10+ Advanced](04-hdr.md#i-nuovi-formati-dolby-vision-2-e-hdr10-advanced) è il film stesso a dire quanto motion smoothing usare.
+**Novità del 2026:** con [Dolby Vision 2 e HDR10+ Advanced](04-hdr.md#dolby-vision-2-e-hdr10-advanced) è il film stesso a dire quanto motion smoothing usare.
 
-## Angolo dell'otturatore: perché la scia fa parte del "look"
+## Angolo dell'otturatore e scia
 
 Di solito ogni fotogramma di un film viene esposto per metà del suo tempo: è l'**otturatore a 180°**, ✅ cioè 1/48 di secondo a 24 fps ([video 27:02](https://youtu.be/CFol4HFxVec?t=1622)). Le cose in movimento lasciano una leggera scia, e quella scia aiuta 24 immagini a sembrare un movimento.
 
@@ -128,7 +128,7 @@ Di solito ogni fotogramma di un film viene esposto per metà del suo tempo: è l
 <summary>La storia, per i curiosi</summary>
 
 - 🎬 Le prime TV legavano il numero di immagini alla rete elettrica, per evitare strisce visibili sullo schermo ([video 20:58](https://youtu.be/CFol4HFxVec?t=1258)).
-- 🎬 Con il colore (1953) la frequenza americana diventò **59,94 Hz**, così i vecchi apparecchi in bianco e nero continuavano a funzionare ([video 22:07](https://youtu.be/CFol4HFxVec?t=1327)). La FCC approvò il sistema il 17 dicembre 1953. Negli Stati Uniti la maggior parte dei programmi passò al colore solo dal 1965, e le TV a colori superarono le altre nelle vendite solo nel 1972 ([Technology Connections](https://youtu.be/InrDRGTPqnE?t=629); per approfondire, [*How Analog Color TV Works*](https://youtu.be/dX649lnKAU0)).
+- 🎬 Con il colore (1953) la frequenza americana diventò **59,94 Hz**, così i vecchi dispositivi in bianco e nero continuavano a funzionare ([video 22:07](https://youtu.be/CFol4HFxVec?t=1327)). La FCC approvò il sistema il 17 dicembre 1953. Negli Stati Uniti la maggior parte dei programmi passò al colore solo dal 1965, e le TV a colori superarono le altre nelle vendite solo nel 1972 ([Technology Connections](https://youtu.be/InrDRGTPqnE?t=629); per approfondire, [*How Analog Color TV Works*](https://youtu.be/dX649lnKAU0)).
 - 🎬 In Europa i film in TV venivano **accelerati del 4 %**, da 24 a 25 fps: *Mamma, ho perso l'aereo* passò da circa 103 a 99 minuti ([video 11:21](https://youtu.be/Ki1QMLMkt0A?t=681)). Le voci diventavano più acute, a meno di correggere l'intonazione ([video 23:41](https://youtu.be/CFol4HFxVec?t=1421)).
 - 🎬 *Friends* e *Seinfeld* furono girate su pellicola a 24 fps ([video 24:49](https://youtu.be/CFol4HFxVec?t=1489)). Per questo ne esistono versioni in HD.
 

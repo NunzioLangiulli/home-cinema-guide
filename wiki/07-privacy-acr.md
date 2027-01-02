@@ -1,6 +1,6 @@
-# Privacy: ACR and smart TVs
+# Privacy and ACR
 
-> What a smart TV can tell its maker about you, how to stop it, and what the law says in Europe and in the US. Every source is assessed in the [bibliography](../sources/bibliography.md); the labels are explained in the [README](../README.md#how-to-read-the-reliability-labels).
+> What a smart TV can tell its maker about you, how to stop it, and what the law says in Europe and in the US. Every source is assessed in the [bibliography](../sources/bibliography.md); the labels are explained in the [README](../README.md#reliability-labels).
 
 ## What to do
 
@@ -21,7 +21,7 @@ Choose how far you want to go. Each level adds to the one before.
 5. In Europe, turn off **HbbTV**, the "press the red button" service of TV channels. You lose the channels' interactive extras. [Why](#hbbtv-the-red-button).
 6. After every update, **check again**. Menus move, and new terms can appear.
 
-⚠️ **On Samsung, Vizio and Roku the switch may not be enough.** A 2026 study still found tracking traffic after opting out ([results](#does-turning-it-off-work)). With those brands, consider the offline level.
+⚠️ **On Samsung, Vizio and Roku the switch may not be enough.** A 2026 study still found tracking traffic after opting out ([results](#effect-of-turning-it-off)). With those brands, consider the offline level.
 
 ![Three ways to connect a TV. On the main network it reaches the internet and your other devices, on a guest network only the internet, offline neither of the two: a box connected to it goes online instead](../assets/charts/tv-network.svg)
 
@@ -30,7 +30,7 @@ A simplified drawing. Two practical notes:
 - **Guest network:** casting from a phone on the main network usually stops working. Connect the phone to the guest network when you need it ([CleanYourTV](https://cleanyour.tv/not-android)).
 - **Offline TV:** unplug the network cable and delete the saved Wi-Fi in the TV's menu. Roku TVs need the internet once, to activate ([CleanYourTV](https://cleanyour.tv/not-android)). A box such as an Apple TV, a Google TV player or a console brings the apps back. The box has its own privacy settings, so check those too. An offline TV also gets no updates and no HbbTV.
 
-## CleanYourTV: the community project to follow
+## CleanYourTV
 
 [**CleanYourTV**](https://cleanyour.tv/) ([GitHub](https://github.com/Gathin23/cleanyourtv), MIT license) is our main practical reference. Follow its steps for your TV: menus change faster than this page. It started in October 2026 and lists tested setups for **568 TV models from 156 brands** (checked 2026-12-30).
 
@@ -39,7 +39,7 @@ A simplified drawing. Two practical notes:
 | **Samsung, LG, Roku, Vizio, Hisense VIDAA, Fire TV** | A [step-by-step guide](https://cleanyour.tv/not-android) with the remote. Nothing to install, and every step can be undone. Three levels: menus, guest network, DNS blocking |
 | **Android TV and Google TV** (Sony, TCL, Xiaomi, some Philips and Hisense…) | A computer connects to the TV and switches off tracking and ad apps. They are disabled, not deleted, and one command brings them back |
 
-**DNS blocking** means that your network refuses to look up the addresses of known tracking servers. It helps, but it only stops the servers on the list. The authors of the 2026 study [below](#does-turning-it-off-work) publish a short [list of ACR servers](https://github.com/IlgarNEU/Watching-the-Watchers/tree/main/Blocklist). In their lab, blocking them did not disturb the TVs.
+**DNS blocking** means that your network refuses to look up the addresses of known tracking servers. It helps, but it only stops the servers on the list. The authors of the 2026 study [below](#effect-of-turning-it-off) publish a short [list of ACR servers](https://github.com/IlgarNEU/Watching-the-Watchers/tree/main/Blocklist). In their lab, blocking them did not disturb the TVs.
 
 ⚠️ **Before you use the Android method:**
 
@@ -76,7 +76,7 @@ Three things to know:
 
 </details>
 
-## What the measurements show
+## Measurements
 
 ✅ In 2024 researchers from UCL, UC Davis and Universidad Carlos III recorded the traffic of one Samsung and one LG, in the UK and in California ([Anselmi et al., ACM IMC 2024](https://arxiv.org/abs/2409.06203)).
 
@@ -89,7 +89,7 @@ Source: tables 2 and 4 of the study, logged in, with tracking accepted. For Sams
 - **Netflix, YouTube, screen casting and the home screen:** much less traffic. The authors conclude that no fingerprints are sent there. ⚠️ That is their inference, because the data is encrypted, and small regular contacts went on.
 - **Signing in or out** made no real difference.
 
-### Does turning it off work?
+### Effect of turning it off
 
 It depends on the brand. In the 2024 study, opting out stopped all contact with the ACR servers. A larger study then tested 12 TVs sold in the US, with 30 runs for each case ([Watching the Watchers](https://watchingthewatchers.github.io/watchingthewatchers/), Northeastern University, to appear at PoPETs 2027).
 
@@ -116,7 +116,7 @@ It depends on the brand. In the 2024 study, opting out stopped all contact with 
 
 </details>
 
-## The other ways a TV tracks you
+## Other tracking
 
 ### Apps
 
@@ -139,7 +139,7 @@ A number that identifies your TV to advertisers, so that apps can recognize it. 
 - **Voice:** it needs a consent of its own on LG, and LG says it is off by default ([statement](https://www.lg.com/global/newsroom/news/statements/statement-understanding-privacy-on-lg-smart-tvs/)). ⚠️ In September 2026 Gamers Nexus reported voice transcripts and scans of the home network on LG TVs ([video](https://www.youtube.com/watch?v=6IFVTcM28KA)). LG denies recording in standby, and says that finding other devices is a normal function. We have not checked the test conditions.
 - **Network:** a TV can list the devices around it. That is the reason for the guest network.
 
-## Who uses the data, and why
+## Who uses the data
 
 Viewing data serves to aim ads at your household, to measure whether an ad worked, and to sell audience figures.
 
@@ -153,7 +153,7 @@ Viewing data serves to aim ads at your household, to measure whether an ad worke
 
 **This section is general information, not legal advice.**
 
-### The short version
+### In short
 
 - **Tracking needs your consent first.** Silence or a box already ticked does not count.
 - **You can say no and change your mind.** Withdrawing must be as easy as accepting.
@@ -172,7 +172,7 @@ Viewing data serves to aim ads at your household, to measure whether an ad worke
 
 ⚠️ **The Data Act probably does not cover what you watch.** The Commission uses a connected TV as an example: data on screen brightness is in, the film is out ([explainer](https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained)). Recital 16 also leaves out data generated while playing content. For your viewing history, use the GDPR.
 
-### What is interpretation
+### Consent and ACR
 
 **Does the consent rule cover ACR?** Very probably, but no European document we found says so by name.
 
@@ -180,7 +180,7 @@ Viewing data serves to aim ads at your household, to measure whether an ad worke
 - ACR does exactly that. The step from those points to ACR is **our inference**.
 - Guidelines explain the law as the authorities read it. Courts have the last word.
 
-### What the authorities have done
+### Decisions by the authorities
 
 | Country | Decision | What it means for a TV |
 |---|---|---|
@@ -192,7 +192,7 @@ Viewing data serves to aim ads at your household, to measure whether an ad worke
 
 ❓ We found **no European or Italian decision on ACR itself**, up to 30 December 2026. In Portugal a consumer group has taken LG to court; the case is open ([teltarif](https://www.teltarif.de/en/lg-klage-verbraucherschutz-lauschangriff/news/107393.html)).
 
-### Is ACR active on European TVs?
+### ACR on European TVs
 
 - **UK:** yes, measured on LG and Samsung in 2024 and on a Hisense in 2026.
 - **EU:** ❓ we found no independent measurement on a TV sold in Italy or elsewhere in the EU. LG says that ACR is off by default and not available in every market, without listing them ([statement](https://www.lg.com/global/newsroom/news/statements/statement-understanding-privacy-on-lg-smart-tvs/)).
@@ -210,7 +210,7 @@ So check the menus even if you live in the EU. If the switch is there, turn it o
 
 </details>
 
-## What happened in the United States
+## United States
 
 The US has no general federal privacy law like the GDPR. Cases rest on rules against deceiving consumers.
 
@@ -239,7 +239,7 @@ The US has no general federal privacy law like the GDPR. Cases rest on rules aga
 
 </details>
 
-## Common claims, checked
+## Common claims
 
 | Claim | Verdict |
 |---|---|

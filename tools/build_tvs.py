@@ -207,7 +207,7 @@ def index_page(tvs, lang="en"):
 
 TEXT = {
     "en": {
-        "guide": "this guide", "why": "Why",
+        "guide": "Home Cinema", "why": "Why",
         "models": "Models: {models}. Checked {checked}.",
         "order": "Work from top to bottom: the order follows the TV's own menus.",
         "head": "| Setting | Dark room | Bright room | Why and source |",
@@ -215,25 +215,25 @@ TEXT = {
         "read": "How to read this page",
         "read_list": [
             "- ❓ after a name: we have not confirmed that the setting has this name, or sits here, on this TV.",
-            "- *Why and source* names where the **value** comes from. \"This guide\" means a general rule, "
+            "- *Why and source* names where the **value** comes from. \"Home Cinema\" means a general rule, "
             "explained behind the *Why* link, not a measurement of this TV.",
             "- White balance numbers are never listed: two TVs of the same model need different ones "
-            "([why](../wiki/03-color.md#why-identical-tvs-in-filmmaker-mode-dont-match)).",
+            "([why](../wiki/03-color.md#differences-between-identical-tvs)).",
             "- Something different on your TV? [Tell us](../CONTRIBUTING.md#add-or-correct-a-tv)."],
         "tested": "- These names come from a published test of this TV, not from the manufacturer's documents, "
                   "so the spelling may differ a little on yours: {names}.",
         "find": "Find your TV",
         "find_intro": "Pick your TV and get a checklist with its own menu names. "
                       "The model number is on the label at the back, or in the TV's support or \"about\" menu.",
-        "list": "TVs with their own page", "list_head": "| Brand | Series | Models |",
-        "not_here": "Your TV is not here yet",
+        "list": "TVs in the list", "list_head": "| Brand | Series | Models |",
+        "not_here": "If your TV is missing",
         "not_here_list": [
             "1. Follow the [quick start](../QUICK-START.md): the steps are the same on every TV.",
-            "2. Look up the menu names in [Names by brand](../settings/names-by-brand.md).",
+            "2. Look up the menu names in [Menu names by brand](../settings/names-by-brand.md).",
             "3. If you can, [send us your TV's menus](../CONTRIBUTING.md#add-or-correct-a-tv)."],
     },
     "it": {
-        "guide": "questa guida", "why": "Perché",
+        "guide": "Home Cinema", "why": "Perché",
         "models": "Modelli: {models}. Controllato il {checked}.",
         "order": "Procedi dall'alto in basso: l'ordine segue i menu della TV.",
         "head": "| Impostazione | Stanza buia | Stanza luminosa | Perché e fonte |",
@@ -242,21 +242,21 @@ TEXT = {
         "read_list": [
             "- ❓ dopo un nome: non abbiamo confermato che su questa TV l'impostazione si chiami così o si trovi qui.",
             "- Tra parentesi trovi il nome inglese, utile se i menu della TV sono in inglese.",
-            "- *Perché e fonte* dice da dove viene il **valore**. \"Questa guida\" indica una regola generale, "
+            "- *Perché e fonte* dice da dove viene il **valore**. \"Home Cinema\" indica una regola generale, "
             "spiegata nel link *Perché*, non una misura di questa TV.",
             "- I numeri del bilanciamento del bianco non ci sono mai: due TV dello stesso modello ne richiedono di diversi "
-            "([perché](../wiki/03-color.md#why-identical-tvs-in-filmmaker-mode-dont-match)).",
+            "([perché](../wiki/03-color.md#differences-between-identical-tvs)).",
             "- Sulla tua TV è diverso? [Scrivici](../CONTRIBUTING.md#add-or-correct-a-tv)."],
         "tested": "- Questi nomi vengono da una prova pubblicata di questa TV, non dai documenti del produttore, "
                   "quindi sulla tua possono essere scritti in modo un po' diverso: {names}.",
         "find": "Trova la tua TV",
         "find_intro": "Scegli la tua TV e ottieni una lista di controllo con i nomi dei suoi menu. "
                       "Il modello è sull'etichetta dietro la TV, oppure nel menu di assistenza o \"informazioni\".",
-        "list": "TV con una pagina propria", "list_head": "| Marca | Serie | Modelli |",
-        "not_here": "La tua TV non c'è ancora",
+        "list": "TV nell'elenco", "list_head": "| Marca | Serie | Modelli |",
+        "not_here": "Se la tua TV non c'è",
         "not_here_list": [
-            "1. Segui la [guida rapida](../QUICK-START.md): i passaggi sono gli stessi su ogni TV.",
-            "2. Cerca i nomi dei menu in [Nomi per marca](../settings/names-by-brand.md).",
+            "1. Segui l'[avvio rapido](../QUICK-START.md): i passaggi sono gli stessi su ogni TV.",
+            "2. Cerca i nomi dei menu in [Nomi dei menu per marca](../settings/names-by-brand.md).",
             "3. Se puoi, [mandaci i menu della tua TV](../CONTRIBUTING.md#add-or-correct-a-tv)."],
     },
 }

@@ -1,241 +1,227 @@
-"""Words on the screen of the test clips: title, two lines in English, two lines in Italian.
+"""Words on the screen of the test clips: up to four short rows, each with a label in front.
 
-Read from a sofa, on a TV that may be small: large letters, so two short lines for each language and no more.
-First what you should see, then the first thing to change. The reasons are on the page (wiki/16-test-files.md).
+Read from a sofa, on a TV that may be small: large letters, so one thing per row. LOOK or LISTEN says where, GOOD what you should find,
+IF NOT what to change first, NORMAL what may look wrong and is not. An empty label continues the row above.
+The reasons are on the pages in wiki/tests/, which the QR code of each clip opens. {0} is a name given by the clip.
 """
 
-SMOOTH = ("As smooth as live TV: turn off motion smoothing (TruMotion, Picture Clarity, Motionflow).",
-          "Fluido come una diretta: spegni l'interpolazione (TruMotion, Motionflow, Nitidezza schermo).")
-FENCE = ("Look at the fence. Broken or trembling edges around the posts: motion smoothing is on.",
-         "Guarda la staccionata. Bordi rotti o tremolanti intorno ai pali: l'interpolazione è attiva.")
+MATCH = [("IF NOT", "Uneven steps: turn on the frame rate match, in box and player."),
+         ("", "As smooth as live TV: turn off motion smoothing.")]
+SAME = "Does {0} look like this? "
 
 TEXTS = {
     # 0-start-here, in the order of the ten steps
-    "sdr-no-badge": (
-        "Step 1 of 10 · Passo 1 di 10 · SDR",
-        ["Normal video: the TV must not show an HDR or Dolby Vision badge.",
-         "A badge appears: on the box, set the dynamic range to Match content."],
-        ["Video normale: la TV non deve mostrare il logo HDR o Dolby Vision.",
-         "Il logo compare: sul box, intervallo dinamico su Adatta ai contenuti."]),
-    "hdr10-levels": (
-        "Step 2 of 10 · Passo 2 di 10 · HDR10, nit",
-        ["The HDR badge must appear. If not: HDR on in the box, enhanced HDMI format on in the TV.",
-         "In the dark you see the bars from 0.5 up. Bright bars that vanish: normal on a dim TV."],
-        ["Deve comparire il logo HDR. Se no: HDR attivo sul box, formato HDMI avanzato sulla TV.",
-         "Al buio vedi le barre da 0,5 in su. Quelle chiare spariscono? Normale se la TV è poco luminosa."]),
-    "pixel-exact-2160p": (
-        "Step 3 of 10 · Passo 3 di 10 · 4K",
-        ["From your usual seat you see an even gray: the picture is shown pixel by pixel.",
-         "You read NOT 4K: box at 2160p, TV on Just Scan or Original, then lower Sharpness."],
-        ["Dal tuo posto vedi un grigio uniforme: l'immagine è mostrata pixel per pixel.",
-         "Leggi NOT 4K: box a 2160p, TV su Adatta allo schermo (Just Scan), poi abbassa la Nitidezza."]),
-    "black-words": (
-        "Step 4 of 10 · Passo 4 di 10 · Black · Nero",
-        ["In the dark you read 4 %, maybe 2 %. Missing: raise the black level (Brightness, Shadow Detail).",
-         "No words: HDMI black level on Auto. BLACK TOO HIGH: the same, then lower the black level."],
-        ["Al buio leggi 4 %, forse 2 %. Mancano: alza il livello del nero (Luminosità, Dettagli ombre).",
-         "Nessuna scritta: nero HDMI su Auto. BLACK TOO HIGH: lo stesso, poi abbassa il livello del nero."]),
-    "white-words": (
-        "Step 5 of 10 · Passo 5 di 10 · White · Bianco",
-        ["You read 92 %, 95 % and 98 %. One is missing: lower Contrast until it comes back.",
-         "Two or three are missing: first put the HDMI black level on Auto."],
-        ["Leggi 92 %, 95 % e 98 %. Ne manca una: abbassa il Contrasto finché torna.",
-         "Ne mancano due o tre: prima metti il nero HDMI su Auto."]),
-    "pan-24": (
-        "Step 6 of 10 · Passo 6 di 10 · 24",
-        ["Small steps, all equal: right. Uneven: match the frame rate, on the box (Always) and in the player.", SMOOTH[0]],
-        ["Piccoli passi, tutti uguali: giusto. Zoppicano: adatta la frequenza, sul box (Sempre) e nel lettore.", SMOOTH[1]]),
-    "pan-25": (
-        "Step 6 of 10 · Passo 6 di 10 · 25",
-        ["Small steps, all equal: right. Uneven: match the frame rate, on the box (Always) and in the player.", SMOOTH[0]],
-        ["Piccoli passi, tutti uguali: giusto. Zoppicano: adatta la frequenza, sul box (Sempre) e nel lettore.", SMOOTH[1]]),
-    "noise-reduction-24": (
-        "Step 7 of 10 · Passo 7 di 10 · Grain · Grana",
-        ["Go close. You read SOFT and STRONG, drawn in shimmering grain like that of films.",
-         "Noise reduction on: SOFT fades? Keep it off, and the MPEG one too. Do not pause here."],
-        ["Avvicinati. Leggi SOFT e STRONG, fatte di grana che brulica come quella dei film.",
-         "Accendi Riduzione del rumore: SOFT sbiadisce? Tienila spenta, anche MPEG. Non usare la pausa."]),
-    "constant-center": (
-        "Step 8 of 10 · Passo 8 di 10",
-        ["The center never changes, only the surroundings do, every four seconds.",
-         "It changes: turn off AI Picture, Dynamic contrast, Energy saving, Motion Eye Care, one by one."],
-        ["Il centro non cambia mai: cambia solo il contorno, ogni quattro secondi.",
-         "Cambia: spegni Immagine AI, Contrasto dinamico, Risparmio energetico, Motion Eye Care, a turno."]),
-    "local-dimming-hdr": (
-        "Step 9 of 10 · Passo 9 di 10 · Local dimming",
-        ["You always read STARS, and the square has little glow. OLED, or no such setting: skip this.",
-         "Stars vanish: one level lower. Large glow: keep the level that glows least."],
-        ["Leggi sempre STARS, e il quadrato ha poco alone. OLED, o TV senza questa voce: salta.",
-         "Le stelle spariscono: un livello più basso. Alone grande: tieni il livello che ne fa meno."]),
-    "quiet-and-loud": (
-        "Step 10 of 10 · Passo 10 di 10 · Volume",
-        ["First set the volume: you just hear the noise. Then each step is clearly louder.",
-         "6, 7 and 8 alike: turn off Night mode, Auto volume, Volume leveling and AI sound."],
-        ["Prima regola il volume: senti appena il rumore. Poi ogni gradino è chiaramente più forte.",
-         "6, 7 e 8 uguali: spegni Modalità notte, Volume automatico, Livellamento e Audio AI."]),
+    "sdr-no-badge": [
+        ("LOOK", "For an HDR logo when this video starts, then when 0.2 starts."),
+        ("GOOD", "No logo here, but one in 0.2. This video is normal (SDR)."),
+        ("IF NOT", "A logo here, or in neither: the box turns all into HDR."),
+        ("", "In the box, set the dynamic range to Match content.")],
+    "hdr-on": [
+        ("LOOK", "Read the big words from your sofa, not from close up."),
+        ("GOOD", "You read HDR ON, and the TV showed its HDR logo."),
+        ("IF NOT", "NOT HDR: the TV takes this HDR video for a normal one."),
+        ("", "Turn on HDR in the box, and enhanced HDMI in the TV.")],
+    "pixel-exact-2160p": [
+        ("LOOK", "Read the big words from your sofa, not from close up."),
+        ("GOOD", "You read 4K OK: every pixel reaches the screen untouched."),
+        ("IF NOT", "NOT 4K: set the box to 2160p, and the picture size of the TV"),
+        ("", "to Just Scan or Original. Then lower Sharpness.")],
+    "black-words": [
+        ("LOOK", "In a dark room, read the words in the black."),
+        ("GOOD", "You read 4 %, maybe 2 % too, and nothing below them."),
+        ("IF NOT", "4 % is missing: raise Brightness (or Black level)."),
+        ("", "You read BLACK TOO HIGH: lower it.")],
+    "white-words": [
+        ("LOOK", "Read the words in the white box."),
+        ("GOOD", "You read all three: 92 %, 95 % and 98 %."),
+        ("IF NOT", "One is missing: lower Contrast until it comes back."),
+        ("", "More are missing: first set the HDMI black level to Auto.")],
+    "pan-24": [("LOOK", "Follow a lamp post with your eyes."), ("GOOD", "Small steps, all equal. This is how film looks."), *MATCH],
+    "pan-25": [("LOOK", "Follow a lamp post with your eyes."), ("GOOD", "Small steps, all equal, as in the film test before."), *MATCH],
+    "noise-reduction-24": [
+        ("LOOK", "Go close. The words are made of moving grain: don't pause."),
+        ("GOOD", "You read both SOFT and STRONG."),
+        ("IF NOT", "SOFT is faint or missing: turn off Noise reduction"),
+        ("", "and MPEG noise reduction.")],
+    "constant-center": [
+        ("LOOK", "At the box in the middle, while the scene around it changes."),
+        ("GOOD", "The box always looks the same."),
+        ("IF NOT", "It gets lighter or darker: turn off, one by one, AI Picture,"),
+        ("", "Dynamic contrast, Energy saving and the light sensor.")],
+    "local-dimming-hdr": [
+        ("LOOK", "At the word STARS, while the square passes below it."),
+        ("GOOD", "You always read STARS, and the square has little glow."),
+        ("IF NOT", "STARS vanishes, or the glow is large: try another level."),
+        ("NORMAL", "OLED, or no Local dimming in the menu: skip this step.")],
+    "quiet-and-loud": [
+        ("LISTEN", "First set the volume: you should just hear the noise."),
+        ("GOOD", "Then each of the eight steps is clearly louder."),
+        ("IF NOT", "6, 7 and 8 sound alike: turn off Night mode, Auto volume,"),
+        ("", "Volume leveling and AI sound.")],
 
     # 2-hdr
-    "hdr10-says-1000-nits": (
-        "HDR10: the file says 1,000 nits · Il file dichiara 1.000 nit",
-        ["Play this file, then its twin: only a label inside the file changes, not the picture.",
-         "Photograph both with the same exposure. Equally bright: your TV ignores the label."],
-        ["Apri questo file, poi il gemello: cambia solo un'etichetta nel file, non l'immagine.",
-         "Fotografali con la stessa esposizione. Stessa luce: la tua TV ignora l'etichetta."]),
-    "hdr10-hidden-text": (
-        "HDR10, hidden words · Scritte nascoste",
-        ["Top, from the sofa: you clearly read NOT HDR? HDR on in the box, enhanced HDMI in the TV.",
-         "Below, in the dark: 10 and BIT equally faint. Only one: on the box, color format on Automatic."],
-        ["In alto, dal divano: leggi bene NOT HDR? HDR attivo sul box, formato HDMI avanzato sulla TV.",
-         "Sotto, al buio: 10 e BIT ugualmente deboli. Una sola: sul box, formato colore su Automatico."]),
-    "hdr10plus-hidden-text": (
-        "HDR10+, hidden words · Scritte nascoste",
-        ["HDR10+ OK lights up every 3 seconds: your TV really uses HDR10+.",
-         "Nothing lights up: normal on every LG, and on any TV without HDR10+."],
-        ["HDR10+ OK si accende ogni 3 secondi: la tua TV usa davvero l'HDR10+.",
-         "Non si accende niente: normale su tutte le LG, e su ogni TV senza HDR10+."]),
-    "a-b": (  # {0}: the name of the format
-        "{0}: A and B · A e B",
-        ["The letter changes every 4 seconds, the picture never does.",
-         "The brightness jumps with the letter: your TV uses the {0} data."],
-        ["La lettera cambia ogni 4 secondi, l'immagine mai.",
-         "La luminosità salta con la lettera: la tua TV usa i dati {0}."]),
-    "dolby-vision-8.1-hidden-text": (
-        "Dolby Vision 8.1, hidden words · Scritte nascoste",
-        ["Green words DOLBY VISION OK: your player and your TV really decode Dolby Vision.",
-         "White words HDR10 ONLY: normal without Dolby Vision. If the TV has it: enhanced HDMI format on."],
-        ["Scritta verde DOLBY VISION OK: il lettore e la TV decodificano davvero il Dolby Vision.",
-         "Scritta bianca HDR10 ONLY: normale senza Dolby Vision. Se la TV ce l'ha: HDMI avanzato."]),
-    "dolby-vision-5-colors": (
-        "Dolby Vision, profile 5 · Profilo 5",
-        ["Green words DOLBY VISION OK, and natural colors: Dolby Vision is really decoded.",
-         "No words, and purple and green patches: it is not. Normal on a TV without Dolby Vision."],
-        ["Scritta verde DOLBY VISION OK, e colori naturali: il Dolby Vision viene decodificato.",
-         "Nessuna scritta, e riquadri viola e verdi: no. Normale se la TV non ha il Dolby Vision."]),
-    "hlg-levels": (
-        "HLG, percent of the signal · Percentuale del segnale",
-        ["The steps climb without jumps, and the grays are gray.",
-         "No HDR badge: enhanced HDMI format on in the TV, and HLG allowed on the box."],
-        ["I gradini salgono senza salti, e i grigi sono grigi.",
-         "Nessun logo HDR: attiva il formato HDMI avanzato sulla TV, e permetti l'HLG sul box."]),
+    "hdr10-levels": [
+        ("LOOK", "In a dark room, at the numbered squares, then at the strip."),
+        ("GOOD", "You see the dark squares from 0.5 up."),
+        ("NORMAL", "Some bars melt into the bright strip: they are beyond"),
+        ("", "what your TV can show.")],
+    "hdr10-bits": [
+        ("LOOK", "In a dark room, at the two strips. Then read the faint words."),
+        ("GOOD", "Smooth above, steps below. You read 10 BITS twice."),
+        ("IF NOT", "Steps in both strips, or 10 BITS only once: 8 bits arrive."),
+        ("", "In the box, set the color format to Automatic or 10 bits.")],
+    "hdr10-says-1000-nits": [
+        ("LOOK", "Play this file, then 2.4: same picture, different label."),
+        ("MEANS", "2.4 is darker: your TV reads the label."),
+        ("", "No difference: your TV ignores the label."),
+        ("NORMAL", "Both. There is nothing to fix.")],
+    "hdr10-says-10000-nits": [
+        ("LOOK", "Play 2.3, then this file: same picture, different label."),
+        ("MEANS", "This one is darker: your TV reads the label."),
+        ("", "No difference: your TV ignores the label."),
+        ("NORMAL", "Both. There is nothing to fix.")],
+    "hdr10plus-hidden-text": [
+        ("LOOK", "At the black area, for ten seconds."),
+        ("GOOD", "HDR10+ OK lights up for 3 seconds, every 6: it really works."),
+        ("NORMAL", "Nothing lights up, if your TV has no HDR10+ (LG, Sony)."),
+        ("", "You still get plain HDR10.")],
+    "a-b": [
+        ("LOOK", "At the brightness, when the letter at the top changes."),
+        ("GOOD", "The brightness jumps: your TV follows the {0} data."),
+        ("NORMAL", "No jump, if your TV has no {0}."),
+        ("", "You still get plain HDR10.")],
+    "dolby-vision-8.1-hidden-text": [
+        ("LOOK", "Read the big words."),
+        ("GOOD", "DOLBY VISION OK, in green: Dolby Vision really works."),
+        ("NORMAL", "HDR10 ONLY, in white, if your TV has no Dolby Vision."),
+        ("IF NOT", "Your TV has it: turn on the enhanced HDMI format.")],
+    "dolby-vision-5-colors": [
+        ("LOOK", "At the colored patches, and for green words below them."),
+        ("GOOD", "DOLBY VISION OK. Skin, blue, green, red, yellow, gray."),
+        ("IF NOT", "Purple and green patches, no words: not decoded."),
+        ("", "That is normal if your TV has no Dolby Vision.")],
+    "hlg-levels": [
+        ("LOOK", "For the HDR or HLG logo, then at the steps."),
+        ("GOOD", "The logo appears. Every step is brighter, none has a color."),
+        ("IF NOT", "No logo: turn on the enhanced HDMI format in the TV,"),
+        ("", "and allow HLG in the box.")],
 
     # 3-codecs
-    "codec": ("", ["It plays, and the white block runs smoothly: this format works on your player."],
-              ["Il video parte e il blocco bianco scorre fluido: il formato funziona sul tuo lettore."]),
-    "codec-60": ("", ["It plays, and you can't read LOST FRAMES in the gray box: this format works."],
-                 ["Il video parte e nel riquadro grigio non leggi LOST FRAMES: il formato funziona."]),
-    "bands-10": ("", ["Wide bands in the sky: turn off dynamic contrast and sharpening. Box: color format on Automatic."],
-                 ["Fasce larghe nel cielo: spegni contrasto dinamico e nitidezza. Box: formato colore Automatico."]),
-    "bands-8": ("", ["Some bands in the sky are normal here: this file has 8 bits."],
-                ["Qualche fascia nel cielo qui è normale: questo file ha 8 bit."]),
-    "av1-film-grain-4k24": (
-        "AV1, film grain · Grana",
-        ["FILM GRAIN in letters made of moving sand: your player draws the grain, as AV1 requires.",
-         "An even gray, or a pale shadow: the player skips it. No setting changes this."],
-        ["FILM GRAIN in lettere di sabbia in movimento: il lettore disegna la grana, come vuole l'AV1.",
-         "Grigio uniforme, o un'ombra debole: il lettore la salta. Nessuna impostazione lo cambia."]),
+    "codec-10": [
+        ("LOOK", "At the white block that crosses the screen, and at the sky."),
+        ("GOOD", "The block moves in equal steps: this format works."),
+        ("IF NOT", "Black screen, or the block stops and leaps: it doesn't work."),
+        ("", "Wide bands in the sky: 8 bits, or the processing of the TV.")],
+    "codec-8": [
+        ("LOOK", "At the white block that crosses the screen."),
+        ("GOOD", "The block moves in equal steps: this format works."),
+        ("IF NOT", "Black screen, or the block stops and leaps: it doesn't work."),
+        ("NORMAL", "A few bands in the sky: this file has only 8 bits.")],
+    "codec-60": [
+        ("LOOK", "At the white block, and at the gray box in the sky."),
+        ("GOOD", "The block runs smoothly, and the gray box is empty."),
+        ("IF NOT", "You read LOST FRAMES in the box: the player drops pictures."),
+        ("", "Black screen: this format does not work here.")],
+    "av1-film-grain-4k24": [
+        ("LOOK", "At the gray box. Is there moving sand in it?"),
+        ("GOOD", "You read FILM GRAIN in the sand: the player draws the grain."),
+        ("IF NOT", "An even gray: the player skips the grain of the film."),
+        ("", "No setting changes that. Try another player.")],
+    "heavy": [
+        ("LOOK", "At the four white blocks."),
+        ("GOOD", "Equal steps: your TV or box copes with this much data."),
+        ("IF NOT", "They stop and leap: chip, USB stick or network are too slow."),
+        ("", "Copy the file into the box, or try the lighter one.")],
 
     # 4-motion
-    "motion": ("", [FENCE[0], "For films turn it off: TruMotion (LG), Picture Clarity (Samsung), Motionflow (Sony)."],
-               [FENCE[1], "Per i film spegnila: TruMotion (LG), Nitidezza schermo (Samsung), Motionflow (Sony)."]),
-    "motion-60": ("", ["You read LOST FRAMES at the top: pictures are lost. Play it from the box's own memory.", FENCE[0]],
-                  ["In alto leggi LOST FRAMES: si perdono immagini. Aprilo dalla memoria del box.", FENCE[1]]),
-    "pan-23.976-long": (
-        "Slow pan · Panoramica lenta · 23.976",
-        ["One hitch every 40 seconds or so: the box rounds 23.976 to 24. Harmless: change nothing.",
-         "Uneven, or two hitches a second: match the frame rate, on the box (Always) and in the player."],
-        ["Uno scatto ogni 40 secondi circa: il box arrotonda 23,976 a 24. È innocuo: non cambiare niente.",
-         "Passi che zoppicano, o due scatti al secondo: adatta la frequenza, sul box (Sempre) e nel lettore."]),
-    "fault-1": (
-        "1 of 5 · Uneven steps · Passi che zoppicano   (60 Hz)",
-        ["24 pictures in 60 Hz: 50 and 33 thousandths of a second in turn. Looks regular? Your TV repairs it.",
-         "Is pan-24 like this? Match the frame rate, on the box (Always) and in the player."],
-        ["24 immagini in 60 Hz: 50 e 33 millesimi di secondo a turno. Qui è regolare? La TV lo ripara.",
-         "pan-24 è così? Adatta la frequenza, sul box (Sempre) e nel lettore."]),
-    "fault-2": (
-        "2 of 5 · 25 in 60 Hz · Serie europee a 25   (60 Hz)",
-        ["European series at 25 in 60 Hz: a small jolt five times a second. TVs rarely repair it.",
-         "Is pan-25 like this? Match the frame rate on the box and in the player, or set 50 Hz by hand."],
-        ["Serie europee a 25 in 60 Hz: una piccola scossa cinque volte al secondo.",
-         "pan-25 è così? Adatta la frequenza sul box e nel lettore, o imposta 50 Hz a mano."]),
-    "fault-3": (
-        "3 of 5 · Smoothed · Interpolato   (60 Hz)",
-        ["Invented pictures between the real ones: good for sport, not the look of film.",
-         "Is pan-24 like this? Turn off TruMotion, Picture Clarity, Motionflow or Motion Clarity."],
-        ["Immagini inventate fra quelle vere: bene per lo sport, non è l'aspetto del cinema.",
-         "pan-24 è così? Spegni TruMotion, Nitidezza schermo, Motionflow o Motion Clarity."]),
-    "fault-4": (
-        "4 of 5 · Blended · Immagini fuse   (60 Hz)",
-        ["Two pictures mixed into one: upright edges look double while they move.",
-         "Is pan-24 like this? Match the frame rate on the box and in the player, or try another player."],
-        ["Due immagini mescolate in una: i bordi verticali sembrano doppi.",
-         "pan-24 è così? Adatta la frequenza sul box e nel lettore, o prova un altro lettore."]),
-    "fault-5": (
-        "5 of 5 · Lost pictures · Immagini perse   (60 Hz)",
-        ["Even motion, then a jump once a second: the device does not keep up.",
-         "Is pan-24 like this? Copy the file to the box's memory, close the other apps, restart."],
-        ["Movimento regolare, poi un salto ogni secondo: l'apparecchio non sta al passo.",
-         "pan-24 è così? Copia il file nella memoria del box, chiudi le altre app, riavvia."]),
-    "sharp-motion-60": (
-        "Sharpness in motion · Nitidezza in movimento",
-        ["Read the moving words with LED Motion Clear, or black frame insertion, off and then on.",
-         "On: sharper, but darker. For films keep it off: at 24 the edges become double."],
-        ["Leggi le scritte in movimento con LED Motion Clear, o fotogrammi neri, spento e poi acceso.",
-         "Acceso: più nitido, ma più scuro. Per i film tienilo spento: a 24 i bordi diventano doppi."]),
+    "motion": [
+        ("LOOK", "At the fence: the lower strip slides behind its posts."),
+        ("GOOD", "The edges around the posts are clean."),
+        ("IF NOT", "Broken or trembling edges: motion smoothing is on. For films,"),
+        ("", "turn it off (TruMotion, Picture Clarity, Motionflow).")],
+    "motion-60": [
+        ("LOOK", "At the gray box at the top, then at the fence."),
+        ("GOOD", "The box is empty, and the edges around the posts are clean."),
+        ("IF NOT", "You read LOST FRAMES: the player drops pictures."),
+        ("", "Broken edges: motion smoothing is on.")],
+    "pan-23.976-long": [
+        ("LOOK", "Follow the lamp posts for a whole minute."),
+        ("GOOD", "Small steps, all equal."),
+        ("NORMAL", "One single hitch every 40 seconds or so."),
+        ("IF NOT", "Two hitches a second: turn on the frame rate match.")],
+    "fault-1": [  # {0}: the clip to compare with
+        ("SEE", "24 pictures in 60 Hz: one long step, one short, and so on."),
+        ("SAME?", SAME + "Turn on the frame rate match,"),
+        ("", "in the box and in the player."),
+        ("NORMAL", "It looks even here: your TV repairs this fault.")],
+    "fault-2": [
+        ("SEE", "25 pictures in 60 Hz: a small jolt, five times a second."),
+        ("SAME?", SAME + "Turn on the frame rate match"),
+        ("", "in the box and in the player, or set the box to 50 Hz.")],
+    "fault-3": [
+        ("SEE", "Invented pictures between the real ones: smooth as live TV."),
+        ("SAME?", SAME + "Turn off motion smoothing:"),
+        ("", "TruMotion, Picture Clarity, Motionflow, Motion Clarity.")],
+    "fault-4": [
+        ("SEE", "Two pictures mixed into one: upright edges look double."),
+        ("SAME?", SAME + "Turn on the frame rate match,"),
+        ("", "in the box and in the player, or try another player.")],
+    "fault-5": [
+        ("SEE", "Pictures get lost on the way: a jump once a second."),
+        ("SAME?", SAME + "Copy the file into the box,"),
+        ("", "close the other apps and restart.")],
+    "sharp-motion-60": [
+        ("LOOK", "Follow the moving words with your eyes, and read them."),
+        ("TRY", "LED Motion Clear or black frame insertion, off and then on."),
+        ("GOOD", "With it on, the words are sharper. The picture gets darker."),
+        ("NORMAL", "For films keep it off: at 24 the edges become double.")],
 
     # 5-processing
-    "detail": (
-        "",
-        ["Super resolution (SR, AI-SR) off, then on. Sharper letters: good.",
-         "Outlines around them, or lines that the 2160p file lacks: lower it, or turn it off."],
-        ["Super risoluzione (SR, AI-SR) spenta, poi accesa. Lettere più nitide: bene.",
-         "Aloni intorno, o righe che il file a 2160p non ha: abbassala, o spegnila."]),
+    "detail": [
+        ("TRY", "Super Resolution or AI upscaling, off and then on."),
+        ("GOOD", "The small letters get sharper, and nothing else changes."),
+        ("IF NOT", "Outlines, or lines that are not in 5.4: they are invented."),
+        ("", "Lower that setting, or turn it off.")],
+    "detail-2160p": [
+        ("LOOK", "This is the original. Compare 5.1, 5.2 and 5.3 with it."),
+        ("GOOD", "No outlines around letters and lines."),
+        ("IF NOT", "Lower Sharpness first, then play the other three.")],
 
-    # 6-sound
-    "pcm": (
-        "",
-        ["PCM needs no decoding: the soundbar or receiver shows PCM or Multi.",
-         "Only left and right play: normal with plain ARC, it takes eARC. On the box, surround on Automatic."],
-        ["Il PCM non va decodificato: la soundbar o il sintoamplificatore mostra PCM o Multi.",
-         "Solo sinistra e destra: normale con l'ARC, serve l'eARC. Sul box, audio surround su Automatico."]),
-    "pcm-stereo": (
-        "",
-        ["PCM stereo: the soundbar or receiver shows PCM. Left and right play in turn.",
-         "They are swapped: swap the two speaker cables. No sound: check the sound output of the TV."],
-        ["PCM stereo: la soundbar o il sintoamplificatore mostra PCM. Sinistra e destra suonano a turno.",
-         "Sono scambiate: inverti i cavi dei due diffusori. Nessun suono: controlla l'uscita audio della TV."]),
-    "always-pcm": (
-        "",
-        ["The player always decodes this format: PCM on the soundbar's display is right.", "No sound: this format is not supported."],
-        ["Questo formato lo decodifica sempre il lettore: PCM sul display della soundbar è giusto.", "Nessun suono: il formato non è supportato."]),
-    "often-pcm": (  # {0}: what the display shows
-        "",
-        ["If the format arrives untouched, the display shows {0}.",
-         "PCM: the player decodes it, normal on many boxes. No sound: not supported."],
-        ["Se il formato arriva intatto, il display mostra {0}.",
-         "PCM: lo decodifica il lettore, normale su molti box. Nessun suono: non è supportato."]),
-    "passed-on": (
-        "",
-        ["If the format arrives untouched, the display shows {0}.",
-         "PCM: choose Pass through or Auto for the sound output. No sound: not supported."],
-        ["Se il formato arriva intatto, il display mostra {0}.",
-         "PCM: scegli Passthrough o Auto nell'uscita audio. Nessun suono: non è supportato."]),
-    "bass-steps": (
-        "Bass, step by step · Bassi, gradino per gradino",
-        ["All equally strong in the file. At the bottom they fade out: it is normal.",
-         "One missing in the middle: move the subwoofer. One that booms: take it out of the corner."],
-        ["Nel file hanno tutti la stessa forza. In fondo svaniscono: è normale.",
-         "Ne manca uno in mezzo: sposta il subwoofer. Uno rimbomba: allontana il subwoofer dall'angolo."]),
-    "lip-sync": (
-        "Lip sync · Sincronia audio e video: {0}",
-        ["Flash and click come together. Read where the needle is when you hear the click.",
-         "Left of 0: raise the audio delay. Right: lower it, or turn off the sound effects."],
-        ["Lampo e clic arrivano insieme. Leggi dov'è la lancetta quando senti il clic.",
-         "A sinistra dello 0: aumenta il ritardo audio. A destra: riducilo, o spegni gli effetti audio."]),
-    "heavy": (
-        "Heavy 4K clip, {0} Mbps · Filmato 4K pesante, {0} Mbps",
-        ["The blocks run smoothly: your device keeps up with this much data.",
-         "They stop or jerk: the chip, the USB stick or the network is too slow. Try the lighter file."],
-        ["I blocchi scorrono fluidi: il tuo apparecchio regge questa quantità di dati.",
-         "Si fermano o vanno a scatti: chip, chiavetta o rete troppo lenti. Prova il file più leggero."]),
+    # 6-sound. {0}: what the display of a soundbar or receiver shows
+    "pcm-stereo": [
+        ("LISTEN", "Left and right play in turn: the yellow one."),
+        ("GOOD", "Each sound comes from its own side. The display shows PCM."),
+        ("IF NOT", "Swapped sides: swap the two speaker cables."),
+        ("", "No sound: check the sound output of the TV.")],
+    "pcm": [
+        ("LISTEN", "One speaker at a time plays: the yellow one."),
+        ("GOOD", "You hear every speaker. The display shows PCM or Multi."),
+        ("NORMAL", "Only left and right play through ARC: this takes eARC."),
+        ("IF NOT", "With eARC too: in the box, set surround sound to Automatic.")],
+    "always-pcm": [
+        ("LISTEN", "One speaker at a time plays: the yellow one."),
+        ("GOOD", "You hear every speaker. The display shows PCM:"),
+        ("", "the player always decodes this format."),
+        ("IF NOT", "No sound: this format does not work here.")],
+    "often-pcm": [
+        ("LISTEN", "One speaker at a time plays: the yellow one."),
+        ("GOOD", "You hear every speaker. The display shows {0}."),
+        ("NORMAL", "The display shows PCM: many boxes decode this format."),
+        ("IF NOT", "No sound: this format does not work here.")],
+    "passed-on": [
+        ("LISTEN", "One speaker at a time plays: the yellow one."),
+        ("GOOD", "The display of the soundbar shows {0}."),
+        ("IF NOT", "PCM: set the sound output to Pass through or Auto."),
+        ("", "No sound: this format does not work here.")],
+    "bass-steps": [
+        ("LISTEN", "Ten steps, deeper and deeper, all equally strong in the file."),
+        ("GOOD", "They fade only at the end: small speakers stop there."),
+        ("IF NOT", "One in the middle is missing: move the subwoofer."),
+        ("", "One booms: take the subwoofer out of the corner.")],
+    "lip-sync": [
+        ("LISTEN", "Where is the moving line when you hear the click?"),
+        ("GOOD", "At 0, together with the flash."),
+        ("IF NOT", "Right of 0: the sound is late. Lower the audio delay."),
+        ("", "Left of 0: the sound is early. Raise the audio delay.")],
 }
-TEXTS["hdr10-says-10000-nits"] = ("HDR10: the file says 10,000 nits · Il file dichiara 10.000 nit",) + TEXTS["hdr10-says-1000-nits"][1:]
+FAULTS = ("uneven steps", "25 pictures in 60 Hz", "smoothed", "two pictures in one", "lost pictures")

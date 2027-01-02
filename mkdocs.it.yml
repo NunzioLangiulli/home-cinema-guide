@@ -1,6 +1,6 @@
 # Italian version of the site: same settings as mkdocs.yml, Italian pages (it/) and names.
 INHERIT: mkdocs.yml
-site_name: Guida Home Cinema
+site_name: Home Cinema
 site_description: Impostazioni di immagine e suono della TV per guardare film a casa, con una fonte per ogni affermazione.
 site_url: https://nunziolangiulli.github.io/home-cinema-guide/it/
 docs_dir: site_src_it
@@ -30,31 +30,45 @@ extra:
 
 nav:
   - Home: README.md
-  - Trova la tua TV: tvs/README.md
-  - Guida rapida (ogni TV): QUICK-START.md
-  - Quali passaggi ti servono: settings/decision-tree.md
+  - Per iniziare:
+      - Trova la tua TV: tvs/README.md
+      - Avvio rapido: QUICK-START.md
+      - La tua situazione: settings/decision-tree.md
+      - TV o box: settings/tv-or-box.md
   - Impostazioni:
-      - Le impostazioni spiegate: settings/settings-explained.md
-      - Nomi per marca: settings/names-by-brand.md
-      - Lettori e box per lo streaming: settings/players.md
-  - Wiki:
-      - Glossario: wiki/00-glossary.md
-      - Il percorso dell'immagine: wiki/01-image-pipeline.md
+      - Impostazioni TV: settings/settings-explained.md
+      - Nomi dei menu per marca: settings/names-by-brand.md
+      - Box e lettori: settings/players.md
+      - Privacy e ACR: wiki/07-privacy-acr.md
+  - Video:
+      - Qualità e risoluzione dei film: wiki/01-image-pipeline.md
       - Fotogrammi e movimento: wiki/02-frame-rate-and-motion.md
       - Colore: wiki/03-color.md
       - HDR: wiki/04-hdr.md
+      - Formati HDR: wiki/12-hdr-formats.md
       - Formati e bande nere: wiki/05-aspect-ratios.md
-      - Audio: wiki/06-audio.md
-      - Privacy e ACR: wiki/07-privacy-acr.md
-      - Calibrazione: wiki/08-calibration.md
-      - Pannelli delle TV: wiki/09-tv-panels.md
+      - Elaborazione dell'immagine: wiki/14-picture-processing.md
+      - Codec video: wiki/13-video-codecs.md
+      - Pannelli TV: wiki/09-tv-panels.md
+  - Audio e stanza:
+      - Basi dell'audio: wiki/06-audio.md
+      - Disposizione dei diffusori: wiki/17-speaker-layouts.md
+      - Formati audio: wiki/15-audio-formats.md
       - Stanza e distanza: wiki/10-room-and-distance.md
-      - Luoghi comuni alla prova: wiki/11-popular-claims.md
-      - I formati HDR, uno per uno: wiki/12-hdr-formats.md
-      - I codec video, uno per uno: wiki/13-video-codecs.md
-      - L'elaborazione dell'immagine: wiki/14-picture-processing.md
-      - I formati audio, uno per uno: wiki/15-audio-formats.md
+  - Calibrazione e prove:
+      - Calibrazione: wiki/08-calibration.md
       - File di prova: wiki/16-test-files.md
-  - Fonti:
+      - 0 · Impostazioni in dieci passi: wiki/tests/0-start-here.md
+      - 1 · Nero, bianco e nitidezza: wiki/tests/1-basics.md
+      - 2 · Prove HDR: wiki/tests/2-hdr.md
+      - 3 · Prove dei codec: wiki/tests/3-codecs.md
+      - 4 · Prove del movimento: wiki/tests/4-motion.md
+      - 5 · Prove di elaborazione: wiki/tests/5-processing.md
+      - 6 · Prove audio: wiki/tests/6-sound.md
+      - Copiare e riprodurre i file: wiki/tests/get-the-files.md
+      - Atmos e altri filmati: wiki/tests/other-clips.md
+  - Consultazione:
+      - Luoghi comuni: wiki/11-popular-claims.md
+      - Glossario: wiki/00-glossary.md
       - Bibliografia: sources/bibliography.md
-  - Contribuire: CONTRIBUTING.md
+      - Contribuire: CONTRIBUTING.md
